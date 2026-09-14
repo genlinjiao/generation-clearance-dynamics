@@ -1,0 +1,823 @@
+{
+ "nodes": [
+  {
+   "id": "1CRN/A",
+   "pdb_id": "1CRN",
+   "chain": "A",
+   "n_patches": 12,
+   "largest_patch": 724.0,
+   "types": {
+    "hydrophobic": 3,
+    "polar": 2,
+    "unknown": 5,
+    "negative": 2
+   }
+  },
+  {
+   "id": "1UBQ/A",
+   "pdb_id": "1UBQ",
+   "chain": "A",
+   "n_patches": 19,
+   "largest_patch": 1770.0,
+   "types": {
+    "hydrophobic": 1,
+    "polar": 4,
+    "negative": 6,
+    "positive": 6,
+    "unknown": 2
+   }
+  },
+  {
+   "id": "2GB1/A",
+   "pdb_id": "2GB1",
+   "chain": "A",
+   "n_patches": 17,
+   "largest_patch": 999.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 6,
+    "negative": 7,
+    "positive": 2
+   }
+  },
+  {
+   "id": "193L/A",
+   "pdb_id": "193L",
+   "chain": "A",
+   "n_patches": 30,
+   "largest_patch": 2152.0,
+   "types": {
+    "hydrophobic": 7,
+    "polar": 5,
+    "positive": 8,
+    "unknown": 2,
+    "negative": 8
+   }
+  },
+  {
+   "id": "4HHB/A",
+   "pdb_id": "4HHB",
+   "chain": "A",
+   "n_patches": 37,
+   "largest_patch": 3258.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 12,
+    "negative": 9,
+    "positive": 7,
+    "unknown": 7
+   }
+  },
+  {
+   "id": "4HHB/B",
+   "pdb_id": "4HHB",
+   "chain": "B",
+   "n_patches": 39,
+   "largest_patch": 3633.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 12,
+    "negative": 10,
+    "unknown": 6,
+    "positive": 9
+   }
+  },
+  {
+   "id": "4HHB/C",
+   "pdb_id": "4HHB",
+   "chain": "C",
+   "n_patches": 36,
+   "largest_patch": 3249.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 11,
+    "negative": 8,
+    "positive": 8,
+    "unknown": 7
+   }
+  },
+  {
+   "id": "4HHB/D",
+   "pdb_id": "4HHB",
+   "chain": "D",
+   "n_patches": 38,
+   "largest_patch": 3664.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 12,
+    "negative": 10,
+    "unknown": 6,
+    "positive": 8
+   }
+  },
+  {
+   "id": "1MBO/A",
+   "pdb_id": "1MBO",
+   "chain": "A",
+   "n_patches": 41,
+   "largest_patch": 3754.0,
+   "types": {
+    "hydrophobic": 1,
+    "positive": 11,
+    "polar": 12,
+    "negative": 13,
+    "unknown": 4
+   }
+  },
+  {
+   "id": "1TEN/A",
+   "pdb_id": "1TEN",
+   "chain": "A",
+   "n_patches": 26,
+   "largest_patch": 1084.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 5,
+    "negative": 10,
+    "unknown": 4,
+    "positive": 5
+   }
+  },
+  {
+   "id": "1AZU/A",
+   "pdb_id": "1AZU",
+   "chain": "A",
+   "n_patches": 27,
+   "largest_patch": 2705.0,
+   "types": {
+    "hydrophobic": 1,
+    "polar": 6,
+    "positive": 6,
+    "negative": 10,
+    "unknown": 4
+   }
+  },
+  {
+   "id": "1FKB/A",
+   "pdb_id": "1FKB",
+   "chain": "A",
+   "n_patches": 30,
+   "largest_patch": 2172.0,
+   "types": {
+    "hydrophobic": 2,
+    "polar": 7,
+    "unknown": 4,
+    "negative": 10,
+    "positive": 7
+   }
+  },
+  {
+   "id": "1HDD/C",
+   "pdb_id": "1HDD",
+   "chain": "C",
+   "n_patches": 21,
+   "largest_patch": 538.0,
+   "types": {
+    "hydrophobic": 3,
+    "polar": 7,
+    "positive": 5,
+    "negative": 5,
+    "unknown": 1
+   }
+  },
+  {
+   "id": "1HDD/D",
+   "pdb_id": "1HDD",
+   "chain": "D",
+   "n_patches": 21,
+   "largest_patch": 404.0,
+   "types": {
+    "hydrophobic": 4,
+    "polar": 7,
+    "positive": 4,
+    "negative": 5,
+    "unknown": 1
+   }
+  }
+ ],
+ "edges": [
+  {
+   "a": "1UBQ/A",
+   "b": "2GB1/A",
+   "score": 0.197,
+   "n_matches": 163,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "2GB1/A",
+   "score": 0.196,
+   "n_matches": 372,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "1UBQ/A",
+   "score": 0.195,
+   "n_matches": 377,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "1MBO/A",
+   "score": 0.19,
+   "n_matches": 585,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "1UBQ/A",
+   "score": 0.19,
+   "n_matches": 246,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1UBQ/A",
+   "score": 0.188,
+   "n_matches": 217,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "2GB1/A",
+   "score": 0.188,
+   "n_matches": 196,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "2GB1/A",
+   "score": 0.187,
+   "n_matches": 239,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "2GB1/A",
+   "b": "4HHB/B",
+   "score": 0.187,
+   "n_matches": 316,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1MBO/A",
+   "score": 0.185,
+   "n_matches": 525,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "1MBO/A",
+   "score": 0.185,
+   "n_matches": 453,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "4HHB/B",
+   "score": 0.183,
+   "n_matches": 760,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "2GB1/A",
+   "b": "4HHB/D",
+   "score": 0.182,
+   "n_matches": 304,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "4HHB/B",
+   "score": 0.18,
+   "n_matches": 490,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "1UBQ/A",
+   "score": 0.18,
+   "n_matches": 192,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "4HHB/D",
+   "score": 0.18,
+   "n_matches": 734,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "1HDD/D",
+   "score": 0.179,
+   "n_matches": 241,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "2GB1/A",
+   "score": 0.178,
+   "n_matches": 195,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "2GB1/A",
+   "score": 0.177,
+   "n_matches": 216,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1FKB/A",
+   "score": 0.177,
+   "n_matches": 338,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "4HHB/D",
+   "score": 0.177,
+   "n_matches": 473,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "1MBO/A",
+   "score": 0.177,
+   "n_matches": 446,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "1UBQ/A",
+   "score": 0.177,
+   "n_matches": 194,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1UBQ/A",
+   "b": "4HHB/B",
+   "score": 0.176,
+   "n_matches": 319,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "1HDD/C",
+   "score": 0.175,
+   "n_matches": 300,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "1TEN/A",
+   "score": 0.174,
+   "n_matches": 455,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1UBQ/A",
+   "b": "4HHB/D",
+   "score": 0.174,
+   "n_matches": 308,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "1FKB/A",
+   "score": 0.173,
+   "n_matches": 331,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "2GB1/A",
+   "score": 0.172,
+   "n_matches": 215,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "4HHB/B",
+   "score": 0.172,
+   "n_matches": 447,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "1TEN/A",
+   "score": 0.171,
+   "n_matches": 293,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "4HHB/B",
+   "score": 0.171,
+   "n_matches": 389,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "1UBQ/A",
+   "score": 0.171,
+   "n_matches": 186,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "2GB1/A",
+   "b": "4HHB/C",
+   "score": 0.171,
+   "n_matches": 282,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "4HHB/B",
+   "b": "4HHB/D",
+   "score": 0.171,
+   "n_matches": 620,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "1MBO/A",
+   "score": 0.17,
+   "n_matches": 503,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "1UBQ/A",
+   "score": 0.168,
+   "n_matches": 212,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "4HHB/D",
+   "score": 0.168,
+   "n_matches": 379,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "4HHB/D",
+   "score": 0.167,
+   "n_matches": 431,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "4HHB/C",
+   "score": 0.167,
+   "n_matches": 664,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "1HDD/D",
+   "score": 0.166,
+   "n_matches": 297,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1MBO/A",
+   "b": "4HHB/A",
+   "score": 0.166,
+   "n_matches": 695,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "4HHB/B",
+   "score": 0.166,
+   "n_matches": 386,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1HDD/C",
+   "score": 0.165,
+   "n_matches": 260,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "2GB1/A",
+   "b": "4HHB/A",
+   "score": 0.165,
+   "n_matches": 290,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "4HHB/B",
+   "score": 0.164,
+   "n_matches": 430,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "4HHB/B",
+   "score": 0.164,
+   "n_matches": 387,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "2GB1/A",
+   "score": 0.164,
+   "n_matches": 178,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "4HHB/D",
+   "score": 0.162,
+   "n_matches": 373,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "4HHB/D",
+   "score": 0.161,
+   "n_matches": 377,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "4HHB/D",
+   "score": 0.16,
+   "n_matches": 417,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "4HHB/C",
+   "score": 0.16,
+   "n_matches": 428,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "1TEN/A",
+   "score": 0.16,
+   "n_matches": 232,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "1AZU/A",
+   "score": 0.159,
+   "n_matches": 301,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "1HDD/C",
+   "score": 0.159,
+   "n_matches": 273,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1TEN/A",
+   "score": 0.159,
+   "n_matches": 261,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1UBQ/A",
+   "b": "4HHB/A",
+   "score": 0.159,
+   "n_matches": 294,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "4HHB/A",
+   "score": 0.158,
+   "n_matches": 361,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/C",
+   "b": "4HHB/C",
+   "score": 0.158,
+   "n_matches": 345,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1UBQ/A",
+   "b": "4HHB/C",
+   "score": 0.158,
+   "n_matches": 275,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "1TEN/A",
+   "score": 0.157,
+   "n_matches": 262,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1FKB/A",
+   "b": "4HHB/A",
+   "score": 0.157,
+   "n_matches": 450,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "193L/A",
+   "b": "1HDD/D",
+   "score": 0.155,
+   "n_matches": 274,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "1HDD/D",
+   "score": 0.155,
+   "n_matches": 255,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "4HHB/C",
+   "score": 0.154,
+   "n_matches": 386,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "4HHB/A",
+   "b": "4HHB/B",
+   "score": 0.154,
+   "n_matches": 589,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "4HHB/B",
+   "b": "4HHB/C",
+   "score": 0.154,
+   "n_matches": 558,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "4HHB/C",
+   "b": "4HHB/D",
+   "score": 0.152,
+   "n_matches": 538,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1AZU/A",
+   "b": "4HHB/A",
+   "score": 0.151,
+   "n_matches": 409,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "4HHB/A",
+   "score": 0.151,
+   "n_matches": 359,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "4HHB/C",
+   "score": 0.151,
+   "n_matches": 343,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "4HHB/A",
+   "b": "4HHB/D",
+   "score": 0.151,
+   "n_matches": 569,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "4HHB/C",
+   "score": 0.149,
+   "n_matches": 337,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1HDD/D",
+   "b": "1TEN/A",
+   "score": 0.148,
+   "n_matches": 223,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1TEN/A",
+   "b": "4HHB/A",
+   "score": 0.143,
+   "n_matches": 347,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "4HHB/C",
+   "score": 0.141,
+   "n_matches": 371,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "4HHB/A",
+   "b": "4HHB/C",
+   "score": 0.141,
+   "n_matches": 520,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "4HHB/A",
+   "score": 0.14,
+   "n_matches": 395,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "1HDD/C",
+   "score": 0.07,
+   "n_matches": 59,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "1HDD/D",
+   "score": 0.069,
+   "n_matches": 61,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "193L/A",
+   "b": "1CRN/A",
+   "score": 0.064,
+   "n_matches": 53,
+   "best_type": "positive↔negative"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "1UBQ/A",
+   "score": 0.058,
+   "n_matches": 29,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "4HHB/B",
+   "score": 0.057,
+   "n_matches": 66,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "1MBO/A",
+   "score": 0.055,
+   "n_matches": 79,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "4HHB/C",
+   "score": 0.055,
+   "n_matches": 63,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "4HHB/D",
+   "score": 0.055,
+   "n_matches": 62,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "1FKB/A",
+   "score": 0.053,
+   "n_matches": 44,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "2GB1/A",
+   "score": 0.051,
+   "n_matches": 33,
+   "best_type": "negative↔positive"
+  },
+  {
+   "a": "1CRN/A",
+   "b": "4HHB/A",
+   "score": 0.051,
+   "n_matches": 68,
+   "best_type": "negative↔positive"
+  }
+ ]
+}
