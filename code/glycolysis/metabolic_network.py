@@ -32,10 +32,10 @@ INIT = {
 E = {
     "HK": 0.5, "PGI": 2.0, "PFK": 0.3, "ALDO": 1.0, "TPI": 0.5,
     "GAPDH": 5.0, "PGK": 2.0, "PGM": 1.0, "ENO": 2.0, "PK": 1.0,
-    "PDH": 1.0, "LDH": 5.0,
-    "CS": 3.0, "ACO": 2.0, "IDH": 1.5, "AKGDH": 1.0,
-    "SCS": 2.0, "SDH": 3.0, "FH": 3.0, "MDH": 4.0,
-    "PC": 0.5,   # 丙酮酸羧化酶(回补)
+    "PDH": 3.0, "LDH": 1.5,
+    "CS": 3.0, "ACO": 0.12, "IDH": 1.5, "AKGDH": 1.0,
+    "SCS": 2.0, "SDH": 1.5, "FH": 0.08, "MDH": 4.0,
+    "PC": 1.5,   # 丙酮酸羧化酶(回补)
     "GluDH": 1.0, # 谷氨酸脱氢酶(AKG 回补)
 }
 
@@ -82,12 +82,16 @@ PYR_EXPORT = 0.05
 
 
 def compute_rates(concs):
+    """计算各步反应速率 (mM/s)。
+
+    E 单位是 μM, kcat×E 给 μM/s → 除以 1000 转为 mM/s。
+    """
     rates = []
     for r in RXN:
         s = max(concs.get(r["sub"], 0.0), 0.0)
         km, kcat = r["km"], r["kcat"]
         e = E.get(r["e"], 0.5)
-        v = kcat * e * s / (km + s) if (km + s) > 0 else 0.0
+        v = kcat * e * s / (km + s) / 1000.0 if (km + s) > 0 else 0.0
         # CS 共底物(OAA)
         if r.get("co_sub"):
             co_name, co_km = r["co_sub"]
