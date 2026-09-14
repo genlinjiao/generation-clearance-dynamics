@@ -122,16 +122,22 @@ OAA_DEG = 0.5
 PYR_EXPORT = 0.05
 
 
-def compute_rates(concs):
+def compute_rates(concs, pdh_scale=1.0, box_scale=1.0):
     """计算各步反应速率 (mM/s)。
 
     E 单位是 μM, kcat×E 给 μM/s → 除以 1000 转为 mM/s。
+    pdh_scale: PDH 活性倍数(PDK 磷酸化抑制的逆, HIF-1α/PDK 轴)。
+    box_scale: β 氧化活性倍数(严格需氧——NAD⁺/FAD 再生依赖呼吸链)。
     """
     rates = []
     for r in RXN:
         s = max(concs.get(r["sub"], 0.0), 0.0)
         km, kcat = r["km"], r["kcat"]
         e = E.get(r["e"], 0.5)
+        if r["id"] == "PDH":
+            e *= pdh_scale
+        elif r["id"] == "BOX":
+            e *= box_scale
         v = kcat * e * s / (km + s) / 1000.0 if (km + s) > 0 else 0.0
         # CS 共底物(OAA)
         if r.get("co_sub"):
@@ -142,8 +148,8 @@ def compute_rates(concs):
     return rates
 
 
-def derivatives(concs):
-    rates = compute_rates(concs)
+def derivatives(concs, pdh_scale=1.0, box_scale=1.0):
+    rates = compute_rates(concs, pdh_scale, box_scale)
     d = {m: 0.0 for m in MET}
 
     # 外源葡萄糖
@@ -177,12 +183,12 @@ def derivatives(concs):
     return d
 
 
-def simulate(t_end=3600.0, dt=0.01):
+def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0):
     concs = dict(INIT)
     n_steps = int(t_end / dt)
     traj = [{"t": 0, **{m: round(concs[m], 4) for m in MET}}]
     for step in range(n_steps):
-        d = derivatives(concs)
+        d = derivatives(concs, pdh_scale, box_scale)
         for m in MET:
             concs[m] = max(concs[m] + d[m] * dt, 0.0)
         concs["OAA"] = min(concs["OAA"], 1.0)
@@ -202,5 +208,54 @@ def simulate(t_end=3600.0, dt=0.01):
     return traj, concs
 
 
-def steady_fluxes(concs):
-    return compute_rates(concs)
+def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0):
+    return compute_rates(concs, pdh_scale, box_scale)
+
+
+# Warburg 对比的状态表: (名称, pdh_scale, box_scale)
+_WARBURG_STATES = [
+    ("有氧氧化态(PDH满活)", 10.0, 1.0),
+    ("Warburg基线",          1.0, 1.0),
+    ("缺氧态(PDK抑制95%)",   0.05, 0.1),
+]
+
+_RXN_IDS = ["HK","PGI","PFK","ALDO","TPI","GAPDH","PGK","PGM","ENO","PK",
+            "PDH","LDH","CS","ACO","IDH","AKGDH","SCS","SDH","FH","MDH",
+            "PC","GluDH","BOX","ALT","GDH","AST","G6PD","TKT","KET"]
+
+
+def warburg_comparison(t_end=3000.0, dt=0.02):
+    """Warburg 效应量化 — 有氧/缺氧态对比 (LDH vs PDH 通量)。
+
+    基线酶参数(E_PDH=3/E_LDH=1.5)本身偏向糖酵解表型(Warburg)。
+    有氧氧化态以 pdh_scale=10 对冲(PDK 完全抑制→PDH 满活);
+    缺氧态 pdh_scale=0.05(PDK 抑制 95%)且 box_scale=0.1
+    (β氧化严格需氧, 呼吸链受限时同步塌缩)。
+
+    返回逐态 dict 列表: PDH/LDH 通量、LDH/PDH 比、葡萄糖摄入(HK)、
+    TCA 通量(CS)、PYR/LAC/CIT 稳态浓度。
+    """
+    rows = []
+    for name, ps, bs in _WARBURG_STATES:
+        _, c = simulate(t_end=t_end, dt=dt, pdh_scale=ps, box_scale=bs)
+        fx = steady_fluxes(c, ps, bs)
+        d = dict(zip(_RXN_IDS, fx))
+        rows.append({
+            "state": name, "pdh_scale": ps, "box_scale": bs,
+            "pdh": d["PDH"], "ldh": d["LDH"],
+            "ldh_pdh": d["LDH"] / max(d["PDH"], 1e-9),
+            "glucose_uptake": d["HK"], "tca": d["CS"], "box": d["BOX"],
+            "pyr": c["PYR"], "lac": c["LAC"], "cit": c["CIT"], "kb": c["KB"],
+        })
+    return rows
+
+
+if __name__ == "__main__":
+    rows = warburg_comparison()
+    hdr = f"{'状态':<16}{'PDH':>8}{'LDH':>8}{'LDH/PDH':>9}{'糖摄入':>8}{'TCA':>8}{'β氧化':>8}{'PYR':>8}{'LAC':>7}{'CIT':>7}"
+    print(hdr)
+    print("-" * len(hdr))
+    for r in rows:
+        print(f"{r['state']:<16}{r['pdh']:>8.4f}{r['ldh']:>8.4f}{r['ldh_pdh']:>9.1f}"
+              f"{r['glucose_uptake']:>8.4f}{r['tca']:>8.4f}{r['box']:>8.4f}"
+              f"{r['pyr']:>8.4f}{r['lac']:>7.2f}{r['cit']:>7.3f}")
