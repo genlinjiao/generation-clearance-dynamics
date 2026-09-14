@@ -1,4 +1,4 @@
-"""DSSP 基自由能景观 — 逐帧 mini-DSSP → DSSP 状态的景观表示。
+"""DSSP 基自由能景观 — 逐帧 mini-DSSP → 双景观对照(CA vs DSSP 纵轴)。
 
 接续: 自由能景观的纵轴从 CA 窗口 h_frac 升级为 DSSP 氢键层 h_frac
 (H 键能量法, 物理本源)。对比两条景观的一致性与分歧。
@@ -45,22 +45,30 @@ def frames_from_dcd(dcd_path, top_path, every_n=1):
     return frames, traj.n_frames
 
 
-def dssp_h_frac_series(frame_list):
-    """逐帧 mini-DSSP → (CA 窗口 h_frac 序列, DSSP h_frac 序列)。"""
-    ca_s, d_s = [], []
+def per_frame_states(frame_list):
+    """逐帧计算: Rg + CA h_frac + DSSP h_frac。"""
+    states = []
     for frame in frame_list:
-        ca_vals, d_vals = [], []
+        rg_vals, ca_vals, d_vals = [], [], []
         for ci in sorted(frame):
             res_list = frame[ci]
             ca_atoms = [(rr, a["CA"]) for rr, a in res_list if "CA" in a]
+            if not ca_atoms:
+                continue
             scene = MolecularScene([p for _, p in ca_atoms])
-            ca_vals.append(scene.scene_state()["h_frac"])
+            st = scene.scene_state()
+            rg_vals.append(st["rg"])
+            ca_vals.append(st["h_frac"])
             ss = dssp_labels(res_list)
             nh = sum(1 for x in ss if x == "H")
             d_vals.append(round(nh / max(len(ss), 1), 3))
-        ca_s.append(round(sum(ca_vals) / max(len(ca_vals), 1), 3))
-        d_s.append(round(sum(d_vals) / max(len(d_vals), 1), 3))
-    return ca_s, d_s
+        if rg_vals:
+            states.append({
+                "rg": round(sum(rg_vals) / len(rg_vals), 2),
+                "ca_h_frac": round(sum(ca_vals) / len(ca_vals), 3),
+                "dssp_h_frac": round(sum(d_vals) / len(d_vals), 3),
+            })
+    return states
 
 
 if __name__ == "__main__":
@@ -69,12 +77,28 @@ if __name__ == "__main__":
     if not dcd:
         print("用法: python3 dssp_trajectory.py <dcd> <top.pdb>")
         sys.exit(1)
+
     frame_list, n_frames = frames_from_dcd(dcd, top)
-    ca_s, d_s = dssp_h_frac_series(frame_list)
-    print(f"帧数 {n_frames} | CA h_frac 前8: {ca_s[:8]}")
-    print(f"            | DSSP h_frac 前8: {d_s[:8]}")
-    land = FreeEnergyLandscape(
-        [{"rg": x, "h_frac": y} for x, y in zip(ca_s, d_s)],
-        x_key="rg", y_key="h_frac", bins=8)
-    print("景观 (rg × dssp_h_frac):")
-    print(land.render_ascii())
+    states = per_frame_states(frame_list)
+    print(f"帧数 {n_frames} | 逐帧状态 {len(states)} 条")
+
+    # 双景观: 纵轴分别为 CA h_frac 与 DSSP h_frac
+    for y_key, label in [("ca_h_frac", "CA 窗口"), ("dssp_h_frac", "DSSP 氢键层")]:
+        land = FreeEnergyLandscape(states, x_key="rg", y_key=y_key, bins=8)
+        basins = land.basins(cutoff=8.0)
+        trans = land.transitions()
+        print(f"\n--- 景观: F(rg, {label}) ---")
+        print(f"  盆: {len(basins)} | 迁移事件: {len(trans)}")
+        for b in basins:
+            print(f"    {b['label']}: population={b['population']} "
+                  f"min_F={b['min_F']}")
+        print(f"  ASCII:")
+        print(land.render_ascii())
+
+    # h_frac 序列对照
+    ca_s = [s["ca_h_frac"] for s in states]
+    d_s = [s["dssp_h_frac"] for s in states]
+    diff = [abs(a - b) for a, b in zip(ca_s, d_s)]
+    mean_diff = sum(diff) / max(len(diff), 1)
+    print(f"\nCA vs DSSP h_frac 平均偏差: {mean_diff:.3f}")
+    print(f"最大偏差: {max(diff):.3f}")
