@@ -152,12 +152,12 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
 
 
 def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
-                ffa_rate=0.02, ffa_target=0.30):
+                ffa_rate=0.02, ffa_target=0.30, glc_target=5.0):
     rates = compute_rates(concs, pdh_scale, box_scale, ket_scale)
     d = {m: 0.0 for m in MET}
 
     # 外源葡萄糖
-    d["GLC"] += 0.01 * (5.0 - concs.get("GLC", 0.0))  # 血糖恒定(两态均被维持)
+    d["GLC"] += 0.01 * (glc_target - concs.get("GLC", 0.0))  # 血糖恒定(两态均被维持)
     # 外源供应: 脂肪酸(脂库动员——胰岛素抑制/禁食激活) + 氨基酸(蛋白周转)
     d["FFA"] += ffa_rate * (ffa_target - concs.get("FFA", 0.0))
     d["ALA"] += 0.03 * (0.30 - concs.get("ALA", 0.0))
@@ -188,13 +188,13 @@ def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
 
 
 def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
-             ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30):
+             ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30, glc_target=5.0):
     concs = dict(INIT)
     n_steps = int(t_end / dt)
     traj = [{"t": 0, **{m: round(concs[m], 4) for m in MET}}]
     for step in range(n_steps):
         d = derivatives(concs, pdh_scale, box_scale, ket_scale,
-                        ffa_rate, ffa_target)
+                        ffa_rate, ffa_target, glc_target)
         for m in MET:
             concs[m] = max(concs[m] + d[m] * dt, 0.0)
         concs["OAA"] = min(concs["OAA"], 1.0)
@@ -330,6 +330,35 @@ def state_matrix(t_end=3000.0, dt=0.02):
     return rows
 
 
+def ketogenic_window(t_end=3000.0, dt=0.02):
+    """生酮窗口实验 — Warburg 细胞在血糖递减下的通量再分配。
+
+    干预语义: 生酮饮食(KD) = fasting 内分泌态(酮体生成激活/脂解动员)
+    + 血糖供应目标递减(宿主糖异生防御被 KD 净压低的模型化)。
+    核心问题: PDH 受压的 Warburg 细胞, 血糖剥夺能否将其饿死?
+
+    返回逐档: GLC/HK/PDH/8×BOX/CS/CIT/KB 与葡萄糖依赖比
+    (PDH 占 AcCoA 总输入的份额)。
+    """
+    rows = []
+    base = dict(pdh_scale=0.5, box_scale=1.0, ket_scale=2.0,
+                ffa_rate=0.06, ffa_target=0.60)  # Warburg×Fasting
+    for name, gt in [("正常血糖(5.0)", 5.0), ("KD 中期(2.5)", 2.5),
+                     ("KD 强化(1.0)", 1.0)]:
+        _, c = simulate(t_end=t_end, dt=dt, glc_target=gt, **base)
+        fx = steady_fluxes(c, base["pdh_scale"], base["box_scale"],
+                           base["ket_scale"])
+        d = dict(zip(_RXN_IDS, fx))
+        g_in, f_in = d["PDH"], 8 * d["BOX"]
+        rows.append({
+            "state": name, "glc": c["GLC"], "hk": d["HK"],
+            "ldh": d["LDH"], "box8": f_in, "cs": d["CS"],
+            "cit": c["CIT"], "kb": c["KB"],
+            "glc_frac": g_in / max(g_in + f_in, 1e-9),
+        })
+    return rows
+
+
 if __name__ == "__main__":
     print("=== Warburg 三态(有氧/Warburg/缺氧) ===")
     hdr = f"{'状态':<16}{'PDH':>8}{'LDH':>8}{'LDH/PDH':>9}{'糖摄入':>8}{'TCA':>8}{'β氧化':>8}{'PYR':>8}{'LAC':>7}{'CIT':>7}"
@@ -357,3 +386,12 @@ if __name__ == "__main__":
         print(f"{r['state']:<16}{r['pdh']:>8.4f}{r['ldh_pdh']:>9.1f}"
               f"{r['box']:>9.4f}{r['ket']:>9.4f}{r['kb']:>8.4f}"
               f"{r['lac']:>7.2f}{r['cit']:>7.3f}")
+    print()
+    print("=== 生酮窗口(Warburg×Fasting 血糖递减) ===")
+    hdr4 = (f"{'干预档':<14}{'血糖':>8}{'糖摄入HK':>9}{'8×β氧化':>9}"
+            f"{'TCA':>8}{'酮体KB':>8}{'柠檬酸':>8}{'葡萄糖依赖':>10}")
+    print(hdr4)
+    print("-" * len(hdr4))
+    for r in ketogenic_window():
+        print(f"{r['state']:<14}{r['glc']:>8.3f}{r['hk']:>9.4f}{r['box8']:>9.4f}"
+              f"{r['cs']:>8.4f}{r['kb']:>8.4f}{r['cit']:>8.3f}{r['glc_frac']:>10.1%}")
