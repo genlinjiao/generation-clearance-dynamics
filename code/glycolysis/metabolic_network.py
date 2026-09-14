@@ -288,6 +288,48 @@ def nutritional_comparison(t_end=3000.0, dt=0.02):
     return rows
 
 
+# 状态开关矩阵: 两轴因子化(Warburg 轴×营养轴), 组合 pdh_scale = 两轴乘积
+_WARBURG_AXIS = {
+    "有氧":    dict(pdh=10.0, box=1.0),
+    "Warburg": dict(pdh=1.0,  box=1.0),
+    "缺氧":    dict(pdh=0.05, box=0.1),
+}
+_NUTRI_AXIS = {
+    "Fed":     dict(ket=0.3, ffa_rate=0.005, ffa_target=0.15, pdh_n=2.0),
+    "Fasting": dict(ket=2.0, ffa_rate=0.06,  ffa_target=0.60, pdh_n=0.5),
+}
+
+
+def state_matrix(t_end=3000.0, dt=0.02):
+    """3×2=6 态全景 — Warburg 轴×营养轴组合。
+
+    每态 = Warburg 因子(有氧/Warburg/缺氧) × 营养因子(Fed/Fasting)。
+    典型语义: 有氧Fed=正常餐后; 有氧Fasting=正常禁食(酮体供能);
+    WarburgFed=肿瘤细胞(Warburg 表型); 缺氧Fed=肿瘤缺氧区(乳酸最大);
+    缺氧Fasting=缺血+禁食(极端态)。
+
+    返回逐态 dict: PDH/LDH 通量与比, BOX/KET 通量, KB/LAC/CIT 浓度。
+    """
+    rows = []
+    for wname, w in _WARBURG_AXIS.items():
+        for nname, n in _NUTRI_AXIS.items():
+            kw = dict(pdh_scale=w["pdh"] * n["pdh_n"], box_scale=w["box"],
+                      ket_scale=n["ket"], ffa_rate=n["ffa_rate"],
+                      ffa_target=n["ffa_target"])
+            _, c = simulate(t_end=t_end, dt=dt, **kw)
+            fx = steady_fluxes(c, kw["pdh_scale"], kw["box_scale"],
+                               kw["ket_scale"])
+            d = dict(zip(_RXN_IDS, fx))
+            rows.append({
+                "state": f"{wname}×{nname}",
+                "pdh": d["PDH"], "ldh": d["LDH"],
+                "ldh_pdh": d["LDH"] / max(d["PDH"], 1e-9),
+                "box": d["BOX"], "ket": d["KET"],
+                "kb": c["KB"], "lac": c["LAC"], "cit": c["CIT"],
+            })
+    return rows
+
+
 if __name__ == "__main__":
     print("=== Warburg 三态(有氧/Warburg/缺氧) ===")
     hdr = f"{'状态':<16}{'PDH':>8}{'LDH':>8}{'LDH/PDH':>9}{'糖摄入':>8}{'TCA':>8}{'β氧化':>8}{'PYR':>8}{'LAC':>7}{'CIT':>7}"
@@ -305,3 +347,13 @@ if __name__ == "__main__":
     for r in nutritional_comparison():
         print(f"{r['state']:<22}{r['glc']:>8.3f}{r['ffa']:>8.3f}{r['kb']:>8.4f}"
               f"{r['box']:>9.4f}{r['ket']:>9.4f}{r['pdh']:>8.4f}{r['cs']:>8.4f}")
+    print()
+    print("=== 状态矩阵 3×2=6 态全景(Warburg 轴×营养轴) ===")
+    hdr3 = (f"{'状态':<16}{'PDH':>8}{'LDH/PDH':>9}{'β氧化':>9}"
+            f"{'酮体生成':>9}{'酮体KB':>8}{'LAC':>7}{'CIT':>7}")
+    print(hdr3)
+    print("-" * len(hdr3))
+    for r in state_matrix():
+        print(f"{r['state']:<16}{r['pdh']:>8.4f}{r['ldh_pdh']:>9.1f}"
+              f"{r['box']:>9.4f}{r['ket']:>9.4f}{r['kb']:>8.4f}"
+              f"{r['lac']:>7.2f}{r['cit']:>7.3f}")
