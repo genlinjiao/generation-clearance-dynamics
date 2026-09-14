@@ -59,7 +59,7 @@ E = {
     "G6PD": 0.25, # G6P 脱氢酶(G6P→Ru5P, 产 NADPH; 文献肿瘤 PPP 占糖流 5-30%)
     "TKT": 1.5,   # 转酮醇酶(Ru5P→F6P+GAP 回糖酵解)
     # 酮体生成
-    "HMGCS": 12.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
+    "HMGCS": 6.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
 }
 
 # ── 反应表 ──
@@ -111,7 +111,7 @@ RXN = [
      "surface": "TPP 辅酶 + 非氧化相可逆", "sub_n": 3, "prod_mult": [2.0, 1.0]},
     # === 酮体生成(AcCoA 溢出出口) ===
     {"id": "KET",   "sub": "AcCoA", "prod": ["KB"],    "km": 0.50, "kcat": 8,    "e": "HMGCS",
-     "surface": "HMG-CoA 合成酶 + 胰高血糖素诱导/胰岛素抑制"},
+     "surface": "HMG-CoA 合成酶 + 胰高血糖素诱导/胰岛素抑制", "sub_n": 2},
     # === OAA 出口(转氨基→天冬氨酸) ===
 ]
 
@@ -221,6 +221,85 @@ def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
 
 def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
     return compute_rates(concs, pdh_scale, box_scale, ket_scale)
+
+
+# ── 碳平衡审计(regression 防回归) ──
+# 各代谢物碳原子数(酮体按乙酰乙酸 C4, β氧化底物 FFA 按棕榈酸 C16)
+_CARBON = {"GLC": 6, "G6P": 6, "F6P": 6, "F16BP": 6, "DHAP": 3, "GAP": 3,
+           "13BPG": 3, "3PG": 3, "2PG": 3, "PEP": 3, "PYR": 3,
+           "AcCoA": 2, "CIT": 6, "ICIT": 6, "AKG": 5, "SCoA": 4,
+           "SUC": 4, "FUM": 4, "MAL": 4, "OAA": 4,
+           "LAC": 3, "FFA": 16, "ALA": 3, "GLU": 5, "ASP": 4,
+           "Ru5P": 5, "NADPH": 0, "KB": 4}
+# 合法 CO2 差额: 正=放碳(脱羧), 负=固碳(PC 羧化)
+_CO2_DELTA = {"PDH": 1, "IDH": 1, "AKGDH": 1, "G6PD": 1, "GluDH": 1,
+              "PC": -1}
+# 生理范围关键项(校准判据)
+_AUDIT_KEY = {"CIT": (0.1, 0.5), "FUM": (0.1, 0.5), "AcCoA": (0.01, 0.5),
+              "KB": (0.005, 1.0), "NADPH": (0.05, 0.5), "FFA": (0.05, 0.5),
+              "OAA": (0.001, 0.1), "GLU": (0.5, 5.0), "ALA": (0.05, 0.5),
+              "ASP": (0.02, 0.2), "G6P": (0.001, 5), "F6P": (0.01, 5),
+              "F16BP": (0.001, 5), "PYR": (0.001, 1)}
+
+
+def carbon_audit(t_end=3000.0, dt=0.02):
+    """零钳制 + 碳平衡审计 — 防回归检查。
+
+    检查项:
+    1. 稳态残差: 稳态时全部代谢物 |d[m]/dt| 低于容差
+    2. 钳制: 无代谢物顶在生理上限(钳制被顶住 = 隐藏的碳汇/源)
+    3. 化学计量碳守恒: 每个反应的底物碳 = 产物碳 + 合法 CO2 差额
+       (曾在此项抓出 TKT 1×C5→C6+C3 凭空造碳)
+    4. 生理范围: 关键代谢物稳态浓度落入文献区间
+
+    返回 dict: passed 总判定 + 四项明细。
+    """
+    traj, c = simulate(t_end=t_end, dt=dt)
+    fx = steady_fluxes(c)
+    ids = [r["id"] for r in RXN]
+    d = dict(zip(ids, fx))
+
+    # 1. 稳态残差
+    dv = derivatives(c)
+    residual = max(abs(v) for v in dv.values())
+
+    # 2. 钳制
+    clamped = [m for m, mx in
+               {"GLC": 10, "G6P": 10, "F6P": 5, "F16BP": 10, "DHAP": 5,
+                "GAP": 5, "13BPG": 10, "3PG": 10, "2PG": 10, "PEP": 10,
+                "PYR": 5, "AcCoA": 5, "CIT": 5, "ICIT": 5, "AKG": 5,
+                "SCoA": 5, "SUC": 10, "FUM": 5, "MAL": 10, "LAC": 30,
+                "FFA": 2, "ALA": 5, "GLU": 10, "ASP": 2, "Ru5P": 2,
+                "NADPH": 2, "KB": 5}.items() if c[m] >= mx * 0.999]
+
+    # 3. 化学计量碳守恒(静态)
+    bad_stoich = []
+    for r in RXN:
+        sub_c = _CARBON.get(r["sub"], 0) * r.get("sub_n", 1)
+        if r.get("co_sub"):
+            sub_c += _CARBON.get(r["co_sub"][0], 0)
+        prods = r["prod"]
+        mult = r.get("prod_mult")
+        if mult:
+            prod_c = sum(_CARBON.get(p, 0) * w for p, w in zip(prods, mult))
+        else:
+            n_y = r.get("yield", 1)
+            prod_c = sum(_CARBON.get(p, 0) * n_y / len(prods) for p in prods)
+        # 底物碳 − 产物碳 = 合法 CO2 差额(脱羧正/固碳负, 见 _CO2_DELTA)
+        delta = sub_c - prod_c
+        allowed = _CO2_DELTA.get(r["id"], 0)
+        if abs(delta - allowed) > 1e-9:
+            bad_stoich.append((r["id"], round(delta, 3)))
+
+    # 4. 生理范围
+    out_of_range = [(m, c[m]) for m, (lo, hi) in _AUDIT_KEY.items()
+                    if not lo <= c[m] <= hi]
+
+    passed = (residual < 1e-3 and not clamped and not bad_stoich
+              and not out_of_range)
+    return {"passed": passed, "residual": residual,
+            "clamped": clamped, "bad_stoich": bad_stoich,
+            "out_of_range": out_of_range}
 
 
 # Warburg 对比的状态表: (名称, pdh_scale, box_scale)
