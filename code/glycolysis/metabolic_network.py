@@ -16,6 +16,14 @@ MET = [
     "SUC", "FUM", "MAL", "OAA",
     # 出口
     "LAC",
+    # 脂肪酸 β 氧化
+    "FFA",          # 游离脂肪酸(棕榈酸 C16 代表)
+    # 氨基酸转氨
+    "ALA", "GLU", "ASP",
+    # 戊糖磷酸通路 (PPP)
+    "Ru5P", "NADPH",
+    # 酮体 (β-羟基丁酸/乙酰乙酸合计)
+    "KB",
 ]
 
 # ── 初始浓度 (mM, 生理典型值) ──
@@ -26,6 +34,10 @@ INIT = {
     "AcCoA": 0.10, "CIT": 0.30, "ICIT": 0.02, "AKG": 0.05,
     "SCoA": 0.10, "SUC": 0.50, "FUM": 0.05, "MAL": 0.20,
     "OAA": 0.005, "LAC": 1.0,
+    "FFA": 0.30,
+    "ALA": 0.30, "GLU": 3.0, "ASP": 0.10,
+    "Ru5P": 0.05, "NADPH": 0.10,
+    "KB": 0.05,
 }
 
 # ── 酶浓度 (μM) ──
@@ -33,10 +45,21 @@ E = {
     "HK": 0.5, "PGI": 2.0, "PFK": 0.3, "ALDO": 1.0, "TPI": 0.5,
     "GAPDH": 5.0, "PGK": 2.0, "PGM": 1.0, "ENO": 2.0, "PK": 1.0,
     "PDH": 3.0, "LDH": 1.5,
-    "CS": 3.0, "ACO": 0.12, "IDH": 1.5, "AKGDH": 1.0,
-    "SCS": 2.0, "SDH": 1.5, "FH": 0.08, "MDH": 4.0,
+    "CS": 3.0, "ACO": 0.65, "IDH": 1.5, "AKGDH": 2.5,
+    "SCS": 2.0, "SDH": 3.0, "FH": 1.0, "MDH": 2.0,
     "PC": 1.5,   # 丙酮酸羧化酶(回补)
-    "GluDH": 1.0, # 谷氨酸脱氢酶(AKG 回补)
+    "GluDH": 0.5, # 谷氨酸脱氢酶(AKG 回补)
+    # 脂肪酸 β 氧化
+    "BOX": 1.0,   # β 氧化酶复合体(棕榈酸→8 AcCoA)
+    # 氨基酸转氨
+    "ALT": 0.1,   # 丙氨酸转氨酶(Ala→PYR)
+    "GDH": 0.3,   # 谷氨酸脱氢酶(GLU→AKG)
+    "AST": 0.1,   # 天冬氨酸转氨酶(ASP→OAA)
+    # 戊糖磷酸通路
+    "G6PD": 1.0,  # G6P 脱氢酶(G6P→Ru5P, 产 NADPH)
+    "TKT": 1.5,   # 转酮醇酶(Ru5P→F6P+GAP 回糖酵解)
+    # 酮体生成
+    "HMGCS": 6.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
 }
 
 # ── 反应表 ──
@@ -71,11 +94,29 @@ RXN = [
      "surface": "生物素辅基 + 乙酰CoA 别构激活"},
     {"id": "GluDH", "sub": "AKG",   "prod": ["SUC"],   "km": 0.50, "kcat": 40,   "e": "GluDH",
      "surface": "NADH/NAD⁺ 别构 + GTP 抑制"},
+    # === 脂肪酸 β 氧化 ===
+    {"id": "BOX",   "sub": "FFA",   "prod": ["AcCoA"], "km": 0.20, "kcat": 12,   "e": "BOX", "yield": 8,
+     "surface": "线粒体内膜 + 肉碱穿梭限速"},
+    # === 氨基酸转氨(TCA 入口) ===
+    {"id": "ALT",   "sub": "ALA",   "prod": ["PYR"],   "km": 0.30, "kcat": 250,  "e": "ALT",
+     "surface": "PLP 辅酶 + 丙氨酸-葡萄糖循环"},
+    {"id": "GDH",   "sub": "GLU",   "prod": ["AKG"],   "km": 1.00, "kcat": 45,   "e": "GDH",
+     "surface": "NAD⁺/NADH 双底物 + ADP 激活/GTP 抑制"},
+    {"id": "AST",   "sub": "ASP",   "prod": ["OAA"],   "km": 0.20, "kcat": 300,  "e": "AST",
+     "surface": "PLP 辅酶 + 苹果酸-天冬氨酸穿梭"},
+    # === 戊糖磷酸通路 (PPP) ===
+    {"id": "G6PD",  "sub": "G6P",   "prod": ["Ru5P", "NADPH"], "km": 0.10, "kcat": 300, "e": "G6PD",
+     "surface": "NADP⁺/NADPH 比率调控 + 氧化应激诱导"},
+    {"id": "TKT",   "sub": "Ru5P",  "prod": ["F6P", "GAP"], "km": 0.15, "kcat": 180,  "e": "TKT",
+     "surface": "TPP 辅酶 + 非氧化相可逆"},
+    # === 酮体生成(AcCoA 溢出出口) ===
+    {"id": "KET",   "sub": "AcCoA", "prod": ["KB"],    "km": 0.50, "kcat": 8,    "e": "HMGCS",
+     "surface": "HMG-CoA 合成酶 + 胰高血糖素诱导/胰岛素抑制"},
     # === OAA 出口(转氨基→天冬氨酸) ===
 ]
 
 # ── OAA 降解(防跑飞; 转氨基→天冬氨酸) ──
-OAA_DEG = 0.1
+OAA_DEG = 0.5
 
 # ── 丙酮酸出口(LDH) ──
 PYR_EXPORT = 0.05
@@ -107,6 +148,13 @@ def derivatives(concs):
 
     # 外源葡萄糖
     d["GLC"] += 0.01 * (5.0 - concs.get("GLC", 0.0))  # 血液葡萄糖恒定供应
+    # 外源供应: 脂肪酸(脂库动员) + 氨基酸(蛋白周转)
+    d["FFA"] += 0.02 * (0.30 - concs.get("FFA", 0.0))
+    d["ALA"] += 0.03 * (0.30 - concs.get("ALA", 0.0))
+    d["GLU"] += 0.01 * (3.0 - concs.get("GLU", 0.0))
+    d["ASP"] += 0.06 * (0.10 - concs.get("ASP", 0.0))
+    # NADPH 消费(生物合成汇: 脂肪酸合成/谷胱甘肽还原)
+    d["NADPH"] -= 0.03 * concs.get("NADPH", 0.0)
 
     for si, r in enumerate(RXN):
         v = rates[si]
@@ -120,6 +168,8 @@ def derivatives(concs):
     d["PYR"] -= PYR_EXPORT * concs.get("PYR", 0.0)
     # 乳酸出口(MCT 转运体)
     d["LAC"] -= 1.0 * concs.get("LAC", 0.0)  # MCT 转运体外排
+    # 酮体出口(入血循环供肝外组织)
+    d["KB"] -= 0.5 * concs.get("KB", 0.0)
 
     # OAA 降解(防跑飞)
     d["OAA"] -= OAA_DEG * concs.get("OAA", 0.0)
@@ -142,7 +192,8 @@ def simulate(t_end=3600.0, dt=0.01):
                  "2PG": 10, "PEP": 10, "PYR": 5,
                  "AcCoA": 5, "CIT": 5, "ICIT": 5, "AKG": 5,
                  "SCoA": 5, "SUC": 10, "FUM": 5, "MAL": 10,
-                 "LAC": 30}
+                 "LAC": 30, "FFA": 2, "ALA": 5, "GLU": 10,
+                 "ASP": 2, "Ru5P": 2, "NADPH": 2, "KB": 5}
         for m, mx in CLAMP.items():
             concs[m] = min(concs[m], mx)
         if (step + 1) % int(1.0 / dt) == 0:
