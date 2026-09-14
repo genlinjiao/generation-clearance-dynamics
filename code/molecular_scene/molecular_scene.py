@@ -135,10 +135,12 @@ class MolecularScene:
                 cur, cnt = ch, 1
         if cur:
             runs.append(f"{cur}{cnt}")
+        n_all = max(len(ss), 1)
         return {
             "ss": "-".join(runs) or "empty",
             "rg": round(self.rg(), 2),
             "contacts": len(self.contacts()),
+            "h_frac": round(ss.count("H") / n_all, 3),
         }
 
 
