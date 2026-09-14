@@ -42,12 +42,12 @@ INIT = {
 
 # ── 酶浓度 (μM) ──
 E = {
-    "HK": 0.5, "PGI": 2.0, "PFK": 0.3, "ALDO": 1.0, "TPI": 0.5,
+    "HK": 0.5, "PGI": 2.0, "PFK": 0.55, "ALDO": 15.0, "TPI": 0.5,
     "GAPDH": 5.0, "PGK": 2.0, "PGM": 1.0, "ENO": 2.0, "PK": 1.0,
     "PDH": 3.0, "LDH": 1.5,
     "CS": 3.0, "ACO": 0.65, "IDH": 1.5, "AKGDH": 2.5,
     "SCS": 2.0, "SDH": 3.0, "FH": 1.0, "MDH": 2.0,
-    "PC": 1.5,   # 丙酮酸羧化酶(回补)
+    "PC": 7.0,   # 丙酮酸羧化酶(回补; 肿瘤 PC/TCA 文献 5-20%)
     "GluDH": 0.5, # 谷氨酸脱氢酶(AKG 回补)
     # 脂肪酸 β 氧化
     "BOX": 1.0,   # β 氧化酶复合体(棕榈酸→8 AcCoA)
@@ -56,10 +56,10 @@ E = {
     "GDH": 0.3,   # 谷氨酸脱氢酶(GLU→AKG)
     "AST": 0.1,   # 天冬氨酸转氨酶(ASP→OAA)
     # 戊糖磷酸通路
-    "G6PD": 1.0,  # G6P 脱氢酶(G6P→Ru5P, 产 NADPH)
+    "G6PD": 0.25, # G6P 脱氢酶(G6P→Ru5P, 产 NADPH; 文献肿瘤 PPP 占糖流 5-30%)
     "TKT": 1.5,   # 转酮醇酶(Ru5P→F6P+GAP 回糖酵解)
     # 酮体生成
-    "HMGCS": 6.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
+    "HMGCS": 12.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
 }
 
 # ── 反应表 ──
@@ -106,9 +106,9 @@ RXN = [
      "surface": "PLP 辅酶 + 苹果酸-天冬氨酸穿梭"},
     # === 戊糖磷酸通路 (PPP) ===
     {"id": "G6PD",  "sub": "G6P",   "prod": ["Ru5P", "NADPH"], "km": 0.10, "kcat": 300, "e": "G6PD",
-     "surface": "NADP⁺/NADPH 比率调控 + 氧化应激诱导"},
+     "surface": "NADP⁺/NADPH 比率调控 + 氧化应激诱导", "prod_mult": [1.0, 1.0]},
     {"id": "TKT",   "sub": "Ru5P",  "prod": ["F6P", "GAP"], "km": 0.15, "kcat": 180,  "e": "TKT",
-     "surface": "TPP 辅酶 + 非氧化相可逆"},
+     "surface": "TPP 辅酶 + 非氧化相可逆", "sub_n": 3, "prod_mult": [2.0, 1.0]},
     # === 酮体生成(AcCoA 溢出出口) ===
     {"id": "KET",   "sub": "AcCoA", "prod": ["KB"],    "km": 0.50, "kcat": 8,    "e": "HMGCS",
      "surface": "HMG-CoA 合成酶 + 胰高血糖素诱导/胰岛素抑制"},
@@ -164,15 +164,20 @@ def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
     d["GLU"] += 0.01 * (3.0 - concs.get("GLU", 0.0))
     d["ASP"] += 0.06 * (0.10 - concs.get("ASP", 0.0))
     # NADPH 消费(生物合成汇: 脂肪酸合成/谷胱甘肽还原)
-    d["NADPH"] -= 0.03 * concs.get("NADPH", 0.0)
+    d["NADPH"] -= 0.06 * concs.get("NADPH", 0.0)
 
     for si, r in enumerate(RXN):
         v = rates[si]
-        d[r["sub"]] -= v
+        d[r["sub"]] -= v * r.get("sub_n", 1)
         prods = r["prod"]
         n_y = r.get("yield", 1)
-        for p in prods:
-            d[p] += v * n_y / len(prods)
+        mult = r.get("prod_mult")
+        if mult:
+            for p, w in zip(prods, mult):
+                d[p] += v * w
+        else:
+            for p in prods:
+                d[p] += v * n_y / len(prods)
 
     # 丙酮酸出口
     d["PYR"] -= PYR_EXPORT * concs.get("PYR", 0.0)
