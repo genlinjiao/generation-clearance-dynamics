@@ -1,0 +1,1287 @@
+{
+ "version": "1.0",
+ "updated": "2026-09-14",
+ "conditions": {
+  "af": {
+   "readout": "%天数",
+   "cn": "心房颤动",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.0009,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.2555,
+   "s0_default": 20.0,
+   "intervention": {
+    "k_A0_mult": 0.55,
+    "k_B0_mult": 0.5
+   },
+   "intervention_2yr": 20.464,
+   "intervention_label": "消融±抗心律失常药+抗凝评估(需心内科)"
+  },
+  "amd": {
+   "readout": "视力",
+   "cn": "黄斑变性",
+   "params": {
+    "k_form": 0.0004,
+    "k_res": 0.0005,
+    "k_A0": 0.0004,
+    "k_B0": 0.0005,
+    "d_A": 0.0004,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 1.2,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": -0.0365,
+   "s0_default": 1.0,
+   "intervention": {
+    "k_form_mult": 1.5
+   },
+   "intervention_2yr": 1.073,
+   "intervention_label": "AREDS2+抗 VEGF(活动期, 需眼科处方)"
+  },
+  "anemia": {
+   "readout": "g/dL",
+   "cn": "贫血",
+   "params": {
+    "k_form": 0.55,
+    "k_res": 0.515,
+    "k_A0": 0.675,
+    "k_B0": 0.6,
+    "d_A": 0.5,
+    "d_B": 0.2,
+    "c_BA": -0.1,
+    "S_set": 15.0,
+    "k_homeo": 1.2
+   },
+   "A_ss": 1.35,
+   "B_ss": 3.0,
+   "natural_net_per_year": 0.2841,
+   "s0_default": 9.5,
+   "intervention": {
+    "k_A0_mult": 1.4
+   },
+   "intervention_2yr": 14.846,
+   "intervention_label": "口服铁剂+维生素 C(需医生处方)"
+  },
+  "asthma": {
+   "readout": "分",
+   "cn": "哮喘",
+   "params": {
+    "k_form": 0.0007,
+    "k_res": 0.00207,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": -0.5,
+   "s0_default": 16.0,
+   "intervention": {
+    "k_form_mult": 8.0,
+    "k_res_mult": 0.12
+   },
+   "intervention_2yr": 19.907,
+   "intervention_label": "ICS+LABA 规律吸入(需医生处方)"
+  },
+  "atherosclerosis": {
+   "readout": "mm",
+   "cn": "颈动脉斑块",
+   "params": {
+    "k_form": 0.000196,
+    "k_res": 0.000127,
+    "k_A0": 0.2,
+    "k_B0": 0.15,
+    "d_A": 0.3,
+    "d_B": 0.25,
+    "c_BA": 0.02,
+    "S_set": 0.7,
+    "k_homeo": 0
+   },
+   "A_ss": 0.6667,
+   "B_ss": 0.6,
+   "natural_net_per_year": 0.0174,
+   "s0_default": 1.0,
+   "intervention": {
+    "k_A0_mult": 0.5,
+    "k_B0_mult": 1.4
+   },
+   "intervention_2yr": 0.968,
+   "intervention_label": "高强度他汀±依折麦布/PCSK9(需医生处方)"
+  },
+  "bladder_stone": {
+   "readout": "mm",
+   "cn": "膀胱结石",
+   "params": {
+    "k_form": 0.00915,
+    "k_res": 0.014,
+    "k_A0": 0.35,
+    "k_B0": 0.1285714285714286,
+    "d_A": 0.2,
+    "d_B": 0.25,
+    "c_BA": 0.02,
+    "S_set": 0.5,
+    "k_homeo": 0
+   },
+   "A_ss": 1.75,
+   "B_ss": 0.5143,
+   "natural_net_per_year": 2.509,
+   "s0_default": 12.0,
+   "intervention": {
+    "k_A0_mult": 0.7,
+    "k_B0_mult": 1.3
+   },
+   "intervention_2yr": 12.383,
+   "intervention_label": "治疗前列腺增生(原发病)+饮水"
+  },
+  "bph": {
+   "readout": "mL",
+   "cn": "前列腺",
+   "params": {
+    "k_form": 0.0018,
+    "k_res": 0.001575,
+    "k_A0": 0.3,
+    "k_B0": 0.1,
+    "d_A": 0.05,
+    "d_B": 0.1,
+    "c_BA": 0.02,
+    "S_set": 20.0,
+    "k_homeo": 3.0
+   },
+   "A_ss": 6.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.8379,
+   "s0_default": 40.0,
+   "intervention": {
+    "k_A0_mult": 0.05,
+    "S_set_mult": 0.6
+   },
+   "intervention_2yr": 32.36,
+   "intervention_label": "5α-还原酶抑制剂(需医生处方)"
+  },
+  "caries": {
+   "readout": "颗",
+   "cn": "龋齿",
+   "params": {
+    "k_form": 0.0014,
+    "k_res": 0.0009,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1825,
+   "s0_default": 2.5,
+   "intervention": {
+    "k_A0_mult": 0.45,
+    "k_B0_mult": 1.7
+   },
+   "intervention_2yr": 2.684,
+   "intervention_label": "含氟牙膏+窝沟封闭+减糖(需牙科)"
+  },
+  "chf": {
+   "readout": "pg/mL",
+   "cn": "慢性心力衰竭",
+   "params": {
+    "k_form": 0.5,
+    "k_res": 0.3,
+    "k_A0": 0.6,
+    "k_B0": 0.45,
+    "d_A": 0.35,
+    "d_B": 0.25,
+    "c_BA": 0.03,
+    "S_set": 200.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.7143,
+   "B_ss": 1.8,
+   "natural_net_per_year": 93.4783,
+   "s0_default": 2000.0,
+   "intervention": {
+    "k_A0_mult": 0.6,
+    "k_B0_mult": 1.4
+   },
+   "intervention_2yr": 1798.439,
+   "intervention_label": "ARNI+β阻滞剂(需医生处方)"
+  },
+  "chronic_pain": {
+   "readout": "分",
+   "cn": "慢性疼痛",
+   "params": {
+    "k_form": 0.0027,
+    "k_res": 0.0026,
+    "k_A0": 0.55,
+    "k_B0": 0.42,
+    "d_A": 0.32,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.7188,
+   "B_ss": 1.4,
+   "natural_net_per_year": 0.3652,
+   "s0_default": 5.0,
+   "intervention": {
+    "k_A0_mult": 0.4,
+    "k_res_mult": 1.5
+   },
+   "intervention_2yr": 2.378,
+   "intervention_label": "多学科镇痛(康复+CBT±加巴喷丁类, 需处方项遵医嘱)"
+  },
+  "cirrhosis": {
+   "readout": "分",
+   "cn": "肝硬化",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.0011,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1825,
+   "s0_default": 7.0,
+   "intervention": {
+    "k_form_mult": 0.55,
+    "k_res_mult": 1.6
+   },
+   "intervention_2yr": 6.358,
+   "intervention_label": "病因治疗(抗病毒/戒酒)+NSBB(需专科处方)"
+  },
+  "ckd": {
+   "readout": "mL/min/1.73m²",
+   "cn": "慢性肾病",
+   "params": {
+    "k_form": 0.00245,
+    "k_res": 0.0055,
+    "k_A0": 0.5,
+    "k_B0": 0.6,
+    "d_A": 0.3,
+    "d_B": 0.25,
+    "c_BA": 0.05,
+    "S_set": 90.0,
+    "k_homeo": 0.3
+   },
+   "A_ss": 1.6667,
+   "B_ss": 2.4,
+   "natural_net_per_year": -3.8683,
+   "s0_default": 45.0,
+   "intervention": {
+    "k_B0_mult": 0.45,
+    "k_A0_mult": 1.1
+   },
+   "intervention_2yr": 42.719,
+   "intervention_label": "SGLT2i+RAS 阻断(需医生处方)"
+  },
+  "cognitive_mci": {
+   "readout": "分",
+   "cn": "认知功能",
+   "params": {
+    "k_form": 0.0025,
+    "k_res": 0.0044,
+    "k_A0": 0.0025,
+    "k_B0": 0.0044,
+    "d_A": 0.0025,
+    "d_B": 0.0044,
+    "c_BA": 0.0,
+    "S_set": 30.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": -0.6935,
+   "s0_default": 27.0,
+   "intervention": {
+    "k_form_mult": 1.5
+   },
+   "intervention_2yr": 26.525,
+   "intervention_label": "多域干预(运动+认知训练+社交, 胆碱酯酶抑制剂需处方)"
+  },
+  "constipation": {
+   "readout": "次/周",
+   "cn": "便秘",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.0022,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": -0.219,
+   "s0_default": 2.5,
+   "intervention": {
+    "k_A0_mult": 0.5,
+    "k_B0_mult": 1.5
+   },
+   "intervention_2yr": 1.821,
+   "intervention_label": "纤维水分+运动一线(渗透性泻药需处方)"
+  },
+  "copd": {
+   "readout": "%预测",
+   "cn": "慢阻肺",
+   "params": {
+    "k_form": 0.00396,
+    "k_res": 0.00313,
+    "k_A0": 0.2,
+    "k_B0": 0.42,
+    "d_A": 0.25,
+    "d_B": 0.2,
+    "c_BA": 0.0,
+    "S_set": 95.0,
+    "k_homeo": 0
+   },
+   "A_ss": 0.8,
+   "B_ss": 2.1,
+   "natural_net_per_year": -1.2428,
+   "s0_default": 55.0,
+   "intervention": {
+    "k_B0_mult": 0.4,
+    "k_A0_mult": 1.15
+   },
+   "intervention_2yr": 55.719,
+   "intervention_label": "戒烟(核心)+支气管扩张剂吸入"
+  },
+  "depression": {
+   "readout": "分",
+   "cn": "抑郁",
+   "params": {
+    "k_form": 0.0035,
+    "k_res": 0.0026,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.3285,
+   "s0_default": 14.0,
+   "intervention": {
+    "k_res_mult": 3.6,
+    "k_form_mult": 0.35
+   },
+   "intervention_2yr": 8.061,
+   "intervention_label": "SSRI±心理治疗(需医生处方)"
+  },
+  "dfu": {
+   "readout": "级",
+   "cn": "糖尿病足",
+   "params": {
+    "k_form": 0.0013,
+    "k_res": 0.0008,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1825,
+   "s0_default": 2.0,
+   "intervention": {
+    "k_res_mult": 2.4,
+    "k_form_mult": 0.4
+   },
+   "intervention_2yr": 0.978,
+   "intervention_label": "血糖控制+减压鞋+清创 三支柱(需专科)"
+  },
+  "diabetes": {
+   "readout": "%",
+   "cn": "2型糖尿病",
+   "params": {
+    "k_form": 1.38,
+    "k_res": 1.15,
+    "k_A0": 0.9,
+    "k_B0": 0.7,
+    "d_A": 0.3,
+    "d_B": 0.25,
+    "c_BA": 0.0,
+    "S_set": 5.4,
+    "k_homeo": 0.5
+   },
+   "A_ss": 3.0,
+   "B_ss": 2.8,
+   "natural_net_per_year": -0.0143,
+   "s0_default": 8.5,
+   "intervention": {
+    "k_A0_mult": 0.92
+   },
+   "intervention_2yr": 7.375,
+   "intervention_label": "二甲双胍(需医生处方)"
+  },
+  "dr": {
+   "readout": "期",
+   "cn": "糖网",
+   "params": {
+    "k_form": 0.00043,
+    "k_res": 0.0001,
+    "k_A0": 0.00043,
+    "k_B0": 0.0001,
+    "d_A": 0.00043,
+    "d_B": 0.0001,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1204,
+   "s0_default": 1.0,
+   "intervention": {
+    "k_form_mult": 0.3
+   },
+   "intervention_2yr": 1.021,
+   "intervention_label": "血糖控制+每年眼底(激光增殖期需处方)"
+  },
+  "dyslipidemia": {
+   "readout": "mg/dL",
+   "cn": "高脂血症",
+   "params": {
+    "k_form": 0.8,
+    "k_res": 0.7,
+    "k_A0": 0.8,
+    "k_B0": 0.7,
+    "d_A": 0.35,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 90.0,
+    "k_homeo": 0.2
+   },
+   "A_ss": 2.2857,
+   "B_ss": 2.3333,
+   "natural_net_per_year": -0.3448,
+   "s0_default": 155.0,
+   "intervention": {
+    "k_A0_mult": 0.85
+   },
+   "intervention_2yr": 56.58,
+   "intervention_label": "中强他汀(需医生处方)"
+  },
+  "dysphagia": {
+   "readout": "级",
+   "cn": "吞咽困难",
+   "params": {
+    "k_form": 0.0013,
+    "k_res": 0.0008,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1825,
+   "s0_default": 2.5,
+   "intervention": {
+    "k_res_mult": 2.6,
+    "k_form_mult": 0.35
+   },
+   "intervention_2yr": 1.314,
+   "intervention_label": "吞咽康复训练+增稠剂代偿(需言语治疗师)"
+  },
+  "epilepsy": {
+   "readout": "次/年",
+   "cn": "癫痫",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.001,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.219,
+   "s0_default": 4.0,
+   "intervention": {
+    "k_A0_mult": 0.5,
+    "k_B0_mult": 0.55
+   },
+   "intervention_2yr": 4.38,
+   "intervention_label": "抗癫痫药规律服用(需神经科)"
+  },
+  "falls": {
+   "readout": "秒",
+   "cn": "跌倒风险",
+   "params": {
+    "k_form": 0.0022,
+    "k_res": 0.0014,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.292,
+   "s0_default": 12.0,
+   "intervention": {
+    "k_res_mult": 2.5,
+    "k_form_mult": 0.25
+   },
+   "intervention_2yr": 9.846,
+   "intervention_label": "抗阻平衡训练+家居改造"
+  },
+  "fracture_risk": {
+   "readout": "%",
+   "cn": "骨折风险",
+   "params": {
+    "k_form": 0.00745,
+    "k_res": 0.00333,
+    "k_A0": 0.4,
+    "k_B0": 0.5,
+    "d_A": 0.3,
+    "d_B": 0.25,
+    "c_BA": 0.03,
+    "S_set": 8.0,
+    "k_homeo": 0.3
+   },
+   "A_ss": 1.3333,
+   "B_ss": 2.0,
+   "natural_net_per_year": 0.3529,
+   "s0_default": 15.0,
+   "intervention": {
+    "k_A0_mult": 0.75,
+    "k_B0_mult": 1.15
+   },
+   "intervention_2yr": 13.289,
+   "intervention_label": "双膦酸盐+跌倒预防(需医生处方)"
+  },
+  "frailty": {
+   "readout": "级",
+   "cn": "老年衰弱",
+   "params": {
+    "k_form": 0.0019,
+    "k_res": 0.001,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.3285,
+   "s0_default": 4.5,
+   "intervention": {
+    "k_A0_mult": 0.45,
+    "k_B0_mult": 1.6
+   },
+   "intervention_2yr": 4.941,
+   "intervention_label": "CGA 综合+抗阻营养(干预敏感窗)"
+  },
+  "gallstone": {
+   "readout": "mm",
+   "cn": "胆结石",
+   "params": {
+    "k_form": 0.0091,
+    "k_res": 0.0158,
+    "k_A0": 0.3,
+    "k_B0": 0.15,
+    "d_A": 0.2,
+    "d_B": 0.3,
+    "c_BA": 0.02,
+    "S_set": 0.3,
+    "k_homeo": 0
+   },
+   "A_ss": 1.5,
+   "B_ss": 0.5,
+   "natural_net_per_year": 1.5273,
+   "s0_default": 8.0,
+   "intervention": {
+    "k_A0_mult": 0.3
+   },
+   "intervention_2yr": 4.92,
+   "intervention_label": "熊去氧胆酸 UDCA(需医生处方, 适应证窄)"
+  },
+  "gerd": {
+   "readout": "次/周",
+   "cn": "胃食管反流",
+   "params": {
+    "k_form": 0.0006,
+    "k_res": 0.0005,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.0365,
+   "s0_default": 3.0,
+   "intervention": {
+    "k_res_mult": 8
+   },
+   "intervention_2yr": 0.518,
+   "intervention_label": "PPI+生活方式(需医生处方)"
+  },
+  "glaucoma": {
+   "readout": "mmHg",
+   "cn": "青光眼",
+   "params": {
+    "k_form": 1.2,
+    "k_res": 1.5,
+    "k_A0": 1.2,
+    "k_B0": 0.6,
+    "d_A": 0.4,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 16.0,
+    "k_homeo": 0.5
+   },
+   "A_ss": 3.0,
+   "B_ss": 2.0,
+   "natural_net_per_year": -3.6,
+   "s0_default": 25.0,
+   "intervention": {
+    "k_B0_mult": 1.15,
+    "k_A0_mult": 0.95
+   },
+   "intervention_2yr": 15.719,
+   "intervention_label": "拉坦前列素+噻吗洛尔(需医生处方)"
+  },
+  "gout": {
+   "readout": "mg/dL",
+   "cn": "痛风",
+   "params": {
+    "k_form": 1.0,
+    "k_res": 1.0,
+    "k_A0": 0.9,
+    "k_B0": 0.55,
+    "d_A": 0.45,
+    "d_B": 0.35,
+    "c_BA": 0.0,
+    "S_set": 5.0,
+    "k_homeo": 0.4
+   },
+   "A_ss": 2.0,
+   "B_ss": 1.5714,
+   "natural_net_per_year": -0.0909,
+   "s0_default": 8.5,
+   "intervention": {
+    "k_A0_mult": 0.7,
+    "k_B0_mult": 1.1
+   },
+   "intervention_2yr": 2.066,
+   "intervention_label": "别嘌醇/非布司他(需医生处方)"
+  },
+  "hypertension": {
+   "readout": "mmHg",
+   "cn": "高血压",
+   "params": {
+    "k_form": 3.0,
+    "k_res": 3.5,
+    "k_A0": 1.0,
+    "k_B0": 0.9,
+    "d_A": 0.4,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 118.0,
+    "k_homeo": 0.6
+   },
+   "A_ss": 2.5,
+   "B_ss": 3.0,
+   "natural_net_per_year": 0.0,
+   "s0_default": 152.0,
+   "intervention": {
+    "k_A0_mult": 0.97
+   },
+   "intervention_2yr": 144.165,
+   "intervention_label": "CCB/ACEI 单药起始(需医生处方)"
+  },
+  "incontinence": {
+   "readout": "分",
+   "cn": "尿失禁",
+   "params": {
+    "k_form": 0.0018,
+    "k_res": 0.0011,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.2555,
+   "s0_default": 9.0,
+   "intervention": {
+    "k_A0_mult": 0.45,
+    "k_B0_mult": 1.6
+   },
+   "intervention_2yr": 9.296,
+   "intervention_label": "盆底训练一线(±抗胆碱药需处方)"
+  },
+  "insomnia": {
+   "readout": "分",
+   "cn": "睡眠",
+   "params": {
+    "k_form": 0.0018,
+    "k_res": 0.0007,
+    "k_A0": 0.0018,
+    "k_B0": 0.0007,
+    "d_A": 0.0018,
+    "d_B": 0.0007,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.4015,
+   "s0_default": 8.0,
+   "intervention": {
+    "k_res_mult": 20,
+    "k_form_mult": 0.5
+   },
+   "intervention_2yr": 0.0,
+   "intervention_label": "CBT-I(一线根治路径)"
+  },
+  "ipf": {
+   "readout": "%预测",
+   "cn": "特发性肺纤维化",
+   "params": {
+    "k_form": 0.0021,
+    "k_res": 0.0014,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.2555,
+   "s0_default": 75.0,
+   "intervention": {
+    "k_A0_mult": 0.6,
+    "k_B0_mult": 0.5
+   },
+   "intervention_2yr": 75.477,
+   "intervention_label": "抗纤维化药(尼达尼布/吡非尼酮 需专科)"
+  },
+  "kidney_stone": {
+   "readout": "mm",
+   "cn": "肾结石",
+   "params": {
+    "k_form": 0.0084,
+    "k_res": 0.0069,
+    "k_A0": 0.2,
+    "k_B0": 0.12,
+    "d_A": 0.25,
+    "d_B": 0.2,
+    "c_BA": 0.02,
+    "S_set": 0.5,
+    "k_homeo": 0
+   },
+   "A_ss": 0.8,
+   "B_ss": 0.6,
+   "natural_net_per_year": 0.743,
+   "s0_default": 6.0,
+   "intervention": {
+    "k_A0_mult": 0.6,
+    "k_B0_mult": 1.3
+   },
+   "intervention_2yr": 4.79,
+   "intervention_label": "饮水 2.5-3L/d + 枸橼酸钾(需医生处方)"
+  },
+  "myopia": {
+   "readout": "D",
+   "cn": "儿童近视",
+   "params": {
+    "k_form": 0.0019,
+    "k_res": 0.001,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.3285,
+   "s0_default": 1.0,
+   "intervention": {
+    "k_A0_mult": 0.3,
+    "k_B0_mult": 2.0
+   },
+   "intervention_2yr": 1.354,
+   "intervention_label": "户外 2h/天+阿托品/OK 镜(需眼科)"
+  },
+  "nafld": {
+   "readout": "%",
+   "cn": "脂肪肝",
+   "params": {
+    "k_form": 0.0363,
+    "k_res": 0.0241,
+    "k_A0": 0.6,
+    "k_B0": 0.5,
+    "d_A": 0.4,
+    "d_B": 0.3,
+    "c_BA": 0.05,
+    "S_set": 4.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.5,
+   "B_ss": 1.6667,
+   "natural_net_per_year": 3.0143,
+   "s0_default": 30.0,
+   "intervention": {
+    "k_A0_mult": 0.5,
+    "k_B0_mult": 1.3
+   },
+   "intervention_2yr": 9.648,
+   "intervention_label": "减重 7-10%+运动"
+  },
+  "nash_fibrosis": {
+   "readout": "FIB-4",
+   "cn": "肝纤维化",
+   "params": {
+    "k_form": 0.001,
+    "k_res": 0.000519,
+    "k_A0": 0.35,
+    "k_B0": 0.45,
+    "d_A": 0.3,
+    "d_B": 0.35,
+    "c_BA": 0.0,
+    "S_set": 1.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.1667,
+   "B_ss": 1.2857,
+   "natural_net_per_year": 0.1823,
+   "s0_default": 2.4,
+   "intervention": {
+    "k_A0_mult": 0.55
+   },
+   "intervention_2yr": 2.383,
+   "intervention_label": "resmetirom+减重"
+  },
+  "obesity": {
+   "readout": "cm²",
+   "cn": "内脏脂肪",
+   "params": {
+    "k_form": 0.018,
+    "k_res": 0.015,
+    "k_A0": 0.42,
+    "k_B0": 0.105,
+    "d_A": 0.08,
+    "d_B": 0.15,
+    "c_BA": 0.1,
+    "S_set": 60.0,
+    "k_homeo": 2.0
+   },
+   "A_ss": 5.25,
+   "B_ss": 0.7,
+   "natural_net_per_year": 7.1994,
+   "s0_default": 80.0,
+   "intervention": null,
+   "intervention_2yr": null,
+   "intervention_label": "低碳水饮食+规律运动"
+  },
+  "osa": {
+   "readout": "次/小时",
+   "cn": "睡眠呼吸暂停",
+   "params": {
+    "k_form": 0.0042,
+    "k_res": 0.0027,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.5475,
+   "s0_default": 22.0,
+   "intervention": {
+    "k_res_mult": 2.5,
+    "k_form_mult": 0.2
+   },
+   "intervention_2yr": 17.686,
+   "intervention_label": "CPAP±减重(需睡眠专科)"
+  },
+  "osteoarthritis": {
+   "readout": "mm",
+   "cn": "膝关节",
+   "params": {
+    "k_form": 0.0015,
+    "k_res": 0.002,
+    "k_A0": 0.5,
+    "k_B0": 0.7,
+    "d_A": 1.0,
+    "d_B": 0.8,
+    "c_BA": -0.05,
+    "S_set": 4.0,
+    "k_homeo": 1.5
+   },
+   "A_ss": 0.5,
+   "B_ss": 0.875,
+   "natural_net_per_year": -0.1657,
+   "s0_default": 2.5,
+   "intervention": null,
+   "intervention_2yr": null,
+   "intervention_label": "体重管理与下肢肌力训练"
+  },
+  "osteoporosis": {
+   "readout": "g/cm²",
+   "cn": "骨密度",
+   "params": {
+    "k_form": 0.0008,
+    "k_res": 0.0012,
+    "k_A0": 0.05,
+    "k_B0": 0.03,
+    "d_A": 0.1,
+    "d_B": 0.2,
+    "c_BA": 0.02,
+    "S_set": 1.0,
+    "k_homeo": 2.0
+   },
+   "A_ss": 0.5,
+   "B_ss": 0.15,
+   "natural_net_per_year": -0.0051,
+   "s0_default": 1.0,
+   "intervention": {
+    "k_B0_mult": 0.5
+   },
+   "intervention_2yr": 1.17,
+   "intervention_label": "双膦酸盐类药物(需医生处方)"
+  },
+  "parkinson": {
+   "readout": "分",
+   "cn": "帕金森病",
+   "params": {
+    "k_form": 0.0097,
+    "k_res": 0.0077,
+    "k_A0": 0.45,
+    "k_B0": 0.3,
+    "d_A": 0.3,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.5,
+   "B_ss": 1.0,
+   "natural_net_per_year": 2.5003,
+   "s0_default": 5.0,
+   "intervention": {
+    "k_res_mult": 2.0,
+    "k_A0_mult": 0.95
+   },
+   "intervention_2yr": 3.851,
+   "intervention_label": "L-dopa 最小有效剂量(需医生处方)"
+  },
+  "peptic_ulcer": {
+   "readout": "mm²",
+   "cn": "胃溃疡",
+   "params": {
+    "k_form": 0.55,
+    "k_res": 0.45,
+    "k_A0": 0.5,
+    "k_B0": 0.4,
+    "d_A": 0.35,
+    "d_B": 0.25,
+    "c_BA": 0.02,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.4286,
+   "B_ss": 1.6,
+   "natural_net_per_year": 5.42,
+   "s0_default": 25.0,
+   "intervention": {
+    "k_A0_mult": 0.3,
+    "k_B0_mult": 1.5
+   },
+   "intervention_2yr": 0.0,
+   "intervention_label": "PPI+Hp根除(需医生处方)"
+  },
+  "presbycusis": {
+   "readout": "dB",
+   "cn": "听力",
+   "params": {
+    "k_form": 0.0032,
+    "k_res": 0.001,
+    "k_A0": 0.0032,
+    "k_B0": 0.001,
+    "d_A": 0.0032,
+    "d_B": 0.001,
+    "c_BA": 0.0,
+    "S_set": 15.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.803,
+   "s0_default": 20.0,
+   "intervention": {
+    "k_form_mult": 0.5
+   },
+   "intervention_2yr": 20.438,
+   "intervention_label": "避噪+避耳毒性药+助听器验配(需验配师)"
+  },
+  "pressure_ulcer": {
+   "readout": "期",
+   "cn": "压疮",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.0009,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.2555,
+   "s0_default": 2.0,
+   "intervention": {
+    "k_res_mult": 2.2,
+    "k_form_mult": 0.35
+   },
+   "intervention_2yr": 0.963,
+   "intervention_label": "q2h翻身+减压垫+蛋白营养(需护理)"
+  },
+  "psa_monitor": {
+   "readout": "ng/mL",
+   "cn": "前列腺癌PSA监测",
+   "params": {
+    "k_form": 0.00193,
+    "k_res": 0.00058,
+    "k_A0": 0.35,
+    "k_B0": 0.5,
+    "d_A": 0.35,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 0.05,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.6667,
+   "natural_net_per_year": 0.3516,
+   "s0_default": 0.35,
+   "intervention": {
+    "k_A0_mult": 0.15,
+    "k_B0_mult": 1.2
+   },
+   "intervention_2yr": 0.0,
+   "intervention_label": "挽救放疗+ADT(需泌尿外科/放疗科评估)"
+  },
+  "rheuma": {
+   "readout": "分",
+   "cn": "类风湿关节炎",
+   "params": {
+    "k_form": 0.0011,
+    "k_res": 0.0007,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.146,
+   "s0_default": 4.5,
+   "intervention": {
+    "k_form_mult": 0.35,
+    "k_res_mult": 2.2
+   },
+   "intervention_2yr": 3.657,
+   "intervention_label": "MTX±生物制剂 达标治疗(需风湿科处方)"
+  },
+  "ruti": {
+   "readout": "次/年",
+   "cn": "复发性尿路感染",
+   "params": {
+    "k_form": 0.0016,
+    "k_res": 0.0011,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": 0.1825,
+   "s0_default": 3.5,
+   "intervention": {
+    "k_A0_mult": 0.45,
+    "k_B0_mult": 1.6
+   },
+   "intervention_2yr": 3.665,
+   "intervention_label": "行为干预一线(±局部雌激素需处方)"
+  },
+  "sarcopenia": {
+   "readout": "cm²",
+   "cn": "肌肉量",
+   "params": {
+    "k_form": 0.018,
+    "k_res": 0.022,
+    "k_A0": 0.27999999999999997,
+    "k_B0": 0.13,
+    "d_A": 2.0,
+    "d_B": 1.5,
+    "c_BA": -0.02,
+    "S_set": 48.0,
+    "k_homeo": 0.3
+   },
+   "A_ss": 0.14,
+   "B_ss": 0.0867,
+   "natural_net_per_year": -0.4125,
+   "s0_default": 52.0,
+   "intervention": {
+    "k_A0_mult": 3.0,
+    "k_B0_mult": 0.7
+   },
+   "intervention_2yr": 56.596,
+   "intervention_label": "抗阻训练+蛋白补充"
+  },
+  "stroke_rehab": {
+   "readout": "级",
+   "cn": "卒中康复",
+   "params": {
+    "k_form": 0.0012,
+    "k_res": 0.0014,
+    "k_A0": 0.0006,
+    "k_B0": 0.0005,
+    "d_A": 0.0006,
+    "d_B": 0.0005,
+    "c_BA": 0.0,
+    "S_set": 0.0,
+    "k_homeo": 0
+   },
+   "A_ss": 1.0,
+   "B_ss": 1.0,
+   "natural_net_per_year": -0.073,
+   "s0_default": 3.5,
+   "intervention": {
+    "k_res_mult": 1.5,
+    "k_form_mult": 0.45
+   },
+   "intervention_2yr": 2.361,
+   "intervention_label": "强化康复(黄金期优先)"
+  },
+  "thyroid": {
+   "readout": "ng/dL",
+   "cn": "甲状腺功能",
+   "params": {
+    "k_form": 0.034,
+    "k_res": 0.02,
+    "k_A0": 0.3,
+    "k_B0": 0.5,
+    "d_A": 0.4,
+    "d_B": 0.3,
+    "c_BA": 0.0,
+    "S_set": 1.3,
+    "k_homeo": 0.8
+   },
+   "A_ss": 0.75,
+   "B_ss": 1.6667,
+   "natural_net_per_year": 0.2501,
+   "s0_default": 0.55,
+   "intervention": {
+    "k_A0_mult": 1.5
+   },
+   "intervention_2yr": 1.54,
+   "intervention_label": "左甲状腺素替代(需医生处方)"
+  },
+  "vitd_deficiency": {
+   "readout": "ng/mL",
+   "cn": "维生素D缺乏",
+   "params": {
+    "k_form": 0.35,
+    "k_res": 0.4,
+    "k_A0": 0.3,
+    "k_B0": 0.25,
+    "d_A": 0.25,
+    "d_B": 0.2,
+    "c_BA": 0.0,
+    "S_set": 35.0,
+    "k_homeo": 0.3
+   },
+   "A_ss": 1.2,
+   "B_ss": 1.25,
+   "natural_net_per_year": -1.7158,
+   "s0_default": 15.0,
+   "intervention": {
+    "k_A0_mult": 1.4,
+    "k_B0_mult": 1.1
+   },
+   "intervention_2yr": 42.244,
+   "intervention_label": "维生素D3 补充"
+  }
+ }
+}
