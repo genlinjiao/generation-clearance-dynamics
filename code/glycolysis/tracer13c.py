@@ -87,7 +87,83 @@ def calibrate_from_ratio(ratio_obs, hk, g6p):
     return {"f_ppp": f, "g6pd_uM": g6pd_for_ppp(f, hk, g6p)}
 
 
+# ── 实测数据接入(schema 校验 + 数据集级反演) ──
+
+_REQ_FIELDS = {"id", "source", "cell", "condition", "tracer",
+               "value", "units", "example_only"}
+
+
+def load_measurements(path):
+    """加载并校验实测数据文件。
+
+    返回 (real, examples): real 参与校准, examples(example_only=true)
+    仅演示 schema 不参与。校验失败(缺字段/非法值)抛 ValueError。
+    """
+    with open(path) as f:
+        import json
+        data = json.load(f)
+    real, examples, bad = [], [], []
+    for i, m in enumerate(data.get("measurements", [])):
+        missing = _REQ_FIELDS - set(m)
+        if missing:
+            bad.append((i, f"缺字段 {sorted(missing)}"))
+            continue
+        v = m["value"]
+        if not (isinstance(v, (int, float)) and math.isfinite(v) and v > 0):
+            bad.append((i, f"value 非法: {v!r}"))
+            continue
+        (examples if m.get("example_only") else real).append(m)
+    if bad:
+        raise ValueError(f"measurements 校验失败: {bad}")
+    return real, examples
+
+
+def calibrate_dataset(path, hk=0.0478, g6p=0.0167):
+    """数据集级校准: 逐条反演 + 聚合(中位数/均值/极差)。
+
+    返回 dict: calibrated=False 表示文件里暂无实测条目(仅示例),
+    此时仍返回 n_examples 供诚实上报。
+    """
+    real, examples = load_measurements(path)
+    if not real:
+        return {"calibrated": False, "n_real": 0,
+                "n_examples": len(examples),
+                "reason": "无实测条目(仅示例)——实测到手填入 JSON 后重跑"}
+    results = []
+    for m in real:
+        r = calibrate_from_ratio(m["value"], hk, g6p)
+        results.append({"id": m["id"], "source": m["source"],
+                        "cell": m.get("cell", ""),
+                        "ratio": m["value"], **r})
+    f_vals = sorted(r["f_ppp"] for r in results)
+    n = len(f_vals)
+    median = (f_vals[n // 2] if n % 2
+              else (f_vals[n // 2 - 1] + f_vals[n // 2]) / 2)
+    return {"calibrated": True, "n": n, "results": results,
+            "f_ppp_median": median, "f_ppp_mean": sum(f_vals) / n,
+            "f_ppp_range": (f_vals[0], f_vals[-1])}
+
+
 if __name__ == "__main__":
+    import sys
+
+    if "--data" in sys.argv:
+        path = sys.argv[sys.argv.index("--data") + 1]
+        rep = calibrate_dataset(path)
+        print(f"=== 13C 实测数据集校准({path}) ===")
+        print(f"实测条目: {rep.get('n', rep.get('n_real', 0))} | "
+              f"示例排除: {rep.get('n_examples', 0)}")
+        if rep.get("calibrated"):
+            for r in rep["results"]:
+                print(f"  [{r['id']}] {r['source']}: m+1/m+2={r['ratio']:.3f}"
+                      f" → f_ppp={r['f_ppp']:.3f} → G6PD={r['g6pd_uM']:.3f} μM")
+            print(f"聚合: f_ppp 中位数 {rep['f_ppp_median']:.3f} | "
+                  f"均值 {rep['f_ppp_mean']:.3f} | "
+                  f"极差 {rep['f_ppp_range'][0]:.3f}-{rep['f_ppp_range'][1]:.3f}")
+        else:
+            print(f"未校准: {rep.get('reason')}")
+        sys.exit(0)
+
     print("=== 正向: 校准后模型的乳酸同位素体预测 ===")
     # 校准后模型: f_ppp = G6PD/HK = 22.5%
     f_model = 0.225

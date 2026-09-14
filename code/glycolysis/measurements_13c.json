@@ -1,0 +1,17 @@
+{
+  "description": "[1,2-13C2]葡萄糖示踪乳酸同位素体实测数据(校准用)。value = m+1/m+2 分子比。填入真实测量后运行: python3 tracer13c.py --data measurements_13c.json",
+  "schema": ["id", "source", "cell", "condition", "tracer", "value", "units", "example_only", "notes"],
+  "measurements": [
+    {
+      "id": "EXAMPLE-1",
+      "source": "示例条目——校准时自动排除",
+      "cell": "某肿瘤细胞系",
+      "condition": "示例条件(如 20mM 葡萄糖 24h)",
+      "tracer": "[1,2-13C2]glucose",
+      "value": 0.3,
+      "units": "m+1/m+2 molar ratio",
+      "example_only": true,
+      "notes": "仅演示 schema; 非真实测量, 不参与校准。真实数据: 复制本条, example_only 改 false, 填 source(DOI)/cell/condition/value"
+    }
+  ]
+}
