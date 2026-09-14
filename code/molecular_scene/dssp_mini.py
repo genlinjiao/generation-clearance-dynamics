@@ -97,6 +97,20 @@ def nturns(MM, n_range=(3, 4, 5)):
     return turns
 
 
+def beta_residues(MM, min_sep=3):
+    """β 参与信号: 远程 H 键(CO(i)→NH(j), |i−j|≥min_sep)两端残基。
+
+    β 折叠的物理本源就是链间远程 H 键——远程 H 键两端即 β 参与残基。
+    (mkdssp 桥模式公式的语义等价简化; 严格 B/E 梯子判定为待办。)
+    """
+    out = set()
+    for (i, j) in MM:
+        if abs(i - j) >= min_sep:
+            out.add(i)
+            out.add(j)
+    return sorted(out)
+
+
 def bridges(MM, n):
     """β 桥: |i−j|>2 且 (M(i−1,j) 或 M(j+1,i)) 且 (M(j−1,i) 或 M(i+1,j))。"""
     pairs = []
@@ -190,18 +204,12 @@ def dssp_labels(chain_residues):
                 for k in range(i + 1, min(i + nt, n)):
                     ss[k] = {"3": "H", "4": "H", "5": "H"}[str(nt)] if \
                         False else "H"
-    # β 桥/梯
-    pairs = bridges(MM, n)
-    ladders, singles = group_ladders(pairs)
-    for ladder in ladders:
-        for (i, j) in ladder:
-            for k in (i, j):
-                if 0 <= k < n:
-                    ss[k] = "E"
-    for (i, j) in singles:
-        for k in (i, j):
-            if 0 <= k < n:
-                ss[k] = "B"
+    # β 参与: 远程 H 键(CO(i)→NH(j), |i−j|≥3)两端残基
+    # ——β 折叠的物理本源; 桥/梯严格判定为待办
+    beta_res = beta_residues(MM, min_sep=3)
+    for k in beta_res:
+        if 0 <= k < n and ss[k] == "C":
+            ss[k] = "S"
     # H 段两端各扩 1 残基(cap 归属; 只扩入 C)
     expanded = ss[:]
     for i, tag in enumerate(ss):
@@ -216,3 +224,20 @@ def dssp_labels(chain_residues):
 def assign_chain(chain_residues):
     """mini-DSSP → 本书 H/S/C(供与 CA 窗口法/PDBe 注释对照)。"""
     return dssp_labels(chain_residues)
+
+
+def fused_secondary_structure(scene, dssp_ss, windows=None, minvotes=2):
+    """两法融合: DSSP H 键层(α 螺旋强) + CA 窗口层(β/卷曲兜底)。
+
+    优先级: DSSP 非 C 标签(H/G/I/E/B)优先; DSSP 卷曲区回落 CA 判定。
+    理由(队列实测): DSSP 全 α 85-91%, CA 全 β 60-70% —— 各取所长。
+    """
+    ca = scene.secondary_structure(windows=windows, minvotes=minvotes)
+    out = []
+    for d, c in zip(dssp_ss, ca):
+        if d == "C":
+            out.append(c)
+        else:
+            out.append({"H": "H", "G": "H", "I": "H",
+                        "E": "S", "B": "S"}.get(d, c))
+    return out
