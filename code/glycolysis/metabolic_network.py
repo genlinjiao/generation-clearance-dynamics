@@ -122,12 +122,13 @@ OAA_DEG = 0.5
 PYR_EXPORT = 0.05
 
 
-def compute_rates(concs, pdh_scale=1.0, box_scale=1.0):
+def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
     """计算各步反应速率 (mM/s)。
 
     E 单位是 μM, kcat×E 给 μM/s → 除以 1000 转为 mM/s。
     pdh_scale: PDH 活性倍数(PDK 磷酸化抑制的逆, HIF-1α/PDK 轴)。
     box_scale: β 氧化活性倍数(严格需氧——NAD⁺/FAD 再生依赖呼吸链)。
+    ket_scale: 酮体生成活性倍数(胰岛素抑制/胰高血糖素诱导 HMGCS)。
     """
     rates = []
     for r in RXN:
@@ -138,6 +139,8 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0):
             e *= pdh_scale
         elif r["id"] == "BOX":
             e *= box_scale
+        elif r["id"] == "KET":
+            e *= ket_scale
         v = kcat * e * s / (km + s) / 1000.0 if (km + s) > 0 else 0.0
         # CS 共底物(OAA)
         if r.get("co_sub"):
@@ -148,14 +151,15 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0):
     return rates
 
 
-def derivatives(concs, pdh_scale=1.0, box_scale=1.0):
-    rates = compute_rates(concs, pdh_scale, box_scale)
+def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
+                ffa_rate=0.02, ffa_target=0.30):
+    rates = compute_rates(concs, pdh_scale, box_scale, ket_scale)
     d = {m: 0.0 for m in MET}
 
     # 外源葡萄糖
-    d["GLC"] += 0.01 * (5.0 - concs.get("GLC", 0.0))  # 血液葡萄糖恒定供应
-    # 外源供应: 脂肪酸(脂库动员) + 氨基酸(蛋白周转)
-    d["FFA"] += 0.02 * (0.30 - concs.get("FFA", 0.0))
+    d["GLC"] += 0.01 * (5.0 - concs.get("GLC", 0.0))  # 血糖恒定(两态均被维持)
+    # 外源供应: 脂肪酸(脂库动员——胰岛素抑制/禁食激活) + 氨基酸(蛋白周转)
+    d["FFA"] += ffa_rate * (ffa_target - concs.get("FFA", 0.0))
     d["ALA"] += 0.03 * (0.30 - concs.get("ALA", 0.0))
     d["GLU"] += 0.01 * (3.0 - concs.get("GLU", 0.0))
     d["ASP"] += 0.06 * (0.10 - concs.get("ASP", 0.0))
@@ -183,12 +187,14 @@ def derivatives(concs, pdh_scale=1.0, box_scale=1.0):
     return d
 
 
-def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0):
+def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
+             ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30):
     concs = dict(INIT)
     n_steps = int(t_end / dt)
     traj = [{"t": 0, **{m: round(concs[m], 4) for m in MET}}]
     for step in range(n_steps):
-        d = derivatives(concs, pdh_scale, box_scale)
+        d = derivatives(concs, pdh_scale, box_scale, ket_scale,
+                        ffa_rate, ffa_target)
         for m in MET:
             concs[m] = max(concs[m] + d[m] * dt, 0.0)
         concs["OAA"] = min(concs["OAA"], 1.0)
@@ -208,8 +214,8 @@ def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0):
     return traj, concs
 
 
-def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0):
-    return compute_rates(concs, pdh_scale, box_scale)
+def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
+    return compute_rates(concs, pdh_scale, box_scale, ket_scale)
 
 
 # Warburg 对比的状态表: (名称, pdh_scale, box_scale)
@@ -250,12 +256,52 @@ def warburg_comparison(t_end=3000.0, dt=0.02):
     return rows
 
 
+# fed/fasting 两态: (名称, 状态参数)
+_NUTRITIONAL_STATES = [
+    ("Fed态(胰岛素主导)",
+     dict(ket_scale=0.3, ffa_rate=0.005, ffa_target=0.15, pdh_scale=2.0)),
+    ("Fasting态(胰高血糖素主导)",
+     dict(ket_scale=2.0, ffa_rate=0.06, ffa_target=0.60, pdh_scale=0.5)),
+]
+
+
+def nutritional_comparison(t_end=3000.0, dt=0.02):
+    """fed/fasting 两态对比 — 胰岛素/胰高血糖素轴量化。
+
+    fed: 胰岛素抑制脂解(FFA 供应降)与酮体生成(HMGCS 压低),
+         同时促进 PDH 活性(去磷酸化)——葡萄糖是主力燃料。
+    fasting: 胰高血糖素激活脂解(FFA 供应升)与酮体生成,
+         PDK 上调压制 PDH——脂肪酸成为主力燃料, 酮体输出。
+
+    返回逐态 dict: GLC/FFA/KB 浓度, BOX/KET/PDH/CS 通量。
+    """
+    rows = []
+    for name, kw in _NUTRITIONAL_STATES:
+        _, c = simulate(t_end=t_end, dt=dt, **kw)
+        fx = steady_fluxes(c, kw.get("pdh_scale", 1.0), 1.0,
+                           kw.get("ket_scale", 1.0))
+        d = dict(zip(_RXN_IDS, fx))
+        rows.append({
+            "state": name, "glc": c["GLC"], "ffa": c["FFA"], "kb": c["KB"],
+            "box": d["BOX"], "ket": d["KET"], "pdh": d["PDH"], "cs": d["CS"],
+        })
+    return rows
+
+
 if __name__ == "__main__":
-    rows = warburg_comparison()
+    print("=== Warburg 三态(有氧/Warburg/缺氧) ===")
     hdr = f"{'状态':<16}{'PDH':>8}{'LDH':>8}{'LDH/PDH':>9}{'糖摄入':>8}{'TCA':>8}{'β氧化':>8}{'PYR':>8}{'LAC':>7}{'CIT':>7}"
     print(hdr)
     print("-" * len(hdr))
-    for r in rows:
+    for r in warburg_comparison():
         print(f"{r['state']:<16}{r['pdh']:>8.4f}{r['ldh']:>8.4f}{r['ldh_pdh']:>9.1f}"
               f"{r['glucose_uptake']:>8.4f}{r['tca']:>8.4f}{r['box']:>8.4f}"
               f"{r['pyr']:>8.4f}{r['lac']:>7.2f}{r['cit']:>7.3f}")
+    print()
+    print("=== fed/fasting 两态(胰岛素/胰高血糖素轴) ===")
+    hdr2 = f"{'状态':<22}{'血糖GLC':>8}{'FFA':>8}{'酮体KB':>8}{'β氧化':>9}{'酮体生成':>9}{'PDH':>8}{'TCA':>8}"
+    print(hdr2)
+    print("-" * len(hdr2))
+    for r in nutritional_comparison():
+        print(f"{r['state']:<22}{r['glc']:>8.3f}{r['ffa']:>8.3f}{r['kb']:>8.4f}"
+              f"{r['box']:>9.4f}{r['ket']:>9.4f}{r['pdh']:>8.4f}{r['cs']:>8.4f}")
