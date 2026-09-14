@@ -88,24 +88,26 @@ class MolecularScene:
     def _d234(self, i):
         return self.dn(i, 2), self.dn(i, 3), self.dn(i, 4)
 
-    def secondary_structure(self):
+    def secondary_structure(self, windows=None, minvotes=2):
         """逐残基二级结构: 'H'(α 螺旋)/'S'(β 折叠)/'C'(卷曲)。
 
         残基 i 由 (i, i+2, i+3, i+4) 的 CA 距离窗口判定;
-        末端 4 个残基继承前一个赋值。
+        末端 4 个残基诚实标注 C。
+        windows: 可注入外部窗口(真实队列精校准), 缺省用名义窗口。
         """
+        w = windows or _WINDOWS
         n = len(self.ca)
         ss = ["C"] * n
         for i in range(n - 4):
             ds = {"d2": self.dn(i, 2), "d3": self.dn(i, 3), "d4": self.dn(i, 4)}
             votes = {}
-            for tag, w in _WINDOWS.items():
+            for tag, ww in w.items():
                 votes[tag] = sum(
                     1 for k in ("d2", "d3", "d4")
-                    if w[k][0] <= ds[k] <= w[k][1])
+                    if ww[k][0] <= ds[k] <= ww[k][1])
             # P-SEA 式多数投票: 三个距离中两个落在窗口即判
             best = max(votes, key=lambda k: votes[k])
-            if votes[best] >= 2:
+            if votes[best] >= minvotes:
                 ss[i] = best
         # 末端 4 残基: 窗口数据不足, 诚实标注 C(不做继承)
         for i in range(max(0, n - 4), n):
