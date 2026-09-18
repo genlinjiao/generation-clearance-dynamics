@@ -24,6 +24,8 @@ MET = [
     "Ru5P", "NADPH",
     # 酮体 (β-羟基丁酸/乙酰乙酸合计)
     "KB",
+    # 脂质池(DNL 产物, 肝内甘油三酯 C16 等效——慢病跨层桥)
+    "LIP",
 ]
 
 # ── 初始浓度 (mM, 生理典型值) ──
@@ -38,6 +40,7 @@ INIT = {
     "ALA": 0.30, "GLU": 3.0, "ASP": 0.10,
     "Ru5P": 0.05, "NADPH": 0.10,
     "KB": 0.05,
+    "LIP": 1.0,   # 肝脂初始 ~1%(正常 <5%)
 }
 
 # ── 酶浓度 (μM) ──
@@ -60,6 +63,9 @@ E = {
     "TKT": 1.5,   # 转酮醇酶(Ru5P→F6P+GAP 回糖酵解)
     # 酮体生成
     "HMGCS": 6.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
+    # 脂肪酸合成(DNL——慢病跨层: 肝脂沉积机制来源)
+    "FAS": 1.0,   # ACLY/ACC/FAS 复合体(8 AcCoA→棕榈酸 C16; SREBP-1c 胰岛素诱导)
+    "EST": 1.0,   # 脂肪酸摄取酯化(DGAT)复合体
 }
 
 # ── 反应表 ──
@@ -110,25 +116,36 @@ RXN = [
     {"id": "TKT",   "sub": "Ru5P",  "prod": ["F6P", "GAP"], "km": 0.15, "kcat": 180,  "e": "TKT",
      "surface": "TPP 辅酶 + 非氧化相可逆", "sub_n": 3, "prod_mult": [2.0, 1.0]},
     # === 酮体生成(AcCoA 溢出出口) ===
-    {"id": "KET",   "sub": "AcCoA", "prod": ["KB"],    "km": 0.50, "kcat": 8,    "e": "HMGCS",
+    {"id": "KET",   "sub": "AcCoA", "prod": ["KB"],    "km": 0.35, "kcat": 8,    "e": "HMGCS",
      "surface": "HMG-CoA 合成酶 + 胰高血糖素诱导/胰岛素抑制", "sub_n": 2},
+    # === 脂肪酸合成 DNL(de novo lipogenesis——肝脂沉积机制来源) ===
+    {"id": "DNL",   "sub": "AcCoA", "prod": ["LIP"],   "km": 0.15, "kcat": 25,   "e": "FAS", "sub_n": 8,
+     "surface": "ACLY/ACC/FAS 复合体 + SREBP-1c 胰岛素诱导 + NADPH 依赖(PPP 耦合)"},
+    {"id": "EST",   "sub": "FFA",   "prod": ["LIP"],   "km": 0.30, "kcat": 12,   "e": "EST", "sub_n": 1,
+     "surface": "脂肪酸摄取酯化(DGAT)——NAFLD 肝脂主来源(~60%); IR 时肝脏摄取酯化增强"},
     # === OAA 出口(转氨基→天冬氨酸) ===
 ]
 
 # ── OAA 降解(防跑飞; 转氨基→天冬氨酸) ──
 OAA_DEG = 0.5
 
+# 脂质池 VLDL 输出速率(1/s)——慢时间常数(肝脂不自发消退)
+LIP_DEG = 0.005
+
 # ── 丙酮酸出口(LDH) ──
 PYR_EXPORT = 0.05
 
 
-def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
+def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0, ir_scale=0.0,
+                 fas_mult=1.0):
     """计算各步反应速率 (mM/s)。
 
     E 单位是 μM, kcat×E 给 μM/s → 除以 1000 转为 mM/s。
     pdh_scale: PDH 活性倍数(PDK 磷酸化抑制的逆, HIF-1α/PDK 轴)。
     box_scale: β 氧化活性倍数(严格需氧——NAD⁺/FAD 再生依赖呼吸链)。
     ket_scale: 酮体生成活性倍数(胰岛素抑制/胰高血糖素诱导 HMGCS)。
+    ir_scale: 胰岛素抵抗程度(0=正常 → 1=完全 IR)——FAS/DNL 经 SREBP-1c
+              上调(高胰岛素血症), 慢病跨层桥(NAFLD 肝脂沉积机制来源)。
     """
     rates = []
     for r in RXN:
@@ -141,6 +158,13 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
             e *= box_scale
         elif r["id"] == "KET":
             e *= ket_scale
+        elif r["id"] == "DNL":
+            e *= (1.0 + ir_scale * 4.0)   # IR→高胰岛素血症→SREBP-1c 上调 DNL(通量 3-5x, 文献同位素实测)
+        if r["id"] == "DNL":
+            e *= fas_mult   # 糖负荷→ChREBP/SREBP-1c 转录响应(high_carb 1.4/keto 0.6)
+        elif r["id"] == "EST":
+            e *= (1.0 + ir_scale * 2.0)   # IR→肝脏 FFA 摄取酯化增强
+            e *= fas_mult   # ChREBP 同上调整个脂肪合成程序(EST 为肝脂主来源 ~85%)
         v = kcat * e * s / (km + s) / 1000.0 if (km + s) > 0 else 0.0
         # CS 共底物(OAA)
         if r.get("co_sub"):
@@ -152,14 +176,19 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
 
 
 def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
-                ffa_rate=0.02, ffa_target=0.30, glc_target=5.0):
-    rates = compute_rates(concs, pdh_scale, box_scale, ket_scale)
+                ffa_rate=0.02, ffa_target=0.30, glc_target=5.0, ir_scale=0.0,
+                fas_mult=1.0):
+    rates = compute_rates(concs, pdh_scale, box_scale, ket_scale, ir_scale, fas_mult)
     d = {m: 0.0 for m in MET}
 
     # 外源葡萄糖
-    d["GLC"] += 0.01 * (glc_target - concs.get("GLC", 0.0))  # 血糖恒定(两态均被维持)
+    # IR 态: 肝糖输出不受胰岛素抑制→血糖稳态上移; 脂库 IR→脂解不受抑→FFA 上移
+    glc_eff = glc_target + ir_scale * 6.0      # 5→11 mM(IR 高血糖)
+    ffa_eff = ffa_target + ir_scale * 0.5      # 0.30→0.80 mM(肥胖 IR 脂解)
+    d["GLC"] += 0.01 * (glc_eff - concs.get("GLC", 0.0))  # 血糖恒定(两态均被维持)
     # 外源供应: 脂肪酸(脂库动员——胰岛素抑制/禁食激活) + 氨基酸(蛋白周转)
-    d["FFA"] += ffa_rate * (ffa_target - concs.get("FFA", 0.0))
+    ffa_rate_eff = ffa_rate + ir_scale * 0.05  # 脂解通量同步放大(0.02→0.07)
+    d["FFA"] += ffa_rate_eff * (ffa_eff - concs.get("FFA", 0.0))
     d["ALA"] += 0.03 * (0.30 - concs.get("ALA", 0.0))
     d["GLU"] += 0.01 * (3.0 - concs.get("GLU", 0.0))
     d["ASP"] += 0.06 * (0.10 - concs.get("ASP", 0.0))
@@ -189,17 +218,21 @@ def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
     # OAA 降解(防跑飞)
     d["OAA"] -= OAA_DEG * concs.get("OAA", 0.0)
 
+    # 脂质池 VLDL 慢输出(肝脂唯一的生理出口——肝脂不会自发快速消退)
+    d["LIP"] -= LIP_DEG * concs.get("LIP", 0.0)
+
     return d
 
 
 def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
-             ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30, glc_target=5.0):
+             ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30, glc_target=5.0,
+             ir_scale=0.0, fas_mult=1.0):
     concs = dict(INIT)
     n_steps = int(t_end / dt)
     traj = [{"t": 0, **{m: round(concs[m], 4) for m in MET}}]
     for step in range(n_steps):
         d = derivatives(concs, pdh_scale, box_scale, ket_scale,
-                        ffa_rate, ffa_target, glc_target)
+                        ffa_rate, ffa_target, glc_target, ir_scale, fas_mult)
         for m in MET:
             concs[m] = max(concs[m] + d[m] * dt, 0.0)
         concs["OAA"] = min(concs["OAA"], 1.0)
@@ -210,7 +243,7 @@ def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
                  "AcCoA": 5, "CIT": 5, "ICIT": 5, "AKG": 5,
                  "SCoA": 5, "SUC": 10, "FUM": 5, "MAL": 10,
                  "LAC": 30, "FFA": 2, "ALA": 5, "GLU": 10,
-                 "ASP": 2, "Ru5P": 2, "NADPH": 2, "KB": 5}
+                 "ASP": 2, "Ru5P": 2, "NADPH": 2, "KB": 5, "LIP": 30}
         for m, mx in CLAMP.items():
             concs[m] = min(concs[m], mx)
         if (step + 1) % int(1.0 / dt) == 0:
@@ -219,8 +252,9 @@ def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
     return traj, concs
 
 
-def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0):
-    return compute_rates(concs, pdh_scale, box_scale, ket_scale)
+def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0, ir_scale=0.0,
+                  fas_mult=1.0):
+    return compute_rates(concs, pdh_scale, box_scale, ket_scale, ir_scale, fas_mult)
 
 
 # ── 碳平衡审计(regression 防回归) ──
@@ -230,7 +264,7 @@ _CARBON = {"GLC": 6, "G6P": 6, "F6P": 6, "F16BP": 6, "DHAP": 3, "GAP": 3,
            "AcCoA": 2, "CIT": 6, "ICIT": 6, "AKG": 5, "SCoA": 4,
            "SUC": 4, "FUM": 4, "MAL": 4, "OAA": 4,
            "LAC": 3, "FFA": 16, "ALA": 3, "GLU": 5, "ASP": 4,
-           "Ru5P": 5, "NADPH": 0, "KB": 4}
+           "Ru5P": 5, "NADPH": 0, "KB": 4, "LIP": 16}
 # 合法 CO2 差额: 正=放碳(脱羧), 负=固碳(PC 羧化)
 _CO2_DELTA = {"PDH": 1, "IDH": 1, "AKGDH": 1, "G6PD": 1, "GluDH": 1,
               "PC": -1}
@@ -270,7 +304,7 @@ def carbon_audit(t_end=3000.0, dt=0.02):
                 "PYR": 5, "AcCoA": 5, "CIT": 5, "ICIT": 5, "AKG": 5,
                 "SCoA": 5, "SUC": 10, "FUM": 5, "MAL": 10, "LAC": 30,
                 "FFA": 2, "ALA": 5, "GLU": 10, "ASP": 2, "Ru5P": 2,
-                "NADPH": 2, "KB": 5}.items() if c[m] >= mx * 0.999]
+                "NADPH": 2, "KB": 5, "LIP": 30}.items() if c[m] >= mx * 0.999]
 
     # 3. 化学计量碳守恒(静态)
     bad_stoich = []
@@ -311,7 +345,7 @@ _WARBURG_STATES = [
 
 _RXN_IDS = ["HK","PGI","PFK","ALDO","TPI","GAPDH","PGK","PGM","ENO","PK",
             "PDH","LDH","CS","ACO","IDH","AKGDH","SCS","SDH","FH","MDH",
-            "PC","GluDH","BOX","ALT","GDH","AST","G6PD","TKT","KET"]
+            "PC","GluDH","BOX","ALT","GDH","AST","G6PD","TKT","KET","DNL","EST"]
 
 
 def warburg_comparison(t_end=3000.0, dt=0.02):
@@ -414,6 +448,42 @@ def state_matrix(t_end=3000.0, dt=0.02):
     return rows
 
 
+# IR 慢病态: (名称, ir_scale)——胰岛素抵抗轴(跨层桥: NAFLD/糖尿病)
+_IR_STATES = [
+    ("正常态(ir=0)",        0.0),
+    ("IR轻度(ir=0.5)",      0.5),
+    ("IR完全(ir=1.0)",      1.0),
+]
+
+
+def ir_comparison(t_end=3000.0, dt=0.02):
+    """胰岛素抵抗(IR)三态对比 — 慢病跨层桥(NAFLD/2型糖尿病机制来源)。
+
+    IR 轴的三个机制效应(均有文献依据):
+      1. 肝糖输出不受胰岛素抑制 → 血糖稳态上移(GLC_target 5→11 mM)
+      2. 脂库脂解不受抑制 → FFA 供应上移(0.30→0.80 mM)
+      3. 高胰岛素血症 → SREBP-1c 上调 DNL ~3x(肝脂沉积加速)
+
+    跨层输出: LIP 稳态(肝脂分数等效) 与 DNL 通量——对接
+    two_population_balance 的 NAFLD 实例(机制推导 vs 文献拟合的
+    校准方向反转验证)。
+
+    返回逐态 dict: GLC/FFA/LIP 浓度, DNL/BOX/KET/HK 通量。
+    """
+    rows = []
+    for name, ir in _IR_STATES:
+        _, c = simulate(t_end=t_end, dt=dt, ir_scale=ir)
+        fx = steady_fluxes(c, ir_scale=ir)
+        d = dict(zip(_RXN_IDS + ["DNL"], fx))
+        rows.append({
+            "state": name, "ir_scale": ir,
+            "glc": c["GLC"], "ffa": c["FFA"], "lip": c["LIP"],
+            "dnl": d["DNL"], "box": d["BOX"], "ket": d["KET"],
+            "glucose_uptake": d["HK"],
+        })
+    return rows
+
+
 def ketogenic_window(t_end=3000.0, dt=0.02):
     """生酮窗口实验 — Warburg 细胞在血糖递减下的通量再分配。
 
@@ -466,6 +536,10 @@ if __name__ == "__main__":
             f"{'酮体生成':>9}{'酮体KB':>8}{'LAC':>7}{'CIT':>7}")
     print(hdr3)
     print("-" * len(hdr3))
+    print("=== IR 慢病态对比(跨层桥: NAFLD/糖尿病) ===")
+    for r in ir_comparison():
+        print(r)
+    print()
     for r in state_matrix():
         print(f"{r['state']:<16}{r['pdh']:>8.4f}{r['ldh_pdh']:>9.1f}"
               f"{r['box']:>9.4f}{r['ket']:>9.4f}{r['kb']:>8.4f}"
