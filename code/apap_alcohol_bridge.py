@@ -22,10 +22,10 @@ import sys
 
 # ── 归一化参数(文献锚定, 单位: 剂量 1.0 = 治疗剂量 4 g/day) ──
 CYP_SHARE_BASE = 0.05      # 低剂量 CYP2E1 份额(~5%)
-CYP_SHARE_MAX = 0.70       # 高剂量极限份额(UGT/SULT 饱和→CYP 分流暴增——
+CYP_SHARE_MAX = 0.65       # 高剂量极限份额(UGT/SULT 饱和→CYP 分流暴增——
                            #  临床肝衰的真机制: 份额随剂量非线性上升)
-K_HALF_DOSE = 0.8          # 半饱和剂量(治疗剂量等效)
-CYP_INDUCE_ETOH = 5.0      # 慢性酒精→CYP2E1 诱导 5x(文献 5-10x)
+K_HALF_DOSE = 2.0          # 半饱和剂量(治疗剂量等效)
+CYP_INDUCE_ETOH = 1.5   # 慢性酒精 1.5x(保守; Kuffner RCT 治疗剂量 ALT 无显著差异)      # 慢性酒精→CYP2E1 诱导 5x(文献 5-10x)
 GSH_SYNTH = 1.0            # GSH 日合成(归一化 1.0 池/日)
 GSH_BASAL_OX = 0.10        # 基线氧化消耗
 GSH_CRIT = 0.30            # 中毒阈值(GSH<30% → 游离 NAPQI→坏死)
