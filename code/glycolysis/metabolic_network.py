@@ -26,6 +26,8 @@ MET = [
     "KB",
     # 脂质池(DNL 产物, 肝内甘油三酯 C16 等效——慢病跨层桥)
     "LIP",
+    # 乙醇支路(酒精供能态——DDI 场景)
+    "ETOH", "ACE",
 ]
 
 # ── 初始浓度 (mM, 生理典型值) ──
@@ -41,6 +43,8 @@ INIT = {
     "Ru5P": 0.05, "NADPH": 0.10,
     "KB": 0.05,
     "LIP": 1.0,   # 肝脂初始 ~1%(正常 <5%)
+    "ETOH": 0.0,
+    "ACE": 0.10,
 }
 
 # ── 酶浓度 (μM) ──
@@ -65,6 +69,7 @@ E = {
     "HMGCS": 6.0, # HMG-CoA 合成酶(AcCoA 溢出→酮体, fasting 主出口)
     # 脂肪酸合成(DNL——慢病跨层: 肝脂沉积机制来源)
     "FAS": 1.0,   # ACLY/ACC/FAS 复合体(8 AcCoA→棕榈酸 C16; SREBP-1c 胰岛素诱导)
+    "ADH": 2.0,
     "EST": 1.0,   # 脂肪酸摄取酯化(DGAT)复合体
 }
 
@@ -137,7 +142,7 @@ PYR_EXPORT = 0.05
 
 
 def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0, ir_scale=0.0,
-                 fas_mult=1.0):
+                 fas_mult=1.0, etoh_dose=0.0, dt_scale=1.0):
     """计算各步反应速率 (mM/s)。
 
     E 单位是 μM, kcat×E 给 μM/s → 除以 1000 转为 mM/s。
@@ -177,7 +182,7 @@ def compute_rates(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0, ir_scale=0
 
 def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
                 ffa_rate=0.02, ffa_target=0.30, glc_target=5.0, ir_scale=0.0,
-                fas_mult=1.0):
+                fas_mult=1.0, etoh_dose=0.0, dt_scale=1.0):
     rates = compute_rates(concs, pdh_scale, box_scale, ket_scale, ir_scale, fas_mult)
     d = {m: 0.0 for m in MET}
 
@@ -220,19 +225,23 @@ def derivatives(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0,
 
     # 脂质池 VLDL 慢输出(肝脂唯一的生理出口——肝脂不会自发快速消退)
     d["LIP"] -= LIP_DEG * concs.get("LIP", 0.0)
+    # 乙醇外源输入(饮酒场景: etoh_dose>0) + 乙酸出口(TCA/尿排)
+    d["ETOH"] += etoh_dose * dt_scale - 0.30 * concs.get("ETOH", 0.0)
+    d["ACE"] -= 0.20 * concs.get("ACE", 0.0)
 
     return d
 
 
 def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
              ket_scale=1.0, ffa_rate=0.02, ffa_target=0.30, glc_target=5.0,
-             ir_scale=0.0, fas_mult=1.0):
+             ir_scale=0.0, fas_mult=1.0, etoh_dose=0.0, dt_scale=1.0):
     concs = dict(INIT)
     n_steps = int(t_end / dt)
     traj = [{"t": 0, **{m: round(concs[m], 4) for m in MET}}]
     for step in range(n_steps):
         d = derivatives(concs, pdh_scale, box_scale, ket_scale,
-                        ffa_rate, ffa_target, glc_target, ir_scale, fas_mult)
+                        ffa_rate, ffa_target, glc_target, ir_scale, fas_mult,
+                        etoh_dose, dt_scale)
         for m in MET:
             concs[m] = max(concs[m] + d[m] * dt, 0.0)
         concs["OAA"] = min(concs["OAA"], 1.0)
@@ -253,7 +262,7 @@ def simulate(t_end=3600.0, dt=0.01, pdh_scale=1.0, box_scale=1.0,
 
 
 def steady_fluxes(concs, pdh_scale=1.0, box_scale=1.0, ket_scale=1.0, ir_scale=0.0,
-                  fas_mult=1.0):
+                  fas_mult=1.0, etoh_dose=0.0, dt_scale=1.0):
     return compute_rates(concs, pdh_scale, box_scale, ket_scale, ir_scale, fas_mult)
 
 
