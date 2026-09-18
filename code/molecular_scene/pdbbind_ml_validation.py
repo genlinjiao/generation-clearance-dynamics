@@ -243,7 +243,13 @@ def spearman(a, b):
     return cov / (va * vb) if va * vb > 0 else 0.0
 
 
-def main(n_sample=500):
+def main(n_sample=0, test_frac=0.15):
+    """全量训练+独立测试集验证。
+
+    n_sample=0 → 全部 5316 复合物
+    test_frac → 留出独立测试集比例(15%)
+    其余 85% 5-fold CV 训练
+    """
     print("=" * 72)
     print("ML 增强结合亲和力验证 — 特征工程→RandomForest→5-fold CV")
     print(f"抽样: {n_sample} 复合物 | PDBbind refined-set v2020")
@@ -252,7 +258,10 @@ def main(n_sample=500):
     index = parse_index()
     all_pdbs = sorted(index.keys())
     random.seed(42)
-    sample = random.sample(all_pdbs, min(n_sample, len(all_pdbs)))
+    if n_sample > 0:
+        sample = random.sample(all_pdbs, min(n_sample, len(all_pdbs)))
+    else:
+        sample = all_pdbs
 
     X, y, ids = [], [], []
     t0 = time.time()
@@ -287,25 +296,39 @@ def main(n_sample=500):
     X_arr = np.array(X)
     y_arr = np.array(y)
 
+    # 独立测试集留出(15%)
+    from sklearn.model_selection import train_test_split
+    X_train, X_test, y_train, y_test, ids_train, ids_test = train_test_split(
+        X_arr, y_arr, ids, test_size=test_frac, random_state=42)
+    print(f"训练集: {len(X_train)} | 测试集: {len(X_test)}")
+
     from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
     from sklearn.model_selection import cross_val_predict, KFold
     from sklearn.metrics import r2_score, mean_squared_error
 
     for model_name, model in [
-        ("RandomForest", RandomForestRegressor(n_estimators=200, max_depth=15, random_state=42, n_jobs=-1)),
-        ("GradientBoosting", GradientBoostingRegressor(n_estimators=200, max_depth=6, learning_rate=0.1, random_state=42)),
+        ("RandomForest", RandomForestRegressor(n_estimators=300, max_depth=18, random_state=42, n_jobs=-1)),
+        ("GradientBoosting", GradientBoostingRegressor(n_estimators=300, max_depth=8, learning_rate=0.08, random_state=42)),
     ]:
+        # 5-fold CV(训练集)
         kf = KFold(n_splits=5, shuffle=True, random_state=42)
-        y_pred = cross_val_predict(model, X_arr, y_arr, cv=kf)
-        r2 = r2_score(y_arr, y_pred)
-        rmse = math.sqrt(mean_squared_error(y_arr, y_pred))
-        rho = spearman(y_arr.tolist(), y_pred.tolist())
-        print(f"  {model_name}: R²={r2:.3f}  RMSE={rmse:.3f}  Spearman ρ={rho:.3f}")
+        y_pred = cross_val_predict(model, X_train, y_train, cv=kf)
+        r2 = r2_score(y_train, y_pred)
+        rmse = math.sqrt(mean_squared_error(y_train, y_pred))
+        rho = spearman(y_train.tolist(), y_pred.tolist())
+        print(f"  {model_name} CV: R²={r2:.3f}  RMSE={rmse:.3f}  ρ={rho:.3f}")
+        # 独立测试集
+        model.fit(X_train, y_train)
+        y_test_pred = model.predict(X_test)
+        r2_test = r2_score(y_test, y_test_pred)
+        rmse_test = math.sqrt(mean_squared_error(y_test, y_test_pred))
+        rho_test = spearman(y_test.tolist(), y_test_pred.tolist())
+        print(f"  {model_name} 独立测试: R²={r2_test:.3f}  RMSE={rmse_test:.3f}  ρ={rho_test:.3f}")
 
     # ── 纯几何互补对照 ──
     print("\n── 纯几何互补分数对照(相同样本) ──")
     geo_comps, geo_negs = [], []
-    for pdb_id in ids[:100]:
+    for pdb_id in ids_test[:100]:
         base = os.path.join(REFINED, pdb_id)
         try:
             pa = parse_pdb_atoms(os.path.join(base, f"{pdb_id}_pocket.pdb"))
@@ -321,8 +344,8 @@ def main(n_sample=500):
         print(f"  纯几何互补 Spearman ρ = {rho_geo:.3f} (n={len(geo_comps)})")
 
     # ── 特征重要性 ──
-    rf = RandomForestRegressor(n_estimators=200, max_depth=15, random_state=42, n_jobs=-1)
-    rf.fit(X_arr, y_arr)
+    rf = RandomForestRegressor(n_estimators=300, max_depth=18, random_state=42, n_jobs=-1)
+    rf.fit(X_train, y_train)
     importances = rf.feature_importances_
     feat_names = list(extract_features(
         parse_pdb_atoms(os.path.join(REFINED, ids[0], ids[0] + "_pocket.pdb")),
@@ -337,5 +360,5 @@ def main(n_sample=500):
 
 
 if __name__ == "__main__":
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 500
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     main(n)
