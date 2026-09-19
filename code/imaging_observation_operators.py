@@ -2113,12 +2113,13 @@ def subgroup_progression(age=None, ir=None, sex=None):
     return out
 
 
-def health_advice_service(measurements, person=""):
+def health_advice_service(measurements, person="", age=None, sex=None):
     """照护机器人扫影像/体检报告 → 多条件发现 + 校准 ODE 预测 + 健康建议提议。
 
     measurements 键: dxa_bmd / xray_jsw / muscle_csa / mri_vat / trus_volume
     (一份 DXA 报告可同时含骨密度+体成分 → 多条件并行发现)。
     person 非空时自动落盘最新发现(语音问询"我的骨头怎么样"的数据源)。
+    age/sex 可选: 提供时附亚组进展率(年龄×ir 交叉矩阵定位)。
 
     返回服务提议 dict(social_offer 兼容):
       service/name/urgency/findings/proposal/evidence
@@ -2280,6 +2281,18 @@ def health_advice_service(measurements, person=""):
                      "Irwin 2003/Volek 2009(脂)",
                      "Rhodes 1999/PLESS(BPH)"],
     }
+    # 亚组进展率: 年龄×ir(×性别)交叉矩阵定位(虚拟队列), 落盘版本自带
+    try:
+        _ir_loc = None
+        _h = measurements.get("hba1c_pct")
+        if _h:
+            _glc = (28.7 * float(_h) - 46.7) / 18.0     # ADAG 反演
+            _ir_loc = max(0.0, min(1.0, (_glc - 5.0) / 6.0))
+        sp = subgroup_progression(age=age, ir=_ir_loc, sex=sex)
+        if sp.get("ok"):
+            offer["subgroup_progression"] = sp
+    except Exception:
+        pass
     if person:
         save_latest_findings(person, offer,
                              raw_measurements=measurements)
@@ -2478,6 +2491,26 @@ def is_health_query(text):
             or any(w in t for w in _SYMPTOM_KW))
 
 
+def subgroup_rate_sentence(person):
+    """亚组率口语句(语音问询/招呼播报复用): 从最新发现存档读亚组块。
+
+    rate → 中文"成"口语(0.71→"七成左右"); 无亚组块/异常返回空串(诚实降级)。
+    """
+    try:
+        rec = get_latest_findings(person)
+        sub = ((rec or {}).get("offer") or {}).get("subgroup_progression") or {}
+        if sub.get("ok") and sub.get("any_progression_rate") is not None:
+            r = sub["any_progression_rate"]
+            d = int(round(r * 10))
+            rc = ("接近全部" if d >= 10 else "不到半成" if d == 0
+                  else f"{d}成左右")
+            return (f"另外，从虚拟队列看，和您情况相近的人，"
+                    f"5 年内大概{rc}会有新的健康变化出现。")
+    except Exception:
+        pass
+    return ""
+
+
 def health_findings_reply(person=None, condition=None):
     """最近扫描发现 → 语音友好播报(短句/诚实/遵医嘱提示)。
 
@@ -2556,10 +2589,17 @@ def health_findings_reply(person=None, condition=None):
         if f.get("needs_prescription"):
             seg += "，药物需医生处方"
         segs.append(seg)
+    sub_seg = subgroup_rate_sentence(person)
+    sub_rate = None
+    sub = offer.get("subgroup_progression") or {}
+    if sub.get("ok") and sub.get("any_progression_rate") is not None:
+        sub_rate = sub["any_progression_rate"]
     reply = ("跟您说说最近一次" + (rec.get("report_type") or "检查")
              + "的结果：" + "。".join(segs) + "。"
+             + (sub_seg + " " if sub_seg else "")
              + "以上是模型预测，仅供参考，请遵医嘱。")
     return {"ok": True, "reply": reply, "findings_n": len(findings),
+            "subgroup_rate": sub_rate,
             "condition": condition,
             "matched_person": rec.get("matched_person", False),
             "ts": rec.get("ts", "")}
