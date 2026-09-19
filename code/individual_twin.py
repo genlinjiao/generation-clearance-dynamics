@@ -13,6 +13,7 @@ ir 反演: hba1c → eAG=28.7·A1c−46.7(mg/dL) → glc(mM)=eAG/18 →
 运行: python3 individual_twin.py
 """
 import os
+import random as _random_mod
 import sys
 import math
 import inspect
@@ -89,11 +90,15 @@ def _match_conditions(measurements):
     return matched
 
 
-def individual_twin(name, measurements, years=5, ir_override=None):
+def individual_twin(name, measurements, years=5, ir_override=None,
+                    hetero=None):
     """个体全栈数字孪生。
 
     measurements: {测量键: 值}——obs_* 算子参数名(如 hba1c/egfr/dxa_bmd)
     ir_override: 机制轴位置直设(缺省从 hba1c/glc 反演)
+    hetero: 个体异质性(阶 5 分布级预测)。None=确定性轨迹(缺省, 向后兼容);
+      True=按 ADNI 分带分布抽 λ_i(全局随机); int=seed 可复现; Random 实例=外部控制。
+      仅作用于 cognitive_mci 轨迹(rate_i 个体年化速率, 分带分布抽样)。
     返回: 个体报告 dict(反演/分期/各条件轨迹/机制解释)
     """
     # ① ir 反演(机制轴定位)
@@ -143,6 +148,24 @@ def individual_twin(name, measurements, years=5, ir_override=None):
                 "rate_1yr": rate, "scene": ("ir 压制场景" if (ir < 0.5 and cond in _IR_SENSITIVE)
                                              else ("IR 恶化场景" if (ir >= 0.5 and cond in _IR_SENSITIVE) else "spec 场景")),
                 "steady": round(ss, 2)})
+            # 异质性: cognitive_mci 轨迹叠加个体随机效应(rate_i, ADNI 分带分布)
+            if hetero is not None and cond == "cognitive_mci":
+                try:
+                    from heterogeneity_model import sample_rate
+                    _s0mm = obs["S"]
+                    _band = ("正常带" if _s0mm >= 27 else
+                             "MCI 带" if _s0mm >= 24 else "痴呆带")
+                    rng = hetero if hasattr(hetero, "gauss") else (
+                        _random_mod.Random(hetero) if isinstance(hetero, int)
+                        else _random_mod)
+                    _ri = sample_rate(_band, rng=rng)   # 年化速率(分/yr)
+                    if _ri is not None:
+                        entry["hetero"] = {"band": _band,
+                                           "rate_i_yr": round(_ri, 3),
+                                           "model_yr": round(rate / years, 3)}
+                        entry["rate_i_yr"] = round(_ri, 3)   # 年化(分/yr)
+                except Exception:
+                    pass
             if cond in _IR_SENSITIVE and ir >= 0.5:
                 entry["mech"] = _IR_SENSITIVE[cond][1]
             report["conditions"].append(entry)
