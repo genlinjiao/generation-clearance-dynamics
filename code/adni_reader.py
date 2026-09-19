@@ -172,6 +172,71 @@ def apoe_comparison(df):
     return out
 
 
+
+
+def dian_comparison():
+    """DIAN 遗传性 AD 外推对表(外推协议第二场景, 证据分级 B)。
+
+    散发 AD(ADNI 主队列, cognitive_mci 模型 −0.69 分/yr) → 遗传性 AD
+    (DIAN 突变携带者): 同机制位点(Aβ/tau→神经认知), 时间轴由 NEYO
+    (years to EYAO, 发病年龄可预测)显式参数化——外推不是统计而是时间轴平移。
+    阴性对照: 组 2 非携带家系成员(同家系背景, 无突变)。
+    """
+    import os as _os
+    import pandas as _pd
+    path = _os.path.join(_DATA, "ADNI-DIAN_Comparison_Study_Data_Subset_05_23_22_19Sep2026.csv")
+    df = _pd.read_csv(path, low_memory=False)
+    df = df[df["DIAN_GROUP"].isin([1, 2])]
+    df["mmse"] = _pd.to_numeric(df["DIAN_MMSE"], errors="coerce")
+    df["neyo"] = _pd.to_numeric(df["NEYO"], errors="coerce")
+    # NEYO 语义(经数据反证修正): >0=发病后年数(post-EYAO), <0=距发病(pre-EYAO)
+    bins = [(5, 99, "发病后 5+ 年"), (0, 5, "发病后 0-5 年"),
+            (-5, 0, "症状前 0-5 年"), (-99, -5, "症状前 5+ 年")]
+    rates = {}
+    print("\n── DIAN 遗传性 AD 外推对表(携带者 vs 非携带家系) ──")
+    print(f"  {'NEYO 箱':<16} {'组':<10} {'n':>4} {'MMSE 年化':>9}")
+    # 组语义(经数据反证修正): 2=突变携带者(主体), 1=非携带家系对照
+    for grp_name, grp_id in (("携带者", 2), ("非携带", 1)):
+        sub = df[df["DIAN_GROUP"] == grp_id]
+        for lo, hi, label in bins:
+            b = sub[(sub["neyo"] > lo) & (sub["neyo"] <= hi)]
+            total_d, total_y, n = 0.0, 0.0, 0
+            for rid, gg in b.groupby("RID"):
+                gg = gg.dropna(subset=["mmse"]).sort_values("VISCODE2")
+                if len(gg) < 2:
+                    continue
+                m0, m1 = float(gg["mmse"].iloc[0]), float(gg["mmse"].iloc[-1])
+                try:
+                    y0 = float(str(gg["EXAMDATE"].iloc[0])[:4])
+                    y1 = float(str(gg["EXAMDATE"].iloc[-1])[:4])
+                except Exception:
+                    continue
+                span = y1 - y0
+                if span <= 0:
+                    continue
+                total_d += (m1 - m0)
+                total_y += span
+                n += 1
+            rate = (total_d / total_y) if total_y > 0 else None
+            rates[(grp_name, label)] = (n, rate)
+            rs = f"{rate:+.2f}" if rate is not None else "—"
+            print(f"  {label:<16} {grp_name:<10} {n:>4} {rs:>9}")
+    # λ_eff: 携带者临近期/已发病速率 vs 散发模型
+    src_rate = rates.get(("携带者", "已发病(<−5yr)"), (0, None))[1]
+    near = rates.get(("携带者", "临近期(−5~0)"), (0, None))[1]
+    baseline = -0.69   # 散发模型(ADNI 主队列 cognitive_mci natural)
+    for label in ("发病后 5+ 年", "发病后 0-5 年"):
+        r = rates.get(("携带者", label), (0, None))[1]
+        if r is not None and r < 0:
+            print(f"  λ_eff({label}): {abs(r)/abs(baseline):.1f}× 散发模型"
+                  f"({r:+.2f} vs {baseline:+.2f})")
+    nc = rates.get(("非携带", "症状前 0-5 年"), (0, None))[1]
+    if nc is not None:
+        print(f"  阴性对照(非携带症状前): {nc:+.2f} → "
+              f"{'✓ 无加速(对照成立)' if abs(nc) < 1.5 else '⚠ 对照异常'}")
+    return rates
+
+
 def main():
     print("=" * 72)
     print("ADNI 纵向队列 — 神经认知轴批量孪生(CN→MCI→AD 转化率虚拟队列)")
@@ -193,6 +258,7 @@ def main():
               f"({v['progression_rate']}%)  MMSE 年变化 {v['mmse_change_mean']}")
     twin_comparison(df)
     apoe_comparison(df)
+    dian_comparison()
 
 
 if __name__ == "__main__":
