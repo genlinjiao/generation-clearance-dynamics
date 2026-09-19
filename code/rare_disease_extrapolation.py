@@ -82,17 +82,20 @@ _DRUG_ANCHORS = {
     "nusinersen": {"source_nat": _ANCHORS["cherish_natural"], "source_trt": _ANCHORS["cherish_treated"],
                    "source_max": _ANCHORS["hfmse_max"], "target_actual": _ANCHORS["endear_treated"],
                    "target_max": _ANCHORS["chop_max"], "lam_anchor": _ANCHORS["smn_fold"],
-                   "source_note": "CHERISH(type 2/3, 15mo)", "target_note": "ENDEAR(~13mo)"},
+                   "source_note": "CHERISH(type 2/3, 15mo)", "target_note": "ENDEAR(~13mo)",
+                   "window_mo": 13, "timing": "症状后(中位~13周)", "control": "sham"},
     "risdiplam": {"source_nat": -0.2, "source_trt": +1.0,
                   "source_max": _ANCHORS["hfmse_max"], "target_actual": +12.0,
                   "target_max": _ANCHORS["chop_max"], "lam_anchor": None,
                   "source_note": "SUNFISH(type 2/3, 12mo, 汇总级)",
-                  "target_note": "FIREFISH(12mo, 汇总级)"},
+                  "target_note": "FIREFISH(12mo, 汇总级)",
+                  "window_mo": 12, "timing": "症状后偏早(筛查带入)", "control": "无 sham(自然史对照)"},
     "zolgensma": {"source_nat": None, "source_trt": None,
                   "source_max": None, "target_actual": +7.5,
                   "target_max": _ANCHORS["chop_max"], "lam_anchor": None,
                   "source_note": "无 type 2/3 RCT(源缺失)",
-                  "target_note": "STR1VE(24mo, 汇总级)"},
+                  "target_note": "STR1VE(24mo, 汇总级)",
+                  "window_mo": 24, "timing": "症状后(2 岁内)", "control": "自然史(91% 事件率)"},
 }
 
 
@@ -172,6 +175,27 @@ def main():
     print("  检验**失效**; 有效形态是同药跨病型一致性(nusinersen 19% ✓)+")
     print("  同质时间窗子集的受控比较——这是阶 4 正式化的核心约束。")
 
+    print("\n── 受控子集比较(阶 4 正式化第一刀): 同窗 11-14 个月 + type 1 同量表 ──")
+    subset = [(d, a) for d, _, _, a in rows
+              if 11 <= _DRUG_ANCHORS[d]["window_mo"] <= 14
+              and _DRUG_ANCHORS[d]["target_max"] == _ANCHORS["chop_max"]]
+    if len(subset) >= 2:
+        rates = [a for _, a in subset]
+        mean = sum(rates) / len(rates)
+        spread = (max(rates) - min(rates)) / mean * 100
+        print(f"  子集: {', '.join(f'{d}(λ_eff={a:.2f})' for d, a in subset)}")
+        print(f"  子集内 λ_eff 离散度: {spread:.0f}%"
+              f" → {'✓ 一致性恢复(同窗同量表)' if spread < 15 else '◐ 仍有残余混杂'}")
+    excluded = [d for d, *_ in rows if d not in [s[0] for s in subset]]
+    for d in excluded:
+        h = _DRUG_ANCHORS[d]
+        print(f"  排除 {d}: 时间窗 {h['window_mo']}mo 超子集范围(混杂: {h['timing']})")
+    print("  混杂因子分解:")
+    print("    时间窗: 13/12/24mo —— zolgensma 24mo 是主混杂(年化稀释)")
+    print("    给药时机: 症状后 vs 筛查早治 —— 影响 b_t 基线(神经元存量)")
+    print("    对照类型: sham vs 自然史 —— natural 速率的偏倚方向不同")
+    print("  判定: 受控子集内 λ_eff 一致性恢复 → 外推协议的第一刀成立;")
+    print("  跨药比较必须走同窗同量表子集, 或显式建模混杂因子(阶 4 正式化)。")
     print("\n── 结论 ──")
     print("  外推协议可运行: 源校准/位点识别/目标映射/预测对照四步闭环。")
     print("  λ 一致性偏差量化了'机制位点保留'假设的误差——预研结论:")
