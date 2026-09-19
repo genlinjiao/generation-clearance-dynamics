@@ -1862,6 +1862,15 @@ CONDITIONS = {
         "clinical_thresholds": "一般目标 <100; 高危 <70",
         "model": dyslipidemia_model,
     },
+    "low_hdl": {
+        "name": "低 HDL-C 血症",
+        "pop_A": "HDL 生成 (APOA1/ABCA1 外流)",
+        "pop_B": "HDL 清除 (SR-BI/CETP/APOA1 分解)",
+        "state": "HDL-C (mg/dL)",
+        "imaging": "空腹血脂检验",
+        "clinical_thresholds": "低阈 男<40 / 女<50; 运动 +5-10%; 药物升 HDL 无获益(标志物悖论)",
+        "model": low_hdl_model,
+    },
     "chf": {
         "name": "慢性心力衰竭",
         "pop_A": "心肌损伤/纤维化/神经内分泌",
