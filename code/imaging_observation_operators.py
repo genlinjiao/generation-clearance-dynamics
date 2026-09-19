@@ -2060,6 +2060,59 @@ def _mech_layer_advice(cond, value, person_age=None, crp=None, acr=None,
     return None, None
 
 
+_SUBGROUP_CACHE = {"mtime": None, "data": None}
+
+
+def _load_subgroup_matrix():
+    """亚组交叉矩阵(批量孪生产物)加载, mtime 感知缓存。"""
+    import json as _json
+    path = os.path.join(_DIR, "output", "cohort_batch_twin_results.json")
+    mt = os.path.getmtime(path) if os.path.exists(path) else None
+    if _SUBGROUP_CACHE["mtime"] != mt:
+        if mt is None:
+            _SUBGROUP_CACHE["data"] = None
+        else:
+            d = _json.load(open(path, encoding="utf-8"))
+            _SUBGROUP_CACHE["data"] = (d.get("progression_5yr") or {}).get("subgroups") or {}
+        _SUBGROUP_CACHE["mtime"] = mt
+    return _SUBGROUP_CACHE["data"]
+
+
+def subgroup_progression(age=None, ir=None, sex=None):
+    """亚组进展率查询: 年龄×ir(×性别)交叉矩阵定位。
+
+    数据源: cohort_batch_twin NHANES 5,264 成人虚拟队列(三级校准域语义)。
+    age: 岁(必需, ≥18); ir: 0-1(hba1c 反演, 缺省 None → 返回三层区间);
+    sex: "男"/"女"/1/2(可选)。
+    诚实性: 任一进展=条件独立近似; 模型预测仅供参考, 请遵医嘱。
+    """
+    sg = _load_subgroup_matrix()
+    if not sg or not age or age < 18:
+        return {"ok": False, "reason": "需要 age≥18 且虚拟队列数据可用"}
+    band = "18-39" if age < 40 else "40-59" if age < 60 else "60+"
+    age_tbl = (sg.get("age") or {}).get(band) or {}
+    tiers = ["normal", "prediabetic", "ir_full"]
+    if ir is None:
+        per_tier = {t: {"prog_rate": (age_tbl.get(t) or {}).get("prog_rate"),
+                        "n": (age_tbl.get(t) or {}).get("n")} for t in tiers}
+        return {"ok": True, "age_band": band, "tier": None, "per_tier": per_tier,
+                "note": ("ir 未提供, 给出三层区间; NHANES 5,264 成人虚拟队列; "
+                         "任一进展=条件独立近似; 模型预测仅供参考, 请遵医嘱")}
+    tier = "normal" if ir < 0.17 else "prediabetic" if ir < 0.5 else "ir_full"
+    cell = age_tbl.get(tier) or {}
+    out = {"ok": True, "age_band": band, "tier": tier,
+           "any_progression_rate": cell.get("prog_rate"),
+           "n": cell.get("n"),
+           "conditions": cell.get("conditions"),
+           "note": ("NHANES 5,264 成人虚拟队列同亚组; 任一进展=条件独立近似; "
+                    "模型预测仅供参考, 请遵医嘱")}
+    if sex:
+        sname = {"1": "男", "2": "女"}.get(str(sex), str(sex))
+        sc = ((sg.get("sex") or {}).get(sname) or {}).get(tier) or {}
+        out["sex_rate"] = sc.get("prog_rate")
+    return out
+
+
 def health_advice_service(measurements, person=""):
     """照护机器人扫影像/体检报告 → 多条件发现 + 校准 ODE 预测 + 健康建议提议。
 
