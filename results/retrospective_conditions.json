@@ -2,8 +2,8 @@
  "protocol": "三通道(区分度/速率谱/干预效应) × 五条件",
  "seed": 42,
  "n_per_group": 12,
- "passed": 52,
- "total": 52,
+ "passed": 53,
+ "total": 53,
  "all_pass": true,
  "conditions": [
   {
@@ -1558,12 +1558,48 @@
    "passed": true
   },
   {
+   "condition": "low_hdl",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 55.025,
+    "disease_mean": 34.55,
+    "relative_separation": 0.372,
+    "healthy_stage_accuracy": 0.83,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.0825,
+    "unit": "mg/dL",
+    "published_range_abs": [
+     -2.0,
+     2.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 0.22,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "规律运动(HDL +5-10%; 药物升 HDL 无获益——标志物悖论, 不设药物臂)",
+    "intervention_rate": 3.1223,
+    "natural_rate": 0.0825,
+    "direction_ok": true,
+    "published_range_abs": [
+     1.5,
+     4.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
    "condition": "amd",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 1.002,
-    "disease_mean": 0.357,
-    "relative_separation": 0.644,
+    "healthy_mean": 0.997,
+    "disease_mean": 0.338,
+    "relative_separation": 0.661,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1597,9 +1633,9 @@
    "condition": "chronic_pain",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 1.433,
-    "disease_mean": 6.058,
-    "relative_separation": 3.227,
+    "healthy_mean": 1.467,
+    "disease_mean": 6.517,
+    "relative_separation": 3.443,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1633,9 +1669,9 @@
    "condition": "cognitive_mci",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 28.425,
-    "disease_mean": 23.017,
-    "relative_separation": 0.19,
+    "healthy_mean": 28.167,
+    "disease_mean": 22.608,
+    "relative_separation": 0.197,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1705,9 +1741,9 @@
    "condition": "gerd",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 0.283,
-    "disease_mean": 4.533,
-    "relative_separation": 15.0,
+    "healthy_mean": 0.225,
+    "disease_mean": 4.775,
+    "relative_separation": 20.222,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1741,9 +1777,9 @@
    "condition": "insomnia",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 4.075,
-    "disease_mean": 18.1,
-    "relative_separation": 3.442,
+    "healthy_mean": 5.367,
+    "disease_mean": 16.767,
+    "relative_separation": 2.124,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1777,9 +1813,9 @@
    "condition": "nash_fibrosis",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 1.038,
+    "healthy_mean": 1.025,
     "disease_mean": 2.087,
-    "relative_separation": 1.012,
+    "relative_separation": 1.036,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1813,9 +1849,9 @@
    "condition": "parkinson",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 2.15,
-    "disease_mean": 23.492,
-    "relative_separation": 9.926,
+    "healthy_mean": 1.092,
+    "disease_mean": 28.067,
+    "relative_separation": 24.71,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true
@@ -1849,9 +1885,9 @@
    "condition": "presbycusis",
    "n": 24,
    "channel_a_discrimination": {
-    "healthy_mean": 11.825,
-    "disease_mean": 45.833,
-    "relative_separation": 2.876,
+    "healthy_mean": 13.733,
+    "disease_mean": 43.558,
+    "relative_separation": 2.172,
     "healthy_stage_accuracy": 1.0,
     "disease_stage_accuracy": 1.0,
     "pass_": true

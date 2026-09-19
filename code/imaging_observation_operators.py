@@ -520,6 +520,21 @@ def obs_bmi(bmi):
             "bmi": round(bmi, 1)}
 
 
+def obs_hdl(hdl_mg_dl):
+    """HDL-C (mg/dL) → 低 HDL-C 血症 ODE 状态 + 分期。
+    通用分期阈: ≥60 高(保护性) / 40-59 正常范围 / <40 低。
+    性别特异低阈(男<40/女<50, ATP III)由批量层 _hdl_low(sex,hdl) 处理,
+    本算子承担模型状态注入(S=HDL-C, 方向向下: 低=病, 升=改善)。
+    精度 ±5%(酶法直接测定)。"""
+    if hdl_mg_dl < 40:
+        stage = "低"
+    elif hdl_mg_dl >= 60:
+        stage = "高(保护性)"
+    else:
+        stage = "正常范围"
+    return {"S": round(hdl_mg_dl, 1), "stage": stage, "precision_pct": 5.0}
+
+
 def obs_ldlc(ldl_mg_dl):
     """空腹 LDL-C (mg/dL) → 高脂血症 ODE 状态 + 分期。精度 ~5%。"""
     if ldl_mg_dl >= 190:
@@ -1051,6 +1066,7 @@ _MEAS_TO_COND = {
     "fib4_score": ("nash_fibrosis", obs_nash_fib4),
     "sbp_mmhg": ("hypertension", obs_sbp),
     "ldlc_mg_dl": ("dyslipidemia", obs_ldlc),
+    "hdl_mg_dl": ("low_hdl", obs_hdl),
     "ntprobnp_pg_ml": ("chf", obs_ntprobnp),
     "updrs_score": ("parkinson", obs_updrs),
     "mmse_score": ("cognitive_mci", obs_mmse),
@@ -1240,6 +1256,14 @@ _CONDITION_META = {
         "cn": "高脂血症",
         "text_kw": ["高脂血症", "LDL", "血脂"],
         "advice_plan": {"model_kwargs": {}, "intervention": {"k_A0_mult": 0.85}, "label": "中强他汀(需医生处方)", "advice": "低饱和脂肪饮食, 有氧运动, 中强他汀起始 (LDL 降幅 30-50%), 定期复查血脂+肝功", "escalate": True, "horizon_yr": 1},
+    },
+    "low_hdl": {
+        "operator": "obs_hdl",
+        "stage_thresholds": [{"min": 60.0, "label": "高(保护性)"}, {"min": 40.0, "label": "正常范围"}, {"min": 0.0, "label": "低"}],
+        "unit": "mg/dL",
+        "cn": "好胆固醇",
+        "text_kw": ["HDL", "好胆固醇", "高密度脂蛋白"],
+        "advice_plan": {"model_kwargs": {}, "treated_kwargs": {}, "intervention": {"k_res_mult": 0.94, "k_A0_mult": 1.03}, "label": "规律运动", "advice": "每周 ≥150 分钟中等强度有氧运动升 HDL; 药物升 HDL 不改善心血管结局(标志物悖论)", "escalate": False, "horizon_yr": 1},
     },
     "fracture_risk": {
         "operator": "obs_frax",

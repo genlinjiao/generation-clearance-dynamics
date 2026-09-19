@@ -720,6 +720,16 @@ _CONDITION_SPECS = {
         intervention_range_abs=(-90.0, -40.0),
         intervention_label="中强他汀(LDL-C 降 40-50%, 绝对降幅受弱归稳结构限制)",
     ),
+    "low_hdl": dict(
+        obs="obs_hdl", unit="mg/dL",
+        healthy=(55, 8.0, 45, 65), disease=(35, 5.0, 28, 42),
+        healthy_stage="正常范围", disease_stage_any=("低",),
+        natural_s0=38.0, natural_kwargs=dict(),
+        natural_range_abs=(-2.0, 2.0),
+        intervention={"k_res_mult": 0.94, "k_A0_mult": 1.03},
+        intervention_range_abs=(1.5, 4.0),
+        intervention_label="规律运动(HDL +5-10%; 药物升 HDL 无获益——标志物悖论, 不设药物臂)",
+    ),
     # 批 9(amd/慢性疼痛/认知MCI/糖网/GERD/失眠/NASH纤维化/帕金森/老年聋,
     # 名义定标锚点——补齐 52 条件三通道覆盖; amd/cognitive_mci/dr/gerd/
     # insomnia/presbycusis 6 条干预乘数经通道C文献语义区间反解修正 2026-09-14)
@@ -927,6 +937,8 @@ def _validate_condition(cond, rng, n_per=12):
         direction_ok = rate_iv > rate_nat_c
     elif cond in ("anemia", "thyroid"):
         direction_ok = rate_iv > rate_nat_c   # Hb/FT4 升=改善(替代/补铁)
+    elif cond == "low_hdl":
+        direction_ok = rate_iv > rate_nat_c   # HDL 升=改善(运动)
     elif cond == "glaucoma":
         direction_ok = rate_iv < rate_nat_c   # IOP 降=改善
     elif cond == "ckd":

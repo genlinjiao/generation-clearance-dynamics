@@ -941,6 +941,40 @@ def dyslipidemia_model(intervention=None, s0=None):
     return m
 
 
+def low_hdl_model(intervention=None, s0=None):
+    """低 HDL-C 血症: HDL 生成(APOA1/ABCA1 外流, 肝/肠, A) 与 HDL 清除
+    (SR-BI 摄取/CETP 转运/APOA1 肾分解, B) → HDL-C (mg/dL)。
+
+    与 dyslipidemia(LDL) 同构但方向语义向下: 低 HDL 为病, 改善=升高。
+    生物学: APOA1 合成+ABCA1/ABCG1 胆固醇外流 → 前β-HDL → HDL3/2;
+    SR-BI 选择性摄取+EL 分解+CETP 与 LDL/VLDL 交换 → 清除。
+    ir 轴: 高 ir → CETP 活性↑/APOA1 分解↑ → HDL 清除加速(代谢综合征核心)。
+    发表锚点: 低 HDL 者不干预维持低位(强个体设定点, HDL 遗传度 40-60%);
+    规律运动 HDL +5~10%; 烟酸/CETP 抑制剂大幅升 HDL 但无心血管获益
+    (AIM-HIGH/HPS2-THRIVE/REVEAL 阴性)——HDL-C 是标志物而非因果靶点
+    (MR: ABCA1/APOA1 升 HDL 不降风险), 药物臂不设, 干预臂=运动。
+    检验: 空腹血脂 HDL-C (mg/dL; 低阈 男<40/女<50)。
+    """
+    params = {
+        "k_A0": 0.70,        # HDL 生成(APOA1/ABCA1)
+        "k_B0": 0.80,        # HDL 清除(SR-BI/CETP/EL)
+        "d_A": 0.30,
+        "d_B": 0.30,
+        "k_form": 0.55,       # 生成→HDL-C(稳态反解: 未治维持38)
+        "k_res": 0.48,        # 清除→HDL-C
+        "c_BA": 0.0,
+        "S_set": 38.0,        # 低 HDL 个人设定点(强遗传粘性)
+        "k_homeo": 1.2,       # 强归稳(HDL 个体稳态粘性强)
+    }
+    A0 = params["k_A0"] / 0.30
+    B0 = params["k_B0"] / 0.30
+    S0 = s0 if s0 is not None else 38.0   # 未治低 HDL-C
+    m = TwoPopulationBalance("低HDL-C血症", params, A0, B0, S0, "mg/dL")
+    if intervention:
+        m.set_intervention(intervention)
+    return m
+
+
 # ═══════════════════════════════════════════════════════════════════
 #  生成-清除同构扩展批 4(慢性心力衰竭/胃溃疡/维生素D缺乏)
 # ═══════════════════════════════════════════════════════════════════

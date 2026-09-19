@@ -37,6 +37,7 @@ _IR_SENSITIVE = {
     "obesity":        ("k_A0_mult", "脂肪存储(糖负荷)",     2.0),
     "hypertension":   ("k_A0_mult", "升压驱动(钠潴留/交感)", 2.0),
     "dyslipidemia":   ("k_A0_mult", "LDL 生成(脂代谢)",     1.8),
+    "low_hdl":        ("k_res_mult", "HDL 清除加速(ir/CETP)", 1.0),
     "ckd":            ("k_res_mult", "肾小球硬化(内压/糖毒)", 0.5),
     "chf":            ("k_A0_mult", "后负荷→心肌损伤",      1.5),
     "dr":             ("k_A0_mult", "糖毒微血管",           1.8),

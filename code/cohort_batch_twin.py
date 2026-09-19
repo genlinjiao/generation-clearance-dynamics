@@ -194,10 +194,14 @@ _PROG_BANDS = {
                      "to_model": lambda b: 50.0 + 8.75 * (b - 22.0)},
     "dyslipidemia": {"pre_lo": 130, "hi": 160, "tol": 10.0, "normal_hi": 130,
                      "conv_pre": 0.02, "conv_norm": 0.003},   # LDL-C 边缘偏高→高
+    # down 方向: 低 HDL 为病(二分, 无前期带), 改善=升回性别阈上
+    "low_hdl":      {"down": True, "thresh_by_sex": {1: 40.0, 2: 50.0},
+                     "tol": 2.0, "conv_norm": 0.02},          # 名义新发率(无强文献)
 }
 
 _MEAS_KEY = {"diabetes": "hba1c_pct", "hypertension": "sbp_mmhg",
-             "obesity": "bmi_kgm2", "dyslipidemia": "ldlc_mg_dl"}
+             "obesity": "bmi_kgm2", "dyslipidemia": "ldlc_mg_dl",
+             "low_hdl": "hdl_mg_dl"}
 
 
 def _p5yr(rate, years=5):
@@ -219,14 +223,16 @@ def progression_analysis(cohort, years=5):
         sbp = _avg_sbp(row)
         bmi = _num(row, "BMXBMI")
         ldl = _ldl_of(row)
-        hdl_low = _hdl_low(row.get("RIAGENDR"), _num(row, "LBDHDD"))
+        hdl = _num(row, "LBDHDD")
         hba1c = hba1c if (hba1c and hba1c > 3) else None
-        if hba1c is None and sbp is None and bmi is None and ldl is None:
+        if hba1c is None and sbp is None and bmi is None and ldl is None and hdl is None:
             n_skip += 1
             continue
         t = _tier(ir_from_hba1c(hba1c)) if hba1c else "normal"
+        sex = int(row.get("RIAGENDR") or 1)
+        hdl_low = _hdl_low(sex, hdl)
         s0s = {"diabetes": hba1c, "hypertension": sbp,
-               "obesity": bmi, "dyslipidemia": ldl}
+               "obesity": bmi, "dyslipidemia": ldl, "low_hdl": hdl}
         sim_conds = []
         for k, s0 in s0s.items():
             if s0 is None:
@@ -236,10 +242,15 @@ def progression_analysis(cohort, years=5):
             a["n"] += 1
             if k == "dyslipidemia" and hdl_low:
                 a["hdl_low"] += 1                   # 复合口径阳性中低 HDL 型标注
-            if s0 >= b["hi"]:                      # 疾病带 → ODE
-                sim_conds.append((k, s0))
-            else:                                   # 正常/前期带 → 文献期望
+            if b.get("down"):
+                is_dis = s0 < b["thresh_by_sex"].get(sex, 45.0)
+                conv = b["conv_norm"]               # 二分: 无前期带
+            else:
+                is_dis = s0 >= b["hi"]
                 conv = b["conv_pre"] if s0 >= b["pre_lo"] else b["conv_norm"]
+            if is_dis:                              # 疾病带 → ODE
+                sim_conds.append((k, s0))
+            else:                                   # 正常带 → 文献期望
                 expect = _p5yr(conv, years)
                 a["states"]["新发(文献期望)"] += expect
                 a["states"]["维持"] += 1 - expect
@@ -266,12 +277,21 @@ def progression_analysis(cohort, years=5):
             s0m = b["to_model"](s0s[k]) if "to_model" in b else s0s[k]
             s5 = s0m + (ent.get("rate_1yr") or 0.0)
             natural = ent.get("scene") == "IR 恶化场景"
-            if s5 > s0m + b["tol"]:
-                state = "恶化进展"
-            elif s5 < b["normal_hi"] and not natural:
-                state = "改善"                     # 干预场景跨回正常带
+            if b.get("down"):
+                th = b["thresh_by_sex"].get(sex, 45.0)
+                if s5 >= th and not natural:
+                    state = "改善"                 # 升回性别阈上(干预)
+                elif s5 < s0m - b["tol"]:
+                    state = "恶化进展"             # 继续下降
+                else:
+                    state = "稳定"                 # 带内回归不冒充改善
             else:
-                state = "稳定"
+                if s5 > s0m + b["tol"]:
+                    state = "恶化进展"
+                elif s5 < b["normal_hi"] and not natural:
+                    state = "改善"                 # 干预场景跨回正常带
+                else:
+                    state = "稳定"
             a = agg[k]
             a["states"][state] += 1
             a["dS"].append(s5 - s0m)
