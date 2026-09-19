@@ -2718,7 +2718,7 @@ def _parse_report_json(text):
 
 
 def scan_report_image(image_input, input_type="file_path", person="",
-                      instance="", concept=""):
+                      instance="", concept="", age=None, sex=None):
     """真实 DXA/影像报告照片 → GLM 读图提取 → 观察算子 → 健康建议提议。
 
     image_input: 文件路径 或 已编码 b64(可带 data: 前缀)。
@@ -2737,7 +2737,8 @@ def scan_report_image(image_input, input_type="file_path", person="",
                 "reason": "未从报告提取到可识别的测量项(支持: 骨密度/关节间隙/"
                           "肌肉量/内脏脂肪/前列腺体积)",
                 "raw": (r.get("describe") or "")[:300], "offer": None}
-    offer = health_advice_service(measurements, person=person)
+    offer = health_advice_service(measurements, person=person,
+                                  age=age, sex=sex)
     if person:
         save_latest_findings(person, offer, report_type=report_type,
                              raw_measurements=measurements)
