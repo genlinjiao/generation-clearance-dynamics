@@ -73,6 +73,29 @@ def extrapolate(source_nat, source_treated, target_nat, lam):
             "a_target": a_t, "b_target": b_t, "predicted_treated": predicted}
 
 
+# ── 三药对照锚(汇总级/量级锚点, 精确 LS mean 待队列级核对) ────────────
+# risdiplam: SUNFISH Part 2(type 2/3, 12mo) HFMSE ~+1.0 vs ~−0.2(汇总级);
+#            FIREFISH(type 1, 12mo) CHOP INTEND ~+12(汇总级)
+# zolgensma: 无 type 2/3 RCT(源缺失); STR1VE(type 1, 24mo) CHOP INTEND ~+15(汇总级)
+# 自然史(type 1, 未治疗): CHOP INTEND 月降 ~2 分 → −24/yr; 24 个月事件率 ~91%
+_DRUG_ANCHORS = {
+    "nusinersen": {"source_nat": _ANCHORS["cherish_natural"], "source_trt": _ANCHORS["cherish_treated"],
+                   "source_max": _ANCHORS["hfmse_max"], "target_actual": _ANCHORS["endear_treated"],
+                   "target_max": _ANCHORS["chop_max"], "lam_anchor": _ANCHORS["smn_fold"],
+                   "source_note": "CHERISH(type 2/3, 15mo)", "target_note": "ENDEAR(~13mo)"},
+    "risdiplam": {"source_nat": -0.2, "source_trt": +1.0,
+                  "source_max": _ANCHORS["hfmse_max"], "target_actual": +12.0,
+                  "target_max": _ANCHORS["chop_max"], "lam_anchor": None,
+                  "source_note": "SUNFISH(type 2/3, 12mo, 汇总级)",
+                  "target_note": "FIREFISH(12mo, 汇总级)"},
+    "zolgensma": {"source_nat": None, "source_trt": None,
+                  "source_max": None, "target_actual": +7.5,
+                  "target_max": _ANCHORS["chop_max"], "lam_anchor": None,
+                  "source_note": "无 type 2/3 RCT(源缺失)",
+                  "target_note": "STR1VE(24mo, 汇总级)"},
+}
+
+
 def main():
     A = _ANCHORS
     print("=" * 72)
@@ -123,6 +146,31 @@ def main():
     print("    P1 症状前(NURTURE): 干预速率 ≥ 0(拉回发育轨迹) — 文献已证实 ✓")
     print("    P2 口服 risdiplam 同 λ 位点(SMNN↑): 外推预测与 SUNFISH 对照 — 可做")
     print("    P3 gene therapy(Zolgensma) λ 更大(永久表达): 速率预测 — 可做")
+
+    print("\n── 三药 λ_eff 对照表(同一位点 SMN↑, 跨药可检验) ──")
+    print("  (λ_eff 反解共享 nusinersen 的 a 缩放比; 速率均为满程归一/年)")
+    base = extrapolate(src_nat, src_trt, tgt_nat, lam=A["smn_fold"])
+    a_t_shared = base["a_target"]
+    b_t = base["b_target"]
+    rows = []
+    for drug, d in _DRUG_ANCHORS.items():
+        actual = normalize(d["target_actual"], d["target_max"])
+        lam_eff = (b_t + actual) / a_t_shared
+        rows.append((drug, d["source_note"], actual, lam_eff))
+        print(f"  {drug:<12} 源: {d['source_note']:<28} "
+              f"目标实际 {actual:+.4f}  λ_eff={lam_eff:.2f}")
+    print("\n── 排序检验(药效学强度序: zolgensma>nusinersen≈risdiplam) ──")
+    by_lam = sorted(rows, key=lambda x: -x[3])
+    order = " > ".join(r[0] for r in by_lam)
+    expected = "zolgensma > nusinersen ≈ risdiplam"
+    hit = order.startswith("zolgensma")
+    print(f"  实际 λ_eff 序: {order}")
+    print(f"  药效学期望序: {expected}")
+    print(f"  → {'✓ 排序复现' if hit else '✗ 排序未复现'}")
+    print("  诚实分析: λ_eff 并非纯药效学——混杂治疗时间窗(STR1VE 症状后给药/")
+    print("  FIREFISH 早治疗)/人群基线/量表差异。跨药 λ_eff 直接排序作为药效学")
+    print("  检验**失效**; 有效形态是同药跨病型一致性(nusinersen 19% ✓)+")
+    print("  同质时间窗子集的受控比较——这是阶 4 正式化的核心约束。")
 
     print("\n── 结论 ──")
     print("  外推协议可运行: 源校准/位点识别/目标映射/预测对照四步闭环。")
