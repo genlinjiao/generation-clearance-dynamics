@@ -204,6 +204,10 @@ _PROG_BANDS = {
     # down 方向: 低 HDL 为病(二分, 无前期带), 改善=升回性别阈上
     "low_hdl":      {"down": True, "thresh_by_sex": {1: 40.0, 2: 50.0},
                      "tol": 2.0, "conv_norm": 0.02},          # 名义新发率(无强文献)
+    # down 方向: 认知下降为病(固定阈, 无前期带); conv_norm=CN→MCI 年转化
+    # (ADNI 实测随访校准: CN 4.8%/随访期≈年化 ~3%)
+    "cognitive_mci": {"down": True, "thresh_fixed": 27.0,
+                      "tol": 1.0, "conv_norm": 0.03},
 }
 
 _MEAS_KEY = {"diabetes": "hba1c_pct", "hypertension": "sbp_mmhg",
@@ -280,7 +284,8 @@ def progression_analysis(cohort, years=5):
             if k == "dyslipidemia" and hdl_low:
                 a["hdl_low"] += 1                   # 复合口径阳性中低 HDL 型标注
             if b.get("down"):
-                is_dis = s0 < b["thresh_by_sex"].get(sex, 45.0)
+                th = b.get("thresh_fixed") or b["thresh_by_sex"].get(sex, 45.0)
+                is_dis = s0 < th
                 conv = b["conv_norm"]               # 二分: 无前期带
             else:
                 is_dis = s0 >= b["hi"]
@@ -324,7 +329,7 @@ def progression_analysis(cohort, years=5):
             s5 = s0m + (ent.get("rate_1yr") or 0.0)
             natural = ent.get("scene") == "IR 恶化场景"
             if b.get("down"):
-                th = b["thresh_by_sex"].get(sex, 45.0)
+                th = b.get("thresh_fixed") or b["thresh_by_sex"].get(sex, 45.0)
                 if s5 >= th and not natural:
                     state = "改善"                 # 升回性别阈上(干预)
                 elif s5 < s0m - b["tol"]:
