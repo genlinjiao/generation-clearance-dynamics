@@ -2637,8 +2637,16 @@ def health_brief_for_person(person, max_items=2, address=None):
                else "建议眼科随访眼压和视野" if f["condition"] == "glaucoma"
                else "请遵医嘱")
         segs.append(f"您的{cn}最近一次是「{f['stage']}」，{tip}")
-    return ("另外跟您说一下：" if not address
-            else "另外" + lead) + "；".join(segs) + "。详情可以问我。"
+    sub_tail = ""
+    _ss = subgroup_rate_sentence(person)
+    if _ss:
+        # brief 简短语义: 去掉句首"另外，"(外层已有"另外跟您说一下"), 结尾压缩
+        sub_tail = _ss.replace("另外，从虚拟队列看，", "").replace(
+            "会有新的健康变化出现。", "会有变化")
+    return (("另外跟您说一下：" if not address
+             else "另外" + lead) + "；".join(segs)
+            + (f"。{sub_tail}" if sub_tail else "")
+            + "。详情可以问我。")
 
 
 # ═══════════════════════════════════════════════════════════════════
