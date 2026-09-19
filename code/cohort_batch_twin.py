@@ -18,6 +18,7 @@ import os
 import sys
 import time
 import json
+import math
 from collections import Counter, defaultdict
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -215,6 +216,17 @@ def _p5yr(rate, years=5):
     return 1.0 - (1.0 - rate) ** years
 
 
+def _wilson(k, n, z=1.96):
+    """Wilson score 95% 置信区间(比例 p̂=k/n; k 可为期望成功数)。"""
+    if not n or n <= 0:
+        return None, None
+    p = k / n
+    denom = 1 + z * z / n
+    center = (p + z * z / (2 * n)) / denom
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return max(0.0, center - half), min(1.0, center + half)
+
+
 def _age_band(age):
     """成人三组(流行病学标准)。"""
     if age is None:
@@ -253,7 +265,8 @@ def progression_analysis(cohort, years=5):
         sex_name = "男" if sex == 1 else "女"
         ab = _age_band(age)
         hdl_low = _hdl_low(sex, hdl)
-        my_cells = [("ir", "all", t), ("age", ab, t), ("sex", sex_name, t)]
+        my_cells = [("ir", "all", t), ("age", ab, t), ("sex", sex_name, t),
+                    ("sexage", f"{sex_name}|{ab}", t)]
         s0s = {"diabetes": hba1c, "hypertension": sbp,
                "obesity": bmi, "dyslipidemia": ldl, "low_hdl": hdl}
         sim_conds = []
@@ -358,7 +371,8 @@ def progression_analysis(cohort, years=5):
         c = cells.get((dim, val, tname))
         if not c or not c["n"]:
             return None
-        return c["prog"] / c["n"] * 100, c["n"]
+        lo, hi = _wilson(c["prog"], c["n"])
+        return c["prog"] / c["n"] * 100, c["n"], (round(lo, 4), round(hi, 4))
 
     tiers = ["normal", "prediabetic", "ir_full"]
     print("\n── 年龄×ir 交叉: 任一条件 5 年进展期望比例(独立近似) ──")
@@ -379,6 +393,16 @@ def progression_analysis(cohort, years=5):
             r = cell_rate("sex", sn, t)
             row_s += f"  {r[0]:>6.1f}% (n={r[1]:<4})" if r else f"  {'—':>16}"
         print(row_s)
+
+    print("\n── 性别×年龄×ir 全交叉(36 格): 进展期望比例 [95% CI] ──")
+    for sn in ["男", "女"]:
+        for ab in ["18-39", "40-59", "60+"]:
+            row_s = f"  {sn} {ab:<6}"
+            for t in tiers:
+                r = cell_rate("sexage", f"{sn}|{ab}", t)
+                row_s += (f"  {r[0]:>5.1f}% [{r[2][0]*100:.0f}-{r[2][1]*100:.0f}]"
+                          f"(n={r[1]})" if r else f"  {'—':>20}")
+            print(row_s)
 
     print("\n── ir 分层 × 5 年进展(逐条件) ──")
     for tname in tiers:
@@ -401,8 +425,11 @@ def progression_analysis(cohort, years=5):
         by_cond = defaultdict(Counter)
         for (k, s), v in c["states"].items():
             by_cond[k][s] = v
+        _lo, _hi = _wilson(c["prog"], c["n"])
         subgroups.setdefault(dim, {}).setdefault(str(val), {})[tname] = {
             "n": c["n"], "prog_rate": round(c["prog"] / c["n"], 4) if c["n"] else None,
+            "ci95": [round(_lo, 4) if _lo is not None else None,
+                     round(_hi, 4) if _hi is not None else None],
             "conditions": {k: {s: round(cnt, 1) for s, cnt in st.items()}
                            for k, st in by_cond.items()}}
 

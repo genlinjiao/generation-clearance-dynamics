@@ -2094,6 +2094,7 @@ def subgroup_progression(age=None, ir=None, sex=None):
     tiers = ["normal", "prediabetic", "ir_full"]
     if ir is None:
         per_tier = {t: {"prog_rate": (age_tbl.get(t) or {}).get("prog_rate"),
+                        "ci95": (age_tbl.get(t) or {}).get("ci95"),
                         "n": (age_tbl.get(t) or {}).get("n")} for t in tiers}
         return {"ok": True, "age_band": band, "tier": None, "per_tier": per_tier,
                 "note": ("ir 未提供, 给出三层区间; NHANES 5,264 成人虚拟队列; "
@@ -2102,6 +2103,7 @@ def subgroup_progression(age=None, ir=None, sex=None):
     cell = age_tbl.get(tier) or {}
     out = {"ok": True, "age_band": band, "tier": tier,
            "any_progression_rate": cell.get("prog_rate"),
+           "ci95": cell.get("ci95"),
            "n": cell.get("n"),
            "conditions": cell.get("conditions"),
            "note": ("NHANES 5,264 成人虚拟队列同亚组; 任一进展=条件独立近似; "
