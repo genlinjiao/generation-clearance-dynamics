@@ -72,6 +72,13 @@ def _match_conditions(measurements):
     matched = []
     for cond, ops in CONDITION_OPERATORS.items():
         op = ops["operator"]
+        mk = ops.get("meas_keys")
+        if mk:
+            for key in mk:
+                if key in measurements:
+                    matched.append((cond, key))
+                    break
+            continue
         try:
             param = list(inspect.signature(op).parameters)[0]
         except Exception:
@@ -107,7 +114,8 @@ def individual_twin(name, measurements, years=5, ir_override=None):
                            else "IR 完全"), "conditions": []}
     for cond, meas_key in conditions:
         ops = CONDITION_OPERATORS[cond]
-        obs = ops["operator"](measurements[meas_key])
+        op = ops.get("op_by_key", {}).get(meas_key) or ops["operator"]
+        obs = op(measurements[meas_key])
         spec = _CONDITION_SPECS.get(cond, {})
         entry = {"cond": cond, "measurement": meas_key,
                  "value": measurements[meas_key],
@@ -118,12 +126,15 @@ def individual_twin(name, measurements, years=5, ir_override=None):
         #    ir 敏感条件另附机制语义链; 未注册条件=通用(速率不含 ir 效应)
         try:
             in_ir_zone = ir >= 0.5 and cond in _IR_SENSITIVE
-            iv = spec.get("intervention") if (ir < 0.5 and cond in _IR_SENSITIVE) else None
+            ir_low = ir < 0.5 and cond in _IR_SENSITIVE
+            iv = spec.get("intervention") if ir_low else None
+            kwargs = dict(spec.get("natural_kwargs") or {})
+            if ir_low:
+                kwargs.update(spec.get("c_treated_kwargs") or {})  # 干预键覆盖
             if ir < 0.5 and cond not in _IR_SENSITIVE:
                 pass  # 非 ir 敏感条件 ir<0.5 也走 natural(维持 spec 语义)
             m = getattr(t2d, cond + "_model")(
-                s0=obs["S"], **(spec.get("natural_kwargs") or {}),
-                intervention=iv if (ir < 0.5 and cond in _IR_SENSITIVE) else None)
+                s0=obs["S"], **kwargs, intervention=iv)
             tr = m.simulate(t_end=365 * years, dt=1)
             rate = round(tr[-1][3] - tr[0][3], 3)
             ss = m.steady_state()["S_ss"]

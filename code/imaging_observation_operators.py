@@ -502,6 +502,24 @@ def obs_sbp(sbp_mmhg):
     return {"S": round(sbp_mmhg, 0), "stage": stage, "precision_abs_mm": 5.0}
 
 
+def obs_bmi(bmi):
+    """BMI (kg/m²) → 肥胖 ODE 状态(VAT cm²) + 代谢风险分期。
+    映射定标与 obesity spec 带中心对齐: BMI 22(正常体重中心)↔VAT 50
+    (spec healthy 中心 50±8), BMI 30(肥胖阈)↔VAT 120(spec disease 中心
+    120±12); 线性插值 VAT = 50 + 8.75*(BMI-22)。
+    分期沿用 obs_mri_vat 日本内脏脂肪标准。精度 ±25 cm²(BMI→VAT 为
+    人群级经验映射, 个体脂肪分布差异大, 用于群体进展分布而非个体诊断)。"""
+    vat = 50.0 + 8.75 * (bmi - 22.0)
+    if vat >= 100.0:
+        stage = "高代谢风险"
+    elif vat >= 60.0:
+        stage = "临界"
+    else:
+        stage = "安全"
+    return {"S": round(vat, 1), "stage": stage, "precision_abs_cm2": 25.0,
+            "bmi": round(bmi, 1)}
+
+
 def obs_ldlc(ldl_mg_dl):
     """空腹 LDL-C (mg/dL) → 高脂血症 ODE 状态 + 分期。精度 ~5%。"""
     if ldl_mg_dl >= 190:
@@ -1028,6 +1046,7 @@ _MEAS_TO_COND = {
     "uric_acid_mg_dl": ("gout", obs_uric_acid),
     "fev1_pct": ("copd", obs_fev1),
     "psa_ng_ml": ("psa_monitor", obs_psa),
+    "bmi_kgm2": ("obesity", obs_bmi),
     "hba1c_pct": ("diabetes", obs_hba1c),
     "fib4_score": ("nash_fibrosis", obs_nash_fib4),
     "sbp_mmhg": ("hypertension", obs_sbp),
@@ -1215,6 +1234,7 @@ _CONDITION_META = {
     },
     "dyslipidemia": {
         "operator": "obs_ldlc",
+        "meas_keys": ["ldl_mg_dl", "ldlc_mg_dl"],
         "stage_thresholds": [{"min": 190.0, "label": "极高水平"}, {"min": 160.0, "label": "高水平"}, {"min": 130.0, "label": "边缘偏高"}, {"min": 100.0, "label": "接近理想"}, {"min": 0.0, "label": "理想"}],
         "unit": "mg/dL",
         "cn": "高脂血症",
@@ -1290,6 +1310,8 @@ _CONDITION_META = {
     },
     "obesity": {
         "operator": "obs_mri_vat",
+        "meas_keys": ["vat_cm2", "bmi_kgm2"],
+        "meas_ops": {"vat_cm2": "obs_mri_vat", "bmi_kgm2": "obs_bmi"},
         "stage_thresholds": [{"min": 100.0, "label": "高代谢风险"}, {"min": 60.0, "label": "临界"}, {"min": 0.0, "label": "安全"}],
         "unit": "cm²",
         "cn": "内脏脂肪",
@@ -1556,11 +1578,17 @@ _REGISTRY_PROBLEMS = _registry_audit()
 _COND_TEXT_KW = {c: tuple(m["text_kw"])
                  for c, m in _CONDITION_META.items() if m.get("text_kw")}
 _COND_CN = {c: m["cn"] for c, m in _CONDITION_META.items() if m.get("cn")}
-CONDITION_OPERATORS = {
-    c: {**{k: v for k, v in m.items()
-           if k not in ("operator", "cn", "text_kw", "mech", "advice_plan")},
-        "operator": globals()[m["operator"]]}
-    for c, m in _CONDITION_META.items() if m.get("operator")}
+def _derive_ops(c, m):
+    d = {**{k: v for k, v in m.items()
+            if k not in ("operator", "cn", "text_kw", "mech", "advice_plan")},
+         "operator": globals()[m["operator"]]}
+    if m.get("meas_ops"):
+        d["op_by_key"] = {k: globals()[v] for k, v in m["meas_ops"].items()}
+    return d
+
+
+CONDITION_OPERATORS = {c: _derive_ops(c, m)
+                       for c, m in _CONDITION_META.items() if m.get("operator")}
 _MECH_ADVICE = {c: m["mech"] for c, m in _CONDITION_META.items()
                 if m.get("mech")}
 _ADVICE_PLANS = {c: m["advice_plan"] for c, m in _CONDITION_META.items()
