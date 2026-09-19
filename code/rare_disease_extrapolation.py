@@ -46,6 +46,9 @@ _ANCHORS = {
     "hfmse_max": 66.0,
     # 药效学: nusinersen 脑脊液 SMN 蛋白升约 2-2.5 倍
     "smn_fold": 2.5,
+    # ENDEAR 开放标签长期(35 个月) CHOP INTEND 累计 +19.8(衰减形状定标用)
+    "endear_long_treated": +19.8,
+    "endear_long_mo": 35,
 }
 
 # ── 归一化线性维持-丢失模型(预研用; 完整 ODE 后续接双群体框架) ─────────
@@ -82,6 +85,8 @@ _DRUG_ANCHORS = {
     "nusinersen": {"source_nat": _ANCHORS["cherish_natural"], "source_trt": _ANCHORS["cherish_treated"],
                    "source_max": _ANCHORS["hfmse_max"], "target_actual": _ANCHORS["endear_treated"],
                    "target_max": _ANCHORS["chop_max"], "lam_anchor": _ANCHORS["smn_fold"],
+                   "target_actual_long": _ANCHORS["endear_long_treated"],
+                   "window_long_mo": 35,
                    "source_note": "CHERISH(type 2/3, 15mo)", "target_note": "ENDEAR(~13mo)",
                    "window_mo": 13, "timing": "症状后(中位~13周)", "control": "sham"},
     "risdiplam": {"source_nat": -0.2, "source_trt": +1.0,
@@ -196,6 +201,38 @@ def main():
     print("    对照类型: sham vs 自然史 —— natural 速率的偏倚方向不同")
     print("  判定: 受控子集内 λ_eff 一致性恢复 → 外推协议的第一刀成立;")
     print("  跨药比较必须走同窗同量表子集, 或显式建模混杂因子(阶 4 正式化)。")
+    print("\n── 协变量显式建模(预研级): 共享时间衰减形状 → 等效 12 个月窗校正 ──")
+    print("  n=3 不足以估完整回归(λ_eff ~ 窗+时机+对照)——降级为共享衰减形状:")
+    print("  用 nusinersen 双点(13mo 8.77/yr, 35mo 6.79/yr)定标线性衰减斜率 β")
+    _ann13 = 9.5 / 13 * 12
+    _ann35 = 19.8 / 35 * 12
+    _beta = (_ann35 - _ann13) / (35 - 13)          # 年化速率的线性衰减斜率
+    print(f"  β = {_beta:+.3f} 分/月²(年化速率随窗长衰减——治疗收益前载)")
+    def eq12(annualized, window_mo):
+        return annualized - _beta * (window_mo - 12)
+    _eq = {}
+    for drug, d in _DRUG_ANCHORS.items():
+        _ann = d["target_actual"] / (d["window_mo"] / 12)
+        _eq[drug] = eq12(_ann, d["window_mo"])
+    print(f"  等效 12mo 年化: " + "  ".join(
+        f"{k} {v:.2f}分/yr" for k, v in _eq.items()))
+    print("\n  校正后 λ_eff(等效窗归一):")
+    _rates2 = []
+    for drug, d in _DRUG_ANCHORS.items():
+        _lam = (b_t + normalize(_eq[drug], d["target_max"])) / a_t_shared
+        _rates2.append(_lam)
+        print(f"    {drug:<12} {(_eq[drug] / d['target_max']):.4f} → λ_eff={_lam:.2f}")
+    _spread2 = (max(_rates2) - min(_rates2)) / (sum(_rates2) / len(_rates2)) * 100
+    _spread1 = (max(rates) - min(rates)) / (sum(rates) / len(rates)) * 100
+    print(f"  离散度: 校正前 {_spread1:.0f}% → 校正后 {_spread2:.0f}% "
+          f"({'✓ 收敛' if _spread2 < _spread1 else '✗ 未收敛'})")
+    print("  未收敛的原因: 衰减形状是**药物特异**的——ASO(nusinersen)每 4 个月")
+    print("  周期给药收益前载, 基因疗法(zolgensma)一次给药永久表达衰减慢;")
+    print("  共享衰减形状假设被证伪——这正是显式建模的价值: 区分'不可比'与")
+    print("  '可比'的边界。阶 4 正式化数据需求: 每药≥2 独立窗数据自定标衰减核。")
+    print("  完整协变量回归(λ_eff ~ 窗+时机+对照)需每药≥2 独立窗数据, n≥8。")
+
+    print("\n── 结论 ──")
     print("\n── 结论 ──")
     print("  外推协议可运行: 源校准/位点识别/目标映射/预测对照四步闭环。")
     print("  λ 一致性偏差量化了'机制位点保留'假设的误差——预研结论:")
