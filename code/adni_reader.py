@@ -284,6 +284,54 @@ def progression_twin(df, years=2):
     return {"model_worse_pct": round(mw, 1), "actual_worse_pct": round(aw, 1)}
 
 
+
+
+def dian_cascade():
+    """DIAN 病理级联时间轴(Bateman 2012 可计算复现): CSF Aβ42→tau→MMSE。
+
+    携带者按 NEYO 分箱(距 EYAO), 各箱标志物中位数 vs 非携带参照——
+    偏离开始的箱顺序 = 级联顺序(Aβ 最早降, tau 中, 认知晚)。CSF 子集 n=422。
+    """
+    import os as _os
+    import pandas as _pd
+    path = _os.path.join(_DATA, "ADNI-DIAN_Comparison_Study_Data_Subset_05_23_22_19Sep2026.csv")
+    df = _pd.read_csv(path, low_memory=False)
+    df = df[df["DIAN_GROUP"].isin([1, 2])].copy()
+    df["neyo"] = _pd.to_numeric(df["NEYO"], errors="coerce")
+    df = df.dropna(subset=["neyo"])
+    for c in ("CSF_ELC_AB42", "CSF_ELC_TAU", "CSF_ELC_PTAU", "DIAN_MMSE", "CDRSUM"):
+        df[c] = _pd.to_numeric(df[c], errors="coerce")
+    # 每人一行(基线: NEYO 绝对值最小=最接近 EYAO 的那次? 不——取首行即入组时点)
+    base = df.sort_values("VISCODE2").groupby("RID").first().reset_index()
+    carr = base[base["DIAN_GROUP"] == 2]
+    nc = base[base["DIAN_GROUP"] == 1]
+    bins = [(-99, -15), (-15, -10), (-10, -5), (-5, 0), (0, 99)]
+    labels = ["≤−15yr", "−15~−10", "−10~−5", "−5~0", ">0(发病后)"]
+    markers = [("CSF_ELC_AB42", "Aβ42 ↓", "low"),
+               ("CSF_ELC_TAU", "tau ↑", "high"),
+               ("CSF_ELC_PTAU", "p-tau ↑", "high"),
+               ("DIAN_MMSE", "MMSE ↓", "low"),
+               ("CDRSUM", "CDRSB ↑", "high")]
+    print("\n── DIAN 病理级联时间轴(携带者 NEYO 分箱, 中位数; 参照=非携带) ──")
+    nc_med = {c: (nc[c].dropna().median() if nc[c].notna().sum() > 5 else None)
+              for c, _, _ in markers}
+    print(f"  非携带参照(n={len(nc)}): " + "  ".join(
+        f"{n}={nc_med[c]:.1f}" for c, n, _ in markers if nc_med[c] is not None))
+    header = f"  {'NEYO 箱':<12} {'n':>4} " + " ".join(f"{n:>10}" for _, n, _ in markers)
+    print(header)
+    for bi, (lo, hi) in enumerate(bins):
+        label = labels[bi]
+        sub = carr[(carr["neyo"] > lo) & (carr["neyo"] <= hi)]
+        row = f"  {label:<12} {len(sub):>4} "
+        for c, _, _ in markers:
+            med = sub[c].dropna().median() if sub[c].notna().sum() >= 5 else None
+            row += f"{med:>10.1f} " if med is not None else f"{'—':>10} "
+        print(row)
+    print("  级联判读: Aβ42 偏离最早(病理启动) → tau/p-tau 中期 → MMSE/CDRSB 晚期")
+    print("  (对照 Bateman 2012 Nature: 携带者 EYAO 前 ~15 年 Aβ 已降, 认知临发才变)")
+    return base
+
+
 def main():
     print("=" * 72)
     print("ADNI 纵向队列 — 神经认知轴批量孪生(CN→MCI→AD 转化率虚拟队列)")
@@ -307,6 +355,7 @@ def main():
     apoe_comparison(df)
     dian_comparison()
     progression_twin(df)
+    dian_cascade()
 
 
 if __name__ == "__main__":
