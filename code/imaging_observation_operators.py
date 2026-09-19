@@ -2293,6 +2293,16 @@ def health_advice_service(measurements, person="", age=None, sex=None):
         sp = subgroup_progression(age=age, ir=_ir_loc, sex=sex)
         if sp.get("ok"):
             offer["subgroup_progression"] = sp
+            # 亚组率纳入 urgency: 人群背景风险作为放大器
+            _rate = sp.get("any_progression_rate")
+            if _rate is not None:
+                _rank = urgency_rank[urgency]
+                if _rate >= 0.85:
+                    _rank = max(_rank, urgency_rank["medium"])
+                elif _rate >= 0.70:
+                    _rank = max(_rank, urgency_rank["low"])
+                urgency = next(k for k, v in urgency_rank.items() if v == _rank)
+                offer["urgency"] = urgency
     except Exception:
         pass
     if person:
