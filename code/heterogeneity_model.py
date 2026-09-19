@@ -95,6 +95,90 @@ def gmm2_fit(x, iters=120):
     return 1 - pi, mu2, s2, mu1, s1
 
 
+
+
+# ── λ_i 抽样接口(阶 5 分布级预测): 分带分布参数表 + 虚拟队列模拟 ──
+
+_BAND_DISTS = None
+_BAND_STATS = None   # 延迟构建: {band: {"type": "gmm"/"norm", ...}}
+
+
+def build_distributions():
+    """从 ADNI 个体斜率构建分带分布参数表(正常带 2-GMM/其它带正态)。"""
+    global _BAND_DISTS
+    df = extract_slopes()
+    dists = {}
+    nb = df[df["band"] == "正常带"]
+    pi_st, mu_st, s_st, mu_dec, s_dec = gmm2_fit(nb["slope"])
+    dists["正常带"] = {"type": "gmm",
+                       "components": [(pi_st, mu_st, s_st),
+                                      (1 - pi_st, mu_dec, s_dec)]}
+    for band in ("MCI 带", "痴呆带"):
+        s = df[df["band"] == band]["slope"]
+        dists[band] = {"type": "norm", "mu": float(s.mean()),
+                       "sigma": float(s.std())}
+    _BAND_DISTS = dists
+    return dists
+
+
+def sample_rate(band, rng=None):
+    """按亚群分布抽个体年化速率(分/yr)——λ_i 抽样接口。
+
+    rng: random.Random 实例(可复现); 缺省用 ADNI 实测分布参数。
+    band 不在表中(未建模)时返回 None(调用方回退确定性轨迹)。
+    """
+    global _BAND_DISTS
+    if _BAND_DISTS is None:
+        build_distributions()
+    d = (_BAND_DISTS or {}).get(band)
+    if not d:
+        return None
+    r = rng or _rnd_mod()
+    if d["type"] == "gmm":
+        u = r.random()
+        acc = 0.0
+        comp = d["components"][-1]
+        for pi_, mu_, s_ in d["components"]:
+            acc += pi_
+            if u <= acc:
+                comp = (pi_, mu_, s_)
+                break
+        _, mu_, s_ = comp
+        return r.gauss(mu_, s_)
+    return r.gauss(d["mu"], d["sigma"])
+
+
+def _rnd_mod():
+    import random
+    return random
+
+
+def demo_population(n=1000, years=2):
+    """分布级预测 MVP 演示: 虚拟队列抽样 → 恶化率 vs ADNI 实测。"""
+    global _BAND_DISTS
+    if _BAND_DISTS is None:
+        build_distributions()
+    import random as _rnd
+    rng = _rnd.Random(42)
+    print(f"\n── 分布级预测 MVP 演示: 虚拟队列 n={n}×{years} 年 ──")
+    print(f"  {'带':<10} {'抽样恶化率':>10} {'ADNI 实测':>9} {'判定':>5}")
+    ok_all = True
+    for band in ("正常带", "MCI 带", "痴呆带"):
+        worse = 0
+        for _ in range(n):
+            r = sample_rate(band, rng)
+            if r is not None and r < -_TOL_YR:
+                worse += 1
+        p_model = worse / n * 100
+        p_actual = _BAND_STATS.get(band, {}).get("actual_worse")
+        dev = abs(p_model - p_actual) if p_actual is not None else None
+        ok = dev is not None and dev < 5
+        ok_all = ok_all and ok
+        print(f"  {band:<10} {p_model:>9.1f}% {p_actual:>8.1f}% "
+              f"{'✓' if ok else '✗':>5}")
+    return ok_all
+
+
 def main():
     print("=" * 72)
     print("个体异质性建模预研 — 随机效应/分层速率(阶 5 前置)")
@@ -111,7 +195,8 @@ def main():
         mu, sigma = s.mean(), s.std()
         skew = ((s - mu) ** 3).mean() / sigma ** 3 if sigma else 0
         worse = (s < -_TOL_YR).mean() * 100
-        stats[band] = {"mu": mu, "sigma": sigma, "n": len(s)}
+        stats[band] = {"mu": mu, "sigma": sigma, "n": len(s),
+                       "actual_worse": worse}
         print(f"  {band}  n={len(s):>4}  μ={mu:+.2f}  σ={sigma:.2f}  偏度={skew:+.2f}"
               f"  实际恶化率(<−{_TOL_YR}/yr) {worse:.1f}%")
 
@@ -141,6 +226,10 @@ def main():
         conv = ((sub["d1"] > sub["d0"]).mean() * 100) if len(sub) else float("nan")
         print(f"    {name:<10} n={len(sub):>4}  诊断转化率 {conv:.1f}%")
 
+    global _BAND_STATS
+    _BAND_STATS = {b: {"actual_worse": (df[df["band"] == b]["slope"] < -_TOL_YR).mean() * 100}
+                   for b in stats}
+    demo_population()
     print("\n── 结论 ──")
     print("  随机效应正态模型: MCI/痴呆带成立(偏差 <3pp), 正常带需混合分布。")
     print("  正常带 2-GMM: decliner 亚群转化率应显著高于稳定亚群(预测效度)。")
