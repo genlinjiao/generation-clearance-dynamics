@@ -97,11 +97,16 @@ def _avg_sbp(row):
 
 
 def status_analysis(cohort):
-    """A. 现状分布: ir 反演 + 分层患病率 + 多病共病。"""
+    """A. 现状分布: ir 反演 + 分层患病率 + 多病共病(成人口径 ≥18)。"""
     irs, conds = [], []
     tiers = Counter()
     n_valid = 0
+    n_minor = 0
     for _, row in cohort.iterrows():
+        age = _num(row, "RIDAGEYR")
+        if age is not None and age < 18:
+            n_minor += 1
+            continue                          # 儿科观测判读不适用成人阈值
         hba1c = _num(row, "LBXGH")
         glu = _num(row, "LBXGLU")
         if hba1c and hba1c > 3:
@@ -128,7 +133,8 @@ def status_analysis(cohort):
             c.add("DLP")          # 复合口径: 低 HDL ∪ LDL≥160 (ATP III)
         conds.append((ir, c))
 
-    print(f"  有效 ir: {n_valid}/{len(cohort)} ({n_valid/len(cohort)*100:.1f}%)")
+    print(f"  有效 ir: {n_valid}/{len(cohort)} ({n_valid/len(cohort)*100:.1f}%, "
+          f"成人口径 ≥18; 未成年人 {n_minor} 不入模)")
     if irs:
         s = pd.Series(irs)
         print(f"  ir 分布: 均值 {s.mean():.3f}  中位 {s.median():.3f}")
@@ -209,16 +215,30 @@ def _p5yr(rate, years=5):
     return 1.0 - (1.0 - rate) ** years
 
 
+def _age_band(age):
+    """成人三组(流行病学标准)。"""
+    if age is None:
+        return None
+    return "18-39" if age < 40 else "40-59" if age < 60 else "60+"
+
+
 def progression_analysis(cohort, years=5):
-    """B. 进展分布: 三级校准域 → 群体级跨带迁移聚合。"""
+    """B. 进展分布: 三级校准域 → 群体级跨带迁移聚合(成人口径+亚组交叉)。"""
     from individual_twin import individual_twin
 
-    n_sim_people, n_skip = 0, 0
+    n_sim_people, n_skip, n_minor = 0, 0, 0
     agg = defaultdict(lambda: {"n": 0, "states": Counter(), "dS": [], "hdl_low": 0})
-    tier_prog = defaultdict(lambda: defaultdict(lambda: Counter()))
+    cells = defaultdict(lambda: {"n": 0, "prog": 0.0, "states": Counter()})
     errors = Counter()
 
+    def bump(cell, k, sname, cnt=1.0):
+        cells[cell]["states"][(k, sname)] += cnt
+
     for _, row in cohort.iterrows():
+        age = _num(row, "RIDAGEYR")
+        if age is not None and age < 18:
+            n_minor += 1
+            continue                          # 儿科观测判读不适用成人算子锚点
         hba1c = _num(row, "LBXGH")
         sbp = _avg_sbp(row)
         bmi = _num(row, "BMXBMI")
@@ -230,10 +250,14 @@ def progression_analysis(cohort, years=5):
             continue
         t = _tier(ir_from_hba1c(hba1c)) if hba1c else "normal"
         sex = int(row.get("RIAGENDR") or 1)
+        sex_name = "男" if sex == 1 else "女"
+        ab = _age_band(age)
         hdl_low = _hdl_low(sex, hdl)
+        my_cells = [("ir", "all", t), ("age", ab, t), ("sex", sex_name, t)]
         s0s = {"diabetes": hba1c, "hypertension": sbp,
                "obesity": bmi, "dyslipidemia": ldl, "low_hdl": hdl}
         sim_conds = []
+        person_ps = []                        # 逐人各条件进展概率
         for k, s0 in s0s.items():
             if s0 is None:
                 continue
@@ -254,9 +278,18 @@ def progression_analysis(cohort, years=5):
                 expect = _p5yr(conv, years)
                 a["states"]["新发(文献期望)"] += expect
                 a["states"]["维持"] += 1 - expect
-                tier_prog[t][k]["新发(文献期望)"] += expect
-                tier_prog[t][k]["维持"] += 1 - expect
+                for c in my_cells:
+                    bump(c, k, "新发(文献期望)", expect)
+                    bump(c, k, "维持", 1 - expect)
+                person_ps.append(expect)            # 新发跨带概率
         if not sim_conds:
+            p_any = 1.0
+            for p in person_ps:
+                p_any *= (1.0 - p)
+            prog = 1.0 - p_any
+            for c in my_cells:
+                cells[c]["n"] += 1
+                cells[c]["prog"] += prog
             continue
         meas = {}
         for k, s0 in sim_conds:
@@ -295,10 +328,20 @@ def progression_analysis(cohort, years=5):
             a = agg[k]
             a["states"][state] += 1
             a["dS"].append(s5 - s0m)
-            tier_prog[t][k][state] += 1
+            for c in my_cells:
+                bump(c, k, state)
+            person_ps.append(1.0 if state == "恶化进展" else 0.0)
+        p_any = 1.0
+        for p in person_ps:
+            p_any *= (1.0 - p)
+        prog = 1.0 - p_any
+        for c in my_cells:
+            cells[c]["n"] += 1
+            cells[c]["prog"] += prog
 
-    print(f"\n── 全量进展层({years} 年, 三级校准域语义) ──")
-    print(f"  ODE 模拟 {n_sim_people} 人(疾病带), 文献期望(正常/前期带), 跳过 {n_skip}, 错误 {sum(errors.values())}")
+    print(f"\n── 全量进展层({years} 年, 三级校准域语义, 成人口径) ──")
+    print(f"  ODE 模拟 {n_sim_people} 人(疾病带), 文献期望(正常/前期带), "
+          f"未成年人 {n_minor}(不入模), 跳过 {n_skip}, 错误 {sum(errors.values())}")
     for cond in sorted(agg):
         a = agg[cond]
         st = a["states"]
@@ -311,28 +354,68 @@ def progression_analysis(cohort, years=5):
                  if cond == "dyslipidemia" and a.get("hdl_low") else "")
         print(f"  {cond:<14} n={n:>4}  {mean_s}{parts}{hdl_s}")
 
-    print("\n── ir 分层 × 5 年进展 ──")
-    for tname in ["normal", "prediabetic", "ir_full"]:
-        row = tier_prog.get(tname)
-        if not row:
+    def cell_rate(dim, val, tname):
+        c = cells.get((dim, val, tname))
+        if not c or not c["n"]:
+            return None
+        return c["prog"] / c["n"] * 100, c["n"]
+
+    tiers = ["normal", "prediabetic", "ir_full"]
+    print("\n── 年龄×ir 交叉: 任一条件 5 年进展期望比例(独立近似) ──")
+    hdr = "  年龄组    " + "  ".join(f"{t:>16}" for t in tiers)
+    print(hdr)
+    for ab in ["18-39", "40-59", "60+"]:
+        row_s = f"  {ab:<8}"
+        for t in tiers:
+            r = cell_rate("age", ab, t)
+            row_s += f"  {r[0]:>6.1f}% (n={r[1]:<4})" if r else f"  {'—':>16}"
+        print(row_s)
+
+    print("\n── 性别×ir 交叉: 任一条件 5 年进展期望比例(独立近似) ──")
+    print(hdr.replace("年龄组", "性别  "))
+    for sn in ["男", "女"]:
+        row_s = f"  {sn:<8}"
+        for t in tiers:
+            r = cell_rate("sex", sn, t)
+            row_s += f"  {r[0]:>6.1f}% (n={r[1]:<4})" if r else f"  {'—':>16}"
+        print(row_s)
+
+    print("\n── ir 分层 × 5 年进展(逐条件) ──")
+    for tname in tiers:
+        c = cells.get(("ir", "all", tname))
+        if not c:
             continue
-        for k in sorted(row):
-            st = row[k]
+        by_cond = defaultdict(Counter)
+        for (k, s), v in c["states"].items():
+            by_cond[k][s] = v
+        for k in sorted(by_cond):
+            st = by_cond[k]
             tot = sum(st.values())
             parts = "  ".join(f"{s} {st[s]:.0f}({st[s]/tot*100:.0f}%)" for s in
                               ["新发(文献期望)", "恶化进展", "稳定", "改善", "维持"] if st[s] > 0.5)
             print(f"  {tname:<11} {k:<14} {parts}")
 
-    return {"n_sim_people": n_sim_people, "n_skip": n_skip, "errors": dict(errors),
-            "bands": {k: {kk: vv for kk, vv in b.items()} for k, b in _PROG_BANDS.items()},
+    subgroups = {}
+    for cell, c in cells.items():
+        dim, val, tname = cell
+        by_cond = defaultdict(Counter)
+        for (k, s), v in c["states"].items():
+            by_cond[k][s] = v
+        subgroups.setdefault(dim, {}).setdefault(str(val), {})[tname] = {
+            "n": c["n"], "prog_rate": round(c["prog"] / c["n"], 4) if c["n"] else None,
+            "conditions": {k: {s: round(cnt, 1) for s, cnt in st.items()}
+                           for k, st in by_cond.items()}}
+
+    return {"n_sim_people": n_sim_people, "n_skip": n_skip, "n_minor": n_minor,
+            "errors": dict(errors),
+            "bands": {k: {kk: vv for kk, vv in b.items() if kk != "to_model"}
+                      for k, b in _PROG_BANDS.items()},
             "conditions": {k: {"n": v["n"],
                                "dS_mean": round(float(pd.Series(v["dS"]).mean()), 3) if v["dS"] else None,
                                "hdl_low": v["hdl_low"],
                                "states": {s: round(c, 1) for s, c in v["states"].items()}}
                            for k, v in agg.items()},
-            "tier_progression": {t: {k: {s: round(c, 1) for s, c in st.items()}
-                                     for k, st in row.items()}
-                                 for t, row in tier_prog.items()}}
+            "subgroups": subgroups}
 
 
 def main():
