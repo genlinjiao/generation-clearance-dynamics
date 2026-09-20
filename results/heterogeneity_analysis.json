@@ -1,0 +1,35 @@
+{
+ "n": 31,
+ "gmm": {
+  "responder": {
+   "pi": 0.54,
+   "mu_day": -0.0165,
+   "sigma": 0.0355
+  },
+  "progressor": {
+   "pi": 0.46,
+   "mu_day": -0.0055,
+   "sigma": 0.01
+  }
+ },
+ "model_esc_per_day": 0.0175,
+ "subgroup_stats": {
+  "progressor": {
+   "n": 20,
+   "recist": {
+    "SD": 14,
+    "PR": 3,
+    "PD": 3
+   },
+   "baseline_mm_median": 23.7
+  },
+  "responder": {
+   "n": 11,
+   "recist": {
+    "PR": 8,
+    "PD": 3
+   },
+   "baseline_mm_median": 74.2
+  }
+ }
+}
