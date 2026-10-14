@@ -1,0 +1,102 @@
+{
+ "date": "2026-10-12",
+ "test": "族5检3 perc_id 定年曲线全量（谱系规则定年）",
+ "dating": "科/属谱系规则 + 显式覆盖（文献级；投稿前核验）",
+ "genes": {
+  "VND7": {
+   "n_total": 101,
+   "n_dated": 101,
+   "n_undated": 0,
+   "spearman_copies_vs_age": {
+    "rho": -0.537,
+    "p": 0.0
+   },
+   "spearman_percid_vs_age": {
+    "rho": 0.104,
+    "p": 0.29997
+   },
+   "age_groups": {
+    "新近(<15)": {
+     "n": 14,
+     "copies_median": 3.5,
+     "percid_median": 49.8
+    },
+    "中期(15-50)": {
+     "n": 5,
+     "copies_median": 1.0,
+     "percid_median": 92.4
+    },
+    "古老(>50)": {
+     "n": 82,
+     "copies_median": 1.0,
+     "percid_median": 51.6
+    }
+   },
+   "verdict": "PASS-dated-full"
+  },
+  "SPCH": {
+   "n_total": 111,
+   "n_dated": 111,
+   "n_undated": 0,
+   "spearman_copies_vs_age": {
+    "rho": -0.35,
+    "p": 0.00017
+   },
+   "spearman_percid_vs_age": {
+    "rho": 0.059,
+    "p": 0.53739
+   },
+   "age_groups": {
+    "新近(<15)": {
+     "n": 13,
+     "copies_median": 3.0,
+     "percid_median": 61.0
+    },
+    "中期(15-50)": {
+     "n": 8,
+     "copies_median": 1.5,
+     "percid_median": 79.9
+    },
+    "古老(>50)": {
+     "n": 90,
+     "copies_median": 2.0,
+     "percid_median": 54.6
+    }
+   },
+   "verdict": "PASS-dated-full"
+  },
+  "MUTE": {
+   "n_total": 76,
+   "n_dated": 76,
+   "n_undated": 0,
+   "spearman_copies_vs_age": {
+    "rho": -0.348,
+    "p": 0.00206
+   },
+   "spearman_percid_vs_age": {
+    "rho": -0.079,
+    "p": 0.49613
+   },
+   "age_groups": {
+    "新近(<15)": {
+     "n": 12,
+     "copies_median": 2.0,
+     "percid_median": 67.0
+    },
+    "中期(15-50)": {
+     "n": 7,
+     "copies_median": 1.0,
+     "percid_median": 88.8
+    },
+    "古老(>50)": {
+     "n": 57,
+     "copies_median": 1.0,
+     "percid_median": 62.9
+    }
+   },
+   "verdict": "PASS-dated-full"
+  }
+ },
+ "overall_verdict": "PASS-dated-full（VND7 全量确认 + SPCH 同方向）",
+ "honest_note": "文献级谱系规则定年（ tribe 内细分未全展开）；perc_id 为对 AT 深时分歧二阶量"
+}

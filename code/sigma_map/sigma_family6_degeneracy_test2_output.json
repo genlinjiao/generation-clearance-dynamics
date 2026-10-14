@@ -1,0 +1,50 @@
+{
+ "date": "2026-10-11",
+ "test": "族6检2 rule v2 样本外检验（3 新章，均不在检 1 样本内）",
+ "rule_v2": "密 if (burden==1 and D<0.15) ; 中 if (burden==1 and D>=0.15) ; 疏 if (burden==0)",
+ "chapters": [
+  {
+   "chapter": "图案形成-花对称（两侧化）",
+   "burden": 1,
+   "literature_bin": "中",
+   "lit_note": "CYC/DIV/RAD/DRIF 等家族明确但对称状态频繁转移（预登记）",
+   "D": 0.1561,
+   "optimum": {
+    "beta*": 0.53
+   },
+   "v2_predicted": "中",
+   "match": true
+  },
+  {
+   "chapter": "输运失稳-木质部栓塞",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "坑膜=通用细胞壁沉积，无专属家族（预登记）",
+   "D": 0.1818,
+   "optimum": {
+    "psi50*": -3.97
+   },
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "散播-果实爆裂",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "bilayer 物理自执行；弹射散播多源独立演化（预登记）",
+   "D": 0.0125,
+   "optimum": {
+    "deps*": 0.2,
+    "note": "单调边界最优（物理最大化型）"
+   },
+   "v2_predicted": "疏",
+   "match": true
+  }
+ ],
+ "summary": {
+  "match": 3,
+  "total": 3
+ },
+ "verdict": "PASS-out-of-sample",
+ "conclusion": "v2 全命中——样本外通过，可升格为律的操作化定版（记台账）"
+}

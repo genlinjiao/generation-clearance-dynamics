@@ -1,0 +1,220 @@
+{
+ "date": "2026-10-11",
+ "test": "族1检8 词典扩到 25 行（极性/SEP 批次）",
+ "rows": [
+  {
+   "id": "R21",
+   "entry": "KAN2（叶背腹极性）",
+   "at_id": "AT1G32240",
+   "display": "KAN2",
+   "verified": true,
+   "law_stratum": 3,
+   "carrier_lit": "3（极性表达域，cis 调控）",
+   "mode": "narrow_spectrum",
+   "param": "叶背腹极性",
+   "n_species": 44,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.73,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "brassica_napus",
+      5
+     ]
+    ],
+    "median_bp_rel_rank": 0.67,
+    "recent_polyploid": [
+     "brassica_napus"
+    ],
+    "conclusion": "WGD 随动成立（定年表臂：['brassica_napus'] ≤35Mya 新近多倍体系）",
+    "ok": true
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R22",
+   "entry": "PHB（HD-ZIP III 极性剂量）",
+   "at_id": "AT2G34710",
+   "display": "PHB",
+   "verified": true,
+   "law_stratum": 3,
+   "carrier_lit": "3（miRNA 调控剂量）",
+   "mode": "narrow_spectrum",
+   "param": "维管/极性剂量（miR165/166 承载）",
+   "n_species": 34,
+   "copy_range": [
+    1,
+    4
+   ],
+   "single_frac": 0.76,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "brassica_napus",
+      3
+     ],
+     [
+      "saccharum_spontaneum",
+      4
+     ],
+     [
+      "camelina_sativa",
+      3
+     ]
+    ],
+    "median_bp_rel_rank": 0.67,
+    "recent_polyploid": [
+     "brassica_napus",
+     "camelina_sativa"
+    ],
+    "conclusion": "WGD 随动成立（定年表臂：['brassica_napus', 'camelina_sativa'] ≤35Mya 新近多倍体系）",
+    "ok": true
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R23",
+   "entry": "PHV（HD-ZIP III 极性剂量）",
+   "at_id": "AT1G30490",
+   "display": "PHV",
+   "verified": true,
+   "law_stratum": 3,
+   "carrier_lit": "3（miRNA 调控剂量）",
+   "mode": "narrow_spectrum",
+   "param": "维管/极性剂量",
+   "n_species": 34,
+   "copy_range": [
+    1,
+    4
+   ],
+   "single_frac": 0.82,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "saccharum_spontaneum",
+      4
+     ],
+     [
+      "camelina_sativa",
+      3
+     ]
+    ],
+    "median_bp_rel_rank": 0.68,
+    "recent_polyploid": [
+     "camelina_sativa"
+    ],
+    "conclusion": "WGD 随动成立（定年表臂：['camelina_sativa'] ≤35Mya 新近多倍体系）",
+    "ok": true
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R24",
+   "entry": "SEP3（E 类 MADS 花器官身份）",
+   "at_id": "AT1G24260",
+   "display": "SEP3",
+   "verified": true,
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 重复保留）",
+   "mode": "wgd_passenger",
+   "param": "花器官身份逻辑（MADS 域）",
+   "n_species": 106,
+   "copy_range": [
+    1,
+    7
+   ],
+   "single_frac": 0.37,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "physcomitrium_patens",
+      6
+     ],
+     [
+      "brassica_napus",
+      7
+     ],
+     [
+      "triticum_spelta",
+      6
+     ],
+     [
+      "triticum_aestivum",
+      6
+     ],
+     [
+      "avena_sativa_ot3098",
+      5
+     ],
+     [
+      "echinochloa_crusgalli",
+      5
+     ],
+     [
+      "avena_sativa_sang",
+      6
+     ]
+    ],
+    "median_bp_rel_rank": 0.96,
+    "recent_polyploid": [
+     "brassica_napus",
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "conclusion": "WGD 随动成立（定年表臂：['brassica_napus', 'triticum_spelta', 'triticum_aestivum'] ≤35Mya 新近多倍体系）",
+    "ok": true
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R25",
+   "entry": "AP2（A 类花器官身份+种子）",
+   "at_id": "AT4G36920",
+   "display": "AP2",
+   "verified": true,
+   "law_stratum": 2,
+   "carrier_lit": "2（AP2 域编码+WGD 重复保留）",
+   "mode": "wgd_passenger",
+   "param": "花器官身份+种子性状（AP2 域）",
+   "n_species": 110,
+   "copy_range": [
+    1,
+    9
+   ],
+   "single_frac": 0.26,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "musa_acuminata",
+      9
+     ],
+     [
+      "echinochloa_crusgalli",
+      7
+     ]
+    ],
+    "median_bp_rel_rank": 0.56,
+    "recent_polyploid": [],
+    "conclusion": "WGD 随动成立（bp 位次臂）",
+    "ok": true
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  }
+ ],
+ "summary": {
+  "new": 5,
+  "consistent": 5,
+  "blocked": 0,
+  "table_total": 25,
+  "note": "25 行累计零硬不一致"
+ },
+ "verdict": "PASS-directional"
+}

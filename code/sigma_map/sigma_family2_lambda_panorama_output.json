@@ -1,0 +1,258 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检15 连续性状模式分离系统化（十五属 λ 全景）",
+ "rows": {
+  "betula": {
+   "logL": {
+    "lam": 1.0,
+    "n": 9,
+    "cls": "conserved"
+   },
+   "logH": {
+    "lam": 0.0,
+    "n": 12,
+    "cls": "loose"
+   }
+  },
+  "blind_cotoneaster": {
+   "logL": {
+    "lam": 0.0,
+    "n": 16,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.0,
+    "n": 12,
+    "cls": "loose"
+   }
+  },
+  "blind_ilex": {
+   "logL": {
+    "lam": 0.97,
+    "n": 25,
+    "cls": "conserved"
+   },
+   "logH": {
+    "lam": 1.0,
+    "n": 15,
+    "cls": "conserved"
+   }
+  },
+  "blind_pyrus": {
+   "logL": {
+    "lam": 0.0,
+    "n": 12,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.0,
+    "n": 9,
+    "cls": "loose"
+   }
+  },
+  "blind_rhodo": {
+   "logL": {
+    "lam": 0.0,
+    "n": 22,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.09,
+    "n": 20,
+    "cls": "loose"
+   }
+  },
+  "blind_rubus": {
+   "logL": {
+    "lam": 0.0,
+    "n": 28,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.0,
+    "n": 19,
+    "cls": "loose"
+   }
+  },
+  "blind_salix": {
+   "logL": {
+    "lam": 0.13,
+    "n": 21,
+    "cls": "loose"
+   },
+   "logH": null
+  },
+  "blind_sorbus": {
+   "logL": null,
+   "logH": null
+  },
+  "camellia": {
+   "logL": {
+    "lam": 0.49,
+    "n": 21,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 1.0,
+    "n": 24,
+    "cls": "conserved"
+   }
+  },
+  "clematis": {
+   "logL": {
+    "lam": 0.0,
+    "n": 18,
+    "cls": "loose"
+   },
+   "logH": null
+  },
+  "dioscorea": {
+   "logL": {
+    "lam": 0.0,
+    "n": 12,
+    "cls": "loose"
+   },
+   "logH": null
+  },
+  "ficus": {
+   "logL": {
+    "lam": 0.0,
+    "n": 23,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.38,
+    "n": 16,
+    "cls": "loose"
+   }
+  },
+  "lambda_panorama": {
+   "logL": null,
+   "logH": null
+  },
+  "lonicera": {
+   "logL": {
+    "lam": 0.0,
+    "n": 11,
+    "cls": "loose"
+   },
+   "logH": null
+  },
+  "quercus": {
+   "logL": {
+    "lam": 1.0,
+    "n": 8,
+    "cls": "conserved"
+   },
+   "logH": null
+  },
+  "schefflera": {
+   "logL": {
+    "lam": 0.0,
+    "n": 14,
+    "cls": "loose"
+   },
+   "logH": {
+    "lam": 0.0,
+    "n": 13,
+    "cls": "loose"
+   }
+  },
+  "silene": {
+   "logL": null,
+   "logH": {
+    "lam": 0.0,
+    "n": 14,
+    "cls": "loose"
+   }
+  }
+ },
+ "n_paired": 9,
+ "n_one_side": 6,
+ "one_side": {
+  "blind_salix": {
+   "logL": 0.13,
+   "logH": null
+  },
+  "clematis": {
+   "logL": 0.0,
+   "logH": null
+  },
+  "dioscorea": {
+   "logL": 0.0,
+   "logH": null
+  },
+  "lonicera": {
+   "logL": 0.0,
+   "logH": null
+  },
+  "quercus": {
+   "logL": 1.0,
+   "logH": null
+  },
+  "silene": {
+   "logL": null,
+   "logH": 0.0
+  }
+ },
+ "patterns": {
+  "L:conserved/H:loose": [
+   "betula"
+  ],
+  "L:loose/H:loose": [
+   "blind_cotoneaster",
+   "blind_pyrus",
+   "blind_rhodo",
+   "blind_rubus",
+   "ficus",
+   "schefflera"
+  ],
+  "L:conserved/H:conserved": [
+   "blind_ilex"
+  ],
+  "L:loose/H:conserved": [
+   "camellia"
+  ]
+ },
+ "J1": {
+  "pred": "≥9 属 logL/logH λ 对双可判（其余单侧或 n 不足如实排除）",
+  "observed": "9 属双可判",
+  "hit": true
+ },
+ "J2_direction": {
+  "pred": "方向假说检验：'叶长比树高更受系统发育承载'（λ_logL>λ_logH）预测占优——**若双可判属中方向 1:1 平，方向假说否证**（盘点初读 Betula 正向/Camellia 反向各一，如实的否证预期）",
+  "observed": {
+   "plus": [
+    "betula"
+   ],
+   "minus": [
+    "blind_ilex",
+    "blind_rhodo",
+    "camellia",
+    "ficus"
+   ],
+   "same": [
+    "blind_cotoneaster",
+    "blind_pyrus",
+    "blind_rubus",
+    "schefflera"
+   ]
+  },
+  "direction_refuted": false,
+  "hit": false
+ },
+ "J3": {
+  "pred": "叶长守恒（λ_logL≥0.9）不普遍：占比 <1/3——Betula 为特例非普遍规律（若 ≥1/3 则叶长守恒假说成立并改写）",
+  "observed": {
+   "n_conserved": 2,
+   "frac": 0.222,
+   "genera": [
+    "betula",
+    "blind_ilex"
+   ]
+  },
+  "hit": true
+ },
+ "verdict": "PASS-panorama (2/3)",
+ "n_hit": 2
+}

@@ -1,0 +1,442 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检12 词典扩到 40 行（CIN/Aux-IAA/ARF/SEP 批次）",
+ "entries": [
+  {
+   "id": "R37",
+   "entry": "TCP17（CIN 类叶形态发生）",
+   "at_id": "AT5G08070",
+   "display": "TCP17",
+   "param": "叶形态发生（CIN 类 TCP 域）",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域调控）",
+   "mode": "narrow_spectrum",
+   "n_species": 74,
+   "copy_range": [
+    1,
+    4
+   ],
+   "single_frac": 0.42,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "lupinus_angustifolius",
+      3
+     ],
+     [
+      "helianthus_annuus",
+      3
+     ],
+     [
+      "glycine_soja",
+      4
+     ],
+     [
+      "glycine_max",
+      4
+     ],
+     [
+      "arachis_hypogaea",
+      4
+     ],
+     [
+      "musa_acuminata",
+      4
+     ],
+     [
+      "camelina_sativa",
+      3
+     ]
+    ],
+    "median_bp_rel_rank": 0.71,
+    "recent_polyploid": [
+     "helianthus_annuus",
+     "glycine_max",
+     "camelina_sativa"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['helianthus_annuus', 'glycine_max', 'camelina_sativa'] ≤35Mya 新近多倍体系）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R38",
+   "entry": "TCP15（CIN 类花对称）",
+   "at_id": "AT1G69690",
+   "display": "TCP15",
+   "param": "花对称图式（CIN 类 TCP 域）",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域调控）",
+   "mode": "narrow_spectrum",
+   "n_species": 43,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.67,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "physcomitrium_patens",
+      5
+     ],
+     [
+      "fraxinus_excelsior",
+      4
+     ],
+     [
+      "olea_europaea",
+      5
+     ]
+    ],
+    "median_bp_rel_rank": 0.68,
+    "recent_polyploid": [],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R39",
+   "entry": "TCP3（CIN 类叶形态发生）",
+   "at_id": "AT1G53230",
+   "display": "TCP3",
+   "param": "叶形态发生（CIN 类 TCP 域）",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域调控）",
+   "mode": "narrow_spectrum",
+   "n_species": 64,
+   "copy_range": [
+    1,
+    6
+   ],
+   "single_frac": 0.56,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "fraxinus_excelsior",
+      5
+     ],
+     [
+      "olea_europaea",
+      6
+     ]
+    ],
+    "median_bp_rel_rank": 0.71,
+    "recent_polyploid": [],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R40",
+   "entry": "IAA1（Aux/IAA 降解开关）",
+   "at_id": "AT4G14560",
+   "display": "IAA1",
+   "param": "生长素信号抑制（Aux/IAA 域降解开关）",
+   "law_stratum": 3,
+   "carrier_lit": "3（降解速率由调控层定）",
+   "mode": "narrow_spectrum",
+   "n_species": 64,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.42,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "fraxinus_excelsior",
+      4
+     ],
+     [
+      "glycine_max",
+      4
+     ],
+     [
+      "olea_europaea",
+      5
+     ],
+     [
+      "actinidia_chinensis",
+      4
+     ]
+    ],
+    "median_bp_rel_rank": 0.71,
+    "recent_polyploid": [
+     "glycine_max"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R41",
+   "entry": "IAA28（Aux/IAA 降解开关）",
+   "at_id": "AT5G25890",
+   "display": "IAA28",
+   "param": "生长素信号抑制（Aux/IAA 域降解开关）",
+   "law_stratum": 3,
+   "carrier_lit": "3（降解速率由调控层定）",
+   "mode": "narrow_spectrum",
+   "n_species": 105,
+   "copy_range": [
+    1,
+    15
+   ],
+   "single_frac": 0.29,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "saccharum_spontaneum",
+      12
+     ],
+     [
+      "digitaria_exilis",
+      11
+     ],
+     [
+      "triticum_spelta",
+      12
+     ],
+     [
+      "triticum_aestivum",
+      11
+     ],
+     [
+      "avena_sativa_ot3098",
+      13
+     ],
+     [
+      "echinochloa_crusgalli",
+      15
+     ],
+     [
+      "avena_sativa_sang",
+      14
+     ]
+    ],
+    "median_bp_rel_rank": 0.96,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R42",
+   "entry": "SHY2/IAA14（Aux/IAA 降解开关）",
+   "at_id": "AT1G04240",
+   "display": "SHY2",
+   "param": "生长素信号抑制（Aux/IAA 域降解开关）",
+   "law_stratum": 3,
+   "carrier_lit": "3（降解速率由调控层定）",
+   "mode": "narrow_spectrum",
+   "n_species": 61,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.39,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "fraxinus_excelsior",
+      4
+     ],
+     [
+      "glycine_max",
+      4
+     ],
+     [
+      "olea_europaea",
+      5
+     ],
+     [
+      "actinidia_chinensis",
+      4
+     ]
+    ],
+    "median_bp_rel_rank": 0.71,
+    "recent_polyploid": [
+     "glycine_max"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R43",
+   "entry": "ARF6（生长素响应因子）",
+   "at_id": "AT1G30330",
+   "display": "ARF6",
+   "param": "生长素响应梯度（B3 域 DNA 结合）",
+   "law_stratum": 2,
+   "carrier_lit": "2（B3 域编码特异性+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 102,
+   "copy_range": [
+    1,
+    9
+   ],
+   "single_frac": 0.29,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "musa_acuminata",
+      8
+     ],
+     [
+      "triticum_spelta",
+      9
+     ],
+     [
+      "triticum_aestivum",
+      9
+     ],
+     [
+      "avena_sativa_ot3098",
+      9
+     ],
+     [
+      "echinochloa_crusgalli",
+      9
+     ],
+     [
+      "avena_sativa_sang",
+      9
+     ]
+    ],
+    "median_bp_rel_rank": 0.97,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R44",
+   "entry": "ARF8（生长素响应因子）",
+   "at_id": "AT5G37020",
+   "display": "ARF8",
+   "param": "生长素响应梯度（B3 域 DNA 结合）",
+   "law_stratum": 2,
+   "carrier_lit": "2（B3 域编码特异性+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 104,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.53,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "vicia_faba",
+      5
+     ],
+     [
+      "fraxinus_excelsior",
+      4
+     ],
+     [
+      "glycine_soja",
+      4
+     ],
+     [
+      "arachis_hypogaea",
+      5
+     ],
+     [
+      "juglans_regia",
+      4
+     ],
+     [
+      "digitaria_exilis",
+      4
+     ],
+     [
+      "olea_europaea",
+      4
+     ],
+     [
+      "actinidia_chinensis",
+      4
+     ]
+    ],
+    "median_bp_rel_rank": 0.72,
+    "recent_polyploid": [],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R45",
+   "entry": "SEP2（E 类 MADS 花器官身份）",
+   "verdict": "BLOCKED",
+   "note": "同源响应空"
+  },
+  {
+   "id": "R46",
+   "entry": "SEP4（E 类 MADS 花器官身份）",
+   "at_id": "AT2G03710",
+   "display": "SEP4",
+   "param": "花器官身份逻辑（MADS 四元体）",
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 92,
+   "copy_range": [
+    1,
+    21
+   ],
+   "single_frac": 0.53,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "triticum_spelta",
+      21
+     ],
+     [
+      "triticum_aestivum",
+      20
+     ]
+    ],
+    "median_bp_rel_rank": 1.0,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['triticum_spelta', 'triticum_aestivum'] ≤35Mya 新近多倍体系）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  }
+ ],
+ "summary": {
+  "new": 10,
+  "consistent": 2,
+  "bad": 7,
+  "table_total": 46
+ },
+ "verdict": "PARTIAL/FAIL"
+}

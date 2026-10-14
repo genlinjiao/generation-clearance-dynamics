@@ -1,0 +1,170 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检32 AA 替换谱与 Dayhoff 分解",
+ "n_pairs": 659,
+ "dayhoff_stats": {
+  "Cys": {
+   "n": 369,
+   "median_ratio": 1.0,
+   "name": "Cys（二硫键）"
+  },
+  "SGPA": {
+   "n": 659,
+   "median_ratio": 1.004,
+   "name": "小/极性（Ser/Gly/Pro/Ala/Thr）"
+  },
+  "NDEQ": {
+   "n": 659,
+   "median_ratio": 1.016,
+   "name": "酸性/酰胺（Asp/Glu/Asn/Gln）"
+  },
+  "KRH": {
+   "n": 654,
+   "median_ratio": 1.003,
+   "name": "碱性（Lys/Arg/His）"
+  },
+  "MILV": {
+   "n": 659,
+   "median_ratio": 1.013,
+   "name": "疏水（Met/Ile/Leu/Val）"
+  },
+  "FYW": {
+   "n": 634,
+   "median_ratio": 1.0,
+   "name": "芳香（Phe/Tyr/Trp）"
+  }
+ },
+ "family_means": {
+  "Aux/IAA": {
+   "Cys": 1.0,
+   "SGPA": 1.033,
+   "NDEQ": 1.041,
+   "KRH": 0.998,
+   "MILV": 1.027,
+   "FYW": 0.988
+  },
+  "MADS-E": {
+   "Cys": 1.0,
+   "SGPA": 1.063,
+   "NDEQ": 0.998,
+   "KRH": 1.061,
+   "MILV": 1.101,
+   "FYW": 1.092
+  },
+  "TCP": {
+   "SGPA": 0.973,
+   "NDEQ": 0.992,
+   "KRH": 1.016,
+   "MILV": 1.01,
+   "FYW": 1.003,
+   "Cys": 1.0
+  },
+  "ARF": {
+   "Cys": 1.0,
+   "SGPA": 0.986,
+   "NDEQ": 0.998,
+   "KRH": 0.994,
+   "MILV": 1.001,
+   "FYW": 0.996
+  },
+  "HD-ZIP III": {
+   "Cys": 1.0,
+   "SGPA": 1.065,
+   "NDEQ": 1.024,
+   "KRH": 1.024,
+   "MILV": 1.096,
+   "FYW": 0.975
+  },
+  "KAN": {
+   "SGPA": 0.966,
+   "NDEQ": 1.017,
+   "KRH": 0.991,
+   "MILV": 0.98,
+   "FYW": 0.997,
+   "Cys": 1.0
+  },
+  "MADS-A": {
+   "SGPA": 1.297,
+   "NDEQ": 1.15,
+   "KRH": 1.402,
+   "MILV": 1.363,
+   "FYW": 1.136,
+   "Cys": 1.0
+  },
+  "其他": {
+   "SGPA": 0.991,
+   "NDEQ": 1.018,
+   "KRH": 1.027,
+   "MILV": 1.005,
+   "FYW": 1.007,
+   "Cys": 1.0
+  },
+  "NAC": {
+   "Cys": 1.0,
+   "SGPA": 0.998,
+   "NDEQ": 1.019,
+   "KRH": 1.019,
+   "MILV": 1.061,
+   "FYW": 0.961
+  },
+  "转运": {
+   "Cys": 1.0,
+   "SGPA": 1.03,
+   "NDEQ": 1.058,
+   "KRH": 1.001,
+   "MILV": 1.098,
+   "FYW": 1.059
+  },
+  "bHLH": {
+   "Cys": 1.0,
+   "SGPA": 0.993,
+   "NDEQ": 0.99,
+   "KRH": 0.927,
+   "MILV": 0.986,
+   "FYW": 1.007
+  },
+  "MADS-B": {
+   "SGPA": 1.194,
+   "NDEQ": 1.094,
+   "KRH": 1.068,
+   "MILV": 1.248,
+   "FYW": 1.33,
+   "Cys": 1.0
+  },
+  "MADS-C": {
+   "Cys": 1.0,
+   "SGPA": 0.967,
+   "NDEQ": 1.016,
+   "KRH": 0.983,
+   "MILV": 0.998,
+   "FYW": 0.997
+  },
+  "AP2": {
+   "Cys": 1.0,
+   "SGPA": 1.094,
+   "NDEQ": 1.007,
+   "KRH": 1.019,
+   "MILV": 0.979,
+   "FYW": 1.014
+  }
+ },
+ "judged": {
+  "dayhoff_spectrum_uneven": {
+   "prediction": "≥2 类偏离 1.0 超 30%",
+   "observed": "0 类偏离",
+   "hit": false
+  },
+  "cys_constraint": {
+   "prediction": "Cys 类比值为六类最低",
+   "observed": "Cys ratio=1.0",
+   "hit": true
+  },
+  "family_variation": {
+   "prediction": "≥2 类别的家族间 CV>0.3",
+   "observed": "0 类别家族间变异>0.3",
+   "hit": false
+  }
+ },
+ "verdict": "PARTIAL 1/3",
+ "n_hit": 1
+}

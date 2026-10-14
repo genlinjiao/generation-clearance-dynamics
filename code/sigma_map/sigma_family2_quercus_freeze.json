@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-12",
+  "test": "族2检7 真盲评第八属 Quercus 栎属——双预测集对照",
+  "freeze_note": "本文件于 FAGACEAE.published.pdf 任何 Quercus 提取之前写入并提交（git 时间戳证据链）",
+  "semi_blind_declaration": "评估者知道属级公共知识（栎属=坚果+壳斗、多为高大乔木、常绿或落叶、叶缘锯齿或全缘）；真盲成分=属内种级模式——哪些种常绿/落叶、叶长分布形状、树高分布、叶形状态数",
+  "genus": "quercus",
+  "family_pdf": "FAGACEAE.published.pdf",
+  "n_species_foc": 35,
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章（坚果 nut 单态——壳斗科共衍征）",
+      "calibrated": "宪章（坚果不变，壳斗形态分组为亚属特征非种级）",
+      "hit_rule": "命中=单态 nut"
+    },
+    "habit": {
+      "generic": "偏单态剧目（乔木主导，少数灌木——属级以乔木为绝对主体）",
+      "calibrated": "剧目偏结构化（常绿亚属与落叶亚属分化，可能均乔木但生长型不同）",
+      "hit_rule": "generic 命中=乔木占比≥70% 且有变异（非100%单态）或高转移；calibrated 命中同"
+    },
+    "leaf_shape": {
+      "generic": "剧目（栎属叶形变异大：卵形/椭圆/倒卵/线形/锯齿vs全缘）",
+      "calibrated": "剧目偏多态（两亚属叶形差异大——落叶组锯齿裂叶 vs 常绿组全缘革质）",
+      "hit_rule": "命中=≥3 态且 Mk q≥5"
+    },
+    "logL": {
+      "generic": "剧目（叶长跨种变异大）",
+      "calibrated": "剧目偏多态（常绿革质叶通常更小）",
+      "hit_rule": "命中=λ<0.9 或 OU/BM 非守恒"
+    },
+    "logH": {
+      "generic": "偏守恒（栎属全为大乔木 10-30m，属内树高分布窄）",
+      "calibrated": "偏守恒（同——栎属不像杜鹃那样有矮灌木种）",
+      "hit_rule": "两集一致预测：λ≥0.9 或树高中位≥10m；区分度低于前几属"
+    }
+  },
+  "verdict_rule": "每性状分别判 generic_hit/calibrated_hit；本属特点是两集预测高度趋同（栎属性状变异模式不如杜鹃/忍冬极端），真盲评价值在于验证'趋同预测的属'命中率是否更高"
+}

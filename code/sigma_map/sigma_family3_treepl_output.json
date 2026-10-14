@@ -1,0 +1,43 @@
+{
+ "date": "2026-10-12",
+ "test": "族3检6 treePL 松弛钟定年（惩罚似然，双校准点）",
+ "n_og": 231,
+ "total_cols": 119511,
+ "calibrations": [
+  [
+   "PAVIUM",
+   "PPER",
+   16.0
+  ],
+  [
+   "MDOM",
+   "PBRET",
+   [
+    15.0,
+    45.0
+   ]
+  ]
+ ],
+ "root_age_mya": 71.91,
+ "node_ages_mya": {
+  "prunus_crown": 17.5,
+  "maleae_crown": 17.46,
+  "malus_crown": 17.07,
+  "pyrus_crown": 17.46,
+  "rosa_crown": 17.52,
+  "prunus_maleae": 17.5,
+  "rosoid_amygd": 71.91
+ },
+ "first_order_compare": {
+  "prunus_crown": 16.0,
+  "malus_crown": 3.6,
+  "pyrus_crown": 6.5,
+  "rosa_crown": 10.2,
+  "maleae_crown": 14.1,
+  "prunus_maleae": 70.4,
+  "rosoideae_crown": 41.9,
+  "rosoid_amygd": 97.8
+ },
+ "dated_newick": "(((((MDOM:17.066324,MSYL:17.066324):0.394252,(PBRET:17.460259,PCOMM:17.460259):0.000317):0.038606,(PAVIUM:17.498900,(PMUME:17.498637,(PDULCIS:17.497912,PPER:17.497912):0.000725):0.000264):0.000281):0.021977,(RCHIN:17.521039,RRUGO:17.521039):0.000119):54.389699,FRVE:71.910857);",
+ "treepl_version": "1.0 (compiled: blackrim/treepl, OpenMP disabled, ADOL-C 2.6.3)"
+}

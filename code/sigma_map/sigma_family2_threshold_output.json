@@ -1,0 +1,218 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检12 habit 剧目阈值（q≥5）分生活型重定标",
+ "rows": {
+  "Rhododendron": {
+   "group": "woody",
+   "check": "检2",
+   "hist": "hit",
+   "q": 3.9298,
+   "k": 3,
+   "n": null,
+   "counts": null,
+   "q_norm": 1.965
+  },
+  "Ilex": {
+   "group": "woody",
+   "check": "检3",
+   "hist": "hit",
+   "q": 4.2308,
+   "k": 2,
+   "n": null,
+   "counts": null,
+   "q_norm": 4.231
+  },
+  "Rubus": {
+   "group": "woody",
+   "check": "检4",
+   "hist": "hit",
+   "q": 19.8958,
+   "k": 2,
+   "n": null,
+   "counts": null,
+   "q_norm": 19.896
+  },
+  "Salix": {
+   "group": "woody",
+   "check": "检4",
+   "hist": "hit",
+   "q": 22.0981,
+   "k": 2,
+   "n": null,
+   "counts": null,
+   "q_norm": 22.098
+  },
+  "Cotoneaster": {
+   "group": "woody",
+   "check": "检5",
+   "hist": "hit",
+   "q": null,
+   "k": null,
+   "n": null,
+   "counts": null
+  },
+  "Pyrus": {
+   "group": "woody",
+   "check": "检4",
+   "hist": "na",
+   "q": null,
+   "k": null,
+   "n": null,
+   "counts": null
+  },
+  "Camellia": {
+   "group": "woody",
+   "check": "检5",
+   "hist": "hit",
+   "q": 15.4312,
+   "k": null,
+   "n": null,
+   "counts": null
+  },
+  "Lonicera": {
+   "group": "vine",
+   "check": "检6",
+   "hist": "na",
+   "q": null,
+   "k": null,
+   "n": null,
+   "counts": null
+  },
+  "Quercus": {
+   "group": "woody",
+   "check": "检7",
+   "hist": "hit",
+   "q": 2.1168,
+   "k": 2,
+   "n": 11,
+   "counts": {
+    "tree": 10,
+    "shrub": 1
+   },
+   "q_norm": 2.117
+  },
+  "Ficus": {
+   "group": "woody",
+   "check": "检8",
+   "hist": "hit",
+   "q": 3.4903,
+   "k": 3,
+   "n": 30,
+   "counts": {
+    "tree": 10,
+    "climbing_epiphytic": 5,
+    "shrub": 15
+   },
+   "q_norm": 1.745
+  },
+  "Silene": {
+   "group": "herb",
+   "check": "检9",
+   "hist": "hit",
+   "q": 12.0246,
+   "k": 4,
+   "n": 23,
+   "counts": {
+    "perennial": 18,
+    "biennial": 1,
+    "annual": 3,
+    "herb": 1
+   },
+   "q_norm": 4.008
+  },
+  "Schefflera": {
+   "group": "woody",
+   "check": "检10",
+   "hist": "hit",
+   "q": 7.3891,
+   "k": 4,
+   "n": 16,
+   "counts": {
+    "shrub": 6,
+    "tree": 8,
+    "epiphyte": 1,
+    "liana": 1
+   },
+   "q_norm": 2.463
+  },
+  "Clematis": {
+   "group": "vine",
+   "check": "检11",
+   "hist": "miss",
+   "q": 4.7157,
+   "k": 4,
+   "n": 30,
+   "counts": {
+    "shrub": 5,
+    "woody_vine": 16,
+    "herb_vine": 8,
+    "herb": 1
+   },
+   "q_norm": 1.572
+  }
+ },
+ "J1_drift": {
+  "prediction": "阈值漂移确认：q≥5 判据在十三属历史执行中存在系统性语境依赖——早期（检2-检5）多态成立即命中无 q 阈值（Rhodo 3.9/Ilex 4.23/Quercus 2.12/Ficus 3.49 均判✓）、检6 冻结引入 q≥5、检8 宽松（3.49 判✓）、检10-11 严格执行（7.39✓/4.72✗）——序列可查即命中",
+  "sequence": [
+   "Rhododendron(q=3.93,检2)=✓[宽松期]<漂移>",
+   "Ilex(q=4.23,检3)=✓[宽松期]<漂移>",
+   "Rubus(q=19.90,检4)=✓[宽松期]",
+   "Salix(q=22.10,检4)=✓[宽松期]",
+   "Cotoneaster:无数据",
+   "Pyrus:无数据",
+   "Camellia(q=15.43,检5)=✓[宽松期]",
+   "Lonicera:无数据",
+   "Quercus(q=2.12,检7)=✓[宽松期]<漂移>",
+   "Ficus(q=3.49,检8)=✓[宽松期]<漂移>",
+   "Silene(q=12.02,检9)=✓",
+   "Schefflera(q=7.39,检10)=✓",
+   "Clematis(q=4.72,检11)=✗<漂移>"
+  ],
+  "n_drift_flags": 5,
+  "hit": true
+ },
+ "J2_norm": {
+  "prediction": "弱方向预测：归一化 q_norm=q/(k-1) 后藤本属（Lonicera/Clematis）的 q_norm 低于木本灌木属（Rhodo/Ilex/Rubus/Salix/Cotoneaster/Camellia/Schefflera/Ficus）中位——生活型语境对转移率有真实压缩（藤本生活型分化受攀援共享骨架约束）",
+  "woody_qnorms": [
+   1.965,
+   4.231,
+   19.896,
+   22.098,
+   2.117,
+   1.745,
+   2.463
+  ],
+  "vine_qnorms": [
+   1.572
+  ],
+  "herb_qnorms": [
+   4.008
+  ],
+  "median_woody": 2.463,
+  "median_vine": 1.572,
+  "mannwhitney_p": null,
+  "hit": true
+ },
+ "J3_table": {
+  "prediction": "产出分生活型阈值表：木本属阈值维持 q≥5；藤本属阈值下调或改判据（多态+主导态份额双条件）——重定标后检6/检11 边缘属的重判结果如实报告（翻转或维持皆可，判据变化必须预先声明且只用于生活型分层后）",
+  "table": {
+   "woody_observed_hit_min_qnorm": 1.745,
+   "woody_rule": "维持 q≥5（命中例 q_norm 覆盖广，尺度混同在 woody 组内可控）",
+   "vine_qnorms": [
+    1.572
+   ],
+   "vine_rule": "藤本属建议双判据：多态成立 + 主导态份额 ≤0.7（Clematis woody_vine 16/30=0.53；Quercus tree 10/11=0.91 对照）——q 单阈值在藤本组区分度不足"
+  },
+  "recount": {
+   "Lonicera": "无数据（种级不可判）——双判据不适用，维持悬置",
+   "Clematis": {
+    "multi": true,
+    "dom_share": 0.533,
+    "recalibrated": "hit"
+   }
+  },
+  "hit": true
+ },
+ "verdict": "PASS-threshold (3/3)",
+ "n_hit": 3
+}

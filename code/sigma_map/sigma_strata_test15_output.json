@@ -1,0 +1,92 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检15 策展纵深（MADS B/C+TCP 残差+Oryza 串联对定位）",
+ "mads_bc": {
+  "PI": {
+   "n_species": 105,
+   "tandem_frac": 0.295,
+   "tandem_top": {
+    "lupinus_angustifolius": 3,
+    "brachypodium_distachyon": 3,
+    "corymbia_citriodora": 3
+   }
+  },
+  "AG": {
+   "n_species": 65,
+   "tandem_frac": 0.108,
+   "tandem_top": {
+    "lactuca_sativa_gca002870075v4gb": 4,
+    "lupinus_angustifolius": 3,
+    "citrullus_lanatus": 2
+   }
+  }
+ },
+ "tcp_residual": {
+  "TCP15": {
+   "n_tandem": 2,
+   "n_families": 2,
+   "families": {
+    "other": 1,
+    "non-eudicot": 1
+   }
+  },
+  "TCP3": {
+   "n_tandem": 8,
+   "n_families": 4,
+   "families": {
+    "Solanaceae": 4,
+    "other": 2,
+    "Fabaceae": 1,
+    "Convolvulaceae": 1
+   }
+  }
+ },
+ "oryza_coords": {
+  "Os01g0190300": {
+   "seq_region": "1",
+   "start": 4816831,
+   "end": 4818958
+  },
+  "Os01g0741900": {
+   "seq_region": "1",
+   "start": 30975765,
+   "end": 30979337
+  },
+  "Os05g0523300": {
+   "seq_region": "5",
+   "start": 26052916,
+   "end": 26055714
+  },
+  "Os02g0228900": {
+   "seq_region": "2",
+   "start": 7245057,
+   "end": 7248588
+  }
+ },
+ "os01_pair_dist_bp": 26158934,
+ "judged": {
+  "mads_bc_clean": {
+   "prediction": "2/2 PI/AG < 0.151",
+   "observed": {
+    "PI": 0.295,
+    "AG": 0.108
+   },
+   "hit": false
+  },
+  "tcp_residual_lineage": {
+   "prediction": "两基因串联物种科数≤5",
+   "observed": {
+    "TCP15": 2,
+    "TCP3": 4
+   },
+   "hit": true
+  },
+  "os01_pair_proximal": {
+   "prediction": "Os01 对距离<15Mb（近距串联）",
+   "observed": "26158934 bp",
+   "hit": false
+  }
+ },
+ "n_hit": 1,
+ "verdict": "PARTIAL 1/3"
+}

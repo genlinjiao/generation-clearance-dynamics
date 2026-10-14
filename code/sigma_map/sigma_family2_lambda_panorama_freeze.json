@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检15 连续性状模式分离系统化——十五属 logL/logH λ 全景（检前冻结预测）",
+  "note": "检14 发现（Betula 叶长守恒×树高白噪化分离）的系统化：十五属盲评 output 的 logL/logH λ 全景纯本地重分析（零新查询；Gentiana BLOCKED n=3 与 Sorbus n=2 不计）。λ 分类口径沿用系列既定：conserved λ≥0.9 / 松散 λ<0.9。判定在重分析前冻结（数据盘点中的初步读数已如实写入预测依据——半盲）。",
+  "pre_registered": {
+    "J1_panorama": {
+      "prediction": "≥9 属 logL/logH λ 对双可判（其余单侧或 n 不足如实排除）",
+      "rationale": "盘点初读：双可判约 9 属+单侧 3 属"
+    },
+    "J2_direction": {
+      "prediction": "方向假说检验：'叶长比树高更受系统发育承载'（λ_logL>λ_logH）预测占优——**若双可判属中方向 1:1 平，方向假说否证**（盘点初读 Betula 正向/Camellia 反向各一，如实的否证预期）",
+      "rationale": "叶长是检索表分类性状（保守语义）vs 树高是生态可塑性性状——该直觉预测可能被数据拒绝"
+    },
+    "J3_leaf_conservation": {
+      "prediction": "叶长守恒（λ_logL≥0.9）不普遍：占比 <1/3——Betula 为特例非普遍规律（若 ≥1/3 则叶长守恒假说成立并改写）"
+    }
+  }
+}

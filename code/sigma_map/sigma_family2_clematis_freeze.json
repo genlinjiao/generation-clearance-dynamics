@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检11 真盲评第十二属 Clematis 铁线莲属（检前冻结预测）",
+  "note": "半盲冻结：属选型与可判性预检先于本冻结（检6 教训程序，如实记录预检：147 种块、achene 显式 96/147、vine/woody 起头 125+herb/shrub 30、leaflet 尺寸 18（需 leaflet 专用模式 ca. X × Y）、height 12——logH 样本量边缘）。预测在性状逐种提取前冻结。Clematis 为毛茛科首个盲评属：瘦果（achene，花柱宿存羽毛状）科级共衍征+藤本/直立/草本强剧目属。双集分歧点预登记于 logH 与 habit 态数。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（毛茛科瘦果共衍征；未显式描述种按检8/检10 先例属级默认赋值并如实记录默认率）",
+      "calibrated": "宪章：achene 单态（预检显式率约 2/3——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：≥2 态（woody vine 与 herb/subshrub 并存）",
+      "calibrated": "剧目：3 态细分（woody vine/herbaceous vine/subshrub erect——分歧点1：generic 两态粗分 vs calibrated 三态细分；判定按 ≥2 态两者同判命中，细分结构如实记录）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/rhombic/linear/lanceolate 词表在小叶描述多样命中）",
+      "calibrated": "剧目：3-5 态（铁线莲小叶形词表多样——趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（小叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（攀援高度变异大）",
+      "calibrated": "white_noise（藤本高度演化速率超出模型可拟合范围——分歧点2：generic OU/BM vs calibrated white_noise；判定阈值与检4 Rubus/检9 Silene 同款）"
+    }
+  }
+}

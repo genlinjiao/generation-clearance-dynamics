@@ -1,0 +1,27 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检30 AG/豌豆误归剔除后串联桶修正",
+ "pea_before": {
+  "n": 4,
+  "percs": [
+   65.7795,
+   68.7243,
+   9.93789,
+   39.0947
+  ]
+ },
+ "pea_after": {
+  "n": 3,
+  "percs": [
+   65.7795,
+   68.7243,
+   39.0947
+  ]
+ },
+ "bucket_before": "tandem",
+ "bucket_after": "tandem",
+ "misassigned_removed": [
+  "Psat3g078440"
+ ],
+ "verdict": "CORRECTED"
+}

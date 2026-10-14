@@ -1,0 +1,190 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检10 真盲评第十一属 Schefflera 鹅掌柴属",
+ "n_blocks": 35,
+ "n_fruit_default": 9,
+ "n_sample": 23,
+ "species": [
+  "arboricola",
+  "bodinieri",
+  "brevipedicellata",
+  "chapana",
+  "chinensis",
+  "delavayi",
+  "elliptica",
+  "fengii",
+  "heptaphylla",
+  "hoi",
+  "hypoleuca",
+  "hypoleucoides",
+  "leucantha",
+  "macrophylla",
+  "marlipoensis",
+  "metcalfiana",
+  "minutistellata",
+  "pauciflora",
+  "petelotii",
+  "rhododendrifolia",
+  "shweliensis",
+  "taiwaniana",
+  "wardii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": -4.084817652598323,
+    "aic": 12.169635305196646,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 0.8437848868175521,
+    "aic": 4.312430226364896,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.8437848868175504,
+    "aic": 4.312430226364899,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8239087409443189
+  },
+  "logL": {
+   "n": 14,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.7881341894933342,
+    "aic": 2.4237316210133315,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 3.8587047886526022,
+    "aic": -1.7174095773052045,
+    "k": 3,
+    "alpha": 199.5262314968883
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.8587047886526005,
+    "aic": -1.717409577305201,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 199.5262314968883,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7958800173440752
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "epiphyte",
+    "liana",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 6,
+    "tree": 8,
+    "epiphyte": 1,
+    "liana": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -22.181,
+   "n": 16
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 18,
+    "obovate": 2,
+    "ovate": 3
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -25.268,
+   "n": 23
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['berry']",
+   "generic_pred": "宪章：berry 单态（五加科浆果共衍征，FOC 种级描述 Fruit globose/ovoid 等，属内零例外）",
+   "calibrated_pred": "宪章：berry 单态（预检 33/35 种块提及 fruit——两集趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=7.3891（4 态 ['epiphyte', 'liana', 'shrub', 'tree']）",
+   "generic_pred": "剧目：tree/shrub 两态并存 Mk1 q≥5（属内生活型变异通用论证）",
+   "calibrated_pred": "剧目：tree/shrub 两态并存（预检 20/10 并存——趋同；附加预登记：若种级见 epiphytic/liana 描述按第三态计入）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=20.0855（3 态 ['elliptic', 'obovate', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（elliptic/ovate/oblong/lanceolate 词表在小叶描述多样命中）",
+   "calibrated_pred": "剧目：3-5 态（掌状复叶小叶描述词表在鹅掌柴属多样——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=200）",
+   "generic_pred": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU（小叶长随叶序数与生境变异，定向选择可检验）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "剧目：OU/BM（树高属内变异，2-30m 谱）",
+   "calibrated_pred": "剧目：OU（鹅掌柴属树高谱宽——乔木/灌木两态对应两高度档）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：berry 单态（五加科浆果共衍征，FOC 种级描述 Fruit globose/ovoid 等，属内零例外）",
+   "calibrated": "宪章：berry 单态（预检 33/35 种块提及 fruit——两集趋同，非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：tree/shrub 两态并存 Mk1 q≥5（属内生活型变异通用论证）",
+   "calibrated": "剧目：tree/shrub 两态并存（预检 20/10 并存——趋同；附加预登记：若种级见 epiphytic/liana 描述按第三态计入）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（elliptic/ovate/oblong/lanceolate 词表在小叶描述多样命中）",
+   "calibrated": "剧目：3-5 态（掌状复叶小叶描述词表在鹅掌柴属多样——趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated": "剧目：OU（小叶长随叶序数与生境变异，定向选择可检验）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（树高属内变异，2-30m 谱）",
+   "calibrated": "剧目：OU（鹅掌柴属树高谱宽——乔木/灌木两态对应两高度档）"
+  }
+ }
+}

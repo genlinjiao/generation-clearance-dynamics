@@ -1,0 +1,141 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检14 策展扩展三问（Oryza 甄别/木犀科注释/MADS 对照）",
+ "oryza_finding": {
+  "IAA28": {
+   "n_targets": 4,
+   "distinct_loci": 4,
+   "chroms": [
+    "01",
+    "02",
+    "05"
+   ],
+   "ids": [
+    "Os05g0523300",
+    "Os02g0228900",
+    "Os01g0190300",
+    "Os01g0741900"
+   ],
+   "verdict": "真种内旁系"
+  },
+  "ARF6": {
+   "n_targets": 3,
+   "distinct_loci": 3,
+   "chroms": [
+    "02",
+    "06",
+    "12"
+   ],
+   "ids": [
+    "Os12g0613700",
+    "Os06g0677800",
+    "Os02g0164900"
+   ],
+   "verdict": "真种内旁系"
+  }
+ },
+ "oleaceae": {
+  "poly_hits": 10,
+  "tandem_hits": 0
+ },
+ "mads": {
+  "SEP1": {
+   "n_species": 70,
+   "copy_range": [
+    1,
+    6
+   ],
+   "n_poly": 13,
+   "n_ancient": 17,
+   "n_tandem": 5,
+   "tandem_frac": 0.071,
+   "top_tandem": {
+    "lactuca_sativa_gca002870075v4gb": 3,
+    "lupinus_angustifolius": 2,
+    "solanum_tuberosum": 2
+   },
+   "top_poly": {
+    "helianthus_annuus": 5,
+    "glycine_soja": 4,
+    "glycine_max": 4,
+    "brassica_juncea": 4
+   }
+  },
+  "SEP4": {
+   "n_species": 92,
+   "copy_range": [
+    1,
+    21
+   ],
+   "n_poly": 27,
+   "n_ancient": 4,
+   "n_tandem": 12,
+   "tandem_frac": 0.13,
+   "top_tandem": {
+    "aegilops_umbellulata": 6,
+    "lolium_perenne": 6,
+    "triticum_urartu": 6
+   },
+   "top_poly": {
+    "triticum_spelta": 21,
+    "triticum_aestivum": 20,
+    "triticum_timopheevii": 14,
+    "triticum_turgidum": 13
+   }
+  },
+  "AP1": {
+   "n_species": 107,
+   "copy_range": [
+    1,
+    9
+   ],
+   "n_poly": 33,
+   "n_ancient": 17,
+   "n_tandem": 27,
+   "tandem_frac": 0.252,
+   "top_tandem": {
+    "oryza_longistaminata": 4,
+    "hordeum_vulgare": 4,
+    "lupinus_angustifolius": 3
+   },
+   "top_poly": {
+    "triticum_spelta": 9,
+    "triticum_aestivum": 9,
+    "echinochloa_crusgalli": 9,
+    "avena_sativa_ot3098": 8
+   }
+  }
+ },
+ "judged": {
+  "oryza_curation": {
+   "prediction": "Oryza 多拷贝=真种内旁系（不同座位）",
+   "observed": {
+    "IAA28": "真种内旁系",
+    "ARF6": "真种内旁系"
+   },
+   "hit": true
+  },
+  "oleaceae_annotation": {
+   "prediction": "olea/fraxinus 归 poly 桶（木犀科共享 WGD ~28）",
+   "observed": "poly×10 tandem×0",
+   "hit": true
+  },
+  "mads_e_clean": {
+   "prediction": "3/3 MADS tandem_frac < 检13 均值 0.151",
+   "observed": {
+    "SEP1": 0.071,
+    "SEP4": 0.13,
+    "AP1": 0.252
+   },
+   "hit": false
+  },
+  "mads_poly_binding": {
+   "prediction": "SEP/AP1 高拷贝端=新近多倍体",
+   "observed": "3/3",
+   "hit": true
+  }
+ },
+ "n_hit": 3,
+ "verdict": "PASS-curated",
+ "mean13_tandem": 0.151
+}

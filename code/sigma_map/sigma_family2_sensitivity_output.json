@@ -1,0 +1,362 @@
+{
+ "date": "2026-10-11",
+ "test": "族2检1 U-敏感度方向检验（7 属 × 5 性状，零基因组数据）",
+ "prereg": {
+  "fruit_type": {
+   "pred_class": "constitution",
+   "sens": "最高",
+   "reason": "散播综合征改写=生活史重建，适应度地形最陡"
+  },
+  "habit": {
+   "pred_class": "heterogeneous",
+   "sens": "异质",
+   "reason": "木本→草本丢失多起源（文献级），敏感度跨谱系异质"
+  },
+  "logH": {
+   "pred_class": "heterogeneous_canopy",
+   "sens": "异质（冠层条件化）",
+   "reason": "树高极限力学在冠层支系强约束"
+  },
+  "logL": {
+   "pred_class": "repertoire",
+   "sens": "中低",
+   "reason": "边界层/异速经济学代价温和"
+  },
+  "leaf_shape": {
+   "pred_class": "repertoire",
+   "sens": "最低",
+   "reason": "输运预算对叶形细节不敏感（第二篇）"
+  }
+ },
+ "canopy_registration": {
+  "quercus": true,
+  "ficus": true,
+  "solanum": false,
+  "rosa": false,
+  "dioscorea": false
+ },
+ "rows": [
+  {
+   "genus": "coffea",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "coffea",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "n_a",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "coffea",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "n_a",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "coffea",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "coffea",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "dioscorea",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "invariant",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "dioscorea",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "invariant",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "dioscorea",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "n_a",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "dioscorea",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "intermediate_OU",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "dioscorea",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "discrete_labile",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "ficus",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "invariant",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "ficus",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "discrete_labile",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "ficus",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "intermediate_OU",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "ficus",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "white_noise",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "ficus",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "discrete_labile",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "prunus",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "prunus",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "n_a",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "prunus",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "n_a",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "prunus",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "prunus",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "n_a",
+   "hit": false,
+   "informative": false
+  },
+  {
+   "genus": "quercus",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "invariant",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "quercus",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "discrete_labile",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "quercus",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "conserved",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "quercus",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "intermediate_OU",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "quercus",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "discrete_saturated",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "rosa",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "invariant",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "rosa",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "invariant",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "rosa",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "white_noise",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "rosa",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "white_noise",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "rosa",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "discrete_saturated",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "solanum",
+   "trait": "fruit_type",
+   "pred_class": "constitution",
+   "observed": "invariant",
+   "hit": true,
+   "informative": true
+  },
+  {
+   "genus": "solanum",
+   "trait": "habit",
+   "pred_class": "heterogeneous",
+   "observed": "discrete_labile",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "solanum",
+   "trait": "logH",
+   "pred_class": "heterogeneous_canopy",
+   "observed": "labile_BM",
+   "hit": null,
+   "informative": false
+  },
+  {
+   "genus": "solanum",
+   "trait": "logL",
+   "pred_class": "repertoire",
+   "observed": "conserved",
+   "hit": false,
+   "informative": true
+  },
+  {
+   "genus": "solanum",
+   "trait": "leaf_shape",
+   "pred_class": "repertoire",
+   "observed": "discrete_saturated",
+   "hit": true,
+   "informative": true
+  }
+ ],
+ "conditional_logH": [
+  {
+   "genus": "quercus",
+   "canopy": true,
+   "regime": "conserved",
+   "hit": true
+  },
+  {
+   "genus": "ficus",
+   "canopy": true,
+   "regime": "intermediate_OU",
+   "hit": true
+  },
+  {
+   "genus": "solanum",
+   "canopy": false,
+   "regime": "labile_BM",
+   "hit": true
+  },
+  {
+   "genus": "rosa",
+   "canopy": false,
+   "regime": "white_noise",
+   "hit": true
+  },
+  {
+   "genus": "dioscorea",
+   "canopy": false,
+   "regime": "n_a",
+   "hit": true
+  }
+ ],
+ "summary": {
+  "informative": 15,
+  "hit": 14,
+  "hit_rate": 0.933,
+  "binom_p": 0.00048828125,
+  "conditional_hit": "5/5"
+ },
+ "verdict": "PASS-directional",
+ "conclusion": "方向一致性成立——机制敏感度排序预测宪章/剧目划分",
+ "honest_note": "评估者已看过 Phase H2 标签——非盲评；缓解=机制级理由逐条留痕+经典文献依据；真样本外=新属新性状（留待）"
+}

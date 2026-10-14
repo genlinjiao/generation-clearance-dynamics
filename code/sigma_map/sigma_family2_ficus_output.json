@@ -1,0 +1,201 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检8 真盲评第九属 Ficus 榕属",
+ "n_blocks": 99,
+ "n_sample": 30,
+ "species": [
+  "altissima",
+  "annulata",
+  "auriculata",
+  "beipeiensis",
+  "benjamina",
+  "carica",
+  "chartacea",
+  "curtipes",
+  "cyrtophylla",
+  "daimingshanensis",
+  "drupacea",
+  "elastica",
+  "erecta",
+  "esquiroliana",
+  "fistulosa",
+  "hederacea",
+  "henryi",
+  "heteromorpha",
+  "heterophylla",
+  "heteropleura",
+  "hispida",
+  "laevis",
+  "langkokensis",
+  "pandurata",
+  "pedunculosa",
+  "pisocarpa",
+  "pubigera",
+  "pumila",
+  "pyriformis",
+  "racemosa"
+ ],
+ "fits": {
+  "logH": {
+   "n": 16,
+   "BM": {
+    "model": "BM",
+    "loglik": -10.11147135935218,
+    "aic": 24.22294271870436,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -5.652076561529405,
+    "aic": 17.30415312305881,
+    "k": 3,
+    "alpha": 6.309573444801936
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -6.047534548341746,
+    "aic": 18.095069096683492,
+    "k": 3,
+    "lam": 0.38
+   },
+   "ou_wins": true,
+   "alpha_hat": 6.309573444801936,
+   "lambda_hat": 0.38,
+   "range_dex": 1.2632414347745815
+  },
+  "logL": {
+   "n": 23,
+   "BM": {
+    "model": "BM",
+    "loglik": 4.689850587332934,
+    "aic": -5.379701174665868,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.863073239160773,
+    "aic": -11.726146478321546,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.54621996406356,
+    "aic": -11.09243992812712,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7311546877074201
+  }
+ },
+ "mk_fits": {
+  "habit": {
+   "states": [
+    "climbing_epiphytic",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 10,
+    "climbing_epiphytic": 5,
+    "shrub": 15
+   },
+   "mk1_q": 3.4903,
+   "mk1_ll": -32.958,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 16,
+    "ovate": 3,
+    "obovate": 3,
+    "oblong": 5
+   },
+   "mk1_q": 12.2535,
+   "mk1_ll": -37.43,
+   "n": 27
+  },
+  "fruit": {
+   "states": [
+    "syconium"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['syconium']",
+   "generic_pred": "宪章（榕果 syconium 单态——榕属唯一定义特征，100% 确定性）",
+   "calibrated_pred": "宪章（同——榕果是 Ficus 的 autapomorphy）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 Mk1 q=3.4903（3 态 ['climbing_epiphytic', 'shrub', 'tree']）",
+   "generic_pred": "强剧目（乔木/灌木/攀援/绞杀/附生——榕属是习性多样性最高的木本属之一）",
+   "calibrated_pred": "剧目偏多态（FOC 中国卷以乔木/灌木为主，攀援和附生种类相对少但存在）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 Mk1 q=12.2535（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "强剧目（榕属叶形极多样——卵形/椭圆/披针/圆形/线形全有）",
+   "calibrated_pred": "剧目（同——但 FOC 种级描述可能用词集中）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU 定向回拖（α=5.01）",
+   "generic_pred": "剧目（叶长跨种变异极大——从数毫米到数十厘米）",
+   "calibrated_pred": "剧目",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "OU 定向回拖（α=6.31）",
+   "generic_pred": "异质（矮灌木到 30m+ 大乔木，属内树高极宽）",
+   "calibrated_pred": "异质（同——但部分种树高描述缺失可能致 n<8）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 4/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章（榕果 syconium 单态——榕属唯一定义特征，100% 确定性）",
+   "calibrated": "宪章（同——榕果是 Ficus 的 autapomorphy）",
+   "hit_rule": "命中=单态 syconium/fig/隐头花序"
+  },
+  "habit": {
+   "generic": "强剧目（乔木/灌木/攀援/绞杀/附生——榕属是习性多样性最高的木本属之一）",
+   "calibrated": "剧目偏多态（FOC 中国卷以乔木/灌木为主，攀援和附生种类相对少但存在）",
+   "hit_rule": "generic 命中=≥2 态且 Mk q≥5"
+  },
+  "leaf_shape": {
+   "generic": "强剧目（榕属叶形极多样——卵形/椭圆/披针/圆形/线形全有）",
+   "calibrated": "剧目（同——但 FOC 种级描述可能用词集中）",
+   "hit_rule": "命中=≥3 态且 Mk q≥5"
+  },
+  "logL": {
+   "generic": "剧目（叶长跨种变异极大——从数毫米到数十厘米）",
+   "calibrated": "剧目",
+   "hit_rule": "命中=λ<0.9 或 OU/BM 非守恒"
+  },
+  "logH": {
+   "generic": "异质（矮灌木到 30m+ 大乔木，属内树高极宽）",
+   "calibrated": "异质（同——但部分种树高描述缺失可能致 n<8）",
+   "hit_rule": "generic 命中=λ<0.9 或宽分布；calibrated 同"
+  }
+ }
+}

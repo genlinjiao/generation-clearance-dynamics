@@ -1,0 +1,65 @@
+{
+ "date": "2026-10-11",
+ "test": "族1检4 AG 未定项解析 + CYCLOIDEA 锚点尝试",
+ "ag": {
+  "resolution": "一致（WGD 随动：高拷贝=多倍体，中位 bp 位次 0.07）",
+  "median_bp_rel_rank": 0.07,
+  "queue": [
+   {
+    "sp": "triticum_spelta",
+    "copies": 6,
+    "bp": 14000336401,
+    "bp_rel_rank": 0.02
+   },
+   {
+    "sp": "triticum_aestivum",
+    "copies": 6,
+    "bp": 14547261565,
+    "bp_rel_rank": 0.01
+   },
+   {
+    "sp": "glycine_max",
+    "copies": 5,
+    "bp": 978491270,
+    "bp_rel_rank": 0.3
+   },
+   {
+    "sp": "triticum_timopheevii",
+    "copies": 4,
+    "bp": 9351419471,
+    "bp_rel_rank": 0.08
+   },
+   {
+    "sp": "brassica_napus",
+    "copies": 4,
+    "bp": 848200303,
+    "bp_rel_rank": 0.33
+   },
+   {
+    "sp": "triticum_turgidum",
+    "copies": 4,
+    "bp": 10463058104,
+    "bp_rel_rank": 0.06
+   }
+  ],
+  "n_bp_extended": 105,
+  "ok": true
+ },
+ "cycloidea": {
+  "entry": "CYCLOIDEA（两侧化 TCP；替代锚点尝试：Helianthus annuus）",
+  "ncbi_hits": 20,
+  "candidates": [
+   "LOC110943818|transcription factor CYCLOIDEA|HanXRQr2_Chr05g0223571",
+   "LOC110941297|transcription factor CYCLOIDEA|HanXRQr2_Chr17g0827991",
+   "LOC110936863|transcription factor CYCLOIDEA|HanXRQr2_Chr09g0399501"
+  ],
+  "xref": [],
+  "resolution": "BLOCKED（NCBI 命中但 Ensembl xref 未通——Helianthus 非 Ensembl 核心参考种谱系，如实阻塞）"
+ },
+ "ag_verdict": "PASS——AG 解析为一致",
+ "summary": {
+  "strata_rows": 15,
+  "resolved": "AG 未定→一致（扩展 bp 注释集零新拉取）",
+  "cycloidea": "BLOCKED（NCBI 命中但 Ensembl xref 未通——Helianthus 非 Ensembl 核心参考种"
+ }
+}

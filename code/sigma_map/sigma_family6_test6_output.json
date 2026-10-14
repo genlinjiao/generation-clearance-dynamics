@@ -1,0 +1,225 @@
+{
+ "date": "2026-10-12",
+ "test": "族6检6 机制库全量 D 扫描（密度地图 v1）",
+ "new_chapters": [
+  {
+   "chapter": "吐水/根压（离子泵经济学）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "根压=通用离子学，无专属家族（预登记）",
+   "D": 0.1533,
+   "optimum": {
+    "x*": 1.19
+   },
+   "domain": "physical",
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "种子休眠（bet-hedging）",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "ABA/硬实/休眠机器名册密集（预登记）",
+   "D": 0.0133,
+   "optimum": {
+    "x*": 0.0
+   },
+   "domain": "physical",
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "菌根市场（合作均衡）",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "SYM/CCaMK 共生信号名册密集（预登记）",
+   "domain": "market",
+   "D": 0.2767,
+   "optimum": {
+    "x*": 0.63
+   },
+   "v2_predicted": "域外（D 不适用）",
+   "match": null
+  },
+  {
+   "chapter": "根系觅食（塑料性收益）",
+   "burden": 1,
+   "literature_bin": "中",
+   "lit_note": "LRP/根构型机器，收益随土壤对比度（预登记）",
+   "D": 0.3767,
+   "optimum": {
+    "x*": 0.9
+   },
+   "domain": "physical",
+   "v2_predicted": "中",
+   "match": true
+  },
+  {
+   "chapter": "韧皮部流（Münch r⁴）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "筛管=通用，无专属家族（预登记）",
+   "D": 0.02,
+   "optimum": {
+    "x*": 1.0
+   },
+   "domain": "physical",
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "树高极限（水力边际）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "树高=连续生长标度（预登记）",
+   "D": 0.2,
+   "optimum": {
+    "x*": 54.16
+   },
+   "domain": "physical",
+   "v2_predicted": "疏",
+   "match": true
+  }
+ ],
+ "density_map": {
+  "n_chapters": 18,
+  "chapters": [
+   {
+    "chapter": "薄板力学-叶片平展",
+    "D": 0.0178,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "欧拉屈曲-茎中空",
+    "D": 0.0586,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "图案形成-叶序",
+    "D": 0.0011,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "图案形成-花对称（两侧化）",
+    "D": 0.1561,
+    "burden": 1,
+    "literature_bin": "中"
+   },
+   {
+    "chapter": "输运失稳-木质部栓塞",
+    "D": 0.1818,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "散播-果实爆裂",
+    "D": 0.0125,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "叶缘失稳（最快模式选择）",
+    "D": 0.1833,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "树高极限（泵水经济学）",
+    "D": 0.2,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "根系向重力性（锚固-探索）",
+    "D": 0.2533,
+    "burden": 1,
+    "literature_bin": "中"
+   },
+   {
+    "chapter": "气孔发育密度（级联名册）",
+    "D": 0.0867,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "木材密度（刚度-导水权衡）",
+    "D": 0.1667,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "叶片大小（光-输运权衡）",
+    "D": 0.1133,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "吐水/根压（离子泵经济学）",
+    "D": 0.1533,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "种子休眠（bet-hedging）",
+    "D": 0.0133,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "菌根市场（合作均衡）",
+    "D": 0.2767,
+    "burden": 1,
+    "literature_bin": "密"
+   },
+   {
+    "chapter": "根系觅食（塑料性收益）",
+    "D": 0.3767,
+    "burden": 1,
+    "literature_bin": "中"
+   },
+   {
+    "chapter": "韧皮部流（Münch r⁴）",
+    "D": 0.02,
+    "burden": 0,
+    "literature_bin": "疏"
+   },
+   {
+    "chapter": "树高极限（水力边际）",
+    "D": 0.2,
+    "burden": 0,
+    "literature_bin": "疏"
+   }
+  ],
+  "burden1_D": [
+   0.0011,
+   0.0133,
+   0.0178,
+   0.0867,
+   0.1561,
+   0.1833,
+   0.2533,
+   0.2767,
+   0.3767
+  ],
+  "burden0_D": [
+   0.0125,
+   0.02,
+   0.0586,
+   0.1133,
+   0.1533,
+   0.1667,
+   0.1818,
+   0.2,
+   0.2
+  ],
+  "no_model_pending": "剩余章节模型待建（如实）"
+ },
+ "summary": {
+  "new_match": 5,
+  "new_total": 6
+ },
+ "verdict": "PASS-out-of-sample-r3（域内全命中）"
+}

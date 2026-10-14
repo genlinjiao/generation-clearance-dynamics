@@ -1,0 +1,128 @@
+{
+ "date": "2026-10-11",
+ "test": "族3检2 先行性定年版（OG 层级 × WGD 定年表）",
+ "rows": [
+  {
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "level": "two_genus",
+   "tax_level": "两属共享（层级定年不足，记边界）",
+   "elevated": [
+    "prunus",
+    "rosa"
+   ],
+   "precedence": "边界（层级定年不足）"
+  },
+  {
+   "anchor": "AG",
+   "og": "OG0000181",
+   "level": "multi_genus",
+   "tax_level": "蔷薇科级（早于属级分化）",
+   "elevated": [
+    "prunus",
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "precedence": "先行确认（科级库存早于属级果型分化）"
+  },
+  {
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "level": "multi_genus",
+   "tax_level": "蔷薇科级（早于属级分化）",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "precedence": "先行确认（科级库存早于属级果型分化）"
+  },
+  {
+   "anchor": "PI",
+   "og": "OG0009000",
+   "level": "multi_genus",
+   "tax_level": "蔷薇科级（早于属级分化）",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "precedence": "先行确认（科级库存早于属级果型分化）"
+  },
+  {
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "level": "multi_genus",
+   "tax_level": "蔷薇科级（早于属级分化）",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "precedence": "先行确认（科级库存早于属级果型分化）"
+  },
+  {
+   "anchor": "SEP3",
+   "og": "OG0012607",
+   "level": "maleae_only",
+   "tax_level": "苹果部落级（Maleae WGD ~35 Mya 层级）",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "precedence": "先行确认（部落级库存早于梨果等部落内分化）"
+  },
+  {
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "level": "no_expansion",
+   "tax_level": "—",
+   "elevated": [],
+   "precedence": "并发（不计先行）"
+  },
+  {
+   "anchor": "STM",
+   "og": "OG0009301",
+   "level": "maleae_only",
+   "tax_level": "苹果部落级（Maleae WGD ~35 Mya 层级）",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "precedence": "先行确认（部落级库存早于梨果等部落内分化）"
+  },
+  {
+   "anchor": "BP",
+   "og": "OG0007895",
+   "level": "multi_genus",
+   "tax_level": "蔷薇科级（早于属级分化）",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "precedence": "先行确认（科级库存早于属级果型分化）"
+  },
+  {
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "level": "maleae_only",
+   "tax_level": "苹果部落级（Maleae WGD ~35 Mya 层级）",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "precedence": "先行确认（部落级库存早于梨果等部落内分化）"
+  }
+ ],
+ "expanded_n": 9,
+ "precedence_n": 8,
+ "fraction": 0.889,
+ "verdict": "PASS-dated",
+ "conclusion": "锚点家族扩张的层级集中在蔷薇科级/苹果部落级——均早于属级果型综合征分化：潜行库存先行性在定年轴上确认",
+ "honest_note": "蔷薇科属间分化用文献级层级代理（未逐属定年）；OG 计数 L4 代理"
+}

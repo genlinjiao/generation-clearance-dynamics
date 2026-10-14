@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检12 habit 剧目阈值（q≥5）分生活型重定标（检前冻结预测）",
+  "note": "检11 遗留边界：藤本属（Lonicera q=4.95/Clematis q=4.72）边缘失配与藤本生活型的关系需要系统化。数据=十二属盲评 output 纯本地重分析（零新查询）。k 态 Mk1 的 q 尺度随状态数 k 与转移路径数变化——跨属直接比 q 存在尺度混同，归一化 q_norm=q/(k-1)（每状态对转移率）为候选定标。判定在重分析前冻结。",
+  "pre_registered": {
+    "J1_drift": {
+      "prediction": "阈值漂移确认：q≥5 判据在十三属历史执行中存在系统性语境依赖——早期（检2-检5）多态成立即命中无 q 阈值（Rhodo 3.9/Ilex 4.23/Quercus 2.12/Ficus 3.49 均判✓）、检6 冻结引入 q≥5、检8 宽松（3.49 判✓）、检10-11 严格执行（7.39✓/4.72✗）——序列可查即命中",
+      "rationale": "判据演化史记录在台账与各 output 冻结/判定中"
+    },
+    "J2_normalized_separation": {
+      "prediction": "弱方向预测：归一化 q_norm=q/(k-1) 后藤本属（Lonicera/Clematis）的 q_norm 低于木本灌木属（Rhodo/Ilex/Rubus/Salix/Cotoneaster/Camellia/Schefflera/Ficus）中位——生活型语境对转移率有真实压缩（藤本生活型分化受攀援共享骨架约束）",
+      "confidence": "弱（n 属数少，如实报告不显著为否证）"
+    },
+    "J3_recalibration": {
+      "prediction": "产出分生活型阈值表：木本属阈值维持 q≥5；藤本属阈值下调或改判据（多态+主导态份额双条件）——重定标后检6/检11 边缘属的重判结果如实报告（翻转或维持皆可，判据变化必须预先声明且只用于生活型分层后）"
+    }
+  }
+}

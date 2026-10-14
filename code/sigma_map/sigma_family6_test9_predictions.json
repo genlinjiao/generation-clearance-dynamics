@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-12",
+  "test": "族6检9 多维 D 精化原型——域内外分解+串联频率二维度对 CAM 失配的回顾性检验",
+  "freeze_note": "本文件于计算执行前写入（数据源为检18/25/27 既有产物，无新提取）",
+  "design_note": "检7 CAM 失配暴露标量 D 对 burden=1 组内无判别力。本检不安装完整 v3，而是构建多维 D 原型：标量 D 之外增加两个正交维度——①域内/域外变异密度比（检25 per-gene 域坐标，检26 PFAM 口径）②域内位点异质性 CV（检27）。回顾性检验：这三维组合能否解释 burden=1 组内的密/中/分文献差异。",
+  "pre_registered": {
+    "j1_coverage": {
+      "prediction": "≥15 基因有三源数据（标量 D 或 tandem_frac+域比值+CV）",
+      "hit_rule": "n≥15"
+    },
+    "j2_orthogonality": {
+      "prediction": "两新维度（域比值/CV_in）与标量 tandem_frac 的相关 |ρ|<0.5（维度近正交，有信息增量）",
+      "hit_rule": "|ρ|<0.5 both"
+    },
+    "j3_cam_separation": {
+      "prediction": "在二维平面（域比值, CV_in）上，CAM（文献密/burden=1）与其它 burden=1 章（文献中/疏）可分——CAM 的域比值或 CV_in 落在 burden=1 组的四分位外（极端值）",
+      "hit_rule": "CAM 至少一维处于 burden=1 组极端四分位（<Q1 或 >Q3）"
+    }
+  },
+  "verdict_rule": "j1+j3 同真 → PASS-multidim-prototype（CAM 失配获得多维解释）；否则如实记录多维精化的可行性边界",
+  "honesty_note": "本检为原型回顾性检验，非完整 v3 安装——文献定标的完整多维模型仍待模型文献"
+}

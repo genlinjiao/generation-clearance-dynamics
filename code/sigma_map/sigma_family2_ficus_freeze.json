@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-12",
+  "test": "族2检8 真盲评第九属 Ficus 榕属",
+  "freeze_note": "本文件于 Moraceae.pdf 任何 Ficus 提取之前写入并提交（git 时间戳证据链）",
+  "semi_blind_declaration": "评估者知道属级公共知识（榕属=隐头花序榕果、桑科、榕果蜂传粉共生、叶形极度多样、习性从乔木到绞杀植物）；真盲成分=属内种级模式——哪些种乔木/攀援/附生、叶长分布形状、树高分布、叶形状态数",
+  "genus": "ficus",
+  "family_pdf": "Moraceae.pdf",
+  "n_species_foc": 105,
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章（榕果 syconium 单态——榕属唯一定义特征，100% 确定性）",
+      "calibrated": "宪章（同——榕果是 Ficus 的 autapomorphy）",
+      "hit_rule": "命中=单态 syconium/fig/隐头花序"
+    },
+    "habit": {
+      "generic": "强剧目（乔木/灌木/攀援/绞杀/附生——榕属是习性多样性最高的木本属之一）",
+      "calibrated": "剧目偏多态（FOC 中国卷以乔木/灌木为主，攀援和附生种类相对少但存在）",
+      "hit_rule": "generic 命中=≥2 态且 Mk q≥5"
+    },
+    "leaf_shape": {
+      "generic": "强剧目（榕属叶形极多样——卵形/椭圆/披针/圆形/线形全有）",
+      "calibrated": "剧目（同——但 FOC 种级描述可能用词集中）",
+      "hit_rule": "命中=≥3 态且 Mk q≥5"
+    },
+    "logL": {
+      "generic": "剧目（叶长跨种变异极大——从数毫米到数十厘米）",
+      "calibrated": "剧目",
+      "hit_rule": "命中=λ<0.9 或 OU/BM 非守恒"
+    },
+    "logH": {
+      "generic": "异质（矮灌木到 30m+ 大乔木，属内树高极宽）",
+      "calibrated": "异质（同——但部分种树高描述缺失可能致 n<8）",
+      "hit_rule": "generic 命中=λ<0.9 或宽分布；calibrated 同"
+    }
+  },
+  "verdict_rule": "每性状分别判 generic_hit/calibrated_hit；Ficus 是盲评系列中习性多样性最高的属——预期命中率高"
+}

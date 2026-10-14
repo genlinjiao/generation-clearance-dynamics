@@ -1,0 +1,161 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检2 真盲评（Rhododendron 子样本 vs 检前冻结预测）",
+ "n_sample": 30,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "capsule"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=3.9298（3 态）",
+   "hit": true
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=14.7466（3 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "white_noise（α=1e+03 触顶）",
+   "hit": true
+  },
+  "logH": {
+   "prediction": "异质（非守恒）",
+   "observed": "white_noise（α=1e+03 触顶）",
+   "hit": true,
+   "range_dex": 1.0511525224473812
+  }
+ },
+ "n_hit": 5,
+ "blind_verdict": "真盲评通过（命中 ≥4/5）",
+ "fits": {
+  "logH": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": -21.06230515251674,
+    "aic": 46.12461030503348,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -3.6237910653599457,
+    "aic": 13.247582130719891,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -3.565571034252649,
+    "aic": 13.131142068505298,
+    "k": 3,
+    "lam": 0.09
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.09,
+   "range_dex": 1.0511525224473812
+  },
+  "logL": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -13.111474817143263,
+    "aic": 30.222949634286525,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.9004062785036737,
+    "aic": 0.19918744299265256,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.9004062785669618,
+    "aic": 0.19918744286607648,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8346326063360918
+  },
+  "habit": {
+   "states": [
+    "epiphyte",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 23,
+    "tree": 5,
+    "epiphyte": 2
+   },
+   "mk1_q": 3.9298,
+   "mk1_ll": -32.958,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate"
+   ],
+   "counts": {
+    "elliptic": 19,
+    "obovate": 4,
+    "oblong": 2
+   },
+   "mk1_q": 14.7466,
+   "mk1_ll": -27.465,
+   "n": 25
+  },
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "aberconwayi",
+  "annae",
+  "argyrophyllum",
+  "bainbridgeanum",
+  "campanulatum",
+  "championiae",
+  "coelicum",
+  "dasycladoides",
+  "delavayi",
+  "edgeworthii",
+  "fastigiatum",
+  "fortunei",
+  "genestierianum",
+  "hanceanum",
+  "henryi",
+  "hylaeum",
+  "kanehirae",
+  "lacteum",
+  "levinei",
+  "mallotum",
+  "mitriforme",
+  "nivale",
+  "pendulum",
+  "proteoides",
+  "rivulare",
+  "russatum",
+  "semnoides",
+  "sperabile",
+  "stamineum",
+  "tashiroi"
+ ]
+}

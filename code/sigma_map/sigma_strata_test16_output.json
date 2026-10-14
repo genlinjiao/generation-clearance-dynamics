@@ -1,0 +1,170 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检16 茄科串联带精查（TCP3 八拷贝自聚类甄别）",
+ "items": [
+  {
+   "cluster": "B",
+   "sp": "solanum_tuberosum",
+   "id": "PGSC0003DMG400012396",
+   "perc": 46.25
+  },
+  {
+   "cluster": "A",
+   "sp": "solanum_tuberosum",
+   "id": "PGSC0003DMG400015377",
+   "perc": 41.0926
+  },
+  {
+   "cluster": "B",
+   "sp": "solanum_lycopersicum_gca000188115v5cm",
+   "id": "gene-Solyc07g062680.3",
+   "perc": 45.75
+  },
+  {
+   "cluster": "B",
+   "sp": "solanum_lycopersicum_gca000188115v5cm",
+   "id": "gene-Solyc12g014140.3",
+   "perc": 42.3858
+  },
+  {
+   "cluster": "B",
+   "sp": "capsicum_annuum",
+   "id": "T459_20601",
+   "perc": 47.3282
+  },
+  {
+   "cluster": "A",
+   "sp": "capsicum_annuum",
+   "id": "T459_23838",
+   "perc": 35.2941
+  },
+  {
+   "cluster": "B",
+   "sp": "nicotiana_attenuata",
+   "id": "A4A49_22260",
+   "perc": 43.7055
+  },
+  {
+   "cluster": "B",
+   "sp": "nicotiana_attenuata",
+   "id": "A4A49_25181",
+   "perc": 36.8272
+  }
+ ],
+ "dist_matrix": [
+  [
+   0.0,
+   0.943,
+   0.0392,
+   0.9485,
+   0.75,
+   0.9226,
+   0.9075,
+   0.8168
+  ],
+  [
+   0.943,
+   0.0,
+   0.943,
+   0.8973,
+   0.9333,
+   0.9247,
+   0.9433,
+   0.9618
+  ],
+  [
+   0.0392,
+   0.943,
+   0.0,
+   0.9433,
+   0.7538,
+   0.9226,
+   0.9075,
+   0.8168
+  ],
+  [
+   0.9485,
+   0.8973,
+   0.9433,
+   0.0,
+   0.9588,
+   0.953,
+   0.9447,
+   0.8953
+  ],
+  [
+   0.75,
+   0.9333,
+   0.7538,
+   0.9588,
+   0.0,
+   0.5138,
+   0.5845,
+   0.8713
+  ],
+  [
+   0.9226,
+   0.9247,
+   0.9226,
+   0.953,
+   0.5138,
+   0.0,
+   0.4948,
+   0.9416
+  ],
+  [
+   0.9075,
+   0.9433,
+   0.9075,
+   0.9447,
+   0.5845,
+   0.4948,
+   0.0,
+   0.9305
+  ],
+  [
+   0.8168,
+   0.9618,
+   0.8168,
+   0.8953,
+   0.8713,
+   0.9416,
+   0.9305,
+   0.0
+  ]
+ ],
+ "clusterA": [
+  "PGSC0003DMG400015377",
+  "T459_23838"
+ ],
+ "clusterB": [
+  "PGSC0003DMG400012396",
+  "gene-Solyc07g062680.3",
+  "gene-Solyc12g014140.3",
+  "T459_20601",
+  "A4A49_22260",
+  "A4A49_25181"
+ ],
+ "med_inner": 0.9014,
+ "med_between": 0.9375,
+ "ratio": 1.04,
+ "judged": {
+  "same_vs_cross": {
+   "prediction": "WGD 共线：同物种对不显著近于跨物种对",
+   "observed": "同物种中位=0.9367 跨物种=0.9151 （ tandem 预测同物种更近）",
+   "hit": true
+  },
+  "two_cluster_gap": {
+   "prediction": "贪心二分簇间/簇内≥1.5",
+   "observed": "0.9014 vs 0.9375 (ratio=1.04)",
+   "hit": false
+  },
+  "species_symmetry": {
+   "prediction": "物种对称 2+2",
+   "observed": "A=['solanum_tuberosum', 'capsicum_annuum'] B=['solanum_tuberosum', 'solanum_lycopersicum_gca000188115v5cm', 'solanum_lycopersicum_gca000188115v5cm', 'capsicum_annuum', 'nicotiana_attenuata', 'nicotiana_attenuata']",
+   "hit": false
+  }
+ },
+ "n_hit": 1,
+ "verdict": "tandem 解释成立"
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检9 真盲评第十属 Silene 蝇子草属——首个草本属盲评",
+ "freeze_note": "本文件于 Caryophyllaceae.pdf 任何 Silene 提取之前写入并提交（git 时间戳证据链）",
+ "semi_blind_declaration": "评估者知道属级公共知识（蝇子草=草本、蒴果、对生叶、石竹科；花期花萼膨大为属级特征）；真盲成分=属内种级模式——种间习性变异幅度、叶形状态数、株高分布",
+ "genus": "silene",
+ "family_pdf": "Caryophyllaceae.pdf",
+ "design_note": "首个草本属盲评——此前九属全为木本（乔木/灌木/攀援）。草本属预期：树高分布窄（多数<1m）、叶长变异小、果型蒴果单态宪章。检验宪章-剧目二分律是否跨生活型泛化",
+ "pre_registered": {
+  "fruit_type": {
+   "generic": "宪章（蒴果 capsule 单态——石竹科共衍征）",
+   "calibrated": "宪章（同）",
+   "hit_rule": "命中=单态 capsule"
+  },
+  "habit": {
+   "generic": "宪章偏剧目（草本——非乔木/灌木，可能仅 herb 单态或 annual/perennial 两态）",
+   "calibrated": "剧目偏单态（草本属种间生活型差异小）",
+   "hit_rule": "命中=herb 单态或 annual/perennial 两态"
+  },
+  "leaf_shape": {
+   "generic": "剧目（线形/披针形/卵形变异——石竹科叶形多样）",
+   "calibrated": "剧目偏窄（蝇子草叶多为线状披针形）",
+   "hit_rule": "命中=≥2 态"
+  },
+  "logL": {
+   "generic": "剧目偏窄（草本叶长变异幅度小于木本属）",
+   "calibrated": "剧目",
+   "hit_rule": "命中=非 conserved（λ<0.9）"
+  },
+  "logH": {
+   "generic": "偏守恒（草本属树高分布窄）",
+   "calibrated": "偏守恒（同——草本属株高一致）",
+   "hit_rule": "如 n≥8：预测 conserved（λ≥0.9）"
+  }
+ },
+ "verdict_rule": "fruit_type 单态=宪章确认；leaf_shape/logL/habit 任一剧目=二分律草本确认；本属核心检验=宪章-剧目二分律跨生活型（木本→草本）泛化"
+}

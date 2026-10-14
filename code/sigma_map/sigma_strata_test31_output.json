@@ -1,0 +1,481 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检31 radical/conservative 替换比（dN/dS 蛋白级代理）",
+ "n_pairs": 660,
+ "p_div_radical_higher": 0.532,
+ "median_rad_diff": 0.005,
+ "p_low_gap": 0.507,
+ "n_fam_positive": 20,
+ "n_fam_total": 35,
+ "results": [
+  {
+   "at": "AT1G04240",
+   "sp": "populus_trichocarpa",
+   "cons_rf": 0.771,
+   "div_rf": 0.803,
+   "rad_diff": 0.032,
+   "div_gap": 104,
+   "div_subs": 152
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "pisum_sativum",
+   "cons_rf": 0.78,
+   "div_rf": 0.843,
+   "rad_diff": 0.063,
+   "div_gap": 99,
+   "div_subs": 172
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "vigna_radiata",
+   "cons_rf": 0.82,
+   "div_rf": 0.808,
+   "rad_diff": -0.012,
+   "div_gap": 107,
+   "div_subs": 156
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "cajanus_cajan_gca000340665v2gb",
+   "cons_rf": 0.844,
+   "div_rf": 0.806,
+   "rad_diff": -0.038,
+   "div_gap": 112,
+   "div_subs": 155
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "vigna_angularis",
+   "cons_rf": 0.773,
+   "div_rf": 0.807,
+   "rad_diff": 0.034,
+   "div_gap": 118,
+   "div_subs": 145
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "fraxinus_excelsior",
+   "cons_rf": 0.633,
+   "div_rf": 0.816,
+   "rad_diff": 0.183,
+   "div_gap": 130,
+   "div_subs": 136
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "glycine_max",
+   "cons_rf": 0.849,
+   "div_rf": 0.803,
+   "rad_diff": -0.046,
+   "div_gap": 111,
+   "div_subs": 152
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "pisum_sativum_gca964186695v1gb",
+   "cons_rf": 0.78,
+   "div_rf": 0.843,
+   "rad_diff": 0.063,
+   "div_gap": 100,
+   "div_subs": 172
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "lablab_purpureus_gca030347555v1cm",
+   "cons_rf": 0.814,
+   "div_rf": 0.773,
+   "rad_diff": -0.041,
+   "div_gap": 109,
+   "div_subs": 150
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "olea_europaea",
+   "cons_rf": 0.905,
+   "div_rf": 0.796,
+   "rad_diff": -0.109,
+   "div_gap": 111,
+   "div_subs": 152
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "camelina_sativa",
+   "cons_rf": 0.66,
+   "div_rf": 0.844,
+   "rad_diff": 0.184,
+   "div_gap": 62,
+   "div_subs": 211
+  },
+  {
+   "at": "AT1G04240",
+   "sp": "actinidia_chinensis",
+   "cons_rf": 0.828,
+   "div_rf": 0.8,
+   "rad_diff": -0.028,
+   "div_gap": 148,
+   "div_subs": 115
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "aegilops_umbellulata",
+   "cons_rf": 0.772,
+   "div_rf": 0.819,
+   "rad_diff": 0.047,
+   "div_gap": 57,
+   "div_subs": 160
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "lolium_perenne",
+   "cons_rf": 0.806,
+   "div_rf": 0.814,
+   "rad_diff": 0.008,
+   "div_gap": 58,
+   "div_subs": 156
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "cajanus_cajan_gca000340665v2gb",
+   "cons_rf": 0.875,
+   "div_rf": 0.791,
+   "rad_diff": -0.084,
+   "div_gap": 31,
+   "div_subs": 191
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "brassica_juncea",
+   "cons_rf": 0.83,
+   "div_rf": 0.848,
+   "rad_diff": 0.018,
+   "div_gap": 5,
+   "div_subs": 211
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_urartu",
+   "cons_rf": 0.819,
+   "div_rf": 0.791,
+   "rad_diff": -0.028,
+   "div_gap": 41,
+   "div_subs": 172
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_sativa",
+   "cons_rf": 0.813,
+   "div_rf": 0.8,
+   "rad_diff": -0.013,
+   "div_gap": 57,
+   "div_subs": 155
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "sorghum_bicolor",
+   "cons_rf": 0.794,
+   "div_rf": 0.795,
+   "rad_diff": 0.001,
+   "div_gap": 62,
+   "div_subs": 156
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_meridionalis",
+   "cons_rf": 0.738,
+   "div_rf": 0.782,
+   "rad_diff": 0.044,
+   "div_gap": 57,
+   "div_subs": 165
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_indica",
+   "cons_rf": 0.85,
+   "div_rf": 0.761,
+   "rad_diff": -0.089,
+   "div_gap": 57,
+   "div_subs": 163
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_timopheevii",
+   "cons_rf": 0.777,
+   "div_rf": 0.822,
+   "rad_diff": 0.045,
+   "div_gap": 65,
+   "div_subs": 152
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_glaberrima",
+   "cons_rf": 0.813,
+   "div_rf": 0.801,
+   "rad_diff": -0.012,
+   "div_gap": 67,
+   "div_subs": 151
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "eragrostis_curvula",
+   "cons_rf": 0.805,
+   "div_rf": 0.781,
+   "rad_diff": -0.024,
+   "div_gap": 52,
+   "div_subs": 169
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "brassica_napus",
+   "cons_rf": 0.83,
+   "div_rf": 0.843,
+   "rad_diff": 0.013,
+   "div_gap": 0,
+   "div_subs": 210
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "brachypodium_distachyon",
+   "cons_rf": 0.801,
+   "div_rf": 0.837,
+   "rad_diff": 0.036,
+   "div_gap": 46,
+   "div_subs": 166
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_glumipatula",
+   "cons_rf": 0.757,
+   "div_rf": 0.764,
+   "rad_diff": 0.007,
+   "div_gap": 43,
+   "div_subs": 174
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "panicum_hallii",
+   "cons_rf": 0.806,
+   "div_rf": 0.787,
+   "rad_diff": -0.019,
+   "div_gap": 90,
+   "div_subs": 127
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "leersia_perrieri",
+   "cons_rf": 0.791,
+   "div_rf": 0.83,
+   "rad_diff": 0.039,
+   "div_gap": 57,
+   "div_subs": 159
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "aegilops_tauschii",
+   "cons_rf": 0.802,
+   "div_rf": 0.81,
+   "rad_diff": 0.008,
+   "div_gap": 63,
+   "div_subs": 153
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "secale_cereale",
+   "cons_rf": 0.809,
+   "div_rf": 0.79,
+   "rad_diff": -0.019,
+   "div_gap": 58,
+   "div_subs": 162
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "musa_acuminata",
+   "cons_rf": 0.767,
+   "div_rf": 0.788,
+   "rad_diff": 0.021,
+   "div_gap": 26,
+   "div_subs": 189
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "saccharum_spontaneum",
+   "cons_rf": 0.806,
+   "div_rf": 0.784,
+   "rad_diff": -0.022,
+   "div_gap": 47,
+   "div_subs": 167
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_nivara",
+   "cons_rf": 0.762,
+   "div_rf": 0.832,
+   "rad_diff": 0.07,
+   "div_gap": 101,
+   "div_subs": 119
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "zea_mays",
+   "cons_rf": 0.801,
+   "div_rf": 0.82,
+   "rad_diff": 0.019,
+   "div_gap": 64,
+   "div_subs": 150
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "digitaria_exilis",
+   "cons_rf": 0.802,
+   "div_rf": 0.844,
+   "rad_diff": 0.042,
+   "div_gap": 82,
+   "div_subs": 128
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_turgidum",
+   "cons_rf": 0.813,
+   "div_rf": 0.809,
+   "rad_diff": -0.004,
+   "div_gap": 38,
+   "div_subs": 178
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "setaria_viridis",
+   "cons_rf": 0.814,
+   "div_rf": 0.821,
+   "rad_diff": 0.007,
+   "div_gap": 35,
+   "div_subs": 173
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_brachyantha",
+   "cons_rf": 0.751,
+   "div_rf": 0.86,
+   "rad_diff": 0.109,
+   "div_gap": 67,
+   "div_subs": 150
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "setaria_italica",
+   "cons_rf": 0.814,
+   "div_rf": 0.815,
+   "rad_diff": 0.001,
+   "div_gap": 26,
+   "div_subs": 189
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "brassica_oleracea",
+   "cons_rf": 0.835,
+   "div_rf": 0.843,
+   "rad_diff": 0.008,
+   "div_gap": 0,
+   "div_subs": 210
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_spelta",
+   "cons_rf": 0.763,
+   "div_rf": 0.819,
+   "rad_diff": 0.056,
+   "div_gap": 64,
+   "div_subs": 155
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_dicoccoides",
+   "cons_rf": 0.815,
+   "div_rf": 0.796,
+   "rad_diff": -0.019,
+   "div_gap": 51,
+   "div_subs": 162
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "eragrostis_tef",
+   "cons_rf": 0.77,
+   "div_rf": 0.783,
+   "rad_diff": 0.013,
+   "div_gap": 62,
+   "div_subs": 157
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "hordeum_vulgare",
+   "cons_rf": 0.777,
+   "div_rf": 0.843,
+   "rad_diff": 0.066,
+   "div_gap": 57,
+   "div_subs": 166
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_barthii",
+   "cons_rf": 0.812,
+   "div_rf": 0.777,
+   "rad_diff": -0.035,
+   "div_gap": 57,
+   "div_subs": 166
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "triticum_aestivum",
+   "cons_rf": 0.768,
+   "div_rf": 0.819,
+   "rad_diff": 0.051,
+   "div_gap": 57,
+   "div_subs": 160
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "oryza_rufipogon",
+   "cons_rf": 0.762,
+   "div_rf": 0.815,
+   "rad_diff": 0.053,
+   "div_gap": 56,
+   "div_subs": 162
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "avena_sativa_ot3098",
+   "cons_rf": 0.826,
+   "div_rf": 0.778,
+   "rad_diff": -0.048,
+   "div_gap": 43,
+   "div_subs": 171
+  },
+  {
+   "at": "AT1G04250",
+   "sp": "camelina_sativa",
+   "cons_rf": 0.834,
+   "div_rf": 0.847,
+   "rad_diff": 0.013,
+   "div_gap": 0,
+   "div_subs": 215
+  }
+ ],
+ "judged": {
+  "diverged_radical_higher": {
+   "prediction": "分歧份 radical 占比>保守份 ≥60% 对",
+   "observed": "351/660=53.2% (中位差=0.005)",
+   "hit": false
+  },
+  "low_gap_subset": {
+   "prediction": "gap<20% 子集 radical 差>0 ≥60%",
+   "observed": "139/274=50.7%",
+   "hit": false
+  },
+  "family_consistency": {
+   "prediction": "radical 差>0 的基因≥10",
+   "observed": "20/35",
+   "hit": true
+  }
+ },
+ "verdict": "PARTIAL 1/3",
+ "n_hit": 1
+}

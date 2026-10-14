@@ -1,0 +1,85 @@
+{
+ "date": "2026-10-12",
+ "test": "族3检5 定年轴定标（NJ 枝长 × 文献双校准点交叉验证）",
+ "n_og": 231,
+ "total_cols": 119511,
+ "scale_k1_mya_per_t": 1032.8828,
+ "scale_k2_mya_per_t": 1834.2568,
+ "metric": "MRCA pairwise distance / 2 (cophenetic, root-free)",
+ "nodes": {
+  "prunus_crown": {
+   "mrca_dist": 0.03098,
+   "mya_via_prunus": 16.0,
+   "mya_via_malpyr": 28.4
+  },
+  "malus_crown": {
+   "mrca_dist": 0.0069,
+   "mya_via_prunus": 3.6,
+   "mya_via_malpyr": 6.3
+  },
+  "pyrus_crown": {
+   "mrca_dist": 0.01257,
+   "mya_via_prunus": 6.5,
+   "mya_via_malpyr": 11.5
+  },
+  "rosa_crown": {
+   "mrca_dist": 0.01979,
+   "mya_via_prunus": 10.2,
+   "mya_via_malpyr": 18.2
+  },
+  "maleae_crown": {
+   "mrca_dist": 0.02726,
+   "mya_via_prunus": 14.1,
+   "mya_via_malpyr": 25.0
+  },
+  "prunus_maleae": {
+   "mrca_dist": 0.13627,
+   "mya_via_prunus": 70.4,
+   "mya_via_malpyr": 125.0
+  },
+  "rosoideae_crown": {
+   "mrca_dist": 0.08114,
+   "mya_via_prunus": 41.9,
+   "mya_via_malpyr": 74.4
+  },
+  "rosoid_amygd": {
+   "mrca_dist": 0.18931,
+   "mya_via_prunus": 97.8,
+   "mya_via_malpyr": 173.6
+  }
+ },
+ "prunus_pairs": {
+  "PAVIUM+PDULCIS": 0.0309462984369707,
+  "PAVIUM+PMUME": 0.030513567594887908,
+  "PAVIUM+PPER": 0.03098125037432313,
+  "PDULCIS+PMUME": 0.021818746032563903,
+  "PDULCIS+PPER": 0.010484722819920973,
+  "PMUME+PPER": 0.021853697969916333
+ },
+ "est_malpyr_fwd_mya": 14.1,
+ "est_prunus_bwd_mya": 28.4,
+ "judged": {
+  "cross_forward": {
+   "prediction": "Malus|Pyrus 外推∈(20.0, 30.0)",
+   "observed": "14.1 Mya",
+   "hit": false
+  },
+  "cross_backward": {
+   "prediction": "Prunus crown 反推∈(10.0, 22.0)",
+   "observed": "28.4 Mya",
+   "hit": false
+  },
+  "hierarchy_monotonic": {
+   "prediction": "种对<属冠群<亚科内属间<亚科间 MRCA 距离单调",
+   "observed": "种对（malus/pyrus/rosa crown）=0.0198; 属冠群（prunus crown）=0.0310; 亚科内属间（maleae crown）=0.0273; 亚科间（prunus|maleae）=0.1363; 亚科间（rosoid|amygd）=0.1893",
+   "hit": false
+  },
+  "pairwise_completion": {
+   "prediction": "PDULCIS+PPER 为 Prunus 内最浅对",
+   "observed": "PDULCIS+PPER=0.0105",
+   "hit": true
+  }
+ },
+ "n_hit": 1,
+ "verdict": "PARTIAL 1/4"
+}

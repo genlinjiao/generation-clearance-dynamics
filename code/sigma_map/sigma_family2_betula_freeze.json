@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检14 真盲评第十五属 Betula 桦木属（检前冻结预测·二次选型）",
+  "note": "本检为二次选型：首选 Gentiana 因 GBOTB 树上覆盖硬阻塞（上树 3/248——树内仅 13 个欧亚种，中国特有种主体欠采样）如实判 BLOCKED。数据边界新教训入册：盲评选属预检必须包含树上覆盖检查（检6 可判性预检的增补维度）。Betula 预检（桦木科首属）：32 块、fruit(wing/nut) 32/32 显式、height 31/32、leaf 29、shape 28、上树 12/32（n 小如实预登记——抽样=12 全取，logL/logH 达 n≥8 边缘，Mk 统计功效边缘）。Betula 为桦木科首个盲评属：翅果小坚果宪章+全乔木属级共衍征（检4 Pyrus 先例）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：nut 单态（桦木科翅果小坚果共衍征，32/32 显式）",
+      "calibrated": "宪章：nut 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：tree（全乔木属级共衍征——检4 Pyrus/检13 Dioscorea 单态宪章化先例，预检 Trees 描述主导）",
+      "calibrated": "单态：tree（与 generic 一致——趋同；若意外多态如实判失配）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/elliptic/rhombic/triangular/oblong 桦叶变异带）",
+      "calibrated": "剧目：2-3 态（桦叶 ovate-rhombic 变异为主——温和分歧：generic ≥3 vs calibrated 2-3；判定阈值 generic len≥3 / calibrated 2≤len≤3）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异，预检 29 可判）",
+      "calibrated": "剧目：OU（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（树高 8-40m 谱）",
+      "calibrated": "剧目：OU（趋同；预检 height 31/32 充足）"
+    }
+  }
+}

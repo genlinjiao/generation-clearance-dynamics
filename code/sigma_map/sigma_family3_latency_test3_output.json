@@ -1,0 +1,627 @@
+{
+ "date": "2026-10-12",
+ "test": "族3检3 属内定年版（Prunus×4/Malus×2/Pyrus×2/Rosa×2 内部先行性）",
+ "rows": [
+  {
+   "genus": "prunus",
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "copies": {
+    "PPER": 7,
+    "PAVIUM": 1,
+    "PDULCIS": 3,
+    "PMUME": 1
+   },
+   "level": "shared_partial",
+   "elevated_species": 2,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "AG",
+   "og": "OG0000181",
+   "copies": {
+    "PPER": 5,
+    "PAVIUM": 2,
+    "PDULCIS": 4,
+    "PMUME": 7
+   },
+   "level": "shared_all",
+   "elevated_species": 4,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "PI",
+   "og": "OG0009000",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 2
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "SEP3",
+   "og": "OG0006405",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "copies": {
+    "PPER": 0,
+    "PAVIUM": 0,
+    "PDULCIS": 0,
+    "PMUME": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "STM",
+   "og": "OG0009301",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "BP",
+   "og": "OG0007895",
+   "copies": {
+    "PPER": 2,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "prunus",
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "copies": {
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "malus",
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "copies": {
+    "MDOM": 1,
+    "MSYL": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "malus",
+   "anchor": "AG",
+   "og": "OG0000181",
+   "copies": {
+    "MDOM": 4,
+    "MSYL": 16
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "PI",
+   "og": "OG0009000",
+   "copies": {
+    "MDOM": 0,
+    "MSYL": 3
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "malus",
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 5
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "SEP3",
+   "og": "OG0006405",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 3
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "copies": {
+    "MDOM": 0,
+    "MSYL": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "malus",
+   "anchor": "STM",
+   "og": "OG0009301",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "BP",
+   "og": "OG0007895",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "malus",
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "copies": {
+    "MDOM": 2,
+    "MSYL": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "copies": {
+    "PCOMM": 1,
+    "PBRET": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "AG",
+   "og": "OG0000181",
+   "copies": {
+    "PCOMM": 21,
+    "PBRET": 14
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "copies": {
+    "PCOMM": 4,
+    "PBRET": 4
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "PI",
+   "og": "OG0009000",
+   "copies": {
+    "PCOMM": 1,
+    "PBRET": 2
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "copies": {
+    "PCOMM": 6,
+    "PBRET": 9
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "SEP3",
+   "og": "OG0006405",
+   "copies": {
+    "PCOMM": 3,
+    "PBRET": 3
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "copies": {
+    "PCOMM": 0,
+    "PBRET": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "STM",
+   "og": "OG0009301",
+   "copies": {
+    "PCOMM": 4,
+    "PBRET": 3
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "BP",
+   "og": "OG0007895",
+   "copies": {
+    "PCOMM": 2,
+    "PBRET": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "pyrus",
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "copies": {
+    "PCOMM": 2,
+    "PBRET": 3
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 3
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "AG",
+   "og": "OG0000181",
+   "copies": {
+    "RCHIN": 2,
+    "RRUGO": 11
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 2
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "PI",
+   "og": "OG0009000",
+   "copies": {
+    "RCHIN": 2,
+    "RRUGO": 3
+   },
+   "level": "shared_all",
+   "elevated_species": 2,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 2
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "SEP3",
+   "og": "OG0006405",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 2
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "copies": {
+    "RCHIN": 0,
+    "RRUGO": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "STM",
+   "og": "OG0009301",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "BP",
+   "og": "OG0007895",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 3
+   },
+   "level": "single_species",
+   "elevated_species": 1,
+   "precedence": "组级/种分化后"
+  },
+  {
+   "genus": "rosa",
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "copies": {
+    "RCHIN": 1,
+    "RRUGO": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "AP3",
+   "og": "OG0007237",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "AG",
+   "og": "OG0000181",
+   "copies": {
+    "FRVE": 4
+   },
+   "level": "shared_all",
+   "elevated_species": 1,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "AP1",
+   "og": "OG0005568",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "PI",
+   "og": "OG0009000",
+   "copies": {
+    "FRVE": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 1,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "FUL",
+   "og": "OG0002694",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "SEP3",
+   "og": "OG0006405",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "FLC",
+   "og": "OG0002789",
+   "copies": {
+    "FRVE": 0
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "STM",
+   "og": "OG0009301",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "BP",
+   "og": "OG0007895",
+   "copies": {
+    "FRVE": 2
+   },
+   "level": "shared_all",
+   "elevated_species": 1,
+   "precedence": "属冠群前潜行"
+  },
+  {
+   "genus": "fragaria",
+   "anchor": "LFY",
+   "og": "OG0009677",
+   "copies": {
+    "FRVE": 1
+   },
+   "level": "no_elevation",
+   "elevated_species": 0,
+   "precedence": "无扩张"
+  }
+ ],
+ "counts": {
+  "shared_all": 20,
+  "shared_partial": 1,
+  "single_species": 9,
+  "no_elevation": 20
+ },
+ "n_elevated_cells": 30,
+ "shared_all_frac": 0.667,
+ "verdict": "PASS-dated-internal",
+ "conclusion": "锚点家族升高在属内多为全种共享——属冠群（~16 Mya）之前的属内潜行确认",
+ "honest_note": "Prunus crown ~16 Mya 文献级；OG 计数 L4 代理；组级（sect.）定年未细分"
+}

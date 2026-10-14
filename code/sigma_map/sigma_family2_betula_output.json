@@ -1,0 +1,180 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检14 真盲评第十五属 Betula 桦木属（二次选型）",
+ "note": "首选 Gentiana 因 GBOTB 树上覆盖硬阻塞（3/248）判 BLOCKED",
+ "n_blocks": 32,
+ "n_nut": 32,
+ "n_sample": 12,
+ "species": [
+  "alnoides",
+  "costata",
+  "dahurica",
+  "ermanii",
+  "fruticosa",
+  "humilis",
+  "insignis",
+  "luminifera",
+  "pendula",
+  "platyphylla",
+  "schmidtii",
+  "utilis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.07651013088781,
+    "aic": 16.15302026177562,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -5.952139706433318,
+    "aic": 17.904279412866636,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -5.955439152055684,
+    "aic": 17.910878304111367,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 1.2430380486862944
+  },
+  "logL": {
+   "n": 9,
+   "BM": {
+    "model": "BM",
+    "loglik": 8.24061139136399,
+    "aic": -12.48122278272798,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.7311525504977645,
+    "aic": -9.462305100995529,
+    "k": 3,
+    "alpha": 1.584893192461114
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.24061139136399,
+    "aic": -10.48122278272798,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.584893192461114,
+   "lambda_hat": 1.0,
+   "range_dex": 0.3679767852945943
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "nut"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 10,
+    "shrub": 2
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -8.318,
+   "n": 12
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate",
+    "triangular"
+   ],
+   "counts": {
+    "lanceolate": 1,
+    "ovate": 7,
+    "elliptic": 1,
+    "oblong": 1,
+    "triangular": 2
+   },
+   "mk1_q": 15.3397,
+   "mk1_ll": -19.313,
+   "n": 12
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nut']",
+   "generic_pred": "宪章：nut 单态（桦木科翅果小坚果共衍征，32/32 显式）",
+   "calibrated_pred": "宪章：nut 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "态 ['shrub', 'tree']",
+   "generic_pred": "单态：tree（全乔木属级共衍征——检4 Pyrus/检13 Dioscorea 单态宪章化先例，预检 Trees 描述主导）",
+   "calibrated_pred": "单态：tree（与 generic 一致——趋同；若意外多态如实判失配）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=15.3397（5 态 ['elliptic', 'lanceolate', 'oblong', 'ovate', 'triangular']）",
+   "generic_pred": "剧目：≥3 态（ovate/elliptic/rhombic/triangular/oblong 桦叶变异带）",
+   "calibrated_pred": "剧目：2-3 态（桦叶 ovate-rhombic 变异为主——温和分歧：generic ≥3 vs calibrated 2-3；判定阈值 generic len≥3 / calibrated 2≤len≤3）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异，预检 29 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目：OU/BM（树高 8-40m 谱）",
+   "calibrated_pred": "剧目：OU（趋同；预检 height 31/32 充足）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "2/5",
+ "verdict": "真盲评通过（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：nut 单态（桦木科翅果小坚果共衍征，32/32 显式）",
+   "calibrated": "宪章：nut 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：tree（全乔木属级共衍征——检4 Pyrus/检13 Dioscorea 单态宪章化先例，预检 Trees 描述主导）",
+   "calibrated": "单态：tree（与 generic 一致——趋同；若意外多态如实判失配）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/elliptic/rhombic/triangular/oblong 桦叶变异带）",
+   "calibrated": "剧目：2-3 态（桦叶 ovate-rhombic 变异为主——温和分歧：generic ≥3 vs calibrated 2-3；判定阈值 generic len≥3 / calibrated 2≤len≤3）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异，预检 29 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（树高 8-40m 谱）",
+   "calibrated": "剧目：OU（趋同；预检 height 31/32 充足）"
+  }
+ }
+}

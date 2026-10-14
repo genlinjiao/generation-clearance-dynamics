@@ -1,0 +1,215 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检9 词典扩到 30 行（E 类/茎顶/时序批次）",
+ "rows": [
+  {
+   "id": "R26",
+   "entry": "SEP1（E 类 MADS 花器官身份）",
+   "at_id": "AT5G15800",
+   "display": "SEP1",
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 四重保留）",
+   "mode": "wgd_passenger",
+   "param": "花器官身份逻辑（MADS 四元体）",
+   "n_species": 70,
+   "copy_range": [
+    1,
+    6
+   ],
+   "single_frac": 0.5,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "physcomitrium_patens",
+      6
+     ],
+     [
+      "helianthus_annuus",
+      5
+     ],
+     [
+      "juglans_regia",
+      5
+     ]
+    ],
+    "median_bp_rel_rank": 0.48,
+    "recent_polyploid": [
+     "helianthus_annuus"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（bp 位次臂）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R27",
+   "entry": "SEP4（E 类 MADS 花器官身份）",
+   "at_id": "AT2G03710",
+   "display": "SEP4",
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 保留）",
+   "mode": "wgd_passenger",
+   "param": "花器官身份逻辑",
+   "n_species": 92,
+   "copy_range": [
+    1,
+    21
+   ],
+   "single_frac": 0.53,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "triticum_spelta",
+      21
+     ],
+     [
+      "triticum_aestivum",
+      20
+     ]
+    ],
+    "median_bp_rel_rank": 1.0,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['triticum_spelta', 'triticum_aestivum']）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R28",
+   "entry": "WUS（茎顶干细胞维持开关）",
+   "at_id": "AT2G17950",
+   "display": "WUS",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域+CLV 反馈定位）",
+   "mode": "narrow_spectrum",
+   "param": "茎顶干细胞图式（CLV-WUS 反馈域）",
+   "n_species": 98,
+   "copy_range": [
+    1,
+    5
+   ],
+   "single_frac": 0.65,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "brassica_napus",
+      5
+     ],
+     [
+      "olea_europaea",
+      5
+     ]
+    ],
+    "median_bp_rel_rank": 0.7,
+    "recent_polyploid": [
+     "brassica_napus"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['brassica_napus']）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R29",
+   "entry": "TFL1（开花时序）",
+   "at_id": "AT5G03840",
+   "display": "TFL1",
+   "law_stratum": 3,
+   "carrier_lit": "3（表达位点是承载：花序分生组织 vs 花分生组织）",
+   "mode": "narrow_spectrum",
+   "param": "开花时序（花序维持）",
+   "n_species": 107,
+   "copy_range": [
+    1,
+    12
+   ],
+   "single_frac": 0.28,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "saccharum_spontaneum",
+      12
+     ],
+     [
+      "triticum_spelta",
+      9
+     ],
+     [
+      "triticum_aestivum",
+      9
+     ],
+     [
+      "echinochloa_crusgalli",
+      11
+     ]
+    ],
+    "median_bp_rel_rank": 0.9,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['triticum_spelta', 'triticum_aestivum']）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R30",
+   "entry": "TCP4（CIN 类叶形图案）",
+   "at_id": "AT3G15030",
+   "display": "TCP4",
+   "law_stratum": 3,
+   "carrier_lit": "3（生长调控表达域）",
+   "mode": "wgd_passenger",
+   "param": "叶形图式（CIN 类生长调控）",
+   "n_species": 64,
+   "copy_range": [
+    1,
+    6
+   ],
+   "single_frac": 0.52,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "fraxinus_excelsior",
+      5
+     ],
+     [
+      "brassica_juncea",
+      6
+     ],
+     [
+      "brassica_napus",
+      6
+     ],
+     [
+      "olea_europaea",
+      6
+     ]
+    ],
+    "median_bp_rel_rank": 0.69,
+    "recent_polyploid": [
+     "brassica_napus"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  }
+ ],
+ "summary": {
+  "new": 5,
+  "consistent": 4,
+  "bad": 1,
+  "table_total": 30
+ },
+ "verdict": "PARTIAL/FAIL"
+}

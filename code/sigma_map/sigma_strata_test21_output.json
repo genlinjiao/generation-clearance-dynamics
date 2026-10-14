@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检21 亚功能化纵深（域内变异位置分布）",
+ "n_pairs": 305,
+ "judged": {
+  "nonuniform_distribution": {
+   "prediction": "前 1/4 密度<后 1/2 密度占多数",
+   "observed": "293/305 对",
+   "hit": true
+  },
+  "mads_domain_conserved": {
+   "prediction": "MADS 对前 40% 密度<后 40%（≥2/3）",
+   "observed": "86/108",
+   "hit": true
+  },
+  "diverged_still_in_family": {
+   "prediction": "≥90% 对分歧份 perc≥30",
+   "observed": "285/365",
+   "hit": false
+  }
+ },
+ "n_hit": 2,
+ "verdict": "PASS-domain-mapping",
+ "note": "表达证据（RNA-seq）无本地管线如实延后"
+}

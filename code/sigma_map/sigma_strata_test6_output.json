@@ -1,0 +1,1578 @@
+{
+ "date": "2026-10-11",
+ "test": "族1检6 CYCLOIDEA 谱系级策展（TCP OG + 参考建树）",
+ "tcp_ogs": {
+  "OG0000693": [
+   "AT4G18390"
+  ],
+  "OG0005315": [
+   "AT5G08070",
+   "AT5G60970"
+  ],
+  "OG0005385": [
+   "AT3G27010"
+  ],
+  "OG0007012": [
+   "AT1G67260"
+  ],
+  "OG0008637": [
+   "AT1G53230",
+   "AT3G15030"
+  ],
+  "OG0008802": [
+   "AT1G68800"
+  ],
+  "OG0010196": [
+   "AT1G69690"
+  ],
+  "OG0010801": [
+   "AT5G08330"
+  ],
+  "OG0012268": [
+   "AT2G31070"
+  ],
+  "OG0014814": [
+   "AT1G58100"
+  ]
+ },
+ "cyc2_clade_size": 91,
+ "cyc2_spectrum": {
+  "AT": 7,
+  "FRVE": 3,
+  "MDOM": 11,
+  "MSYL": 11,
+  "PAVIUM": 5,
+  "PBRET": 11,
+  "PCOMM": 9,
+  "PDULCIS": 7,
+  "PMUME": 5,
+  "PPER": 11,
+  "RCHIN": 6,
+  "RRUGO": 5
+ },
+ "rows": [
+  {
+   "seq": "AT|AT4G18390",
+   "pid_cyc": 0.272,
+   "pid_cin": 0.387,
+   "pid_heann_max": 0.297,
+   "assigned": "other"
+  },
+  {
+   "seq": "FRVE|XP_004293547",
+   "pid_cyc": 0.266,
+   "pid_cin": 0.378,
+   "pid_heann_max": 0.275,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD05G0236500",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.361,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD10G0217800",
+   "pid_cyc": 0.268,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.266,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050107347",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050107348",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050107350",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146869",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146870",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146872",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146873",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146874",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050146876",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_084509305",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_084519395",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_084519396",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.264,
+   "assigned": "other"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0003135",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.378,
+   "pid_heann_max": 0.282,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009360918",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.376,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009360919",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.376,
+   "pid_heann_max": 0.269,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_048438129",
+   "pid_cyc": 0.269,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.266,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068320432",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068320433",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068320434",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068320435",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068324893",
+   "pid_cyc": 0.277,
+   "pid_cin": 0.376,
+   "pid_heann_max": 0.27,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068324894",
+   "pid_cyc": 0.277,
+   "pid_cin": 0.376,
+   "pid_heann_max": 0.27,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068324895",
+   "pid_cyc": 0.277,
+   "pid_cin": 0.376,
+   "pid_heann_max": 0.27,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088550010",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088550011",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088550012",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088550013",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088550014",
+   "pid_cyc": 0.264,
+   "pid_cin": 0.363,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA15031",
+   "pid_cyc": 0.214,
+   "pid_cin": 0.293,
+   "pid_heann_max": 0.286,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA32561",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.361,
+   "pid_heann_max": 0.275,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA32562",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.374,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA33389",
+   "pid_cyc": 0.281,
+   "pid_cin": 0.429,
+   "pid_heann_max": 0.298,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA38426",
+   "pid_cyc": 0.281,
+   "pid_cin": 0.429,
+   "pid_heann_max": 0.298,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008225508",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008225509",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008225510",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008225511",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_016648675",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_088904350",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_088904351",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.375,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI16456",
+   "pid_cyc": 0.346,
+   "pid_cin": 0.426,
+   "pid_heann_max": 0.333,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11031",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11033",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11034",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11029",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11032",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI11030",
+   "pid_cyc": 0.29,
+   "pid_cin": 0.367,
+   "pid_heann_max": 0.279,
+   "assigned": "other"
+  },
+  {
+   "seq": "RCHIN|PRQ29494",
+   "pid_cyc": 0.253,
+   "pid_cin": 0.368,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062012706",
+   "pid_cyc": 0.262,
+   "pid_cin": 0.357,
+   "pid_heann_max": 0.272,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062012707",
+   "pid_cyc": 0.262,
+   "pid_cin": 0.357,
+   "pid_heann_max": 0.272,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062012708",
+   "pid_cyc": 0.262,
+   "pid_cin": 0.357,
+   "pid_heann_max": 0.272,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT5G08070",
+   "pid_cyc": 0.302,
+   "pid_cin": 0.333,
+   "pid_heann_max": 0.293,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT5G60970",
+   "pid_cyc": 0.253,
+   "pid_cin": 0.305,
+   "pid_heann_max": 0.274,
+   "assigned": "other"
+  },
+  {
+   "seq": "FRVE|XP_004301109",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.306,
+   "pid_heann_max": 0.255,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD06G0187300",
+   "pid_cyc": 0.227,
+   "pid_cin": 0.306,
+   "pid_heann_max": 0.275,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD14G0184800",
+   "pid_cyc": 0.22,
+   "pid_cin": 0.312,
+   "pid_heann_max": 0.284,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050115654",
+   "pid_cyc": 0.323,
+   "pid_cin": 0.404,
+   "pid_heann_max": 0.3,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050122134",
+   "pid_cyc": 0.22,
+   "pid_cin": 0.312,
+   "pid_heann_max": 0.284,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050150430",
+   "pid_cyc": 0.227,
+   "pid_cin": 0.305,
+   "pid_heann_max": 0.276,
+   "assigned": "other"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0000358",
+   "pid_cyc": 0.229,
+   "pid_cin": 0.305,
+   "pid_heann_max": 0.254,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009338119",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.31,
+   "pid_heann_max": 0.28,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_048445791",
+   "pid_cyc": 0.219,
+   "pid_cin": 0.309,
+   "pid_heann_max": 0.267,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068307198",
+   "pid_cyc": 0.229,
+   "pid_cin": 0.31,
+   "pid_heann_max": 0.28,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088551511",
+   "pid_cyc": 0.225,
+   "pid_cin": 0.312,
+   "pid_heann_max": 0.273,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA27638",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.293,
+   "pid_heann_max": 0.26,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008240002",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.297,
+   "pid_heann_max": 0.26,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008240003",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.297,
+   "pid_heann_max": 0.26,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI08888",
+   "pid_cyc": 0.224,
+   "pid_cin": 0.304,
+   "pid_heann_max": 0.28,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI08887",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.297,
+   "pid_heann_max": 0.26,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI08886",
+   "pid_cyc": 0.223,
+   "pid_cin": 0.297,
+   "pid_heann_max": 0.26,
+   "assigned": "other"
+  },
+  {
+   "seq": "RCHIN|PRQ16347",
+   "pid_cyc": 0.231,
+   "pid_cin": 0.302,
+   "pid_heann_max": 0.261,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062029488",
+   "pid_cyc": 0.231,
+   "pid_cin": 0.302,
+   "pid_heann_max": 0.261,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062029489",
+   "pid_cyc": 0.231,
+   "pid_cin": 0.302,
+   "pid_heann_max": 0.261,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062029490",
+   "pid_cyc": 0.231,
+   "pid_cin": 0.302,
+   "pid_heann_max": 0.261,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT3G27010",
+   "pid_cyc": 0.211,
+   "pid_cin": 0.203,
+   "pid_heann_max": 0.245,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "FRVE|XP_004304531",
+   "pid_cyc": 0.219,
+   "pid_cin": 0.194,
+   "pid_heann_max": 0.255,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD17G0002500",
+   "pid_cyc": 0.228,
+   "pid_cin": 0.187,
+   "pid_heann_max": 0.253,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD09G0007400",
+   "pid_cyc": 0.225,
+   "pid_cin": 0.186,
+   "pid_heann_max": 0.245,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD13G0109400",
+   "pid_cyc": 0.268,
+   "pid_cin": 0.237,
+   "pid_heann_max": 0.268,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050116981",
+   "pid_cyc": 0.268,
+   "pid_cin": 0.235,
+   "pid_heann_max": 0.268,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0000555",
+   "pid_cyc": 0.24,
+   "pid_cin": 0.211,
+   "pid_heann_max": 0.266,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0001080",
+   "pid_cyc": 0.241,
+   "pid_cin": 0.187,
+   "pid_heann_max": 0.272,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009343128",
+   "pid_cyc": 0.268,
+   "pid_cin": 0.238,
+   "pid_heann_max": 0.264,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009346779",
+   "pid_cyc": 0.221,
+   "pid_cin": 0.186,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_018500255",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.19,
+   "pid_heann_max": 0.255,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068333754",
+   "pid_cyc": 0.268,
+   "pid_cin": 0.238,
+   "pid_heann_max": 0.264,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068336711",
+   "pid_cyc": 0.229,
+   "pid_cin": 0.181,
+   "pid_heann_max": 0.25,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA19971",
+   "pid_cyc": 0.233,
+   "pid_cin": 0.211,
+   "pid_heann_max": 0.258,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA26823",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.196,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PMUME|XP_008231091",
+   "pid_cyc": 0.231,
+   "pid_cin": 0.198,
+   "pid_heann_max": 0.277,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI29916",
+   "pid_cyc": 0.233,
+   "pid_cin": 0.211,
+   "pid_heann_max": 0.258,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI19973",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.196,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI19971",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.196,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI19972",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.196,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI19974",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.196,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ54300",
+   "pid_cyc": 0.23,
+   "pid_cin": 0.189,
+   "pid_heann_max": 0.252,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RRUGO|XP_062010381",
+   "pid_cyc": 0.226,
+   "pid_cin": 0.189,
+   "pid_heann_max": 0.252,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT1G67260",
+   "pid_cyc": 0.403,
+   "pid_cin": 0.28,
+   "pid_heann_max": 0.385,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|mRNA_MD17G0065100",
+   "pid_cyc": 0.429,
+   "pid_cin": 0.292,
+   "pid_heann_max": 0.382,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD09G0074200",
+   "pid_cyc": 0.484,
+   "pid_cin": 0.312,
+   "pid_heann_max": 0.457,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050103289",
+   "pid_cyc": 0.401,
+   "pid_cin": 0.282,
+   "pid_heann_max": 0.381,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050103290",
+   "pid_cyc": 0.401,
+   "pid_cin": 0.282,
+   "pid_heann_max": 0.38,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050103291",
+   "pid_cyc": 0.402,
+   "pid_cin": 0.286,
+   "pid_heann_max": 0.382,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050103292",
+   "pid_cyc": 0.398,
+   "pid_cin": 0.282,
+   "pid_heann_max": 0.385,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050134086",
+   "pid_cyc": 0.412,
+   "pid_cin": 0.287,
+   "pid_heann_max": 0.376,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0000618",
+   "pid_cyc": 0.401,
+   "pid_cin": 0.283,
+   "pid_heann_max": 0.401,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009349286",
+   "pid_cyc": 0.41,
+   "pid_cin": 0.291,
+   "pid_heann_max": 0.392,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009357031",
+   "pid_cyc": 0.398,
+   "pid_cin": 0.282,
+   "pid_heann_max": 0.386,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068334328",
+   "pid_cyc": 0.393,
+   "pid_cin": 0.282,
+   "pid_heann_max": 0.384,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068345504",
+   "pid_cyc": 0.41,
+   "pid_cin": 0.291,
+   "pid_heann_max": 0.393,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA19053",
+   "pid_cyc": 0.405,
+   "pid_cin": 0.283,
+   "pid_heann_max": 0.396,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PMUME|XP_088905741",
+   "pid_cyc": 0.411,
+   "pid_cin": 0.288,
+   "pid_heann_max": 0.407,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI18800",
+   "pid_cyc": 0.401,
+   "pid_cin": 0.285,
+   "pid_heann_max": 0.396,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ56906",
+   "pid_cyc": 0.42,
+   "pid_cin": 0.288,
+   "pid_heann_max": 0.39,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ53141",
+   "pid_cyc": 0.416,
+   "pid_cin": 0.293,
+   "pid_heann_max": 0.399,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RRUGO|XP_062009666",
+   "pid_cyc": 0.411,
+   "pid_cin": 0.288,
+   "pid_heann_max": 0.39,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT1G53230",
+   "pid_cyc": 0.309,
+   "pid_cin": 1.0,
+   "pid_heann_max": 0.324,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT3G15030",
+   "pid_cyc": 0.316,
+   "pid_cin": 0.744,
+   "pid_heann_max": 0.346,
+   "assigned": "other"
+  },
+  {
+   "seq": "FRVE|XP_004294116",
+   "pid_cyc": 0.28,
+   "pid_cin": 0.562,
+   "pid_heann_max": 0.298,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD11G0208700",
+   "pid_cyc": 0.274,
+   "pid_cin": 0.581,
+   "pid_heann_max": 0.311,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|mRNA_MD03G0196800",
+   "pid_cyc": 0.267,
+   "pid_cin": 0.588,
+   "pid_heann_max": 0.3,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050137929",
+   "pid_cyc": 0.272,
+   "pid_cin": 0.588,
+   "pid_heann_max": 0.306,
+   "assigned": "other"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0002264",
+   "pid_cyc": 0.289,
+   "pid_cin": 0.581,
+   "pid_heann_max": 0.309,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009335205",
+   "pid_cyc": 0.265,
+   "pid_cin": 0.581,
+   "pid_heann_max": 0.288,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009340343",
+   "pid_cyc": 0.27,
+   "pid_cin": 0.57,
+   "pid_heann_max": 0.307,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088546822",
+   "pid_cyc": 0.265,
+   "pid_cin": 0.578,
+   "pid_heann_max": 0.288,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA16617",
+   "pid_cyc": 0.285,
+   "pid_cin": 0.571,
+   "pid_heann_max": 0.301,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008226457",
+   "pid_cyc": 0.285,
+   "pid_cin": 0.567,
+   "pid_heann_max": 0.301,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI12552",
+   "pid_cyc": 0.28,
+   "pid_cin": 0.573,
+   "pid_heann_max": 0.301,
+   "assigned": "other"
+  },
+  {
+   "seq": "RCHIN|PRQ31080",
+   "pid_cyc": 0.286,
+   "pid_cin": 0.572,
+   "pid_heann_max": 0.306,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062011530",
+   "pid_cyc": 0.302,
+   "pid_cin": 0.571,
+   "pid_heann_max": 0.308,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT1G68800",
+   "pid_cyc": 0.365,
+   "pid_cin": 0.339,
+   "pid_heann_max": 0.413,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "FRVE|XP_004298309",
+   "pid_cyc": 0.4,
+   "pid_cin": 0.284,
+   "pid_heann_max": 0.391,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD13G0041800",
+   "pid_cyc": 0.412,
+   "pid_cin": 0.281,
+   "pid_heann_max": 0.466,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD16G0043700",
+   "pid_cyc": 0.392,
+   "pid_cin": 0.295,
+   "pid_heann_max": 0.441,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050117070",
+   "pid_cyc": 0.412,
+   "pid_cin": 0.281,
+   "pid_heann_max": 0.466,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050132499",
+   "pid_cyc": 0.392,
+   "pid_cin": 0.295,
+   "pid_heann_max": 0.441,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0003685",
+   "pid_cyc": 0.419,
+   "pid_cin": 0.288,
+   "pid_heann_max": 0.453,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009336654",
+   "pid_cyc": 0.412,
+   "pid_cin": 0.286,
+   "pid_heann_max": 0.466,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_018503443",
+   "pid_cyc": 0.392,
+   "pid_cin": 0.3,
+   "pid_heann_max": 0.437,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_048428207",
+   "pid_cyc": 0.43,
+   "pid_cin": 0.294,
+   "pid_heann_max": 0.466,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068331995",
+   "pid_cyc": 0.408,
+   "pid_cin": 0.286,
+   "pid_heann_max": 0.466,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_088543937",
+   "pid_cyc": 0.392,
+   "pid_cin": 0.305,
+   "pid_heann_max": 0.441,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA17899",
+   "pid_cyc": 0.415,
+   "pid_cin": 0.277,
+   "pid_heann_max": 0.449,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA17900",
+   "pid_cyc": 0.415,
+   "pid_cin": 0.277,
+   "pid_heann_max": 0.449,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PMUME|XP_008243405",
+   "pid_cyc": 0.419,
+   "pid_cin": 0.273,
+   "pid_heann_max": 0.449,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI31295",
+   "pid_cyc": 0.439,
+   "pid_cin": 0.313,
+   "pid_heann_max": 0.476,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ40431",
+   "pid_cyc": 0.397,
+   "pid_cin": 0.276,
+   "pid_heann_max": 0.418,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RRUGO|XP_061994787",
+   "pid_cyc": 0.402,
+   "pid_cin": 0.274,
+   "pid_heann_max": 0.423,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT1G69690",
+   "pid_cyc": 0.271,
+   "pid_cin": 0.245,
+   "pid_heann_max": 0.266,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "FRVE|XP_004297311",
+   "pid_cyc": 0.207,
+   "pid_cin": 0.217,
+   "pid_heann_max": 0.214,
+   "assigned": "other"
+  },
+  {
+   "seq": "FRVE|XP_004297312",
+   "pid_cyc": 0.214,
+   "pid_cin": 0.22,
+   "pid_heann_max": 0.219,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD13G0065100",
+   "pid_cyc": 0.222,
+   "pid_cin": 0.219,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD16G0066600",
+   "pid_cyc": 0.227,
+   "pid_cin": 0.215,
+   "pid_heann_max": 0.243,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050120028",
+   "pid_cyc": 0.222,
+   "pid_cin": 0.219,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_050133277",
+   "pid_cyc": 0.232,
+   "pid_cin": 0.215,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0000220",
+   "pid_cyc": 0.232,
+   "pid_cin": 0.195,
+   "pid_heann_max": 0.22,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_009360352",
+   "pid_cyc": 0.216,
+   "pid_cin": 0.224,
+   "pid_heann_max": 0.232,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_048441273",
+   "pid_cyc": 0.232,
+   "pid_cin": 0.215,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068327688",
+   "pid_cyc": 0.232,
+   "pid_cin": 0.215,
+   "pid_heann_max": 0.238,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068333612",
+   "pid_cyc": 0.216,
+   "pid_cin": 0.218,
+   "pid_heann_max": 0.232,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088539376",
+   "pid_cyc": 0.216,
+   "pid_cin": 0.218,
+   "pid_heann_max": 0.232,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA20466",
+   "pid_cyc": 0.226,
+   "pid_cin": 0.195,
+   "pid_heann_max": 0.218,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PMUME|XP_008221641",
+   "pid_cyc": 0.226,
+   "pid_cin": 0.195,
+   "pid_heann_max": 0.218,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI30787",
+   "pid_cyc": 0.232,
+   "pid_cin": 0.195,
+   "pid_heann_max": 0.218,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ40804",
+   "pid_cyc": 0.212,
+   "pid_cin": 0.202,
+   "pid_heann_max": 0.218,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RRUGO|XP_061991804",
+   "pid_cyc": 0.212,
+   "pid_cin": 0.202,
+   "pid_heann_max": 0.218,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT5G23280",
+   "pid_cyc": 0.254,
+   "pid_cin": 0.21,
+   "pid_heann_max": 0.267,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT5G08330",
+   "pid_cyc": 0.276,
+   "pid_cin": 0.23,
+   "pid_heann_max": 0.286,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "FRVE|XP_004301414",
+   "pid_cyc": 0.241,
+   "pid_cin": 0.197,
+   "pid_heann_max": 0.264,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD13G0207700",
+   "pid_cyc": 0.239,
+   "pid_cin": 0.188,
+   "pid_heann_max": 0.277,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD16G0208500",
+   "pid_cyc": 0.244,
+   "pid_cin": 0.19,
+   "pid_heann_max": 0.284,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MSYL|XP_084514590",
+   "pid_cyc": 0.244,
+   "pid_cin": 0.191,
+   "pid_heann_max": 0.284,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_048423721",
+   "pid_cyc": 0.237,
+   "pid_cin": 0.187,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PBRET|XP_048447968",
+   "pid_cyc": 0.244,
+   "pid_cin": 0.199,
+   "pid_heann_max": 0.284,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068326726",
+   "pid_cyc": 0.244,
+   "pid_cin": 0.2,
+   "pid_heann_max": 0.284,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PCOMM|XP_068332915",
+   "pid_cyc": 0.237,
+   "pid_cin": 0.187,
+   "pid_heann_max": 0.275,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PDULCIS|VVA22213",
+   "pid_cyc": 0.25,
+   "pid_cin": 0.209,
+   "pid_heann_max": 0.274,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PMUME|XP_088901085",
+   "pid_cyc": 0.248,
+   "pid_cin": 0.208,
+   "pid_heann_max": 0.279,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI27148",
+   "pid_cyc": 0.25,
+   "pid_cin": 0.209,
+   "pid_heann_max": 0.274,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI27149",
+   "pid_cyc": 0.25,
+   "pid_cin": 0.209,
+   "pid_heann_max": 0.274,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "PPER|ONI27147",
+   "pid_cyc": 0.25,
+   "pid_cin": 0.209,
+   "pid_heann_max": 0.274,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RCHIN|PRQ37082",
+   "pid_cyc": 0.239,
+   "pid_cin": 0.189,
+   "pid_heann_max": 0.264,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "RRUGO|XP_061992232",
+   "pid_cyc": 0.239,
+   "pid_cin": 0.194,
+   "pid_heann_max": 0.264,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "AT|AT2G31070",
+   "pid_cyc": 0.331,
+   "pid_cin": 0.496,
+   "pid_heann_max": 0.331,
+   "assigned": "other"
+  },
+  {
+   "seq": "FRVE|XP_004303161",
+   "pid_cyc": 0.327,
+   "pid_cin": 0.537,
+   "pid_heann_max": 0.308,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD17G0200100",
+   "pid_cyc": 0.296,
+   "pid_cin": 0.559,
+   "pid_heann_max": 0.297,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|CDS_MD09G0201000",
+   "pid_cyc": 0.284,
+   "pid_cin": 0.557,
+   "pid_heann_max": 0.287,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050134384",
+   "pid_cyc": 0.296,
+   "pid_cin": 0.559,
+   "pid_heann_max": 0.297,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050160520",
+   "pid_cyc": 0.284,
+   "pid_cin": 0.557,
+   "pid_heann_max": 0.287,
+   "assigned": "other"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0001340",
+   "pid_cyc": 0.279,
+   "pid_cin": 0.535,
+   "pid_heann_max": 0.277,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_009357156",
+   "pid_cyc": 0.292,
+   "pid_cin": 0.561,
+   "pid_heann_max": 0.289,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068304085",
+   "pid_cyc": 0.294,
+   "pid_cin": 0.559,
+   "pid_heann_max": 0.301,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068334232",
+   "pid_cyc": 0.292,
+   "pid_cin": 0.555,
+   "pid_heann_max": 0.295,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA36406",
+   "pid_cyc": 0.279,
+   "pid_cin": 0.539,
+   "pid_heann_max": 0.283,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI16844",
+   "pid_cyc": 0.279,
+   "pid_cin": 0.536,
+   "pid_heann_max": 0.283,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI16846",
+   "pid_cyc": 0.279,
+   "pid_cin": 0.536,
+   "pid_heann_max": 0.283,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI16845",
+   "pid_cyc": 0.279,
+   "pid_cin": 0.536,
+   "pid_heann_max": 0.283,
+   "assigned": "other"
+  },
+  {
+   "seq": "RCHIN|PRQ50062",
+   "pid_cyc": 0.308,
+   "pid_cin": 0.535,
+   "pid_heann_max": 0.308,
+   "assigned": "other"
+  },
+  {
+   "seq": "RRUGO|XP_062007727",
+   "pid_cyc": 0.314,
+   "pid_cin": 0.545,
+   "pid_heann_max": 0.316,
+   "assigned": "other"
+  },
+  {
+   "seq": "AT|AT1G58100",
+   "pid_cyc": 0.245,
+   "pid_cin": 0.236,
+   "pid_heann_max": 0.259,
+   "assigned": "CYC2"
+  },
+  {
+   "seq": "MDOM|CDS_MD15G0365500",
+   "pid_cyc": 0.206,
+   "pid_cin": 0.21,
+   "pid_heann_max": 0.241,
+   "assigned": "other"
+  },
+  {
+   "seq": "MDOM|mRNA_MD08G0199900",
+   "pid_cyc": 0.196,
+   "pid_cin": 0.21,
+   "pid_heann_max": 0.242,
+   "assigned": "other"
+  },
+  {
+   "seq": "MSYL|XP_050125228",
+   "pid_cyc": 0.191,
+   "pid_cin": 0.207,
+   "pid_heann_max": 0.24,
+   "assigned": "other"
+  },
+  {
+   "seq": "PAVIUM|Pav_sc0001196",
+   "pid_cyc": 0.12,
+   "pid_cin": 0.17,
+   "pid_heann_max": 0.197,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_048437633",
+   "pid_cyc": 0.196,
+   "pid_cin": 0.21,
+   "pid_heann_max": 0.247,
+   "assigned": "other"
+  },
+  {
+   "seq": "PBRET|XP_048443332",
+   "pid_cyc": 0.191,
+   "pid_cin": 0.211,
+   "pid_heann_max": 0.24,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068313753",
+   "pid_cyc": 0.196,
+   "pid_cin": 0.213,
+   "pid_heann_max": 0.247,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_068344408",
+   "pid_cyc": 0.196,
+   "pid_cin": 0.213,
+   "pid_heann_max": 0.238,
+   "assigned": "other"
+  },
+  {
+   "seq": "PCOMM|XP_088542746",
+   "pid_cyc": 0.196,
+   "pid_cin": 0.213,
+   "pid_heann_max": 0.238,
+   "assigned": "other"
+  },
+  {
+   "seq": "PDULCIS|VVA24311",
+   "pid_cyc": 0.199,
+   "pid_cin": 0.213,
+   "pid_heann_max": 0.251,
+   "assigned": "other"
+  },
+  {
+   "seq": "PMUME|XP_008218751",
+   "pid_cyc": 0.197,
+   "pid_cin": 0.209,
+   "pid_heann_max": 0.246,
+   "assigned": "other"
+  },
+  {
+   "seq": "PPER|ONI36226",
+   "pid_cyc": 0.194,
+   "pid_cin": 0.214,
+   "pid_heann_max": 0.247,
+   "assigned": "other"
+  }
+ ],
+ "heann_note": "Helianthus RefSeq 注释 CYCLOIDEA-like 38 条（Asterales CYC2-clade 扩张，文献已知）——参考集不计入物种谱",
+ "sanity": "AT TCP1（CYC2-clade 已知代表）被相对判据恢复为 CYC2",
+ "verdict": "DESCRIPTIVE（花对称锚点 R16 谱系级策展完成——律层 3 描述行）",
+ "honest_note": "相对判据（更近 CYC 而非 CIN 参考）为 L4 归属；等位级与功能验证留待"
+}

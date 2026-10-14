@@ -1,0 +1,475 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检18 谱系带现象族扩展（串联带全家族普查）",
+ "n_genes": 40,
+ "band_matrix": {
+  "other": {
+   "SHY2/IAA14": 6,
+   "IAA12": 2,
+   "SEP3": 2,
+   "TCP24": 4,
+   "ARF6": 11,
+   "PHV": 2,
+   "KAN2": 2,
+   "TCP3": 4,
+   "TCP1": 12,
+   "AP1": 12,
+   "TCP15": 2,
+   "AGL12": 2,
+   "VND7": 6,
+   "PIN1": 12,
+   "SEP4": 2,
+   "WUS": 9,
+   "SVP": 10,
+   "ARF5": 10,
+   "PHB": 2,
+   "SOC1": 10,
+   "MUTE": 2,
+   "TCP4": 4,
+   "AP3": 12,
+   "BP": 29,
+   "IAA1": 6,
+   "AG": 4,
+   "AP2": 5,
+   "TFL1": 16,
+   "TCP17": 10,
+   "KAN1": 4,
+   "PI": 18,
+   "IAA28": 14,
+   "ARF8": 7,
+   "SPCH": 4,
+   "REV": 4,
+   "LFY": 2
+  },
+  "Solanaceae": {
+   "SHY2/IAA14": 10,
+   "TCP24": 6,
+   "KAN2": 2,
+   "TCP3": 8,
+   "TCP1": 6,
+   "AP1": 2,
+   "AGL12": 2,
+   "VND7": 2,
+   "SEP4": 7,
+   "SVP": 2,
+   "SOC1": 6,
+   "TCP4": 8,
+   "IAA1": 10,
+   "AG": 2,
+   "AP2": 12,
+   "TCP17": 8,
+   "SEP1": 4,
+   "PI": 6,
+   "ARF8": 6
+  },
+  "Convolvulaceae": {
+   "SHY2/IAA14": 3,
+   "SEP3": 2,
+   "TCP24": 2,
+   "TCP3": 2,
+   "AP1": 2,
+   "PIN1": 3,
+   "SVP": 2,
+   "ARF5": 2,
+   "SOC1": 2,
+   "TCP4": 2,
+   "AP3": 2,
+   "BP": 2,
+   "IAA1": 3,
+   "AP2": 2,
+   "TFL1": 3,
+   "PI": 2,
+   "ARF8": 2,
+   "SPCH": 2,
+   "REV": 2
+  },
+  "Poaceae": {
+   "IAA12": 100,
+   "SEP3": 35,
+   "TCP24": 23,
+   "ARF6": 56,
+   "PHV": 2,
+   "TCP1": 57,
+   "AP1": 59,
+   "AGL12": 54,
+   "VND7": 45,
+   "PIN1": 37,
+   "SEP4": 36,
+   "SVP": 54,
+   "ARF5": 79,
+   "PHB": 2,
+   "AP3": 11,
+   "BP": 119,
+   "ATHB8": 2,
+   "AP2": 40,
+   "TFL1": 71,
+   "FLC": 18,
+   "KAN1": 24,
+   "PI": 31,
+   "IAA28": 87,
+   "ARF8": 8,
+   "SPCH": 24,
+   "REV": 35
+  },
+  "Amborellales": {
+   "SEP3": 2,
+   "AP3": 2
+  },
+  "non-eudicot": {
+   "SEP3": 2,
+   "TCP24": 2,
+   "KAN2": 2,
+   "TCP15": 2,
+   "VND7": 8,
+   "PIN1": 9,
+   "SEP4": 2,
+   "MUTE": 2,
+   "UNK-AT3G24140": 2,
+   "BP": 4,
+   "AP2": 2,
+   "TFL1": 2,
+   "SEP1": 2,
+   "KAN1": 2,
+   "SPCH": 2
+  },
+  "Cucurbitaceae": {
+   "TCP24": 6,
+   "ARF6": 6,
+   "TCP1": 6,
+   "PIN1": 6,
+   "AG": 2,
+   "AP2": 6,
+   "TFL1": 6,
+   "TCP17": 6
+  },
+  "Fabaceae": {
+   "TCP24": 5,
+   "ARF6": 3,
+   "KAN2": 3,
+   "TCP3": 3,
+   "TCP1": 4,
+   "AP1": 3,
+   "VND7": 2,
+   "PIN1": 4,
+   "WUS": 3,
+   "SVP": 2,
+   "ARF5": 2,
+   "TCP4": 3,
+   "BP": 3,
+   "AG": 3,
+   "ATHB8": 2,
+   "AP2": 4,
+   "TFL1": 3,
+   "TCP17": 3,
+   "SEP1": 2,
+   "KAN1": 3,
+   "PI": 3,
+   "IAA28": 4,
+   "ARF8": 3,
+   "SPCH": 2,
+   "LFY": 3
+  },
+  "Rosaceae": {
+   "TCP1": 2,
+   "WUS": 3,
+   "ARF5": 2,
+   "AP2": 2,
+   "PI": 2
+  },
+  "Fagales": {
+   "WUS": 2,
+   "AP3": 2,
+   "AG": 2,
+   "PI": 2,
+   "LFY": 2
+  },
+  "Asteraceae": {
+   "ARF5": 3,
+   "SOC1": 2,
+   "AP3": 2,
+   "AG": 4,
+   "ATHB8": 2,
+   "AP2": 3,
+   "TCP17": 2,
+   "SEP1": 3,
+   "PI": 2,
+   "SPCH": 2
+  }
+ },
+ "band_width": {
+  "other": 36,
+  "Solanaceae": 19,
+  "Convolvulaceae": 19,
+  "Poaceae": 26,
+  "Amborellales": 2,
+  "non-eudicot": 15,
+  "Cucurbitaceae": 8,
+  "Fabaceae": 25,
+  "Rosaceae": 5,
+  "Fagales": 5,
+  "Asteraceae": 10
+ },
+ "band_pairs": {
+  "other": 263,
+  "Solanaceae": 109,
+  "Convolvulaceae": 42,
+  "Poaceae": 1109,
+  "Amborellales": 4,
+  "non-eudicot": 45,
+  "Cucurbitaceae": 44,
+  "Fabaceae": 75,
+  "Rosaceae": 11,
+  "Fagales": 10,
+  "Asteraceae": 25
+ },
+ "gene_frac": {
+  "SHY2/IAA14": 0.131,
+  "IAA12": 0.278,
+  "SEP3": 0.198,
+  "TCP24": 0.185,
+  "ARF6": 0.275,
+  "PHV": 0.059,
+  "KAN2": 0.091,
+  "TCP3": 0.125,
+  "TCP1": 0.288,
+  "AP1": 0.252,
+  "TCP15": 0.047,
+  "AGL12": 0.171,
+  "VND7": 0.228,
+  "PIN1": 0.248,
+  "SEP4": 0.13,
+  "WUS": 0.071,
+  "SVP": 0.241,
+  "ARF5": 0.248,
+  "PHB": 0.059,
+  "SOC1": 0.111,
+  "MUTE": 0.026,
+  "TCP4": 0.125,
+  "UNK-AT3G24140": 0.067,
+  "AP3": 0.142,
+  "BP": 0.28,
+  "IAA1": 0.125,
+  "AG": 0.108,
+  "ATHB8": 0.071,
+  "AP2": 0.291,
+  "TFL1": 0.29,
+  "TCP17": 0.189,
+  "FLC": 0.16,
+  "SEP1": 0.071,
+  "KAN1": 0.174,
+  "PI": 0.295,
+  "IAA28": 0.238,
+  "ARF8": 0.115,
+  "SPCH": 0.162,
+  "REV": 0.19,
+  "LFY": 0.041
+ },
+ "frac_sorted": [
+  [
+   "MUTE",
+   0.026
+  ],
+  [
+   "LFY",
+   0.041
+  ],
+  [
+   "TCP15",
+   0.047
+  ],
+  [
+   "PHV",
+   0.059
+  ],
+  [
+   "PHB",
+   0.059
+  ],
+  [
+   "UNK-AT3G24140",
+   0.067
+  ],
+  [
+   "WUS",
+   0.071
+  ],
+  [
+   "ATHB8",
+   0.071
+  ],
+  [
+   "SEP1",
+   0.071
+  ],
+  [
+   "KAN2",
+   0.091
+  ],
+  [
+   "AG",
+   0.108
+  ],
+  [
+   "SOC1",
+   0.111
+  ],
+  [
+   "ARF8",
+   0.115
+  ],
+  [
+   "TCP3",
+   0.125
+  ],
+  [
+   "TCP4",
+   0.125
+  ],
+  [
+   "IAA1",
+   0.125
+  ],
+  [
+   "SEP4",
+   0.13
+  ],
+  [
+   "SHY2/IAA14",
+   0.131
+  ],
+  [
+   "AP3",
+   0.142
+  ],
+  [
+   "FLC",
+   0.16
+  ],
+  [
+   "SPCH",
+   0.162
+  ],
+  [
+   "AGL12",
+   0.171
+  ],
+  [
+   "KAN1",
+   0.174
+  ],
+  [
+   "TCP24",
+   0.185
+  ],
+  [
+   "TCP17",
+   0.189
+  ],
+  [
+   "REV",
+   0.19
+  ],
+  [
+   "SEP3",
+   0.198
+  ],
+  [
+   "VND7",
+   0.228
+  ],
+  [
+   "IAA28",
+   0.238
+  ],
+  [
+   "SVP",
+   0.241
+  ],
+  [
+   "PIN1",
+   0.248
+  ],
+  [
+   "ARF5",
+   0.248
+  ],
+  [
+   "AP1",
+   0.252
+  ],
+  [
+   "ARF6",
+   0.275
+  ],
+  [
+   "IAA12",
+   0.278
+  ],
+  [
+   "BP",
+   0.28
+  ],
+  [
+   "TCP1",
+   0.288
+  ],
+  [
+   "TFL1",
+   0.29
+  ],
+  [
+   "AP2",
+   0.291
+  ],
+  [
+   "PI",
+   0.295
+  ]
+ ],
+ "judged": {
+  "band_family_width": {
+   "prediction": "宽度≥2 的带≥3 个",
+   "observed": {
+    "other": 36,
+    "Poaceae": 26,
+    "Fabaceae": 25,
+    "Solanaceae": 19,
+    "Convolvulaceae": 19,
+    "non-eudicot": 15,
+    "Asteraceae": 10,
+    "Cucurbitaceae": 8,
+    "Rosaceae": 5,
+    "Fagales": 5,
+    "Amborellales": 2
+   },
+   "hit": true
+  },
+  "e_class_floor": {
+   "prediction": "三 SEP 均处 tandem_frac 最低 1/3 分位",
+   "observed": {
+    "SEP1": 0.071,
+    "SEP4": 0.13,
+    "SEP3": 0.198
+   },
+   "ranks": [
+    8,
+    16,
+    26
+   ],
+   "hit": false
+  },
+  "band_concentration": {
+   "prediction": "top4 带承载≥50% 串联对",
+   "observed": {
+    "Poaceae": 1109,
+    "other": 263,
+    "Solanaceae": 109,
+    "Fabaceae": 75
+   },
+   "total_pairs": 1737,
+   "hit": true
+  }
+ },
+ "n_hit": 2,
+ "verdict": "PASS-band-census"
+}

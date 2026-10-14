@@ -1,0 +1,258 @@
+{
+ "date": "2026-10-11",
+ "test": "族3检1 潜行先行性（蔷薇科 5 属 11 种+AT，OrthoFinder -og）",
+ "release_side": "果型属级分化：Prunus 核果/Malus,Pyrus 梨果/Rosa 蔷薇果/Fragaria 聚合瘦果",
+ "all_og_baseline": {
+  "multi_genus": 8239,
+  "genus_specific": 11011,
+  "no_expansion": 8674,
+  "two_genus": 1607,
+  "maleae_only": 4701,
+  "total": 34232,
+  "maleae_only_frac": 0.137
+ },
+ "anchors": [
+  {
+   "family": "AP3",
+   "og": "OG0007237",
+   "level": "two_genus",
+   "elevated_genera": [
+    "prunus",
+    "rosa"
+   ],
+   "strong_latent": false,
+   "copies": {
+    "AT": 1,
+    "PPER": 7,
+    "PAVIUM": 1,
+    "PDULCIS": 3,
+    "PMUME": 1,
+    "MDOM": 1,
+    "MSYL": 1,
+    "PCOMM": 1,
+    "RCHIN": 1,
+    "RRUGO": 3,
+    "FRVE": 1
+   }
+  },
+  {
+   "family": "AG",
+   "og": "OG0000181",
+   "level": "multi_genus",
+   "elevated_genera": [
+    "prunus",
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "strong_latent": true,
+   "copies": {
+    "AT": 8,
+    "PPER": 5,
+    "PAVIUM": 2,
+    "PDULCIS": 4,
+    "PMUME": 7,
+    "MDOM": 4,
+    "MSYL": 16,
+    "PCOMM": 21,
+    "PBRET": 14,
+    "RCHIN": 2,
+    "RRUGO": 11,
+    "FRVE": 4
+   }
+  },
+  {
+   "family": "AP1",
+   "og": "OG0005568",
+   "level": "multi_genus",
+   "elevated_genera": [
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "strong_latent": true,
+   "copies": {
+    "AT": 4,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MDOM": 2,
+    "MSYL": 2,
+    "PCOMM": 4,
+    "PBRET": 4,
+    "RCHIN": 1,
+    "RRUGO": 2,
+    "FRVE": 1
+   }
+  },
+  {
+   "family": "PI",
+   "og": "OG0009000",
+   "level": "multi_genus",
+   "elevated_genera": [
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "strong_latent": true,
+   "copies": {
+    "AT": 2,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MSYL": 3,
+    "PCOMM": 1,
+    "PBRET": 2,
+    "RCHIN": 2,
+    "RRUGO": 3,
+    "FRVE": 2
+   }
+  },
+  {
+   "family": "FUL",
+   "og": "OG0002694",
+   "level": "multi_genus",
+   "elevated_genera": [
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "strong_latent": true,
+   "copies": {
+    "AT": 2,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 2,
+    "MDOM": 2,
+    "MSYL": 5,
+    "PCOMM": 6,
+    "PBRET": 9,
+    "RCHIN": 1,
+    "RRUGO": 2,
+    "FRVE": 1
+   }
+  },
+  {
+   "family": "SEP3",
+   "og": "OG0012607",
+   "level": "maleae_only",
+   "elevated_genera": [
+    "malus",
+    "pyrus"
+   ],
+   "strong_latent": false,
+   "copies": {
+    "AT": 1,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MDOM": 2,
+    "MSYL": 2,
+    "PCOMM": 2,
+    "PBRET": 2,
+    "RCHIN": 1,
+    "RRUGO": 1,
+    "FRVE": 1
+   }
+  },
+  {
+   "family": "FLC",
+   "og": "OG0002789",
+   "level": "no_expansion",
+   "elevated_genera": [],
+   "strong_latent": false,
+   "copies": {
+    "AT": 32
+   }
+  },
+  {
+   "family": "STM",
+   "og": "OG0009301",
+   "level": "maleae_only",
+   "elevated_genera": [
+    "malus",
+    "pyrus"
+   ],
+   "strong_latent": false,
+   "copies": {
+    "AT": 1,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MDOM": 2,
+    "MSYL": 2,
+    "PCOMM": 4,
+    "PBRET": 3,
+    "RCHIN": 1,
+    "RRUGO": 1,
+    "FRVE": 1
+   }
+  },
+  {
+   "family": "BP",
+   "og": "OG0007895",
+   "level": "multi_genus",
+   "elevated_genera": [
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "strong_latent": true,
+   "copies": {
+    "AT": 1,
+    "PPER": 2,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MDOM": 2,
+    "MSYL": 2,
+    "PCOMM": 2,
+    "PBRET": 2,
+    "RCHIN": 1,
+    "RRUGO": 3,
+    "FRVE": 2
+   }
+  },
+  {
+   "family": "LFY",
+   "og": "OG0009677",
+   "level": "maleae_only",
+   "elevated_genera": [
+    "malus",
+    "pyrus"
+   ],
+   "strong_latent": false,
+   "copies": {
+    "AT": 2,
+    "PPER": 1,
+    "PAVIUM": 1,
+    "PDULCIS": 1,
+    "PMUME": 1,
+    "MDOM": 2,
+    "MSYL": 2,
+    "PCOMM": 2,
+    "PBRET": 3,
+    "RCHIN": 1,
+    "RRUGO": 1,
+    "FRVE": 1
+   }
+  }
+ ],
+ "summary": {
+  "expanded": 9,
+  "multi_genus": 5,
+  "strong_latent": 5,
+  "frac_multi": 0.556
+ },
+ "verdict": "PASS-directional",
+ "conclusion": "锚点家族扩张以多属共享为主——潜行库存先于属级果型分化",
+ "honest_note": "无定年树（分类层级作时序代理）；Maleae 古多倍体混杂已单列；OG 计数为 L4 一阶代理"
+}

@@ -1,0 +1,133 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检4 真盲评第六属（Pyrus 梨属 vs 检前冻结预测）",
+ "n_blocks": 15,
+ "n_sample": 12,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "pome"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=7.3891（2 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "OU 定向回拖（α=6.31）",
+   "hit": true
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": "white_noise（α=631 触顶）",
+   "hit": true
+  }
+ },
+ "n_hit": 4,
+ "n_judged": 4,
+ "blind_verdict": "PASS-blind",
+ "fits": {
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 5,
+    "elliptic": 7
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -8.318,
+   "n": 12
+  },
+  "fruit_type": {
+   "states": [
+    "pome"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "logH": {
+   "n": 9,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.9707299171004653,
+    "aic": -1.9414598342009306,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.778967191659346,
+    "aic": -11.557934383318692,
+    "k": 3,
+    "alpha": 630.9573444801943
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.778967191659346,
+    "aic": -11.557934383318692,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 630.9573444801943,
+   "lambda_hat": 0.0,
+   "range_dex": 0.2662678894047693
+  },
+  "logL": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -1.380311848393486,
+    "aic": 6.760623696786972,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.0474151624524026,
+    "aic": 3.9051696750951947,
+    "k": 3,
+    "alpha": 6.309573444801936
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.8267371252589957,
+    "aic": 4.346525749482009,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 6.309573444801936,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7191733904243058
+  }
+ },
+ "species": [
+  "betulifolia",
+  "calleryana",
+  "communis",
+  "hopeiensis",
+  "pashia",
+  "phaeocarpa",
+  "pseudopashia",
+  "pyrifolia",
+  "serrulata",
+  "sinkiangensis",
+  "ussuriensis",
+  "xerophila"
+ ]
+}

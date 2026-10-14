@@ -1,0 +1,162 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检3 真盲评第三属（Ilex 冬青属 vs 检前冻结预测）",
+ "n_sample": 30,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "pyrene"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=4.2308（2 态）",
+   "hit": true
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=12.1825（5 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "conserved（λ=0.97）",
+   "hit": false
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": "conserved（λ=1.00）",
+   "hit": false
+  }
+ },
+ "n_hit": 3,
+ "blind_verdict": "真盲评失配（如实记录并精化）",
+ "fits": {
+  "logH": {
+   "n": 15,
+   "BM": {
+    "model": "BM",
+    "loglik": -1.2218765928246427,
+    "aic": 6.443753185649285,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -1.3077013368477193,
+    "aic": 8.615402673695439,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -1.2218765928246427,
+    "aic": 8.443753185649285,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 1.0,
+   "range_dex": 1.1823402083326828
+  },
+  "logL": {
+   "n": 25,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.032482579449062854,
+    "aic": 4.064965158898126,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 0.0652901083906059,
+    "aic": 5.869419783218788,
+    "k": 3,
+    "alpha": 2.5118864315095824
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.029829333037085348,
+    "aic": 6.059658666074171,
+    "k": 3,
+    "lam": 0.97
+   },
+   "ou_wins": false,
+   "alpha_hat": 2.5118864315095824,
+   "lambda_hat": 0.97,
+   "range_dex": 1.0492180226701815
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 14,
+    "tree": 16
+   },
+   "mk1_q": 4.2308,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 1,
+    "elliptic": 23,
+    "ovate": 1,
+    "oblong": 2,
+    "lanceolate": 2
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -46.674,
+   "n": 29
+  },
+  "fruit": {
+   "states": [
+    "pyrene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "aculeolata",
+  "asprella",
+  "bioritsensis",
+  "buergeri",
+  "ciliospinosa",
+  "confertiflora",
+  "corallina",
+  "cyrtura",
+  "dabieshanensis",
+  "excelsa",
+  "fargesii",
+  "ficoidea",
+  "formosana",
+  "fragilis",
+  "georgei",
+  "goshiensis",
+  "hayatana",
+  "hookeri",
+  "hylonoma",
+  "intricata",
+  "kaushue",
+  "lihuaensis",
+  "litseifolia",
+  "lohfauensis",
+  "lonicerifolia",
+  "macrocarpa",
+  "memecylifolia",
+  "pentagona",
+  "pernyi",
+  "pubescens"
+ ]
+}
