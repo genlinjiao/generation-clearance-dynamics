@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检16 真盲评第十六属 Cynanchum 鹅绒藤属——双判据正域第二例（检前冻结预测）",
+  "note": "半盲冻结：预检（检6 教训程序+检14 树上覆盖新维度）先于预测——已如实记录：57 块、follicle 显式 39（68%）、vine 描述 34 vs erect/shrub 26（多态实锤）、上树 21/57。Cynanchum 为萝藦科首个盲评属：蓇葖果 follicle 宪章+草质藤本/直立亚灌木混合——族2检12 藤本双判据的正域第二例样本。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：follicle 单态（萝藦科蓇葖果共衍征；显式 68%，未显式种按检8/检10/检11 先例属级默认赋值并如实记录默认率）",
+      "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：≥2 态并存（vine/erect 双主态——预检 34/26 并存实锤）",
+      "calibrated": "剧目：2-4 态细分（herbaceous vine/erect subshrub/半灌木——趋同多态）",
+      "dual_criterion_registered": "族2检12 藤本组双判据正域检验：判定按检12 原文（细分 ≥3 态+主导态份额≤0.7）与放宽读法（两主态并存+主导份额≤0.7）双录；预检 vine 34 vs erect 26 的全库份额（0.57）提示主导份额大概率过线"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/elliptic/lanceolate/linear 词表多样命中）",
+      "calibrated": "剧目：3-5 态（趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU（趋同）"
+    },
+    "logH": {
+      "generic": "待提取：height 可判性预检未测，若 n<8 如实悬置（检11/检13 先例）",
+      "calibrated": "待提取（与 generic 一致——非分歧点）"
+    }
+  }
+}

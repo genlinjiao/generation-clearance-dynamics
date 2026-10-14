@@ -126,10 +126,6 @@
     "cls": "loose"
    }
   },
-  "lambda_panorama": {
-   "logL": null,
-   "logH": null
-  },
   "lonicera": {
    "logL": {
     "lam": 0.0,
