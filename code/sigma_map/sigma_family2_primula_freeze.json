@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检17 真盲评第十七属 Primula 报春花属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6 教训程序+检14 树上覆盖维度）先于预测——已如实记录：300 种块、capsule 显式 299/300（99.7%，宪章可判性系列新高）、上树 110/300（抽样池充足）、height 全局仅 11（logH 预期悬置——报春花矮草本高度描述稀少惯例）、leaf 232。报春花科首个盲评属；草本（检9 Silene/检16 Cynanchum 后第三草本属）。Primula 全属多年生草本（莲座状基生叶）——生活型单态预测（检13 Dioscorea 单态宪章化先例）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（报春花科蒴果共衍征，299/300 显式——宪章可判性系列新高；唯一缺省种如实记录不默认赋值）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial herb（报春花属全多年生莲座状草本——检13 Dioscorea 单态宪章化先例；若意外多态如实判失配）",
+      "calibrated": "单态：perennial herb（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/elliptic/oblong/rounded/obovate 报春叶形词表基生叶多样命中）",
+      "calibrated": "剧目：3-5 态（趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（基生叶长属内连续变异，报春花叶 2-30cm 谱宽）",
+      "calibrated": "剧目：OU（趋同）"
+    },
+    "logH": {
+      "generic": "悬置：n<8 跳过（预检 height 全局 11——抽样后大概率 n<8，冻结预登记）",
+      "calibrated": "悬置（与 generic 一致——非分歧点）"
+    }
+  }
+}
