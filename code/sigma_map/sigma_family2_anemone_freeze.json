@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检25 真盲评第廿五属 Anemone 银莲花属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：53 种块、achene 显式 46/53（87%）、perennial 0（FOC 银莲花属种级不含生活型词——属级'Perennial herbs' autapomorphy，检8/检13/检17 默认赋值先例）、height 1（logH 悬置预登记）、leaf 53、上树 27/53（51% 抽样池全取）。**毛茛科第四属**（科内生活型对照四连：Clematis 藤本/Aconitum 宪章化+单点例外/Ranunculus 两态剧目/Anemone 待验）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（毛茛科瘦果共衍征；46 显式种判定池——检19/检21/检23 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial（属级 autapomorphy 默认赋值——检8/检13/检17 先例；银莲花属全多年生草本，检13/检17 单态宪章化先例链延伸）",
+      "calibrated": "单态：perennial（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（银莲花叶形多样）",
+      "calibrated": "低多样性：银莲花叶掌状/齿裂描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23 模式四度复用）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异；检19 草本守恒/检17 草本白噪化的科内对照——银莲花归属待验）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "悬置预期（height 1/53——n<8 预登记）",
+      "calibrated": "悬置预期（与 generic 一致）"
+    }
+  }
+}
