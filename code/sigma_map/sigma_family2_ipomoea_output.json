@@ -1,0 +1,108 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检29 真盲评第廿九属 Ipomoea 牵牛属（旋花科首属）",
+ "n_blocks": 29,
+ "n_explicit": 28,
+ "n_sample": 13,
+ "species": [
+  "alba",
+  "aquatica",
+  "batatas",
+  "biflora",
+  "cairica",
+  "carnea",
+  "eriocarpa",
+  "imperati",
+  "indica",
+  "nil",
+  "obscura",
+  "pes-tigridis",
+  "purpurea"
+ ],
+ "fits": {
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logH": {
+   "n": 0,
+   "skipped": "n<8（height 1/29 冻结预登记）"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "vine"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（旋花科蒴果共衍征；28 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 vine（生活型宪章化——检13 Dioscorea 先例同构）",
+   "generic_pred": "单态：vine（旋花科缠绕草质藤本 autapomorphy——检13 Dioscorea 藤本单态宪章化先例同构）",
+   "calibrated_pred": "单态：vine（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 0 可判）",
+   "generic_pred": "剧目：≥3 态（牵牛叶形多样——心形/卵形/全缘/分裂）",
+   "calibrated_pred": "低多样性：牵牛心形叶（cordate）描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23/检25 模式五度复用）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2——可判性状全命中，其余悬置如实）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（旋花科蒴果共衍征；28 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：vine（旋花科缠绕草质藤本 autapomorphy——检13 Dioscorea 藤本单态宪章化先例同构）",
+   "calibrated": "单态：vine（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（牵牛叶形多样——心形/卵形/全缘/分裂）",
+   "calibrated": "低多样性：牵牛心形叶（cordate）描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23/检25 模式五度复用）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "悬置预期（height 1/29——藤本不写高度检24 同款，n<8 预登记）",
+   "calibrated": "悬置预期（与 generic 一致）"
+  }
+ }
+}
