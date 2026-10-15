@@ -1,0 +1,164 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检28 真盲评第廿八属 Abies 冷杉属（松科第二属）",
+ "n_blocks": 22,
+ "n_cone": 22,
+ "n_sample": 17,
+ "species": [
+  "beshanzuensis",
+  "chensiensis",
+  "delavayi",
+  "densa",
+  "fabri",
+  "fanjingshanensis",
+  "fargesii",
+  "firma",
+  "forrestii",
+  "holophylla",
+  "kawakamii",
+  "nephrolepis",
+  "recurvata",
+  "sibirica",
+  "spectabilis",
+  "squamata",
+  "yuanbaoshanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 17,
+   "BM": {
+    "model": "BM",
+    "loglik": 8.586975758903407,
+    "aic": -13.173951517806813,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 10.223409638153807,
+    "aic": -14.446819276307615,
+    "k": 3,
+    "alpha": 3.981071705534973
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 9.796141614864144,
+    "aic": -13.592283229728288,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 3.981071705534973,
+   "lambda_hat": 0.0,
+   "range_dex": 0.4771212547196624
+  },
+  "logL": {
+   "n": 10,
+   "BM": {
+    "model": "BM",
+    "loglik": 6.936023798956089,
+    "aic": -9.872047597912179,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.491673754187367,
+    "aic": -10.983347508374735,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.480537003711508,
+    "aic": -10.961074007423015,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.33488826292494855
+  }
+ },
+ "mk_fits": {
+  "cone": {
+   "states": [
+    "cone"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_form": {
+   "states": [
+    "needle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "cone": {
+   "regime": "单态 ['cone']",
+   "generic_pred": "宪章：cone 单态（松科球果共衍征，22/22 全显式零缺省——宪章最强纪录五度并列）",
+   "calibrated_pred": "宪章：cone 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 tree（生活型宪章化）",
+   "generic_pred": "单态：tree（预检 22/22 实锤——检13/检17/检19/检20 单态先例链延伸）",
+   "calibrated_pred": "单态：tree（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_form": {
+   "regime": "单态 needle（针叶宪章化——松科内属间对照）",
+   "generic_pred": "宪章化：needle 单态（冷杉针叶 autapomorphy——检20 Pinus 同款松科内属间对照：针叶单型在松科内成立）",
+   "calibrated_pred": "宪章化：needle 单态（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目：OU/BM（针叶长属内连续变异）",
+   "calibrated_pred": "white_noise（**分歧点预登记**：冷杉与云杉/松属同域针叶树——若 white_noise 则与 Pinus 科内一致；若 OU/BM/conserved 则松科内属间分离成立）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目：OU/BM（树高谱 22 全判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：cone 单态（松科球果共衍征，22/22 全显式零缺省——宪章最强纪录五度并列）",
+   "calibrated": "宪章：cone 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：tree（预检 22/22 实锤——检13/检17/检19/检20 单态先例链延伸）",
+   "calibrated": "单态：tree（与 generic 一致——趋同）"
+  },
+  "leaf_form": {
+   "generic": "宪章化：needle 单态（冷杉针叶 autapomorphy——检20 Pinus 同款松科内属间对照：针叶单型在松科内成立）",
+   "calibrated": "宪章化：needle 单态（与 generic 一致——趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（针叶长属内连续变异）",
+   "calibrated": "white_noise（**分歧点预登记**：冷杉与云杉/松属同域针叶树——若 white_noise 则与 Pinus 科内一致；若 OU/BM/conserved 则松科内属间分离成立）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（树高谱 22 全判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

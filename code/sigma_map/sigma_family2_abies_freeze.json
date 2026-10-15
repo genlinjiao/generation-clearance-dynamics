@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检28 真盲评第廿八属 Abies 冷杉属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：22 种块、cone 显式 22/22（100% 宪章最强纪录五度并列检13/检20/检24）、Trees 22/22 全乔木单态实锤、height 22/22、leaves 22/22、上树 17/22（77% 抽样 17 全取——n 小于惯例 30 如实）。**松科第二属**（检20 Pinus 后科内对照——Pinus logL white_noise vs Abies 归属待验：裸子植物属间对照候选）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：cone 单态（松科球果共衍征，22/22 全显式零缺省——宪章最强纪录五度并列）",
+      "calibrated": "宪章：cone 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：tree（预检 22/22 实锤——检13/检17/检19/检20 单态先例链延伸）",
+      "calibrated": "单态：tree（与 generic 一致——趋同）"
+    },
+    "leaf_form": {
+      "generic": "宪章化：needle 单态（冷杉针叶 autapomorphy——检20 Pinus 同款松科内属间对照：针叶单型在松科内成立）",
+      "calibrated": "宪章化：needle 单态（与 generic 一致——趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（针叶长属内连续变异）",
+      "calibrated": "white_noise（**分歧点预登记**：冷杉与云杉/松属同域针叶树——若 white_noise 则与 Pinus 科内一致；若 OU/BM/conserved 则松科内属间分离成立）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（树高谱 22 全判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}
