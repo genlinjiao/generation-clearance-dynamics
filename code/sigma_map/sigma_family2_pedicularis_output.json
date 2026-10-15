@@ -1,0 +1,198 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检21 真盲评第廿一属 Pedicularis 马先蒿属（系列最大属）",
+ "n_blocks": 352,
+ "n_explicit": 187,
+ "n_sample": 30,
+ "species": [
+  "aloensis",
+  "anas",
+  "batangensis",
+  "cernua",
+  "cinerascens",
+  "corydaloides",
+  "cyathophylloides",
+  "decora",
+  "dichotoma",
+  "dolichorrhiza",
+  "elwesii",
+  "flexuosa",
+  "gracilicaulis",
+  "gruina",
+  "henryi",
+  "labordei",
+  "laxiflora",
+  "longiflora",
+  "macilenta",
+  "mayana",
+  "mollis",
+  "muscoides",
+  "oederi",
+  "orthocoryne",
+  "petelotii",
+  "resupinata",
+  "rhynchodonta",
+  "roylei",
+  "salicifolia",
+  "semitorta"
+ ],
+ "fits": {
+  "logH": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -3.874131725826601,
+    "aic": 11.748263451653202,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -4.682505637218814,
+    "aic": 15.365011274437627,
+    "k": 3,
+    "alpha": 1.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -3.874131725826601,
+    "aic": 13.748263451653202,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.0,
+   "lambda_hat": 1.0,
+   "range_dex": 1.1760912590556813
+  },
+  "logL": {
+   "n": 16,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.087531648025404,
+    "aic": 16.17506329605081,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.3530551692841932,
+    "aic": 1.2938896614316135,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.5356762760357228,
+    "aic": 0.9286474479285545,
+    "k": 3,
+    "lam": 0.23
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.23,
+   "range_dex": 0.6283889300503115
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 22,
+    "annual": 7
+   },
+   "mk1_q": 7.9482,
+   "mk1_ll": -20.101,
+   "n": 29
+  },
+  "leaf_shape": {
+   "states": [
+    "lanceolate",
+    "oblong",
+    "pinnatisect"
+   ],
+   "counts": {
+    "lanceolate": 2,
+    "oblong": 1,
+    "pinnatisect": 1
+   },
+   "mk1_q": 4.4817,
+   "mk1_ll": -4.394,
+   "n": 4
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（玄参科蒴果共衍征；187 显式种判定池零例外预期）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=7.9482（2 态 ['annual', 'perennial']，dom=0.76）",
+   "dom": 0.7586206896551724,
+   "dom_ok": false,
+   "strict": true,
+   "loose": true,
+   "generic_pred": "剧目：两态并存（perennial/annual——预检实锤；马先蒿一年生次生性真实生物学；草本属剧目判定）",
+   "calibrated_pred": "剧目：两态并存（与 generic 一致——趋同多态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=4.4817（3 态 ['lanceolate', 'oblong', 'pinnatisect']）",
+   "generic_pred": "剧目：≥3 态（马先蒿叶形多样）",
+   "calibrated_pred": "低多样性：马先蒿叶羽状分裂（pinnatifid/pinnate）描述词集中——预测 1-2 态（分歧点预登记——检19 双向分歧点模式复用）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（株高谱宽，预检 300 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "generic_score": "4/5",
+ "calibrated_score": "3/5",
+ "verdict": "真盲评通过（generic 4/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（玄参科蒴果共衍征；187 显式种判定池零例外预期）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（perennial/annual——预检实锤；马先蒿一年生次生性真实生物学；草本属剧目判定）",
+   "calibrated": "剧目：两态并存（与 generic 一致——趋同多态）",
+   "note": "草本组生活型判定：两主态并存即剧目（检12 双判据规则的草本组延伸——双录 strict（≥3 态）与 loose（两态+dom≤0.7）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（马先蒿叶形多样）",
+   "calibrated": "低多样性：马先蒿叶羽状分裂（pinnatifid/pinnate）描述词集中——预测 1-2 态（分歧点预登记——检19 双向分歧点模式复用）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱宽，预检 300 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

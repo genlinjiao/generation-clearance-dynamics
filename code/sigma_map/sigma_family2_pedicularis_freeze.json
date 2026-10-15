@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检21 真盲评第廿一属 Pedicularis 马先蒿属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6 可判性+检14 树上覆盖维度）先于预测——已如实记录：352 种块（系列最大属）、capsule 显式 187/352（53%）、生活型两态并存 perennial 251/annual 74（多态实锤——马先蒿一年生与多年生种并存）、height 300、上树 197/352（56% 覆盖佳）。**follicle 策略沿用检19：只用显式种判定不默认赋值**（显式池 187>30 充足）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（玄参科蒴果共衍征；187 显式种判定池零例外预期）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（perennial/annual——预检实锤；马先蒿一年生次生性真实生物学；草本属剧目判定）",
+      "calibrated": "剧目：两态并存（与 generic 一致——趋同多态）",
+      "note": "草本组生活型判定：两主态并存即剧目（检12 双判据规则的草本组延伸——双录 strict（≥3 态）与 loose（两态+dom≤0.7）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（马先蒿叶形多样）",
+      "calibrated": "低多样性：马先蒿叶羽状分裂（pinnatifid/pinnate）描述词集中——预测 1-2 态（分歧点预登记——检19 双向分歧点模式复用）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱宽，预检 300 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}
