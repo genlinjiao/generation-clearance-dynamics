@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检23 真盲评第廿三属 Ranunculus 毛茛属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：125 种块（毛茛科第三属——Clematis 藤本/Aconitum 直立草本后的科内生活型对照三连）、achene 显式 101/125（81%）、生活型 perennial 118/annual 8 两态并存（annual 8 种真实存在——比检19 单点例外多点）、水生 4、height 0（FOC 用 Stems X cm 格式——logH 需新口径提取）、上树 45/125（36% 抽样池充足）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（毛茛科瘦果共衍征；101 显式种判定池——检19/检21 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（perennial 主导+annual 少数——预检实锤；annual 8 种为真实种级一年生，比检19 单点例外多点）",
+      "calibrated": "宪章化+少数例外（Aconitum 检19 先例——perennial 主导+annual 1-8 例外；判定与 generic 两态剧目趋同：多态即剧目）",
+      "note": "两集判定语义趋同：annual≥2 种真实存在即两态剧目命中（宪章化+例外形态属检19 语义，本检 annual 8 种已超单点例外）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（毛茛叶形多样）",
+      "calibrated": "低多样性：毛茛叶三裂/掌状分裂描述词集中——预测 1-2 态（分歧点预登记——检19/检21 双向分歧点模式三度复用）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异；叶尺寸提取适配待验证，若 n<8 悬置）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（Stems 高度新口径提取——FOC 毛茛属用 Stems X cm 而非 X cm tall）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

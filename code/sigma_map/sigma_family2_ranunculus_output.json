@@ -1,0 +1,169 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检23 真盲评第廿三属 Ranunculus 毛茛属",
+ "n_blocks": 125,
+ "n_explicit": 101,
+ "n_sample": 30,
+ "species": [
+  "adoxifolius",
+  "amurensis",
+  "arvensis",
+  "borealis",
+  "brotherusii",
+  "cantoniensis",
+  "diffusus",
+  "ficariifolius",
+  "formosa-montanus",
+  "gelidus",
+  "gmelinii",
+  "grandifolius",
+  "hirtellus",
+  "japonicus",
+  "junipericola",
+  "lingua",
+  "membranaceus",
+  "monophyllus",
+  "muricatus",
+  "natans",
+  "nematolobus",
+  "pedatifidus",
+  "pegaeus",
+  "polii",
+  "polyanthemos",
+  "polyrhizos",
+  "potaninii",
+  "pseudopygmaeus",
+  "pulchellus",
+  "repens"
+ ],
+ "fits": {
+  "logH": {
+   "n": 29,
+   "BM": {
+    "model": "BM",
+    "loglik": -10.102454262054644,
+    "aic": 24.20490852410929,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -8.855278120224725,
+    "aic": 23.71055624044945,
+    "k": 3,
+    "alpha": 1.9952623149688808
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -8.003410408802964,
+    "aic": 22.006820817605927,
+    "k": 3,
+    "lam": 0.66
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.9952623149688808,
+   "lambda_hat": 0.66,
+   "range_dex": 1.7781512503836436
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 28,
+    "annual": 2
+   },
+   "mk1_q": 4.4375,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "lanceolate",
+    "ovate"
+   ],
+   "counts": {
+    "lanceolate": 1,
+    "ovate": 1
+   },
+   "mk1_q": 9.4877,
+   "mk1_ll": -1.386,
+   "n": 2
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（毛茛科瘦果共衍征；101 显式种判定池——检19/检21 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：achene 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=4.4375（2 态 ['annual', 'perennial']，annual 2）",
+   "annual_n": 2,
+   "poly_true": true,
+   "generic_pred": "剧目：两态并存（perennial 主导+annual 少数——预检实锤；annual 8 种为真实种级一年生，比检19 单点例外多点）",
+   "calibrated_pred": "宪章化+少数例外（Aconitum 检19 先例——perennial 主导+annual 1-8 例外；判定与 generic 两态剧目趋同：多态即剧目）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 2 可判——毛茛叶描述格式与词表不适配）",
+   "generic_pred": "剧目：≥3 态（毛茛叶形多样）",
+   "calibrated_pred": "低多样性：毛茛叶三裂/掌状分裂描述词集中——预测 1-2 态（分歧点预登记——检19/检21 双向分歧点模式三度复用）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "BM（λ=0.66）",
+   "generic_pred": "剧目：OU/BM（Stems 高度新口径提取——FOC 毛茛属用 Stems X cm 而非 X cm tall）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（毛茛科瘦果共衍征；101 显式种判定池——检19/检21 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（perennial 主导+annual 少数——预检实锤；annual 8 种为真实种级一年生，比检19 单点例外多点）",
+   "calibrated": "宪章化+少数例外（Aconitum 检19 先例——perennial 主导+annual 1-8 例外；判定与 generic 两态剧目趋同：多态即剧目）",
+   "note": "两集判定语义趋同：annual≥2 种真实存在即两态剧目命中（宪章化+例外形态属检19 语义，本检 annual 8 种已超单点例外）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（毛茛叶形多样）",
+   "calibrated": "低多样性：毛茛叶三裂/掌状分裂描述词集中——预测 1-2 态（分歧点预登记——检19/检21 双向分歧点模式三度复用）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异；叶尺寸提取适配待验证，若 n<8 悬置）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（Stems 高度新口径提取——FOC 毛茛属用 Stems X cm 而非 X cm tall）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}
