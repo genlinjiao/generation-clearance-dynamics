@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检30 真盲评第三十属 Spiraea 绣线菊属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：69 种块、follicle 显式 68/69（99% 宪章可判）、Shrubs 69/69 起头（全灌木单态实锤）、height 52、leaf 57、上树 28/69（41% 抽样池充足）。**ROSACEAE 第 7 属——瞢荚果为科内第 5 果型**（瘦果/梨果/聚合瘦果/蔷薇果/瞢荚果）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：follicle 单态（蔷薇科瞢荚果共衍征；68 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：shrub（预检 69/69 起头实锤——全灌木属级共衍征，检22 Populus 全乔木单态的灌木对照）",
+      "calibrated": "单态：shrub（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（绣线菊叶形多样——ovate/lanceolate/elliptic/oblong）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 52 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

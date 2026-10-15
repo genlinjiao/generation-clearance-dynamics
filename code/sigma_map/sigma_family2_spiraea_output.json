@@ -1,0 +1,188 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检30 真盲评第三十属 Spiraea 绣线菊属",
+ "n_blocks": 69,
+ "n_explicit": 68,
+ "n_sample": 28,
+ "species": [
+  "alpina",
+  "blumei",
+  "canescens",
+  "cantoniensis",
+  "chamaedryfolia",
+  "dahurica",
+  "elegans",
+  "formosana",
+  "hypericifolia",
+  "japonica",
+  "laeta",
+  "longigemmis",
+  "media",
+  "miyabei",
+  "mollifolia",
+  "mongolica",
+  "myrtilloides",
+  "prunifolia",
+  "pubescens",
+  "purpurea",
+  "rosthornii",
+  "salicifolia",
+  "schneideriana",
+  "sublobata",
+  "thunbergii",
+  "trichocarpa",
+  "trilobata",
+  "veitchii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -16.936964426432795,
+    "aic": 37.87392885286559,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 11.074147138072938,
+    "aic": -16.148294276145876,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 11.074147151417385,
+    "aic": -16.14829430283477,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5228787452803376
+  },
+  "logL": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.69382412419891,
+    "aic": 5.38764824839782,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 0.07292158079457423,
+    "aic": 5.8541568384108515,
+    "k": 3,
+    "alpha": 1.9952623149688808
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.25622966309938455,
+    "aic": 6.512459326198769,
+    "k": 3,
+    "lam": 0.62
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.9952623149688808,
+   "lambda_hat": 0.62,
+   "range_dex": 1.0
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "ovate",
+    "rhombic"
+   ],
+   "counts": {
+    "linear": 2,
+    "rhombic": 3,
+    "ovate": 12,
+    "elliptic": 2,
+    "oblong": 8
+   },
+   "mk1_q": 5.7546,
+   "mk1_ll": -43.455,
+   "n": 27
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "宪章：follicle 单态（蔷薇科瞢荚果共衍征；68 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：follicle 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 shrub（生活型宪章化）",
+   "generic_pred": "单态：shrub（预检 69/69 起头实锤——全灌木属级共衍征，检22 Populus 全乔木单态的灌木对照）",
+   "calibrated_pred": "单态：shrub（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=5.7546（5 态 ['elliptic', 'linear', 'oblong', 'ovate', 'rhombic']）",
+   "generic_pred": "剧目：≥3 态（绣线菊叶形多样——ovate/lanceolate/elliptic/oblong）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "BM（λ=0.62）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "剧目：OU/BM（株高谱 52 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：follicle 单态（蔷薇科瞢荚果共衍征；68 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：shrub（预检 69/69 起头实锤——全灌木属级共衍征，检22 Populus 全乔木单态的灌木对照）",
+   "calibrated": "单态：shrub（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（绣线菊叶形多样——ovate/lanceolate/elliptic/oblong）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 52 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}
