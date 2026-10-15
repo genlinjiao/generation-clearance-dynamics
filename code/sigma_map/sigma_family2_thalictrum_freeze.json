@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检27 真盲评第廿七属 Thalictrum 唐松草属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：76 种块、achene 显式 76/76（100% 宪章最强纪录四度并列检13/检20/检24）、perennial 0（FOC 唐松草属种级不含生活型词——属级 autapomorphy 默认赋值检19 同款）、height 74/76（X–Y cm tall 格式）、上树 51/76（67% 抽样池充足）。**毛茛科第 5 属——科内生活型对照四连扩展**（Clematis 藤本剧目/Aconitum 宪章化+单点例外/Ranunculus 两态剧目/Anemone 单态宪章化/Thalictrum 待验）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（毛茛科瘦果共衍征；76/76 全显式零缺省——宪章最强纪录四度并列）",
+      "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial（属级 autapomorphy 默认赋值——检19 同款；唐松草属全多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+      "calibrated": "单态：perennial（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（唐松草叶形多样）",
+      "calibrated": "低多样性：唐松草叶二至三回复叶/裂片描述集中——预测 1-2 态（分歧点预登记——检19/检21/检23 模式五度复用）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱宽 74 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}
