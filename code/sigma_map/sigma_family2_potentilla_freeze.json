@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检26 真盲评第廿六属 Potentilla 委陵菜属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：89 种块（含组级块需排除）、achene 显式 88/89（99% 宪章可判性接近检17 Primula 新高）、perennial 81/annual+biennial 4（草本属生活型）、height 77、leaf 86、上树 40/89（45% 抽样池充足）。**ROSACEAE 第 6 属——科内生活型四谱补草本位**（乔木 Sorbus/Pyrus、灌木 Rubus/Cotoneaster、草本 Potentilla）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（蔷薇科瘦果共衍征；88 显式 99%——直接全池判定，1 缺省如实）",
+      "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：多态（perennial 主导+annual/biennial 少数——预检实锤；草本属生活型多态 Cynanchum/Pedicularis 先例）",
+      "calibrated": "宪章化+少数例外（Aconitum 检19 先例——判定趋同：多态即剧目命中，两集语义一致）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（委陵菜叶形多样）",
+      "calibrated": "低多样性：委陵菜羽状复叶（pinnate）描述可能集中——预测 1-2 态（**分歧点预登记——检19/检21 generic 胜 vs 检23 calibrated 胜后的第四度裁决**）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱，预检 77 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

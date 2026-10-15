@@ -1,0 +1,185 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检26 真盲评第廿六属 Potentilla 委陵菜属",
+ "n_blocks": 88,
+ "n_explicit": 88,
+ "n_sample": 30,
+ "species": [
+  "acaulis",
+  "anserina",
+  "articulata",
+  "betonicifolia",
+  "cardotiana",
+  "centigrana",
+  "chrysantha",
+  "conferta",
+  "cryptotaeniae",
+  "discolor",
+  "eriocarpa",
+  "evestita",
+  "festiva",
+  "flagellaris",
+  "freyniana",
+  "glabra",
+  "glabriuscula",
+  "griffithii",
+  "hololeuca",
+  "inclinata",
+  "kleiniana",
+  "leuconota",
+  "lineata",
+  "longifolia",
+  "multicaulis",
+  "multifida",
+  "nervosa",
+  "nivea",
+  "pamiroalaica",
+  "peduncularis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 27,
+   "BM": {
+    "model": "BM",
+    "loglik": -28.158442226356456,
+    "aic": 60.31688445271291,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -9.770519628985046,
+    "aic": 25.54103925797009,
+    "k": 3,
+    "alpha": 501.18723362727246
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -9.770519628985046,
+    "aic": 25.54103925797009,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 501.18723362727246,
+   "lambda_hat": 0.0,
+   "range_dex": 1.6320232147054057
+  },
+  "logL": {
+   "n": 10,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.041842692520329,
+    "aic": -0.08368538504065803,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.035784120819638,
+    "aic": -6.071568241639277,
+    "k": 3,
+    "alpha": 125.89254117941688
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.0357841208196366,
+    "aic": -6.071568241639273,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 125.89254117941688,
+   "lambda_hat": 0.0,
+   "range_dex": 0.42276359239706973
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 27,
+    "annual": 3
+   },
+   "mk1_q": 10.0645,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "pinnate"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（蔷薇科瘦果共衍征；88 显式 99%——直接全池判定，1 缺省如实）",
+   "calibrated_pred": "宪章：achene 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=10.0645（2 态 ['annual', 'perennial']，一/二年生 3）",
+   "annual_n": 3,
+   "generic_pred": "剧目：多态（perennial 主导+annual/biennial 少数——预检实锤；草本属生活型多态 Cynanchum/Pedicularis 先例）",
+   "calibrated_pred": "宪章化+少数例外（Aconitum 检19 先例——判定趋同：多态即剧目命中，两集语义一致）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 0 可判）",
+   "generic_pred": "剧目：≥3 态（委陵菜叶形多样）",
+   "calibrated_pred": "低多样性：委陵菜羽状复叶（pinnate）描述可能集中——预测 1-2 态（**分歧点预登记——检19/检21 generic 胜 vs 检23 calibrated 胜后的第四度裁决**）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "white_noise（α=126）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=501）",
+   "generic_pred": "剧目：OU/BM（株高谱，预检 77 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（蔷薇科瘦果共衍征；88 显式 99%——直接全池判定，1 缺省如实）",
+   "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：多态（perennial 主导+annual/biennial 少数——预检实锤；草本属生活型多态 Cynanchum/Pedicularis 先例）",
+   "calibrated": "宪章化+少数例外（Aconitum 检19 先例——判定趋同：多态即剧目命中，两集语义一致）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（委陵菜叶形多样）",
+   "calibrated": "低多样性：委陵菜羽状复叶（pinnate）描述可能集中——预测 1-2 态（**分歧点预登记——检19/检21 generic 胜 vs 检23 calibrated 胜后的第四度裁决**）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱，预检 77 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}
