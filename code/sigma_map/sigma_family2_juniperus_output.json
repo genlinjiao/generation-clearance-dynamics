@@ -1,0 +1,165 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检24 真盲评第廿四属 Juniperus 刺柏属（裸子植物第二属）",
+ "n_blocks": 23,
+ "n_cone": 23,
+ "habit_dist": {
+  "shrub": 14,
+  "tree": 9
+ },
+ "leaf_dist": {
+  "NONE": 11,
+  "scale": 2,
+  "both": 10
+ },
+ "n_sample": 17,
+ "species": [
+  "chinensis",
+  "convallium",
+  "formosana",
+  "indica",
+  "komarovii",
+  "pingii",
+  "procumbens",
+  "przewalskii",
+  "pseudosabina",
+  "recurva",
+  "rigida",
+  "sabina",
+  "saltuaria",
+  "semiglobosa",
+  "squamata",
+  "tibetica",
+  "virginiana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.4656695680933263,
+    "aic": 1.0686608638133475,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.7220756827263939,
+    "aic": 2.5558486345472122,
+    "k": 3,
+    "alpha": 1.584893192461114
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.4656695680933263,
+    "aic": 3.0686608638133475,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.584893192461114,
+   "lambda_hat": 1.0,
+   "range_dex": 0.5351132016973492
+  }
+ },
+ "mk_fits": {
+  "cone": {
+   "states": [
+    "cone"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 10,
+    "tree": 7
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -11.784,
+   "n": 17
+  },
+  "leaf_form": {
+   "states": [
+    "both",
+    "scale"
+   ],
+   "counts": {
+    "both": 9,
+    "scale": 1
+   },
+   "mk1_q": 7.3887,
+   "mk1_ll": -6.931,
+   "n": 10
+  }
+ },
+ "judged": {
+  "cone": {
+   "regime": "单态 ['cone']",
+   "generic_pred": "宪章：cone 单态（柏科球果（肉质浆果状）共衍征，23/23 全显式零缺省——宪章最强纪录三度并列）",
+   "calibrated_pred": "宪章：cone 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=7.3891（2 态 ['shrub', 'tree']，dom=0.59）",
+   "dom": 0.5882352941176471,
+   "dom_ok": true,
+   "generic_pred": "剧目：两态并存（tree/shrub——预检 9/14 实锤；裸子植物双判据候选样本，dom 预估约 0.6≤0.7 loose 域）",
+   "calibrated_pred": "剧目：三态（+prostrate 匍匐——刺柏属匍匐灌木种真实存在）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_form": {
+   "regime": "剧目 q=7.3887（2 型 ['both', 'scale']）",
+   "generic_pred": "剧目：两型并存（scale-like 鳞叶/needle-like 刺叶——柏科刺柏属真实两型叶，与检20 Pinus needle 单态宪章化跨科对照：松科单型 vs 柏科两型）",
+   "calibrated_pred": "剧目：两型并存（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 3/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：cone 单态（柏科球果（肉质浆果状）共衍征，23/23 全显式零缺省——宪章最强纪录三度并列）",
+   "calibrated": "宪章：cone 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（tree/shrub——预检 9/14 实锤；裸子植物双判据候选样本，dom 预估约 0.6≤0.7 loose 域）",
+   "calibrated": "剧目：三态（+prostrate 匍匐——刺柏属匍匐灌木种真实存在）",
+   "note": "裸子植物组生活型判定：两集趋同多态（粗分 tree/shrub 两主态+匍匐细分）；dom 判据按藤本组规则双录"
+  },
+  "leaf_form": {
+   "generic": "剧目：两型并存（scale-like 鳞叶/needle-like 刺叶——柏科刺柏属真实两型叶，与检20 Pinus needle 单态宪章化跨科对照：松科单型 vs 柏科两型）",
+   "calibrated": "剧目：两型并存（与 generic 一致——趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "悬置预期（height 6/23——灌木/匍匐种不写高度，n<8 预登记）",
+   "calibrated": "悬置预期（与 generic 一致）"
+  }
+ }
+}
