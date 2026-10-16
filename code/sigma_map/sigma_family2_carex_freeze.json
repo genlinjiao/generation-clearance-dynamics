@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-16",
+  "test": "族2检38 真盲评第卅八属 Carex 薹草属（CYPERACEAE 首属）",
+  "freeze_time": "2026-10-16T00:00:00+08:00",
+  "precheck": {
+    "genus": "Carex",
+    "family": "CYPERACEAE（莎草科首属——新科跨科验证，系列最大属 528 种块）",
+    "pdf": "Cyperaceae.pdf",
+    "n_blocks": 528,
+    "utricle_explicit": "528/528（100%——史上最强宪章可判性，检30 Lysimachia 138/138 后新纪录；utricle 为属级 autapomorphy 但 FOC 种级真显式非默认赋值）",
+    "gbottb_carex_tips": 329,
+    "explicit_pool_on_tree_intersection": 92,
+    "key_format_findings": [
+      "高度口径第四种首例：Culms X-Y cm（446/528，无 tall 词——秆高）",
+      "叶形首现词 linear 210:1 近单态——薹草属叶形宪章化候选",
+      "生活型种级几乎不写（1/528）——属级 autapomorphy perennial 不在种级重复，如实跳过（检6 数据可判性边界先例）",
+      "leaf_cm 提取率低（28/528）——叶描述以与秆长短关系为主尺寸常省略，logL 预计悬置"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 utricle（果囊 528/528 真显式——薹草属 autapomorphy 但非默认赋值，宪章可判性系列新高）",
+      "calibrated": "单态 utricle（同 generic，双集趋同——果囊宪章教科书级）"
+    },
+    "habit": {
+      "generic": "数据不可判跳过（种级生活型描述缺省——FOC 薹草属不重复属级多年生特征）",
+      "calibrated": "数据不可判跳过（同 generic）",
+      "divergence_note": "无可判数据——检6 Lonicera 数据可判性边界先例：种级描述字段因属而异，跳过如实标注不计判定"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（通用叶形多样性先验）",
+      "calibrated": "单态宪章化（linear 主导 210:1——薹草属线形叶为属级共衍征，单态或 ≤2 态）",
+      "divergence_note": "双集分歧点：generic 温和多态 vs calibrated 单态宪章化——数据裁决（预检强烈提示 calibrated 胜）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（如可判）",
+      "calibrated": "OU 剧目（如可判）",
+      "divergence_note": "预检 leaf_cm 提取率 28/528——抽样 30 预计 n<8 悬置（如实）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（薹草属秆高 5-150cm 变异大）",
+      "calibrated": "OU 剧目（秆高定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（utricle 528 全显式）∩上树 92→等距抽样至 30；Culms 口径提取高度；habit 跳过；logL 预计悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 utricle（全显式）；命中=全部样本同一果型",
+    "habit": "跳过（不可判不计 n_ev）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=单态或 ≤2 态（宪章化）；n<8 悬置",
+    "logL": "n<8 悬置（如实）",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中"
+  }
+}
