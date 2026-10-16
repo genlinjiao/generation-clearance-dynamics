@@ -1,0 +1,188 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检33 真盲评第卅三属 Rosa 蔷薇属",
+ "n_blocks": 95,
+ "n_explicit": 95,
+ "n_sample": 30,
+ "species": [
+  "acicularis",
+  "albertii",
+  "anemoniflora",
+  "banksiae",
+  "banksiopsis",
+  "beggeriana",
+  "bella",
+  "berberifolia",
+  "bracteata",
+  "caudata",
+  "chinensis",
+  "corymbulosa",
+  "cymosa",
+  "davidii",
+  "davurica",
+  "farreri",
+  "fedtschenkoana",
+  "filipes",
+  "foetida",
+  "forrestiana",
+  "giraldii",
+  "helenae",
+  "henryi",
+  "koreana",
+  "kwangtungensis",
+  "laevigata",
+  "lasiosepala",
+  "laxa",
+  "lichiangensis",
+  "longicuspis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 18,
+   "BM": {
+    "model": "BM",
+    "loglik": 7.383595279034314,
+    "aic": -10.767190558068627,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.476519845100945,
+    "aic": -6.953039690201891,
+    "k": 3,
+    "alpha": 1.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.383595279034314,
+    "aic": -8.767190558068627,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.0,
+   "lambda_hat": 1.0,
+   "range_dex": 0.6020599913279624
+  },
+  "logL": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.8649742493729438,
+    "aic": 0.2700515012541125,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.6883221534233277,
+    "aic": 2.6233556931533446,
+    "k": 3,
+    "alpha": 3.1622776601683795
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.8649742493729438,
+    "aic": 2.2700515012541125,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 3.1622776601683795,
+   "lambda_hat": 1.0,
+   "range_dex": 0.6690067809585756
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "hip"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 11,
+    "ovate": 12,
+    "oblong": 4,
+    "obovate": 1
+   },
+   "mk1_q": 4.4482,
+   "mk1_ll": -38.816,
+   "n": 28
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['hip']",
+   "generic_pred": "宪章：hip 单态（蔷薇科蔷薇果共衍征；95 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：hip 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 shrub（生活型宪章化）",
+   "generic_pred": "单态：shrub（预检 94/97 起头实锤——全灌木属级共衍征，含攀援灌木 23 种；检22 Populus 全乔木对照的生活型四谱乔木灌木互补位）",
+   "calibrated_pred": "单态：shrub（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=4.4482（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（蔷薇叶形多样——ovate/elliptic/oblong/lanceolate）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（株高谱 67 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "3/5",
+ "verdict": "真盲评失配（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：hip 单态（蔷薇科蔷薇果共衍征；95 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：hip 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：shrub（预检 94/97 起头实锤——全灌木属级共衍征，含攀援灌木 23 种；检22 Populus 全乔木对照的生活型四谱乔木灌木互补位）",
+   "calibrated": "单态：shrub（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（蔷薇叶形多样——ovate/elliptic/oblong/lanceolate）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 67 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}
