@@ -1,0 +1,1974 @@
+{
+ "date": "2026-10-16",
+ "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
+ "n_genera": 39,
+ "n_blocked": 2,
+ "blocked": [
+  "Sorbus n=2 不计（检15 λ 全景口径）",
+  "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
+ ],
+ "cumulative_generic": "117/140",
+ "cumulative_rate": 0.836,
+ "cumulative_calibrated": "107/140",
+ "ledger_reference": {
+  "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
+  "cumulative": "67/95",
+  "rate": 0.705,
+  "diff_note": "文件口径 140 判定数大于台账 95：早期检文件分数键缺失（检2-5 判定在 judged 内无总分）+两计划外文件已排除；命中率以台账口径为准",
+  "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
+ },
+ "three_mode_panorama": {
+  "双松散": 13,
+  "分离": 6,
+  "单侧悬置": 11,
+  "双侧悬置": 8,
+  "双守恒": 1
+ },
+ "three_mode_members": {
+  "双松散": [
+   "Abies",
+   "Bupleurum",
+   "Cerasus",
+   "Euphorbia",
+   "Ficus",
+   "Malus",
+   "Pinus",
+   "Populus",
+   "Potentilla",
+   "Schefflera",
+   "Solanum",
+   "Spiraea",
+   "Thalictrum"
+  ],
+  "分离": [
+   "Aconitum",
+   "Betula",
+   "Camellia",
+   "Lysimachia",
+   "Pedicularis",
+   "Saussurea"
+  ],
+  "单侧悬置": [
+   "Anemone",
+   "Carex",
+   "Clematis",
+   "Cynanchum",
+   "Dioscorea",
+   "Juniperus",
+   "Lonicera",
+   "Primula",
+   "Quercus",
+   "Ranunculus",
+   "Silene"
+  ],
+  "双侧悬置": [
+   "Cotoneaster",
+   "Ilex",
+   "Pyrus",
+   "Rhododendron",
+   "Rubus",
+   "Salix",
+   "Ipomoea",
+   "Sedum"
+  ],
+  "双守恒": [
+   "Rosa"
+  ]
+ },
+ "conserved_traits": [
+  {
+   "genus": "Aconitum",
+   "trait": "logL",
+   "lam": 0.96,
+   "range_note": ""
+  },
+  {
+   "genus": "Betula",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Camellia",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Carex",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Juniperus",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Lysimachia",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Pedicularis",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Quercus",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Rosa",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Rosa",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Saussurea",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  }
+ ],
+ "n_conserved_traits": 11,
+ "fruit_charter_catalog": {
+  "follicle": [
+   "Aconitum",
+   "Cynanchum",
+   "Sedum",
+   "Spiraea"
+  ],
+  "achene": [
+   "Anemone",
+   "Clematis",
+   "Potentilla",
+   "Ranunculus",
+   "Saussurea",
+   "Thalictrum"
+  ],
+  "nut": [
+   "Betula",
+   "Quercus"
+  ],
+  "utricle": [
+   "Carex"
+  ],
+  "drupe": [
+   "Cerasus"
+  ],
+  "capsule": [
+   "Dioscorea",
+   "Euphorbia",
+   "Ipomoea",
+   "Lysimachia",
+   "Pedicularis",
+   "Populus",
+   "Primula",
+   "Silene"
+  ],
+  "syconium": [
+   "Ficus"
+  ],
+  "berry": [
+   "Lonicera",
+   "Schefflera",
+   "Solanum"
+  ],
+  "pome": [
+   "Malus"
+  ],
+  "hip": [
+   "Rosa"
+  ]
+ },
+ "habit_charterized": [
+  {
+   "genus": "Abies",
+   "state": "tree"
+  },
+  {
+   "genus": "Anemone",
+   "state": "perennial"
+  },
+  {
+   "genus": "Dioscorea",
+   "state": "vine"
+  },
+  {
+   "genus": "Ipomoea",
+   "state": "vine"
+  },
+  {
+   "genus": "Lonicera",
+   "state": "shrub"
+  },
+  {
+   "genus": "Pinus",
+   "state": "tree"
+  },
+  {
+   "genus": "Populus",
+   "state": "tree"
+  },
+  {
+   "genus": "Primula",
+   "state": "perennial"
+  },
+  {
+   "genus": "Rosa",
+   "state": "shrub"
+  },
+  {
+   "genus": "Sedum",
+   "state": "perennial"
+  },
+  {
+   "genus": "Spiraea",
+   "state": "shrub"
+  },
+  {
+   "genus": "Thalictrum",
+   "state": "perennial"
+  }
+ ],
+ "habit_multi": [
+  {
+   "genus": "Aconitum",
+   "k": 2,
+   "q": 15.6413
+  },
+  {
+   "genus": "Betula",
+   "k": 2,
+   "q": 20.0855
+  },
+  {
+   "genus": "Bupleurum",
+   "k": 4,
+   "q": 12.4759
+  },
+  {
+   "genus": "Cerasus",
+   "k": 2,
+   "q": 11.4629
+  },
+  {
+   "genus": "Clematis",
+   "k": 4,
+   "q": 4.7157
+  },
+  {
+   "genus": "Cynanchum",
+   "k": 3,
+   "q": 20.0855
+  },
+  {
+   "genus": "Euphorbia",
+   "k": 4,
+   "q": 7.3438
+  },
+  {
+   "genus": "Ficus",
+   "k": 3,
+   "q": 3.4903
+  },
+  {
+   "genus": "Juniperus",
+   "k": 2,
+   "q": 7.3891
+  },
+  {
+   "genus": "Lysimachia",
+   "k": 2,
+   "q": 19.2634
+  },
+  {
+   "genus": "Malus",
+   "k": 2,
+   "q": 2.7926
+  },
+  {
+   "genus": "Pedicularis",
+   "k": 2,
+   "q": 7.9482
+  },
+  {
+   "genus": "Potentilla",
+   "k": 2,
+   "q": 10.0645
+  },
+  {
+   "genus": "Quercus",
+   "k": 2,
+   "q": 2.1168
+  },
+  {
+   "genus": "Ranunculus",
+   "k": 2,
+   "q": 4.4375
+  },
+  {
+   "genus": "Saussurea",
+   "k": 2,
+   "q": 18.6725
+  },
+  {
+   "genus": "Schefflera",
+   "k": 4,
+   "q": 7.3891
+  },
+  {
+   "genus": "Silene",
+   "k": 4,
+   "q": 12.0246
+  },
+  {
+   "genus": "Solanum",
+   "k": 4,
+   "q": 7.3891
+  }
+ ],
+ "leaf_shape_charterized": [
+  {
+   "genus": "Carex",
+   "states": [
+    "linear"
+   ],
+   "n": 13
+  }
+ ],
+ "divergent_pairs": [
+  {
+   "genus": "Aconitum",
+   "winner": "generic",
+   "g": "3/5",
+   "c": "2/5"
+  },
+  {
+   "genus": "Anemone",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
+  },
+  {
+   "genus": "Betula",
+   "winner": "generic",
+   "g": "3/5",
+   "c": "2/5"
+  },
+  {
+   "genus": "Carex",
+   "winner": "calibrated",
+   "g": "1/3",
+   "c": "2/3"
+  },
+  {
+   "genus": "Cerasus",
+   "winner": "generic",
+   "g": "5/5",
+   "c": "4/5"
+  },
+  {
+   "genus": "Cynanchum",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
+  },
+  {
+   "genus": "Dioscorea",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
+  },
+  {
+   "genus": "Lysimachia",
+   "winner": "generic",
+   "g": "4/5",
+   "c": "3/5"
+  },
+  {
+   "genus": "Pedicularis",
+   "winner": "generic",
+   "g": "4/5",
+   "c": "3/5"
+  },
+  {
+   "genus": "Populus",
+   "winner": "generic",
+   "g": "5/5",
+   "c": "4/5"
+  },
+  {
+   "genus": "Saussurea",
+   "winner": "generic",
+   "g": "3/5",
+   "c": "2/5"
+  },
+  {
+   "genus": "Spiraea",
+   "winner": "generic",
+   "g": "5/5",
+   "c": "4/5"
+  }
+ ],
+ "per_genus": [
+  {
+   "file": "sigma_family2_abies_output.json",
+   "genus": "Abies",
+   "test": "族2检28 真盲评第廿八属 Abies 冷杉属（松科第二属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "BM",
+    "n": 10,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 17,
+    "lam": 0.0,
+    "alpha": 3.981071705534973,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_aconitum_output.json",
+   "genus": "Aconitum",
+   "test": "族2检19 真盲评第十九属 Aconitum 乌头属",
+   "verdict": "真盲评通过（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "2/5",
+   "fruit_singleton": true,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 29,
+    "annual": 1
+   },
+   "habit_q": 15.6413,
+   "habit_note": null,
+   "leaf_states": [
+    "ovate",
+    "pentagonal",
+    "reniform"
+   ],
+   "leaf_n": 29,
+   "leaf_q": 12.1825,
+   "logL": {
+    "cls": "conserved",
+    "n": 28,
+    "lam": 0.96,
+    "alpha": 199.5262314968883,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 8,
+    "lam": 0.0,
+    "alpha": 501.18723362727246,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_anemone_output.json",
+   "genus": "Anemone",
+   "test": "族2检25 真盲评第廿五属 Anemone 银莲花属",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "linear",
+    "orbicular",
+    "ovate",
+    "reniform",
+    "rhombic"
+   ],
+   "leaf_n": 21,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "white_noise",
+    "n": 23,
+    "lam": 0.0,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8（height 1/53 冻结预登记）"
+   }
+  },
+  {
+   "file": "sigma_family2_betula_output.json",
+   "genus": "Betula",
+   "test": "族2检14 真盲评第十五属 Betula 桦木属（二次选型）",
+   "verdict": "真盲评通过（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "2/5",
+   "fruit_singleton": true,
+   "fruit_type": "nut",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 10,
+    "shrub": 2
+   },
+   "habit_q": 20.0855,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate",
+    "triangular"
+   ],
+   "leaf_n": 12,
+   "leaf_q": 15.3397,
+   "logL": {
+    "cls": "conserved",
+    "n": 9,
+    "lam": 1.0,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_cotoneaster_output.json",
+   "genus": "Cotoneaster",
+   "test": "族2检5 真盲评第五属（Cotoneaster 栒子属 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 16,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 15.848931924611142,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_ilex_output.json",
+   "genus": "Ilex",
+   "test": "族2检3 真盲评第三属（Ilex 冬青属 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 25,
+    "lam": 0.97,
+    "alpha": 2.5118864315095824,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 15,
+    "lam": 1.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_pyrus_output.json",
+   "genus": "Pyrus",
+   "test": "族2检4 真盲评第六属（Pyrus 梨属 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 6.309573444801936,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 630.9573444801943,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_rhodo_output.json",
+   "genus": "Rhododendron",
+   "test": "族2检2 真盲评（Rhododendron 子样本 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 22,
+    "lam": 0.0,
+    "alpha": 1000.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 20,
+    "lam": 0.09,
+    "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_rubus_output.json",
+   "genus": "Rubus",
+   "test": "族2检4 真盲评第三属（Rubus 悬钩子属 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 28,
+    "lam": 0.0,
+    "alpha": 251.18864315095823,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 19,
+    "lam": 0.0,
+    "alpha": 100.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_blind_salix_output.json",
+   "genus": "Salix",
+   "test": "族2检4 真盲评第三属（Salix 柳属 vs 检前冻结预测）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 21,
+    "lam": 0.13,
+    "alpha": 1000.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_bupleurum_output.json",
+   "genus": "Bupleurum",
+   "test": "族2检36 真盲评第卅六属 Bupleurum 柴胡属（APIACEAE 首属）",
+   "verdict": "真盲评失配（generic 4/5）",
+   "generic": "4/5",
+   "calibrated": "4/5",
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": true,
+   "habit_states": [
+    "annual",
+    "annual_biennial",
+    "biennial",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 27,
+    "annual_biennial": 1,
+    "annual": 1,
+    "biennial": 1
+   },
+   "habit_q": 12.4759,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong"
+   ],
+   "leaf_n": 18,
+   "leaf_q": 12.0151,
+   "logL": {
+    "cls": "white_noise",
+    "n": 22,
+    "lam": 0.0,
+    "alpha": 63.09573444801943,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 26,
+    "lam": 0.0,
+    "alpha": 25.11886431509582,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_camellia_output.json",
+   "genus": "Camellia",
+   "test": "族2检4 属级校准对照实验（Camellia 山茶属）",
+   "verdict": "",
+   "generic": null,
+   "calibrated": null,
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "OU",
+    "n": 21,
+    "lam": 0.49,
+    "alpha": 10.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 24,
+    "lam": 1.0,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_carex_output.json",
+   "genus": "Carex",
+   "test": "族2检38 真盲评第卅八属 Carex 薹草属（CYPERACEAE 首属）",
+   "verdict": "真盲评失配（generic 1/3）",
+   "generic": "1/3",
+   "calibrated": "2/3",
+   "fruit_singleton": true,
+   "fruit_type": "utricle",
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": [
+    "linear"
+   ],
+   "leaf_n": 13,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 28,
+    "lam": 1.0,
+    "alpha": 0.3981071705534973,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_cerasus_output.json",
+   "genus": "Cerasus",
+   "test": "族2检32 真盲评第卅二属 Cerasus 樱属",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_type": "drupe",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 14,
+    "shrub": 9
+   },
+   "habit_q": 11.4629,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 27,
+   "leaf_q": 12.1633,
+   "logL": {
+    "cls": "OU",
+    "n": 17,
+    "lam": 0.0,
+    "alpha": 15.848931924611142,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 25,
+    "lam": 0.75,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_clematis_output.json",
+   "genus": "Clematis",
+   "test": "族2检11 真盲评第十二属 Clematis 铁线莲属",
+   "verdict": "真盲评通过（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "herb",
+    "herb_vine",
+    "shrub",
+    "woody_vine"
+   ],
+   "habit_counts": {
+    "shrub": 5,
+    "woody_vine": 16,
+    "herb_vine": 8,
+    "herb": 1
+   },
+   "habit_q": 4.7157,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "ovate",
+    "rhombic"
+   ],
+   "leaf_n": 24,
+   "leaf_q": 8.8118,
+   "logL": {
+    "cls": "OU",
+    "n": 18,
+    "lam": 0.0,
+    "alpha": 10.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 5,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_cynanchum_output.json",
+   "genus": "Cynanchum",
+   "test": "族2检16 真盲评第十六属 Cynanchum（双判据正域第二例）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "erect",
+    "herb",
+    "vine"
+   ],
+   "habit_counts": {
+    "vine": 10,
+    "herb": 8,
+    "erect": 3
+   },
+   "habit_q": 20.0855,
+   "habit_note": null,
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "ovate",
+    "triangular"
+   ],
+   "leaf_n": 21,
+   "leaf_q": 6.1044,
+   "logL": {
+    "cls": "OU",
+    "n": 14,
+    "lam": 0.0,
+    "alpha": 25.11886431509582,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_dioscorea_output.json",
+   "genus": "Dioscorea",
+   "test": "族2检13 真盲评第十四属 Dioscorea（藤本属样本外）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "vine"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "orbicular",
+    "ovate",
+    "triangular"
+   ],
+   "leaf_n": 23,
+   "leaf_q": 12.5267,
+   "logL": {
+    "cls": "OU",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 6.309573444801936,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_euphorbia_output.json",
+   "genus": "Euphorbia",
+   "test": "族2检37 真盲评第卅七属 Euphorbia 大戟属（EUPHORBIACEAE 首属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial",
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "perennial": 8,
+    "tree": 2,
+    "annual": 13,
+    "shrub": 1
+   },
+   "habit_q": 7.3438,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 29,
+   "leaf_q": 5.4248,
+   "logL": {
+    "cls": "white_noise",
+    "n": 14,
+    "lam": 0.79,
+    "alpha": 794.3282347242822,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.2,
+    "alpha": 398.1071705534977,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_ficus_output.json",
+   "genus": "Ficus",
+   "test": "族2检8 真盲评第九属 Ficus 榕属",
+   "verdict": "真盲评通过（generic 4/5）",
+   "generic": "4/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_type": "syconium",
+   "fruit_default": false,
+   "habit_states": [
+    "climbing_epiphytic",
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 10,
+    "climbing_epiphytic": 5,
+    "shrub": 15
+   },
+   "habit_q": 3.4903,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 27,
+   "leaf_q": 12.2535,
+   "logL": {
+    "cls": "OU",
+    "n": 23,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 16,
+    "lam": 0.38,
+    "alpha": 6.309573444801936,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_ipomoea_output.json",
+   "genus": "Ipomoea",
+   "test": "族2检29 真盲评第廿九属 Ipomoea 牵牛属（旋花科首属）",
+   "verdict": "真盲评通过（generic 2/2——可判性状全命中，其余悬置如实）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "vine"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [],
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8（height 1/29 冻结预登记）"
+   }
+  },
+  {
+   "file": "sigma_family2_juniperus_output.json",
+   "genus": "Juniperus",
+   "test": "族2检24 真盲评第廿四属 Juniperus 刺柏属（裸子植物第二属）",
+   "verdict": "真盲评通过（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 10,
+    "tree": 7
+   },
+   "habit_q": 7.3891,
+   "habit_note": null,
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_lonicera_output.json",
+   "genus": "Lonicera",
+   "test": "族2检6 真盲评第七属 Lonicera 忍冬属（双预测集对照）",
+   "verdict": "真盲评失配（generic 2/4）",
+   "generic": "2/4",
+   "calibrated": "2/4",
+   "fruit_singleton": true,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 11,
+   "leaf_q": 4.9498,
+   "logL": {
+    "cls": "BM",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 3.1622776601683795,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 3,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_lysimachia_output.json",
+   "genus": "Lysimachia",
+   "test": "族2检30 真盲评第卅一属 Lysimachia 珍珠菜属（Primulaceae 首属）",
+   "verdict": "真盲评失配（generic 4/5）",
+   "generic": "4/5",
+   "calibrated": "3/5",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 27,
+    "annual": 3
+   },
+   "habit_q": 19.2634,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate",
+    "spatulate"
+   ],
+   "leaf_n": 27,
+   "leaf_q": 17.2283,
+   "logL": {
+    "cls": "OU",
+    "n": 15,
+    "lam": 0.49,
+    "alpha": 3.981071705534973,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 26,
+    "lam": 1.0,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_malus_output.json",
+   "genus": "Malus",
+   "test": "族2检34 真盲评第卅四属 Malus 苹果属",
+   "verdict": "真盲评失配（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "3/5",
+   "fruit_singleton": true,
+   "fruit_type": "pome",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 11,
+    "shrub": 2
+   },
+   "habit_q": 2.7926,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "ovate"
+   ],
+   "leaf_n": 15,
+   "leaf_q": 12.1882,
+   "logL": {
+    "cls": "white_noise",
+    "n": 11,
+    "lam": 0.07,
+    "alpha": 501.18723362727246,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 794.3282347242822,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_pedicularis_output.json",
+   "genus": "Pedicularis",
+   "test": "族2检21 真盲评第廿一属 Pedicularis 马先蒿属（系列最大属）",
+   "verdict": "真盲评通过（generic 4/5）",
+   "generic": "4/5",
+   "calibrated": "3/5",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 22,
+    "annual": 7
+   },
+   "habit_q": 7.9482,
+   "habit_note": null,
+   "leaf_states": [
+    "lanceolate",
+    "oblong",
+    "pinnatisect"
+   ],
+   "leaf_n": 4,
+   "leaf_q": 4.4817,
+   "logL": {
+    "cls": "white_noise",
+    "n": 16,
+    "lam": 0.23,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 22,
+    "lam": 1.0,
+    "alpha": 1.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_pinus_output.json",
+   "genus": "Pinus",
+   "test": "族2检20 真盲评第二十属 Pinus 松属（裸子植物首属）",
+   "verdict": "真盲评通过（generic 6/6）",
+   "generic": "6/6",
+   "calibrated": "6/6",
+   "fruit_singleton": false,
+   "fruit_type": [],
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "white_noise",
+    "n": 15,
+    "lam": 0.0,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 25,
+    "lam": 0.0,
+    "alpha": 10.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_populus_output.json",
+   "genus": "Populus",
+   "test": "族2检22 真盲评第廿二属 Populus 杨属",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "deltoid",
+    "elliptic",
+    "orbicular",
+    "ovate",
+    "reniform"
+   ],
+   "leaf_n": 20,
+   "leaf_q": 9.7768,
+   "logL": {
+    "cls": "OU",
+    "n": 20,
+    "lam": 0.0,
+    "alpha": 19.952623149688787,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 20,
+    "lam": 0.0,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_potentilla_output.json",
+   "genus": "Potentilla",
+   "test": "族2检26 真盲评第廿六属 Potentilla 委陵菜属",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 27,
+    "annual": 3
+   },
+   "habit_q": 10.0645,
+   "habit_note": null,
+   "leaf_states": [
+    "pinnate"
+   ],
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "white_noise",
+    "n": 10,
+    "lam": 0.0,
+    "alpha": 125.89254117941688,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 27,
+    "lam": 0.0,
+    "alpha": 501.18723362727246,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_primula_output.json",
+   "genus": "Primula",
+   "test": "族2检17 真盲评第十七属 Primula 报春花属",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 9,
+   "leaf_q": 12.1825,
+   "logL": {
+    "cls": "white_noise",
+    "n": 23,
+    "lam": 0.06,
+    "alpha": 1000.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_quercus_output.json",
+   "genus": "Quercus",
+   "test": "族2检7 真盲评第八属 Quercus 栎属（双预测集对照）",
+   "verdict": "真盲评失配（generic 2/4）",
+   "generic": "2/4",
+   "calibrated": "2/4",
+   "fruit_singleton": true,
+   "fruit_type": "nut",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 10,
+    "shrub": 1
+   },
+   "habit_q": 2.1168,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "obovate"
+   ],
+   "leaf_n": 11,
+   "leaf_q": 2.1168,
+   "logL": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 1.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_ranunculus_output.json",
+   "genus": "Ranunculus",
+   "test": "族2检23 真盲评第廿三属 Ranunculus 毛茛属",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 28,
+    "annual": 2
+   },
+   "habit_q": 4.4375,
+   "habit_note": null,
+   "leaf_states": [
+    "lanceolate",
+    "ovate"
+   ],
+   "leaf_n": 2,
+   "leaf_q": 9.4877,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 29,
+    "lam": 0.66,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_rosa_output.json",
+   "genus": "Rosa",
+   "test": "族2检33 真盲评第卅三属 Rosa 蔷薇属",
+   "verdict": "真盲评失配（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "3/5",
+   "fruit_singleton": true,
+   "fruit_type": "hip",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 28,
+   "leaf_q": 4.4482,
+   "logL": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 3.1622776601683795,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 18,
+    "lam": 1.0,
+    "alpha": 1.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_saussurea_output.json",
+   "genus": "Saussurea",
+   "test": "族2检35 真盲评第卅五属 Saussurea 风毛菊属（ASTERACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "2/5",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "biennial",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 28,
+    "biennial": 2
+   },
+   "habit_q": 18.6725,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 30,
+   "leaf_q": 10.0668,
+   "logL": {
+    "cls": "OU",
+    "n": 26,
+    "lam": 0.0,
+    "alpha": 6.309573444801936,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 24,
+    "lam": 1.0,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_schefflera_output.json",
+   "genus": "Schefflera",
+   "test": "族2检10 真盲评第十一属 Schefflera 鹅掌柴属",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "epiphyte",
+    "liana",
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 6,
+    "tree": 8,
+    "epiphyte": 1,
+    "liana": 1
+   },
+   "habit_q": 7.3891,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 23,
+   "leaf_q": 20.0855,
+   "logL": {
+    "cls": "white_noise",
+    "n": 14,
+    "lam": 0.0,
+    "alpha": 199.5262314968883,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 13,
+    "lam": 0.0,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_sedum_output.json",
+   "genus": "Sedum",
+   "test": "族2盲评检31 Sedum 景天属（景天科首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "linear",
+    "obovate"
+   ],
+   "leaf_n": 3,
+   "leaf_q": 24.3125,
+   "logL": {
+    "cls": null,
+    "n": 6,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_silene_output.json",
+   "genus": "Silene",
+   "test": "族2检9 真盲评第十属 Silene 蝇子草属（首个草本属）",
+   "verdict": "真盲评通过（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "biennial",
+    "herb",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 18,
+    "biennial": 1,
+    "annual": 3,
+    "herb": 1
+   },
+   "habit_q": 12.0246,
+   "habit_note": null,
+   "leaf_states": [],
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 6,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 14,
+    "lam": 0.0,
+    "alpha": 125.89254117941688,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_solanum_output.json",
+   "genus": "Solanum",
+   "test": "族2检18 真盲评第十八属 Solanum 茄属",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "herb",
+    "shrub",
+    "tree",
+    "vine"
+   ],
+   "habit_counts": {
+    "herb": 14,
+    "shrub": 9,
+    "vine": 3,
+    "tree": 1
+   },
+   "habit_q": 7.3891,
+   "habit_note": null,
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 25,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "BM",
+    "n": 20,
+    "lam": 0.0,
+    "alpha": 12.589254117941687,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 63.09573444801943,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_spiraea_output.json",
+   "genus": "Spiraea",
+   "test": "族2检30 真盲评第三十属 Spiraea 绣线菊属",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "ovate",
+    "rhombic"
+   ],
+   "leaf_n": 27,
+   "leaf_q": 5.7546,
+   "logL": {
+    "cls": "BM",
+    "n": 12,
+    "lam": 0.62,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 22,
+    "lam": 0.0,
+    "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_thalictrum_output.json",
+   "genus": "Thalictrum",
+   "test": "族2检27 真盲评第廿七属 Thalictrum 唐松草属",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": null,
+   "leaf_n": null,
+   "leaf_q": null,
+   "logL": {
+    "cls": "white_noise",
+    "n": 20,
+    "lam": 0.0,
+    "alpha": 251.18864315095823,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 21,
+    "lam": 0.31,
+    "alpha": 398.1071705534977,
+    "skipped": null
+   }
+  }
+ ]
+}
