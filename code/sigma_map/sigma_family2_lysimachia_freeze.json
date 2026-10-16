@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检30 真盲评第卅一属 Lysimachia 珍珠菜属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：138 种块（大属）、capsule 显式 138/138（100% 全显式零缺省——宪章可判性最强纪录）、perennial 124/annual 10 两态并存（草本属生活型多态候选）、height 127/138（92% 提取率）、上树 55/138（40% 抽样池充足）。**Primulaceae 首属**（新科）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（报春花科蒴果共衍征；138/138 全显式零缺省——宪章可判性最强纪录）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（perennial/annual——预检实锤；草本属生活型多态候选）",
+      "calibrated": "剧目：两态并存（与 generic 一致——趋同，非分歧点）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（珍珠菜叶形多样——ovate/lanceolate/elliptic/linear）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 127 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}
