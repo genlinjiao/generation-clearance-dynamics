@@ -1,0 +1,118 @@
+{
+ "date": "2026-10-14",
+ "test": "族2盲评检31 Sedum 景天属（景天科首属）",
+ "n_blocks": 121,
+ "n_explicit": 88,
+ "n_sample": 16,
+ "species": [
+  "alfredii",
+  "baileyi",
+  "bergeri",
+  "emarginatum",
+  "formosanum",
+  "hakonense",
+  "japonicum",
+  "lineare",
+  "makinoi",
+  "morrisonense",
+  "multicaule",
+  "nokoense",
+  "onychopetalum",
+  "polytrichoides",
+  "tosaense",
+  "triactina"
+ ],
+ "fits": {
+  "logL": {
+   "n": 6,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "linear",
+    "obovate"
+   ],
+   "counts": {
+    "linear": 2,
+    "obovate": 1
+   },
+   "mk1_q": 24.3125,
+   "mk1_ll": -2.079,
+   "n": 3
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "宪章：follicle 单态（景天科瞢荚果共衍征；89 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：follicle 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 perennial（生活型宪章化）",
+   "generic_pred": "单态：perennial（预检 60/122 perennial 主导；景天属多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated_pred": "单态：perennial（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 3 可判）",
+   "generic_pred": "剧目：≥3 态（景天叶形多样——linear/ovate/oblong/spatulate）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（height 2/122 冻结预登记）",
+   "generic_pred": "悬置预期（height 2/122——景天草本不写高度，n<8 预登记）",
+   "calibrated_pred": "悬置预期（与 generic 一致）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：follicle 单态（景天科瞢荚果共衍征；89 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial（预检 60/122 perennial 主导；景天属多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated": "单态：perennial（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（景天叶形多样——linear/ovate/oblong/spatulate）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "悬置预期（height 2/122——景天草本不写高度，n<8 预登记）",
+   "calibrated": "悬置预期（与 generic 一致）"
+  }
+ }
+}
