@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-16",
+  "test": "族2检37 真盲评第卅七属 Euphorbia 大戟属（EUPHORBIACEAE 首属）",
+  "freeze_time": "2026-10-16T00:00:00+08:00",
+  "precheck": {
+    "genus": "Euphorbia",
+    "family": "EUPHORBIACEAE（大戟科首属——新科跨科验证）",
+    "pdf": "Euphorbiaceae.pdf",
+    "n_blocks": 77,
+    "capsule_explicit": "75/77（97%）",
+    "cyathium_explicit": "33/77（杯状聚伞花序属级 autapomorphy）",
+    "gbottb_euphorbia_tips": 917,
+    "explicit_pool_on_tree_intersection": 55,
+    "key_format_findings": [
+      "habit 惯例：Herbs/Shrubs/Trees, annual|perennial, X-Y cm tall（大类词+生活史词双段结构）",
+      "生活型六态谱：herbs 67/shrubs 7/trees 5——大戟属世界大属草本到乔木",
+      "高度：cm tall 38+m tall 4（乔木 m 级需 ×100 换算）",
+      "capsule 段为果形描述（trigonous/globose）非果型类别词——蒴果为大戟科共衍征显式词"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果大戟科共衍征；只用显式种判定，2 缺省如实不判定——检19/检21/检23 策略）",
+      "calibrated": "单态 capsule（同 generic，双集趋同——蒴果宪章教科书级）"
+    },
+    "habit": {
+      "generic": "剧目 ≥3 态（大戟属世界大属生活型谱广：annual/perennial/shrub/tree 六态谱——含木本为独立态）",
+      "calibrated": "草本主导两态剧目（annual/perennial 为主——木本少数不计独立态，仅看草本生活史轴）",
+      "divergence_note": "双集分歧点：generic 木本计独立态（≥3 态）vs calibrated 草本生活史轴（2 态）——数据裁决"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（大戟属叶形 obovate/elliptic/linear/ovate/lanceolate 多样，shape 显式 76/77）",
+      "calibrated": "超带宽 5+ 态（世界大属叶形变异大）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（叶长与叶形联动）",
+      "calibrated": "OU 剧目（大戟属叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（草本 15cm 到乔木 10m 跨近三个数量级）",
+      "calibrated": "white_noise（跨三个数量级的极高演化速率——生活型谱广的速率指纹）",
+      "divergence_note": "双集分歧点：generic 常规剧目 vs calibrated 白噪化触顶——数据裁决"
+    }
+  },
+  "sampling_plan": "显式池∩上树 55 种→等距抽样至 30（沿用系列口径）；habit 用大类词+生活史词双段提取；height 含 m tall 换算；缺省如实不判定",
+  "judgment_criteria": {
+    "fruit_type": "宪章=显式种全部 capsule；命中=显式池零例外",
+    "habit": "generic 命中=≥3 态（含木本）；calibrated 命中=草本生活史轴两态（annual/perennial）且木本少数；q≥5 剧目阈值（严格期口径）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=≥5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中（generic OU/BM 与 calibrated OU 同向）",
+    "logH": "conserved=双失配；white_noise=双集命中（generic OU/BM+calibrated white_noise 均判命中）；OU/BM=generic 命中/calibrated 失配"
+  }
+}
