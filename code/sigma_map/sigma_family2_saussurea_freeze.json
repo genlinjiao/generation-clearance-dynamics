@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检35 真盲评第卅五属 Saussurea 风毛菊属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：292 种块（Asteraceae 最大属）、achene 显式 287/292（98% 宪章可判）、perennial 282/annual 1（全多年生草本单态实锤）、height 253/292（87% 提取率）、上树 83/292（28% 抽样池充足）。**ASTERACEAE 首属（新科）——菊科为世界最大开花植物科之一**。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：achene 单态（菊科瘦果共衍征；287 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial（预检 282/282 perennial 实锤——全多年生草本属级共衍征，检13/检17/检19 单态宪章化先例链延伸）",
+      "calibrated": "单态：perennial（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（风毛菊叶形多样——ovate/lanceolate/elliptic/linear）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 253 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}
