@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 39,
+ "n_genera": 43,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "117/140",
- "cumulative_rate": 0.836,
- "cumulative_calibrated": "107/140",
+ "cumulative_generic": "132/157",
+ "cumulative_rate": 0.841,
+ "cumulative_calibrated": "119/157",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,9 +18,9 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 13,
-  "分离": 6,
-  "单侧悬置": 11,
+  "双松散": 14,
+  "分离": 7,
+  "单侧悬置": 13,
   "双侧悬置": 8,
   "双守恒": 1
  },
@@ -35,6 +35,7 @@
    "Pinus",
    "Populus",
    "Potentilla",
+   "Salvia",
    "Schefflera",
    "Solanum",
    "Spiraea",
@@ -46,6 +47,7 @@
    "Camellia",
    "Lysimachia",
    "Pedicularis",
+   "Polygonum",
    "Saussurea"
   ],
   "单侧悬置": [
@@ -56,10 +58,12 @@
    "Dioscorea",
    "Juniperus",
    "Lonicera",
+   "Oreocharis",
    "Primula",
    "Quercus",
    "Ranunculus",
-   "Silene"
+   "Silene",
+   "Thladiantha"
   ],
   "双侧悬置": [
    "Cotoneaster",
@@ -119,6 +123,12 @@
    "range_note": ""
   },
   {
+   "genus": "Polygonum",
+   "trait": "logH",
+   "lam": 0.9500000000000001,
+   "range_note": ""
+  },
+  {
    "genus": "Quercus",
    "trait": "logL",
    "lam": 1.0,
@@ -143,7 +153,7 @@
    "range_note": ""
   }
  ],
- "n_conserved_traits": 11,
+ "n_conserved_traits": 12,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -154,6 +164,7 @@
   "achene": [
    "Anemone",
    "Clematis",
+   "Polygonum",
    "Potentilla",
    "Ranunculus",
    "Saussurea",
@@ -174,6 +185,7 @@
    "Euphorbia",
    "Ipomoea",
    "Lysimachia",
+   "Oreocharis",
    "Pedicularis",
    "Populus",
    "Primula",
@@ -192,6 +204,12 @@
   ],
   "hip": [
    "Rosa"
+  ],
+  "nutlet": [
+   "Salvia"
+  ],
+  "baccate": [
+   "Thladiantha"
   ]
  },
  "habit_charterized": [
@@ -242,6 +260,10 @@
   {
    "genus": "Thalictrum",
    "state": "perennial"
+  },
+  {
+   "genus": "Thladiantha",
+   "state": "vine"
   }
  ],
  "habit_multi": [
@@ -306,6 +328,11 @@
    "q": 7.9482
   },
   {
+   "genus": "Polygonum",
+   "k": 3,
+   "q": 16.5927
+  },
+  {
    "genus": "Potentilla",
    "k": 2,
    "q": 10.0645
@@ -319,6 +346,11 @@
    "genus": "Ranunculus",
    "k": 2,
    "q": 4.4375
+  },
+  {
+   "genus": "Salvia",
+   "k": 2,
+   "q": 13.376
   },
   {
    "genus": "Saussurea",
@@ -348,6 +380,13 @@
     "linear"
    ],
    "n": 13
+  },
+  {
+   "genus": "Thladiantha",
+   "states": [
+    "ovate"
+   ],
+   "n": 15
   }
  ],
  "divergent_pairs": [
@@ -412,6 +451,12 @@
    "c": "4/5"
   },
   {
+   "genus": "Salvia",
+   "winner": "generic",
+   "g": "5/5",
+   "c": "4/5"
+  },
+  {
    "genus": "Saussurea",
    "winner": "generic",
    "g": "3/5",
@@ -422,6 +467,12 @@
    "winner": "generic",
    "g": "5/5",
    "c": "4/5"
+  },
+  {
+   "genus": "Thladiantha",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "2/4"
   }
  ],
  "per_genus": [
@@ -1365,6 +1416,44 @@
    }
   },
   {
+   "file": "sigma_family2_oreocharis_output.json",
+   "genus": "Oreocharis",
+   "test": "族2检41 真盲评第四十一属 Oreocharis 马铃苣苔属（GESNERIACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 13,
+   "leaf_q": 12.0535,
+   "logL": {
+    "cls": "BM",
+    "n": 14,
+    "lam": 0.0,
+    "alpha": 3.981071705534973,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_pedicularis_output.json",
    "genus": "Pedicularis",
    "test": "族2检21 真盲评第廿一属 Pedicularis 马先蒿属（系列最大属）",
@@ -1437,6 +1526,51 @@
     "n": 25,
     "lam": 0.0,
     "alpha": 10.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_polygonum_output.json",
+   "genus": "Polygonum",
+   "test": "族2检39 真盲评第卅九属 Polygonum 蓼属（POLYGONACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/5）",
+   "generic": "3/5",
+   "calibrated": "3/5",
+   "fruit_singleton": true,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial",
+    "subshrub"
+   ],
+   "habit_counts": {
+    "perennial": 7,
+    "annual": 16,
+    "subshrub": 2
+   },
+   "habit_q": 16.5927,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "ovate"
+   ],
+   "leaf_n": 21,
+   "leaf_q": 7.5978,
+   "logL": {
+    "cls": "BM",
+    "n": 19,
+    "lam": 0.81,
+    "alpha": 2.5118864315095824,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 22,
+    "lam": 0.9500000000000001,
+    "alpha": 2.5118864315095824,
     "skipped": null
    }
   },
@@ -1677,6 +1811,48 @@
     "n": 18,
     "lam": 1.0,
     "alpha": 1.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_salvia_output.json",
+   "genus": "Salvia",
+   "test": "族2检40 真盲评第四十属 Salvia 鼠尾草属（LAMIACEAE 首属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_type": "nutlet",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 23,
+    "annual": 7
+   },
+   "habit_q": 13.376,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 22,
+   "leaf_q": 15.6426,
+   "logL": {
+    "cls": "OU",
+    "n": 13,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 21,
+    "lam": 0.0,
+    "alpha": 398.1071705534977,
     "skipped": null
    }
   },
@@ -1967,6 +2143,42 @@
     "n": 21,
     "lam": 0.31,
     "alpha": 398.1071705534977,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_thladiantha_output.json",
+   "genus": "Thladiantha",
+   "test": "族2检42 真盲评第四十二属 Thladiantha 赤瓟属（CUCURBITACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "2/4",
+   "fruit_singleton": true,
+   "fruit_type": "baccate",
+   "fruit_default": false,
+   "habit_states": [
+    "vine"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "ovate"
+   ],
+   "leaf_n": 15,
+   "leaf_q": null,
+   "logL": {
+    "cls": "white_noise",
+    "n": 14,
+    "lam": 0.0,
+    "alpha": 316.22776601683796,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
     "skipped": null
    }
   }
