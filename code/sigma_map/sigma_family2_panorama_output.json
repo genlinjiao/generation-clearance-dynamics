@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 44,
+ "n_genera": 47,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "136/161",
- "cumulative_rate": 0.845,
- "cumulative_calibrated": "122/161",
+ "cumulative_generic": "141/170",
+ "cumulative_rate": 0.829,
+ "cumulative_calibrated": "127/170",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -19,9 +19,9 @@
  },
  "three_mode_panorama": {
   "双松散": 14,
-  "分离": 7,
-  "单侧悬置": 14,
-  "双侧悬置": 8,
+  "分离": 8,
+  "单侧悬置": 15,
+  "双侧悬置": 9,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -48,7 +48,8 @@
    "Lysimachia",
    "Pedicularis",
    "Polygonum",
-   "Saussurea"
+   "Saussurea",
+   "Saxifraga"
   ],
   "单侧悬置": [
    "Anemone",
@@ -56,6 +57,7 @@
    "Clematis",
    "Cynanchum",
    "Dioscorea",
+   "Diospyros",
    "Juniperus",
    "Lonicera",
    "Oreocharis",
@@ -74,6 +76,7 @@
    "Rubus",
    "Salix",
    "Ipomoea",
+   "Paeonia",
    "Sedum"
   ],
   "双守恒": [
@@ -102,6 +105,12 @@
   {
    "genus": "Carex",
    "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Diospyros",
+   "trait": "logL",
    "lam": 1.0,
    "range_note": ""
   },
@@ -152,13 +161,20 @@
    "trait": "logH",
    "lam": 1.0,
    "range_note": ""
+  },
+  {
+   "genus": "Saxifraga",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
   }
  ],
- "n_conserved_traits": 12,
+ "n_conserved_traits": 14,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
    "Cynanchum",
+   "Paeonia",
    "Sedum",
    "Spiraea"
   ],
@@ -192,14 +208,15 @@
    "Primula",
    "Silene"
   ],
-  "syconium": [
-   "Ficus"
-  ],
   "berry": [
+   "Diospyros",
    "Lonicera",
    "Rubia",
    "Schefflera",
    "Solanum"
+  ],
+  "syconium": [
+   "Ficus"
   ],
   "pome": [
    "Malus"
@@ -214,6 +231,11 @@
    "Thladiantha"
   ]
  },
+ "fruit_dual_catalog": {
+  "capsule|follicle": [
+   "Saxifraga"
+  ]
+ },
  "habit_charterized": [
   {
    "genus": "Abies",
@@ -226,6 +248,10 @@
   {
    "genus": "Dioscorea",
    "state": "vine"
+  },
+  {
+   "genus": "Diospyros",
+   "state": "tree"
   },
   {
    "genus": "Ipomoea",
@@ -253,6 +279,10 @@
   },
   {
    "genus": "Rubia",
+   "state": "perennial"
+  },
+  {
+   "genus": "Saxifraga",
    "state": "perennial"
   },
   {
@@ -327,6 +357,11 @@
    "genus": "Malus",
    "k": 2,
    "q": 2.7926
+  },
+  {
+   "genus": "Paeonia",
+   "k": 2,
+   "q": 14.8435
   },
   {
    "genus": "Pedicularis",
@@ -496,7 +531,8 @@
    "generic": "5/5",
    "calibrated": "5/5",
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": [
     "tree"
@@ -530,6 +566,7 @@
    "generic": "3/5",
    "calibrated": "2/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "follicle",
    "fruit_default": false,
    "habit_states": [
@@ -572,6 +609,7 @@
    "generic": "4/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -614,6 +652,7 @@
    "generic": "3/5",
    "calibrated": "2/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "nut",
    "fruit_default": false,
    "habit_states": [
@@ -658,7 +697,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -690,7 +730,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -722,7 +763,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -754,7 +796,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -786,7 +829,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -818,7 +862,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -850,7 +895,8 @@
    "generic": "4/5",
    "calibrated": "4/5",
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": true,
    "habit_states": [
     "annual",
@@ -897,7 +943,8 @@
    "generic": null,
    "calibrated": null,
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": null,
    "habit_counts": null,
@@ -929,6 +976,7 @@
    "generic": "1/3",
    "calibrated": "2/3",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "utricle",
    "fruit_default": false,
    "habit_states": null,
@@ -963,6 +1011,7 @@
    "generic": "5/5",
    "calibrated": "4/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "drupe",
    "fruit_default": false,
    "habit_states": [
@@ -1007,6 +1056,7 @@
    "generic": "3/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -1053,6 +1103,7 @@
    "generic": "4/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "follicle",
    "fruit_default": false,
    "habit_states": [
@@ -1101,6 +1152,7 @@
    "generic": "4/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1136,6 +1188,45 @@
    }
   },
   {
+   "file": "sigma_family2_diospyros_output.json",
+   "genus": "Diospyros",
+   "test": "族2检45 真盲评第四十五属 Diospyros 柿属（EBENACEAE 首属）",
+   "verdict": "真盲评失配（generic 1/3）",
+   "generic": "1/3",
+   "calibrated": "1/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong"
+   ],
+   "leaf_n": 7,
+   "leaf_q": 7.7104,
+   "logL": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 2.5118864315095824,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_euphorbia_output.json",
    "genus": "Euphorbia",
    "test": "族2检37 真盲评第卅七属 Euphorbia 大戟属（EUPHORBIACEAE 首属）",
@@ -1143,6 +1234,7 @@
    "generic": "5/5",
    "calibrated": "5/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1192,6 +1284,7 @@
    "generic": "4/5",
    "calibrated": "4/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "syconium",
    "fruit_default": false,
    "habit_states": [
@@ -1237,6 +1330,7 @@
    "generic": "2/2",
    "calibrated": "2/2",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1271,7 +1365,8 @@
    "generic": "3/4",
    "calibrated": "3/4",
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": [
     "shrub",
@@ -1309,6 +1404,7 @@
    "generic": "2/4",
    "calibrated": "2/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "berry",
    "fruit_default": false,
    "habit_states": [
@@ -1349,6 +1445,7 @@
    "generic": "4/5",
    "calibrated": "3/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1394,6 +1491,7 @@
    "generic": "3/5",
    "calibrated": "3/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "pome",
    "fruit_default": false,
    "habit_states": [
@@ -1435,6 +1533,7 @@
    "generic": "3/3",
    "calibrated": "3/3",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": null,
@@ -1466,6 +1565,45 @@
    }
   },
   {
+   "file": "sigma_family2_paeonia_output.json",
+   "genus": "Paeonia",
+   "test": "族2检44 真盲评第四十四属 Paeonia 芍药属（PAEONIACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial",
+    "shrub"
+   ],
+   "habit_counts": {
+    "perennial": 7,
+    "shrub": 8
+   },
+   "habit_q": 14.8435,
+   "habit_note": null,
+   "leaf_states": [],
+   "leaf_n": 0,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_pedicularis_output.json",
    "genus": "Pedicularis",
    "test": "族2检21 真盲评第廿一属 Pedicularis 马先蒿属（系列最大属）",
@@ -1473,6 +1611,7 @@
    "generic": "4/5",
    "calibrated": "3/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1515,7 +1654,8 @@
    "generic": "6/6",
    "calibrated": "6/6",
    "fruit_singleton": false,
-   "fruit_type": [],
+   "fruit_dual": false,
+   "fruit_type": null,
    "fruit_default": false,
    "habit_states": [
     "tree"
@@ -1549,6 +1689,7 @@
    "generic": "3/5",
    "calibrated": "3/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -1594,6 +1735,7 @@
    "generic": "5/5",
    "calibrated": "4/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1634,6 +1776,7 @@
    "generic": "4/4",
    "calibrated": "4/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -1674,6 +1817,7 @@
    "generic": "4/4",
    "calibrated": "4/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -1713,6 +1857,7 @@
    "generic": "2/4",
    "calibrated": "2/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "nut",
    "fruit_default": false,
    "habit_states": [
@@ -1754,6 +1899,7 @@
    "generic": "3/3",
    "calibrated": "3/3",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -1795,6 +1941,7 @@
    "generic": "3/5",
    "calibrated": "3/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "hip",
    "fruit_default": false,
    "habit_states": [
@@ -1834,6 +1981,7 @@
    "generic": "4/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "berry",
    "fruit_default": false,
    "habit_states": [
@@ -1873,6 +2021,7 @@
    "generic": "5/5",
    "calibrated": "4/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "nutlet",
    "fruit_default": false,
    "habit_states": [
@@ -1915,6 +2064,7 @@
    "generic": "3/5",
    "calibrated": "2/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -1952,6 +2102,44 @@
    }
   },
   {
+   "file": "sigma_family2_saxifraga_output.json",
+   "genus": "Saxifraga",
+   "test": "族2检46 真盲评第四十六属 Saxifraga 虎耳草属（SAXIFRAGACEAE 首属）",
+   "verdict": "真盲评失配（generic 2/4）",
+   "generic": "2/4",
+   "calibrated": "2/4",
+   "fruit_singleton": false,
+   "fruit_dual": true,
+   "fruit_type": "capsule+follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "ovate"
+   ],
+   "leaf_n": 9,
+   "leaf_q": 12.517,
+   "logL": {
+    "cls": "conserved",
+    "n": 12,
+    "lam": 1.0,
+    "alpha": 2.5118864315095824,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 794.3282347242822,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_schefflera_output.json",
    "genus": "Schefflera",
    "test": "族2检10 真盲评第十一属 Schefflera 鹅掌柴属",
@@ -1959,6 +2147,7 @@
    "generic": "5/5",
    "calibrated": "5/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "berry",
    "fruit_default": false,
    "habit_states": [
@@ -2005,6 +2194,7 @@
    "generic": "2/2",
    "calibrated": "2/2",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "follicle",
    "fruit_default": false,
    "habit_states": [
@@ -2042,6 +2232,7 @@
    "generic": "3/4",
    "calibrated": "3/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "capsule",
    "fruit_default": false,
    "habit_states": [
@@ -2084,6 +2275,7 @@
    "generic": "5/5",
    "calibrated": "5/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "berry",
    "fruit_default": false,
    "habit_states": [
@@ -2131,6 +2323,7 @@
    "generic": "5/5",
    "calibrated": "4/5",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "follicle",
    "fruit_default": false,
    "habit_states": [
@@ -2171,6 +2364,7 @@
    "generic": "4/4",
    "calibrated": "4/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "achene",
    "fruit_default": false,
    "habit_states": [
@@ -2205,6 +2399,7 @@
    "generic": "4/4",
    "calibrated": "2/4",
    "fruit_singleton": true,
+   "fruit_dual": false,
    "fruit_type": "baccate",
    "fruit_default": false,
    "habit_states": [

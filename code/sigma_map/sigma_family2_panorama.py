@@ -78,7 +78,9 @@ def main():
             generic=d.get('generic_score'),
             calibrated=d.get('calibrated_score'),
             fruit_singleton=(len(ft_states) == 1),
-            fruit_type=(ft_states[0] if len(ft_states) == 1 else ft_states),
+            fruit_dual=(len(ft_states) == 2),
+            fruit_type=(ft_states[0] if len(ft_states) == 1 else
+                        ('+'.join(ft_states) if ft_states else None)),
             fruit_default=('默认' in str(judged.get('fruit_type', {}).get(
                 'regime', ''))),
             habit_states=hb.get('states'),
@@ -146,9 +148,15 @@ def main():
 
     # ---- 果型宪章全集 ----
     fruits = {}
+    fruits_dual = {}
     for r in ok:
         if r['fruit_singleton']:
             fruits.setdefault(r['fruit_type'], []).append(r['genus'])
+        elif r.get('fruit_dual'):
+            fruits_dual.setdefault(tuple(r['fruit_type'].split('+'))
+                                   if isinstance(r['fruit_type'], str)
+                                   else tuple(r['fruit_type']),
+                                   []).append(r['genus'])
 
     # ---- 生活型宪章化谱系 ----
     habit_charterized = []
@@ -198,6 +206,8 @@ def main():
         conserved_traits=conserved,
         n_conserved_traits=len(conserved),
         fruit_charter_catalog=fruits,
+        fruit_dual_catalog={'|'.join(sorted(k)): v
+                            for k, v in fruits_dual.items()},
         habit_charterized=habit_charterized,
         habit_multi=habit_multi,
         leaf_shape_charterized=[
