@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检51 真盲评第五十一属 Zanthoxylum 花椒属（RUTACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Zanthoxylum",
+    "family": "RUTACEAE（芸香科首属——新科跨科验证）",
+    "pdf": "Rutaceae.pdf",
+    "n_blocks": 41,
+    "follicle_explicit": "41/41（100% 宪章可判性——蓇葖果芸香科共衍征）",
+    "gbottb_zanthoxylum_tips": 15,
+    "explicit_pool_on_tree_intersection": 11,
+    "key_format_findings": [
+      "生活型两态：shrubs 21/trees 10（shrub 主导 68%）——habit 双集分歧点",
+      "cm 口径 24/41 可判（芸香科高度格式）",
+      "shape 41/41 全显式",
+      "候选筛选史：Toona 交 2/Humulus 交 3 均次优"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（蓇葖果芸香科共衍征——100% 显式）",
+      "calibrated": "单态 follicle（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（shrub/tree，shrub 主导 68%）",
+      "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {shrub, tree}）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（叶形全显式，芸香科羽状复叶小叶形状多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（cm 口径 24/41 可判）",
+      "calibrated": "OU 剧目（小叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（cm 口径可判）",
+      "calibrated": "OU 剧目（灌木高度定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（follicle 41）∩上树 11 全取（小于惯例 30 如实标注）；habit shrub/tree 两态判定（≥2 态 generic 下界/恰两态 calibrated）；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 follicle；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态且 q≥5；calibrated 命中=恰两态 {shrub, tree}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

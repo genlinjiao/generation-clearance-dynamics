@@ -1,0 +1,148 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检51 真盲评第五十一属 Zanthoxylum 花椒属（RUTACEAE 首属）",
+ "n_blocks": 41,
+ "n_explicit": 41,
+ "n_sample": 11,
+ "species": [
+  "ailanthoides",
+  "armatum",
+  "avicennae",
+  "bungeanum",
+  "micranthum",
+  "molle",
+  "myriacanthum",
+  "nitidum",
+  "scandens",
+  "schinifolium",
+  "wutaiense"
+ ],
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 9,
+   "BM": {
+    "model": "BM",
+    "loglik": -1.2045161127181494,
+    "aic": 6.409032225436299,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.433825598795794,
+    "aic": 3.132348802408412,
+    "k": 3,
+    "alpha": 6.309573444801936
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.7772430504551906,
+    "aic": 4.445513899089619,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 6.309573444801936,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6989700043360187
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 11,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 6,
+    "shrub": 5
+   },
+   "mk1_q": 5.7457,
+   "mk1_ll": -7.625,
+   "n": 11
+  },
+  "leaf_shape": {
+   "states": [
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "lanceolate": 1,
+    "ovate": 6,
+    "oblong": 1
+   },
+   "mk1_q": 5.7512,
+   "mk1_ll": -8.789,
+   "n": 8
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "单态 follicle（蓇葖果芸香科共衍征——100% 显式）",
+   "calibrated_pred": "单态 follicle（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'tree': 6, 'shrub': 5} q=5.7457",
+   "generic_pred": "两态剧目（shrub/tree，shrub 主导 68%）",
+   "calibrated_pred": "两态剧目（同 generic，双集趋同——恰两态 {shrub, tree}）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "结构性不可判悬置（羽状复叶无单叶形状词）",
+   "generic_pred": "剧目 ≥3 态（叶形全显式，芸香科羽状复叶小叶形状多样）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "结构性不可判悬置（羽状复叶小叶尺寸口径不同）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 follicle（蓇葖果芸香科共衍征——100% 显式）",
+   "calibrated": "单态 follicle（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "两态剧目（shrub/tree，shrub 主导 68%）",
+   "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {shrub, tree}）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（叶形全显式，芸香科羽状复叶小叶形状多样）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（cm 口径 24/41 可判）",
+   "calibrated": "OU 剧目（小叶长定向选择）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（cm 口径可判）",
+   "calibrated": "OU 剧目（灌木高度定向选择）"
+  }
+ }
+}
