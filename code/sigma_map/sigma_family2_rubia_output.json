@@ -1,0 +1,151 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检43 真盲评第四十三属 Rubia 茜草属（RUBIACEAE 首属）",
+ "n_blocks": 38,
+ "n_explicit": 36,
+ "n_sample": 19,
+ "species": [
+  "alata",
+  "argyi",
+  "cordifolia",
+  "dolichophylla",
+  "falciformis",
+  "filiformis",
+  "haematantha",
+  "mandersii",
+  "membranacea",
+  "oncotricha",
+  "pallida",
+  "podantha",
+  "schugnanica",
+  "schumanniana",
+  "siamensis",
+  "sylvatica",
+  "tinctorum",
+  "wallichiana",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.181554863049494,
+    "aic": 14.363109726098989,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.016593392444876898,
+    "aic": 6.033186784889754,
+    "k": 3,
+    "alpha": 251.18864315095823
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.016593392444876898,
+    "aic": 6.033186784889754,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 251.18864315095823,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8081144737610868
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 19,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "n": 13,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "ovate"
+   ],
+   "counts": {
+    "linear": 3,
+    "ovate": 4,
+    "lanceolate": 11,
+    "elliptic": 1
+   },
+   "mk1_q": 12.1797,
+   "mk1_ll": -26.34,
+   "n": 19
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['berry']",
+   "generic_pred": "单态 berry（分果浆果质：mericarp 结构显式 36/38 佐证+berry 属性默认，检42 baccate 同款）",
+   "calibrated_pred": "单态 berry（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['perennial']（宪章化）",
+   "generic_pred": "单态 perennial 宪章化+少数例外（≤4 subshrub——检19/检34 形态；全属攀援多年生草本单态语义，climbing 为攀援习性行为特征不计独立态）",
+   "calibrated_pred": "单态 perennial 宪章化+少数例外（同 generic，双集趋同——检40 判据范围教训：写宪章化+例外容差而非精确集合）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1797（4 态 ['elliptic', 'lanceolate', 'linear', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（blade 4 态预检：lanceolate 19 主导）",
+   "calibrated_pred": "两态（lanceolate+ovate 主导对——linear/elliptic 长尾不计）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=251）",
+   "generic_pred": "OU/BM 剧目（blade 双维取长，括号变体）",
+   "calibrated_pred": "OU 剧目（叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（攀援草本不写高度）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 berry（分果浆果质：mericarp 结构显式 36/38 佐证+berry 属性默认，检42 baccate 同款）",
+   "calibrated": "单态 berry（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "单态 perennial 宪章化+少数例外（≤4 subshrub——检19/检34 形态；全属攀援多年生草本单态语义，climbing 为攀援习性行为特征不计独立态）",
+   "calibrated": "单态 perennial 宪章化+少数例外（同 generic，双集趋同——检40 判据范围教训：写宪章化+例外容差而非精确集合）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（blade 4 态预检：lanceolate 19 主导）",
+   "calibrated": "两态（lanceolate+ovate 主导对——linear/elliptic 长尾不计）",
+   "divergence_note": "双集分歧点：generic ≥3 态 vs calibrated 两态——数据裁决"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（blade 双维取长，括号变体）",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "数据不可判悬置（height 4/38 过低）",
+   "calibrated": "数据不可判悬置（同 generic）"
+  }
+ }
+}
