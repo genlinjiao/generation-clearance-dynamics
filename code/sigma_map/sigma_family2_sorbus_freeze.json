@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检50 真盲评第五十属 Sorbus 花楸属（ROSACEAE 苹果组第七属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Sorbus",
+    "family": "ROSACEAE（蔷薇科苹果组第七属——检4 曾 n=2 悬置本轮重开）",
+    "pdf": "ROSACEAE.pdf",
+    "n_blocks": 67,
+    "pome_explicit": "pome 类别词 1/67——花楸属 FOC 亦不写类别词（羽状复叶果树，果型属性属级归位默认检42/检49 同款）",
+    "habit_note": "两态：trees 38 主导（57%）/shrubs 29——对半偏 tree，两态剧目候选",
+    "leaf_shape_note": "花楸属羽状复叶（pinnate compound）——blade 段无单叶形状词，叶形结构性不可判（如实预登记悬置）",
+    "m_tall": 36,
+    "leaf_cm": 52,
+    "pome_any": 1
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 pome（苹果组共衍征属级归位默认——检42/检49 同款）",
+      "calibrated": "单态 pome（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（tree/shrub 38:29 tree 主导 57% 对半偏 tree）",
+      "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）"
+    },
+    "leaf_shape": {
+      "generic": "结构性不可判悬置（羽状复叶无单叶形状词——如实预登记）",
+      "calibrated": "结构性不可判悬置（同 generic）"
+    },
+    "logL": {
+      "generic": "结构性不可判悬置（羽状复叶小叶尺寸口径不同）",
+      "calibrated": "结构性不可判悬置（同 generic）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（m tall 36 可判好）",
+      "calibrated": "OU 剧目（树高定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（fruit 泛词）∩上树抽样；habit tree/shrub 两态判定（≥2 态 generic 下界/恰两态 calibrated）；logH m tall 口径；leaf_shape/logL 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 pome（默认）；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态且 q≥5；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "悬置（结构性不可判）",
+    "logL": "悬置（结构性不可判）",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

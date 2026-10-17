@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检49 真盲评第四十九属 Cotoneaster 栒子属（ROSACEAE 苹果组第六属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Cotoneaster",
+    "family": "ROSACEAE（蔷薇科苹果组第六属——Crataegus 之后苹果组延伸验证）",
+    "pdf": "ROSACEAE.pdf",
+    "n_blocks": 59,
+    "pome_explicit": "pome 类别词 0/59——栒子属果实在 FOC 描述中不写类别词（小梨果直接形状描述）；pome 属性默认=苹果组共衍征（检48 Crataegus 100% 显式对照）",
+    "habit_note": "生活型 shrubs 59/59=100% 全显式单态零例外——生活型宪章化系列最强单态",
+    "leaf_shape_note": "ovate 39 主导（66%）+elliptic 9/lanceolate 7/oblong 3——ovate 主导但不足 80%，叶形宪章化第三例候选需判据定夺",
+    "m_tall": 25,
+    "leaf_cm": 19,
+    "shape_n": 59
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 pome（小梨果苹果组共衍征默认——类别词零显式但属级归位明确）",
+      "calibrated": "单态 pome（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 shrub 宪章化（59/59=100% 零例外——生活型宪章化系列最强单态零例外）",
+      "calibrated": "单态 shrub 宪章化（同 generic，双集趋同）"
+    },
+    "leaf_shape": {
+      "generic": "单态 ovate 宪章化第三例候选（ovate 39 主导 66%）",
+      "calibrated": "两态（ovate+elliptic/lanceolate）",
+      "divergence_note": "双集分歧点：generic 单态 ovate（66% 主导不足 80% 门槛）vs calibrated 两态——数据裁决"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（cm 19 可判）",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（m tall 25 可判）",
+      "calibrated": "OU 剧目（灌木高度定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（果实泛描述 59 全显式）∩上树抽样（Cotoneaster 属 GBOTB tips 覆盖待确认，覆盖不足时如实标注）；habit shrub 单态判定；leaf_shape ovate 单态对两态裁决；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 pome（默认+结构描述佐证）；命中=全部样本同一果型",
+    "habit": "generic/calibrated 双集趋同=单态 shrub 宪章化；n<8 悬置",
+    "leaf_shape": "generic 命中=单态 ovate（叶形宪章化第三例）；calibrated 命中=两态（ovate+elliptic/lanceolate）；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

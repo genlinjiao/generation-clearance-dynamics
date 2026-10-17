@@ -1,0 +1,191 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检49 真盲评第四十九属 Cotoneaster 栒子属（ROSACEAE 苹果组第六属）",
+ "n_blocks": 59,
+ "n_explicit": 59,
+ "n_sample": 30,
+ "species": [
+  "acuminatus",
+  "acutifolius",
+  "adpressus",
+  "ambiguus",
+  "apiculatus",
+  "bullatus",
+  "buxifolius",
+  "conspicuus",
+  "coriaceus",
+  "dammeri",
+  "dielsianus",
+  "divaricatus",
+  "foveolatus",
+  "franchetii",
+  "glaucophyllus",
+  "glomerulatus",
+  "harrysmithii",
+  "hebephyllus",
+  "horizontalis",
+  "integerrimus",
+  "melanocarpus",
+  "microphyllus",
+  "mongolicus",
+  "morrisonensis",
+  "moupinensis",
+  "multiflorus",
+  "nitens",
+  "nitidus",
+  "obscurus",
+  "pannosus"
+ ],
+ "fits": {
+  "logH": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": 4.72198819422481,
+    "aic": -5.44397638844962,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.34850668475266,
+    "aic": -8.69701336950532,
+    "k": 3,
+    "alpha": 10.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.321381695486981,
+    "aic": -8.642763390973961,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 10.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.36797678529459443
+  },
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.31198978116330167,
+    "aic": 3.3760204376733967,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.8976977557552175,
+    "aic": 2.204604488489565,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.8976977557552157,
+    "aic": 2.2046044884895686,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7269987279362623
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "pome"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 18,
+    "ovate": 8,
+    "oblong": 2,
+    "obovate": 2
+   },
+   "mk1_q": 5.7546,
+   "mk1_ll": -41.589,
+   "n": 30
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['pome']",
+   "generic_pred": "单态 pome（小梨果苹果组共衍征默认——类别词零显式但属级归位明确）",
+   "calibrated_pred": "单态 pome（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（宪章化）",
+   "generic_pred": "单态 shrub 宪章化（59/59=100% 零例外——生活型宪章化系列最强单态零例外）",
+   "calibrated_pred": "单态 shrub 宪章化（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=5.7546（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "单态 ovate 宪章化第三例候选（ovate 39 主导 66%）",
+   "calibrated_pred": "两态（ovate+elliptic/lanceolate）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "OU/BM 剧目（cm 19 可判）",
+   "calibrated_pred": "OU 剧目（叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "OU（α=10）",
+   "generic_pred": "OU/BM 剧目（m tall 25 可判）",
+   "calibrated_pred": "OU 剧目（灌木高度定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评失配（generic 4/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 pome（小梨果苹果组共衍征默认——类别词零显式但属级归位明确）",
+   "calibrated": "单态 pome（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "单态 shrub 宪章化（59/59=100% 零例外——生活型宪章化系列最强单态零例外）",
+   "calibrated": "单态 shrub 宪章化（同 generic，双集趋同）"
+  },
+  "leaf_shape": {
+   "generic": "单态 ovate 宪章化第三例候选（ovate 39 主导 66%）",
+   "calibrated": "两态（ovate+elliptic/lanceolate）",
+   "divergence_note": "双集分歧点：generic 单态 ovate（66% 主导不足 80% 门槛）vs calibrated 两态——数据裁决"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（cm 19 可判）",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（m tall 25 可判）",
+   "calibrated": "OU 剧目（灌木高度定向选择）"
+  }
+ }
+}
