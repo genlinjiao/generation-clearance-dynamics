@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 47,
+ "n_genera": 55,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "141/170",
- "cumulative_rate": 0.829,
- "cumulative_calibrated": "127/170",
+ "cumulative_generic": "163/193",
+ "cumulative_rate": 0.845,
+ "cumulative_calibrated": "148/193",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,10 +18,10 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 14,
+  "双松散": 16,
   "分离": 8,
-  "单侧悬置": 15,
-  "双侧悬置": 9,
+  "单侧悬置": 17,
+  "双侧悬置": 13,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -29,9 +29,11 @@
    "Abies",
    "Bupleurum",
    "Cerasus",
+   "Cotoneaster",
    "Euphorbia",
    "Ficus",
    "Malus",
+   "Pilea",
    "Pinus",
    "Populus",
    "Potentilla",
@@ -66,7 +68,9 @@
    "Ranunculus",
    "Rubia",
    "Silene",
-   "Thladiantha"
+   "Symplocos",
+   "Thladiantha",
+   "Toxicodendron"
   ],
   "双侧悬置": [
    "Cotoneaster",
@@ -75,9 +79,13 @@
    "Rhododendron",
    "Rubus",
    "Salix",
+   "Crataegus",
    "Ipomoea",
    "Paeonia",
-   "Sedum"
+   "Sedum",
+   "Sorbus",
+   "Syringa",
+   "Zanthoxylum"
   ],
   "双守恒": [
    "Rosa"
@@ -176,11 +184,13 @@
    "Cynanchum",
    "Paeonia",
    "Sedum",
-   "Spiraea"
+   "Spiraea",
+   "Zanthoxylum"
   ],
   "achene": [
    "Anemone",
    "Clematis",
+   "Pilea",
    "Polygonum",
    "Potentilla",
    "Ranunculus",
@@ -195,7 +205,15 @@
    "Carex"
   ],
   "drupe": [
-   "Cerasus"
+   "Cerasus",
+   "Symplocos",
+   "Toxicodendron"
+  ],
+  "pome": [
+   "Cotoneaster",
+   "Crataegus",
+   "Malus",
+   "Sorbus"
   ],
   "capsule": [
    "Dioscorea",
@@ -206,7 +224,8 @@
    "Pedicularis",
    "Populus",
    "Primula",
-   "Silene"
+   "Silene",
+   "Syringa"
   ],
   "berry": [
    "Diospyros",
@@ -217,9 +236,6 @@
   ],
   "syconium": [
    "Ficus"
-  ],
-  "pome": [
-   "Malus"
   ],
   "hip": [
    "Rosa"
@@ -244,6 +260,10 @@
   {
    "genus": "Anemone",
    "state": "perennial"
+  },
+  {
+   "genus": "Cotoneaster",
+   "state": "shrub"
   },
   {
    "genus": "Dioscorea",
@@ -290,7 +310,15 @@
    "state": "perennial"
   },
   {
+   "genus": "Sorbus",
+   "state": "tree"
+  },
+  {
    "genus": "Spiraea",
+   "state": "shrub"
+  },
+  {
+   "genus": "Syringa",
    "state": "shrub"
   },
   {
@@ -327,6 +355,11 @@
    "genus": "Clematis",
    "k": 4,
    "q": 4.7157
+  },
+  {
+   "genus": "Crataegus",
+   "k": 2,
+   "q": 7.3891
   },
   {
    "genus": "Cynanchum",
@@ -367,6 +400,11 @@
    "genus": "Pedicularis",
    "k": 2,
    "q": 7.9482
+  },
+  {
+   "genus": "Pilea",
+   "k": 2,
+   "q": 5.7546
   },
   {
    "genus": "Polygonum",
@@ -412,6 +450,21 @@
    "genus": "Solanum",
    "k": 4,
    "q": 7.3891
+  },
+  {
+   "genus": "Symplocos",
+   "k": 2,
+   "q": 15.6426
+  },
+  {
+   "genus": "Toxicodendron",
+   "k": 2,
+   "q": 19.7426
+  },
+  {
+   "genus": "Zanthoxylum",
+   "k": 2,
+   "q": 5.7457
   }
  ],
  "leaf_shape_charterized": [
@@ -484,6 +537,12 @@
    "winner": "generic",
    "g": "4/5",
    "c": "3/5"
+  },
+  {
+   "genus": "Pilea",
+   "winner": "generic",
+   "g": "5/5",
+   "c": "4/5"
   },
   {
    "genus": "Populus",
@@ -1096,6 +1155,87 @@
    }
   },
   {
+   "file": "sigma_family2_cotoneaster_output.json",
+   "genus": "Cotoneaster",
+   "test": "族2检49 真盲评第四十九属 Cotoneaster 栒子属（ROSACEAE 苹果组第六属）",
+   "verdict": "真盲评失配（generic 4/5）",
+   "generic": "4/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "pome",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 30,
+   "leaf_q": 5.7546,
+   "logL": {
+    "cls": "BM",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 100.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 10.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_crataegus_output.json",
+   "genus": "Crataegus",
+   "test": "族2检48 真盲评第四十八属 Crataegus 山楂属（ROSACEAE 苹果组第五属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "pome",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 3,
+    "shrub": 1
+   },
+   "habit_q": 7.3891,
+   "habit_note": null,
+   "leaf_states": [
+    "ovate"
+   ],
+   "leaf_n": 4,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 3,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_cynanchum_output.json",
    "genus": "Cynanchum",
    "test": "族2检16 真盲评第十六属 Cynanchum（双判据正域第二例）",
@@ -1643,6 +1783,52 @@
     "n": 22,
     "lam": 1.0,
     "alpha": 1.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_pilea_output.json",
+   "genus": "Pilea",
+   "test": "族2检47 真盲评第四十七属 Pilea 冷水花属（URTICACEAE 首属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "4/5",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "annual",
+    "perennial"
+   ],
+   "habit_counts": {
+    "perennial": 18,
+    "annual": 2
+   },
+   "habit_q": 5.7546,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 22,
+   "leaf_q": 3.4903,
+   "logL": {
+    "cls": "BM",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 7.943282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 20,
+    "lam": 0.0,
+    "alpha": 63.09573444801943,
     "skipped": null
    }
   },
@@ -2316,6 +2502,45 @@
    }
   },
   {
+   "file": "sigma_family2_sorbus_output.json",
+   "genus": "Sorbus",
+   "test": "族2检50 真盲评第五十属 Sorbus 花楸属（ROSACEAE 苹果组第七属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "pome",
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 5,
+   "leaf_q": 20.0976,
+   "logL": {
+    "cls": null,
+    "n": 4,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_spiraea_output.json",
    "genus": "Spiraea",
    "test": "族2检30 真盲评第三十属 Spiraea 绣线菊属",
@@ -2354,6 +2579,87 @@
     "lam": 0.0,
     "alpha": 1000.0,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_symplocos_output.json",
+   "genus": "Symplocos",
+   "test": "族2检53 真盲评第五十三属 Symplocos 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "drupe",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 23,
+    "shrub": 3
+   },
+   "habit_q": 15.6426,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 27,
+   "leaf_q": 12.1825,
+   "logL": {
+    "cls": "OU",
+    "n": 21,
+    "lam": 0.0,
+    "alpha": 19.952623149688787,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_syringa_output.json",
+   "genus": "Syringa",
+   "test": "族2检52 真盲评第五十二属 Syringa 丁香属（OLEACEAE 首属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "ovate"
+   ],
+   "leaf_n": 7,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -2426,6 +2732,92 @@
     "lam": null,
     "alpha": null,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_toxicodendron_output.json",
+   "genus": "Toxicodendron",
+   "test": "族2检53 真盲评第五十三属 Toxicodendron 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "drupe",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 2,
+    "tree": 7
+   },
+   "habit_q": 19.7426,
+   "habit_note": null,
+   "leaf_states": [
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 9,
+   "leaf_q": 5.0,
+   "logL": {
+    "cls": "OU",
+    "n": 10,
+    "lam": 0.34,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_zanthoxylum_output.json",
+   "genus": "Zanthoxylum",
+   "test": "族2检51 真盲评第五十一属 Zanthoxylum 花椒属（RUTACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 6,
+    "shrub": 5
+   },
+   "habit_q": 5.7457,
+   "habit_note": null,
+   "leaf_states": [
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 8,
+   "leaf_q": 5.7512,
+   "logL": {
+    "cls": null,
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 6.309573444801936,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   }
  ]

@@ -1,0 +1,118 @@
+{
+ "domain": "ai-half",
+ "nodes": [
+  {
+   "id": "root",
+   "name": "ai-half 项目启动",
+   "parent": null,
+   "status": "selected",
+   "evidence": "仓库知识载体线",
+   "enables": [],
+   "origin": "seeded",
+   "enables_in": [],
+   "extinct_reason": null
+  },
+  {
+   "id": "ode21",
+   "name": "双群体平衡 ODE 框架",
+   "parent": null,
+   "status": "selected",
+   "evidence": "21+ 条件+52/52 三通道验证",
+   "enables": [
+    "health"
+   ],
+   "origin": "seeded",
+   "enables_in": [],
+   "extinct_reason": null
+  },
+  {
+   "id": "services",
+   "name": "高价值服务市场化（规划）",
+   "parent": null,
+   "status": "selected",
+   "evidence": "demand_ledger 目录+四类资产就绪",
+   "enables": [
+    "company"
+   ],
+   "origin": "seeded",
+   "enables_in": [],
+   "extinct_reason": null
+  },
+  {
+   "id": "health_sub",
+   "name": "健康教育咨询订阅制服务",
+   "parent": "services",
+   "status": "selected",
+   "evidence": "demand_ledger 60 条记录 48 付费 15 复购 0.925 分",
+   "enables": [
+    "company 现金流",
+    "demand 档案扩展"
+   ],
+   "origin": "seeded",
+   "enables_in": [],
+   "extinct_reason": null
+  },
+  {
+   "id": "wild_idea",
+   "name": "无档案野主意",
+   "parent": "services",
+   "status": "extinct",
+   "evidence": "有初步调研笔记但未验证",
+   "enables": [],
+   "origin": "seeded",
+   "enables_in": [],
+   "extinct_reason": "需求档案 0.2（<0.6 准入线）; 未声明容量约束"
+  }
+ ],
+ "extinct_archive": [
+  {
+   "id": "wild_idea",
+   "name": "无档案野主意",
+   "reason": "需求档案 0.2（<0.6 准入线）; 未声明容量约束"
+  }
+ ],
+ "selection_log": [
+  {
+   "id": "health_sub",
+   "decision": "selected",
+   "evaluators": {
+    "tests": {
+     "ok": true,
+     "msg": "证据充分"
+    },
+    "demand": {
+     "ok": true,
+     "msg": "需求档案 0.925（≥0.6 准入线）"
+    },
+    "capacity": {
+     "ok": true,
+     "msg": "容量契约已声明"
+    }
+   }
+  },
+  {
+   "id": "wild_idea",
+   "decision": "extinct",
+   "evaluators": {
+    "tests": {
+     "ok": true,
+     "msg": "证据充分"
+    },
+    "demand": {
+     "ok": false,
+     "msg": "需求档案 0.2（<0.6 准入线）"
+    },
+    "capacity": {
+     "ok": false,
+     "msg": "未声明容量约束"
+    }
+   }
+  }
+ ],
+ "evaluators": [
+  "tests",
+  "demand",
+  "capacity"
+ ],
+ "honesty": "L4 协议骨架——评估器为确定性示意判据；评估器质量决定演化质量，评估器自身随树演化"
+}
