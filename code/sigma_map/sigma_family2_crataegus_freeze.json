@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检48 真盲评第四十八属 Crataegus 山楂属（ROSACEAE 苹果组第五属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Crataegus",
+    "family": "ROSACEAE（蔷薇科苹果组第五属——科内已测 Sorbus/Pyrus/Malus/Crasus 系）",
+    "pdf": "ROSACEAE.pdf",
+    "n_blocks": 18,
+    "pome_explicit": "18/18（100% 宪章可判性）",
+    "gbottb_crataegus_tips": "待抽样确认（苹果组 tips 充足）",
+    "key_format_findings": [
+      "生活型两态：trees 6/shrubs 12（shrub 主导 67% 不足 80% 门槛）——habit 双集分歧点",
+      "叶形 ovate 16/18=89% 单态主导——叶形宪章化第三例候选（检38 Carex linear/检42 Thladiantha ovate 后）",
+      "m tall 8 可判（logH 边缘）/cm 13（logL n 边缘）",
+      "候选价值：Rosaceae 科内苹果组延伸验证（pome 宪章族系）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 pome（梨果苹果组 Rosaceae 共衍征——100% 显式零例外）",
+      "calibrated": "单态 pome（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 shrub 宪章化（shrub 主导 67%——但不足 80% 门槛，检40 判据范围教训：shrub 主导判断需下界口径 ≥2 态）",
+      "calibrated": "两态剧目（tree/shrub 并存——67/33 接近 2:1）",
+      "divergence_note": "双集分歧点：generic 单态 shrub（67% 不足 80% 门槛存疑）vs calibrated 两态（tree/shrub 2:1）——数据裁决（检45 抽样偏差教训应用：预检分布须落在显式池∩上树上核对）"
+    },
+    "leaf_shape": {
+      "generic": "单态 ovate 宪章化（ovate 16/18=89% 主导——叶形宪章化第三例候选）",
+      "calibrated": "两态（ovate+elliptic）",
+      "divergence_note": "双集分歧点第二处：generic 单态 ovate vs calibrated 两态——数据裁决"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（cm 13 可判 n 边缘）",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（m tall 8 可判 n 边缘）",
+      "calibrated": "OU 剧目（树高定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（pome 18）∩上树全取（18<30 如实标注）；habit tree/shrub 两态判定（≥2 态 generic 下界口径——检40 教训不设主导份额）；leaf_shape ovate 单态判定（n≥8 且单态=generic 命中/两态=calibrated 命中）；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 pome；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态（下界口径，不设主导份额——检40 教训）；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "generic 命中=单态 ovate（叶形宪章化候选）；calibrated 命中=两态 {ovate, elliptic}；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

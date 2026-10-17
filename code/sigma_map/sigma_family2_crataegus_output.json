@@ -1,0 +1,108 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检48 真盲评第四十八属 Crataegus 山楂属（ROSACEAE 苹果组第五属）",
+ "n_blocks": 18,
+ "n_explicit": 18,
+ "n_sample": 4,
+ "species": [
+  "kansuensis",
+  "maximowiczii",
+  "pinnatifida",
+  "wilsonii"
+ ],
+ "fits": {
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "pome"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 3,
+    "shrub": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -2.773,
+   "n": 4
+  },
+  "leaf_shape": {
+   "states": [
+    "ovate"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['pome']",
+   "generic_pred": "单态 pome（梨果苹果组 Rosaceae 共衍征——100% 显式零例外）",
+   "calibrated_pred": "单态 pome（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 4 可判）",
+   "generic_pred": "单态 shrub 宪章化（shrub 主导 67%——但不足 80% 门槛，检40 判据范围教训：shrub 主导判断需下界口径 ≥2 态）",
+   "calibrated_pred": "两态剧目（tree/shrub 并存——67/33 接近 2:1）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 4 可判）",
+   "generic_pred": "单态 ovate 宪章化（ovate 16/18=89% 主导——叶形宪章化第三例候选）",
+   "calibrated_pred": "两态（ovate+elliptic）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（高度提取未实现——木本有值草本不写，口径范围外如实悬置）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/1",
+ "calibrated_score": "1/1",
+ "verdict": "真盲评通过（generic 1/1）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 pome（梨果苹果组 Rosaceae 共衍征——100% 显式零例外）",
+   "calibrated": "单态 pome（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "单态 shrub 宪章化（shrub 主导 67%——但不足 80% 门槛，检40 判据范围教训：shrub 主导判断需下界口径 ≥2 态）",
+   "calibrated": "两态剧目（tree/shrub 并存——67/33 接近 2:1）",
+   "divergence_note": "双集分歧点：generic 单态 shrub（67% 不足 80% 门槛存疑）vs calibrated 两态（tree/shrub 2:1）——数据裁决（检45 抽样偏差教训应用：预检分布须落在显式池∩上树上核对）"
+  },
+  "leaf_shape": {
+   "generic": "单态 ovate 宪章化（ovate 16/18=89% 主导——叶形宪章化第三例候选）",
+   "calibrated": "两态（ovate+elliptic）",
+   "divergence_note": "双集分歧点第二处：generic 单态 ovate vs calibrated 两态——数据裁决"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（cm 13 可判 n 边缘）",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（m tall 8 可判 n 边缘）",
+   "calibrated": "OU 剧目（树高定向选择）"
+  }
+ }
+}
