@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-16",
+  "test": "族2检39 真盲评第卅九属 Polygonum 蓼属（POLYGONACEAE 首属）",
+  "freeze_time": "2026-10-16T00:00:00+08:00",
+  "precheck": {
+    "genus": "Polygonum",
+    "family": "POLYGONACEAE（蓼科首属——新科跨科验证；FOC Polygonum sensu lato）",
+    "pdf": "Polygonaceae.pdf",
+    "n_blocks": 113,
+    "achene_explicit": "112/113（99%，1 缺省如实不判定）",
+    "gbottb_polygonum_tips": 46,
+    "explicit_pool_on_tree_intersection": 26,
+    "key_format_findings": [
+      "生活型近对半两态：perennial 50/annual 49（+subshrub 9/shrub 2）——蓼属草本生活型两态剧目强测试样本",
+      "cm tall 93/113（82% 常规口径）",
+      "现代分类已拆分（Persicaria/Bistorta/Koenigia 等）——FOC sensu lato 与 GBOTB polygonum_ 前缀对应性如实处理",
+      "候选筛选史：Trigonotis 交 3/Diospyros 果词 0/Incarvillea 交 7/Dracocephalum 交 1/Oreocharis 生活型 0 均不可判，Salvia（84 块 nutlet 89% 交 43）为备选"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（坚果/瘦果蓼科共衍征；只用显式种判定，1 缺省如实）",
+      "calibrated": "单态 achene（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（annual/perennial 对半——预检 50/49 强提示；q≥5 严格期口径）",
+      "calibrated": "单态 perennial（蓼科草本属先验——预检信息前的属级默认）",
+      "divergence_note": "双集分歧点：generic 两态剧目 vs calibrated 单态——预检强烈提示 generic 胜（50/49 对半不可能单态）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（蓼属叶形 ovate/lanceolate/linear/elliptic 多样）",
+      "calibrated": "3-5 态（温和多态）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目（叶长与叶形联动）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（草本株高变异）",
+      "calibrated": "OU/BM 剧目"
+    }
+  },
+  "sampling_plan": "显式池∩上树 26 种全取（小于惯例 30 如实标注）；habit 生活型两态判定 q≥5；缺省如实不判定",
+  "judgment_criteria": {
+    "fruit_type": "宪章=显式种全部 achene；命中=显式池零例外",
+    "habit": "generic 命中=两态剧目且 q≥5；calibrated 命中=单态 perennial；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL/logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中"
+  }
+}

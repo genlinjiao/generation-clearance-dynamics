@@ -1,0 +1,195 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检39 真盲评第卅九属 Polygonum 蓼属（POLYGONACEAE 首属）",
+ "n_blocks": 113,
+ "n_explicit": 112,
+ "n_sample": 26,
+ "species": [
+  "angustifolium",
+  "arenastrum",
+  "aviculare",
+  "cognatum",
+  "darrisii",
+  "delicatulum",
+  "dissitiflorum",
+  "filicaule",
+  "glaciale",
+  "hastatosagittatum",
+  "japonicum",
+  "jucundum",
+  "maackianum",
+  "microcephalum",
+  "paronychioides",
+  "perfoliatum",
+  "plebeium",
+  "posumbu",
+  "pubescens",
+  "runcinatum",
+  "senticosum",
+  "suffultum",
+  "thunbergii",
+  "tortuosum",
+  "viscoferum",
+  "viscosum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -14.732530567193162,
+    "aic": 33.465061134386325,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -13.17994262831009,
+    "aic": 32.35988525662018,
+    "k": 3,
+    "alpha": 2.5118864315095824
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -14.510249077432453,
+    "aic": 35.02049815486491,
+    "k": 3,
+    "lam": 0.9500000000000001
+   },
+   "ou_wins": false,
+   "alpha_hat": 2.5118864315095824,
+   "lambda_hat": 0.9500000000000001,
+   "range_dex": 1.7533276666586115
+  },
+  "logL": {
+   "n": 19,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.10344142805385736,
+    "aic": 3.7931171438922853,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.6602040115891477,
+    "aic": 2.6795919768217047,
+    "k": 3,
+    "alpha": 2.5118864315095824
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.48619031847033,
+    "aic": 1.0276193630593404,
+    "k": 3,
+    "lam": 0.81
+   },
+   "ou_wins": false,
+   "alpha_hat": 2.5118864315095824,
+   "lambda_hat": 0.81,
+   "range_dex": 0.9378520932511555
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "n": 26,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial",
+    "subshrub"
+   ],
+   "counts": {
+    "perennial": 7,
+    "annual": 16,
+    "subshrub": 2
+   },
+   "mk1_q": 16.5927,
+   "mk1_ll": -27.465,
+   "n": 25
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "ovate"
+   ],
+   "counts": {
+    "linear": 2,
+    "elliptic": 4,
+    "lanceolate": 4,
+    "ovate": 11
+   },
+   "mk1_q": 7.5978,
+   "mk1_ll": -29.112,
+   "n": 21
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "单态 achene（坚果/瘦果蓼科共衍征；只用显式种判定，1 缺省如实）",
+   "calibrated_pred": "单态 achene（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "3 态 ['annual', 'perennial', 'subshrub'] 计 {'perennial': 7, 'annual': 16, 'subshrub': 2} q=16.5927",
+   "generic_pred": "两态剧目（annual/perennial 对半——预检 50/49 强提示；q≥5 严格期口径）",
+   "calibrated_pred": "单态 perennial（蓼科草本属先验——预检信息前的属级默认）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.5978（4 态 ['elliptic', 'lanceolate', 'linear', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（蓼属叶形 ovate/lanceolate/linear/elliptic 多样）",
+   "calibrated_pred": "3-5 态（温和多态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "BM（λ=0.81）",
+   "generic_pred": "OU/BM 剧目",
+   "calibrated_pred": "OU 剧目（叶长与叶形联动）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "conserved（λ=0.95）",
+   "generic_pred": "OU/BM 剧目（草本株高变异）",
+   "calibrated_pred": "OU/BM 剧目",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "3/5",
+ "verdict": "真盲评失配（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 achene（坚果/瘦果蓼科共衍征；只用显式种判定，1 缺省如实）",
+   "calibrated": "单态 achene（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "两态剧目（annual/perennial 对半——预检 50/49 强提示；q≥5 严格期口径）",
+   "calibrated": "单态 perennial（蓼科草本属先验——预检信息前的属级默认）",
+   "divergence_note": "双集分歧点：generic 两态剧目 vs calibrated 单态——预检强烈提示 generic 胜（50/49 对半不可能单态）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（蓼属叶形 ovate/lanceolate/linear/elliptic 多样）",
+   "calibrated": "3-5 态（温和多态）"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目",
+   "calibrated": "OU 剧目（叶长与叶形联动）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（草本株高变异）",
+   "calibrated": "OU/BM 剧目"
+  }
+ }
+}
