@@ -1,0 +1,139 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检42 真盲评第四十二属 Thladiantha 赤瓟属（CUCURBITACEAE 首属）",
+ "n_blocks": 23,
+ "n_explicit": 22,
+ "n_sample": 16,
+ "species": [
+  "capitata",
+  "cordifolia",
+  "davidii",
+  "dentata",
+  "dubia",
+  "grandisepala",
+  "henryi",
+  "hookeri",
+  "lijiangensis",
+  "longisepala",
+  "maculata",
+  "montana",
+  "nudiflora",
+  "oliveri",
+  "pustulata",
+  "villosula"
+ ],
+ "fits": {
+  "logL": {
+   "n": 14,
+   "BM": {
+    "model": "BM",
+    "loglik": 9.696470566928973,
+    "aic": -15.392941133857946,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 13.377955423575333,
+    "aic": -20.755910847150666,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 13.377955423575337,
+    "aic": -20.755910847150673,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 0.4101744650890492
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "baccate"
+   ],
+   "n": 16,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "vine"
+   ],
+   "n": 15,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "ovate"
+   ],
+   "n": 15,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['baccate']",
+   "generic_pred": "单态 baccate（浆果属级 autapomorphy 默认赋值，检8 Ficus/检10 Schefflera 先例；fruit 形描述 22/23 显式为结构佐证）",
+   "calibrated_pred": "单态 baccate（同 generic，双集趋同——葫芦科 Thladiantha 浆果教科书级）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['vine']（藤本宪章化）",
+   "generic_pred": "单态 vine 宪章化（攀援草质藤本属级 autapomorphy——词族 vine|climbing|scandent 归并，检13 Dioscorea/检29 Ipomoea 先例）",
+   "calibrated_pred": "两态剧目（vine/herb 分开计——若 FOC 的 herbs 单现块为非攀援草本）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "单态 ['ovate']（叶形宪章化）",
+   "generic_pred": "单态宪章化（ovate 主导 19:3 预检提示——carex 同款叶形宪章化候选）",
+   "calibrated_pred": "两态（ovate 主导+lanceolate 次态）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "OU/BM 剧目（双维口径取长）",
+   "calibrated_pred": "OU 剧目（叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（攀援草本不写高度）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "2/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 baccate（浆果属级 autapomorphy 默认赋值，检8 Ficus/检10 Schefflera 先例；fruit 形描述 22/23 显式为结构佐证）",
+   "calibrated": "单态 baccate（同 generic，双集趋同——葫芦科 Thladiantha 浆果教科书级）"
+  },
+  "habit": {
+   "generic": "单态 vine 宪章化（攀援草质藤本属级 autapomorphy——词族 vine|climbing|scandent 归并，检13 Dioscorea/检29 Ipomoea 先例）",
+   "calibrated": "两态剧目（vine/herb 分开计——若 FOC 的 herbs 单现块为非攀援草本）",
+   "divergence_note": "双集分歧点：generic 词族归并单态 vs calibrated vine/herb 分计两态——数据裁决"
+  },
+  "leaf_shape": {
+   "generic": "单态宪章化（ovate 主导 19:3 预检提示——carex 同款叶形宪章化候选）",
+   "calibrated": "两态（ovate 主导+lanceolate 次态）",
+   "divergence_note": "双集分歧点：generic 单态 vs calibrated 两态——数据裁决"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（双维口径取长）",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "数据不可判悬置（攀援草本不写高度）",
+   "calibrated": "数据不可判悬置（同 generic）"
+  }
+ }
+}
