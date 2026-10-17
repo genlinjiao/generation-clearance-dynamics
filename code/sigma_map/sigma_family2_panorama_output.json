@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 43,
+ "n_genera": 44,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "132/157",
- "cumulative_rate": 0.841,
- "cumulative_calibrated": "119/157",
+ "cumulative_generic": "136/161",
+ "cumulative_rate": 0.845,
+ "cumulative_calibrated": "122/161",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -20,7 +20,7 @@
  "three_mode_panorama": {
   "双松散": 14,
   "分离": 7,
-  "单侧悬置": 13,
+  "单侧悬置": 14,
   "双侧悬置": 8,
   "双守恒": 1
  },
@@ -62,6 +62,7 @@
    "Primula",
    "Quercus",
    "Ranunculus",
+   "Rubia",
    "Silene",
    "Thladiantha"
   ],
@@ -196,6 +197,7 @@
   ],
   "berry": [
    "Lonicera",
+   "Rubia",
    "Schefflera",
    "Solanum"
   ],
@@ -248,6 +250,10 @@
   {
    "genus": "Rosa",
    "state": "shrub"
+  },
+  {
+   "genus": "Rubia",
+   "state": "perennial"
   },
   {
    "genus": "Sedum",
@@ -449,6 +455,12 @@
    "winner": "generic",
    "g": "5/5",
    "c": "4/5"
+  },
+  {
+   "genus": "Rubia",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
   },
   {
    "genus": "Salvia",
@@ -1811,6 +1823,45 @@
     "n": 18,
     "lam": 1.0,
     "alpha": 1.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_rubia_output.json",
+   "genus": "Rubia",
+   "test": "族2检43 真盲评第四十三属 Rubia 茜草属（RUBIACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "ovate"
+   ],
+   "leaf_n": 19,
+   "leaf_q": 12.1797,
+   "logL": {
+    "cls": "white_noise",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 251.18864315095823,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": null,
+    "lam": null,
+    "alpha": null,
     "skipped": null
    }
   },
