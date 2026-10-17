@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检46 真盲评第四十六属 Saxifraga 虎耳草属（SAXIFRAGACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Saxifraga",
+    "family": "SAXIFRAGACEAE（虎耳草科首属——新科跨科验证）",
+    "pdf": "SAXIFRAGACEAE.pdf",
+    "n_blocks": 216,
+    "fruit_evidence": "capsule 18/follicle 4/carpels 结构词 26——**果实两态并存**（虎耳草属果实 capsule/follicle 开裂方式分化），果型判定为两态非单态",
+    "gbottb_saxifraga_tips": 332,
+    "explicit_pool_on_tree_intersection": 137,
+    "key_format_findings": [
+      "生活型：perennial 128 显式/annual+shrub 零——单态 perennial 宪章化候选（NONE 88 因 perennial 词超 head 600 或写法变体，口径扩至全块）",
+      "高度：cm tall 176/216=81% 可判好",
+      "叶形首现分布 8 态极端剧目：linear 12/oblong 11/ovate 8/lanceolate 6/elliptic 6/obovate 10/reniform 4/cordate 1",
+      "候选筛选史：Patrinia/Geranium/Tamarix PDF 不在库，Galium 果词口径不合"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "两态剧目（capsule/follicle 并存——检40 判据范围教训：状态数下界 ≥2 态，虎耳草属果实开裂方式分化为属内真实变异）",
+      "calibrated": "单态 capsule 主导（虎耳草科蒴果共衍征假设——follicle 4 例为少数变异）",
+      "divergence_note": "双集分歧点：generic 两态下界 vs calibrated 单态 capsule 主导——数据裁决（follicle 4 例是否足以构成第二态）"
+    },
+    "habit": {
+      "generic": "单态 perennial 宪章化（全属多年生草本，annual/shrub 零显式——检43 Rubia 同款纯态）",
+      "calibrated": "单态 perennial 宪章化（同 generic，双集趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（blade 首现 8 态预检——极端剧目）",
+      "calibrated": "3-5 态带内（预检 8 态预计被超出如实）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（cm tall 176/216=81% 可判）",
+      "calibrated": "OU 剧目（花葶高度定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（fruit 词 capsule+follicle+fruit+carpels 任一）∩上树 137→30 抽样；habit 口径扩至全块搜索 perennial；果型两态判定（capsule/follicle 各计）；cm tall 高度；blade 段叶形",
+  "judgment_criteria": {
+    "fruit_type": "generic 命中=≥2 态；calibrated 命中=capsule 主导（≥80%）或单态；n<8 悬置",
+    "habit": "generic/calibrated 命中=单态 perennial 宪章化；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}
