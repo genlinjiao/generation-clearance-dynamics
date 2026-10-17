@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检54 真盲评第五十四属 Toxicodendron 漆属（ANACARDIACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Toxicodendron",
+    "family": "ANACARDIACEAE（漆树科首属——新科跨科验证）",
+    "pdf": "Anacardiaceae.pdf",
+    "n_blocks": 16,
+    "drupe_explicit": "16/16（100% 宪章可判性——核果漆树科共衍征）",
+    "gbottb_toxicodendron_tips": 14,
+    "explicit_pool_on_tree_intersection": 10,
+    "key_format_findings": [
+      "生活型两态：trees 11/shrubs 4（tree 主导 73%）——habit 双集分歧点",
+      "cm tall 0/16（漆树科高度描述格式非 cm tall——m tall 或不含 tall 尾缀）",
+      "shape 16/16 全显式",
+      "候选筛选史：检45 预检 Toxicodendron 交 10 样本偏小但可判——本轮池已确认"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（核果漆树科共衍征——100% 显式）",
+      "calibrated": "单态 drupe（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（tree/shrub 11:4 tree 主导 73%）",
+      "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（shape 16/16 全显式，漆属羽状复叶小叶形状多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "数据边缘悬置预计（叶长口径待确认，预计 n<8）",
+      "calibrated": "数据边缘悬置预计（同 generic）"
+    },
+    "logH": {
+      "generic": "数据边缘悬置预计（高度口径待确认，预计 n<8）",
+      "calibrated": "数据边缘悬置预计（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池（drupe 16）∩上树 10 全取（小于惯例 30 如实标注）；fruit_type 宪章判定全池零例外口径；habit generic ≥2 态下界/calibrated 恰两态 {tree, shrub}；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 drupe；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态且 q≥5；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

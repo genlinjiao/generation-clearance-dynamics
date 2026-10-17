@@ -1,0 +1,149 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Toxicodendron 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 16,
+ "n_explicit": 16,
+ "n_sample": 10,
+ "species": [
+  "delavayi",
+  "fulvum",
+  "grandiflorum",
+  "griffithii",
+  "radicans",
+  "succedaneum",
+  "sylvestre",
+  "trichocarpum",
+  "vernicifluum",
+  "yunnanense"
+ ],
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 10,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.6645958036477833,
+    "aic": -1.3291916072955665,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.993957625951124,
+    "aic": -3.9879152519022476,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 5.27292007248459,
+    "aic": -4.54584014496918,
+    "k": 3,
+    "lam": 0.34
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.34,
+   "range_dex": 0.5051499783199059
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 10,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 2,
+    "tree": 7
+   },
+   "mk1_q": 19.7426,
+   "mk1_ll": -6.238,
+   "n": 9
+  },
+  "leaf_shape": {
+   "states": [
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 5,
+    "oblong": 3,
+    "obovate": 1
+   },
+   "mk1_q": 5.0,
+   "mk1_ll": -9.888,
+   "n": 9
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "单态 drupe（核果漆树科共衍征——100% 显式）",
+   "calibrated_pred": "单态 drupe（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 2, 'tree': 7} q=19.7426",
+   "generic_pred": "两态剧目（tree/shrub 11:4 tree 主导 73%）",
+   "calibrated_pred": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=5.0（3 态 ['oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（shape 16/16 全显式，漆属羽状复叶小叶形状多样）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=5.01）",
+   "generic_pred": "数据边缘悬置预计（叶长口径待确认，预计 n<8）",
+   "calibrated_pred": "数据边缘悬置预计（同 generic）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 drupe（核果漆树科共衍征——100% 显式）",
+   "calibrated": "单态 drupe（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "两态剧目（tree/shrub 11:4 tree 主导 73%）",
+   "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（shape 16/16 全显式，漆属羽状复叶小叶形状多样）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "数据边缘悬置预计（叶长口径待确认，预计 n<8）",
+   "calibrated": "数据边缘悬置预计（同 generic）"
+  },
+  "logH": {
+   "generic": "数据边缘悬置预计（高度口径待确认，预计 n<8）",
+   "calibrated": "数据边缘悬置预计（同 generic）"
+  }
+ }
+}
