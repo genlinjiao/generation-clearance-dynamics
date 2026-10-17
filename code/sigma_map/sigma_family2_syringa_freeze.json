@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检52 真盲评第五十二属 Syringa 丁香属（OLEACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Syringa",
+    "family": "OLEACEAE（木犀科首属——新科跨科验证）",
+    "pdf": "OLEACEAE.published.pdf",
+    "n_blocks": 16,
+    "capsule_explicit": "16/16（100% 宪章可判性——蒴果木犀科共衍征）",
+    "gbottb_syringa_tips": 10,
+    "explicit_pool_on_tree_intersection": 7,
+    "key_format_findings": [
+      "生活型：shrubs 15/trees 1（shrub 主导 94%——单态宪章化候选）",
+      "交 7 n<8 悬置风险如实预登记（habit/leaf_shape/logL/logH 四性状判定门槛 n≥8）",
+      "cm 8 边缘可判（logL 预计悬置）",
+      "候选筛选史：Fraxinus 交 4/Ligustrum 交 7 均次优"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果木犀科共衍征——100% 显式）",
+      "calibrated": "单态 capsule（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 shrub 宪章化（shrub 主导 94%——检43 Rubia 纯态同款）",
+      "calibrated": "两态剧目（shrub 主导/tree 少数）",
+      "divergence_note": "双集分歧点：generic 单态 shrub vs calibrated 两态（tree 少数存在）——数据裁决"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（blade 16/16 全显式）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "数据边缘悬置预计（cm 8/16 可判，抽样后 n<8 如实）",
+      "calibrated": "数据边缘悬置预计（同 generic）"
+    },
+    "logH": {
+      "generic": "数据不可判悬置预计（cm tall 0/16 不可判）",
+      "calibrated": "数据不可判悬置预计（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池（capsule 16）∩上树 7 全取（小于惯例 30 如实标注——交 7 n<8 悬置风险已预登记）；fruit_type 宪章判定全池零例外口径；habit/leaf_shape/logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 capsule；命中=全部样本同一果型",
+    "habit": "generic 命中=单态 shrub；calibrated 命中=两态 {shrub, tree}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "数据不可判悬置（预计）"
+  }
+}
