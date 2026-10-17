@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检41 真盲评第四十一属 Oreocharis 马铃苣苔属（GESNERIACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Oreocharis",
+    "family": "GESNERIACEAE（苦苣苔科首属——新科跨科验证；中国特有属为主）",
+    "pdf": "GESNERIACEAE.published.pdf",
+    "n_blocks": 27,
+    "capsule_explicit": "25/27（93%，2 缺省如实不判定）",
+    "gbottb_oreocharis_tips": 36,
+    "explicit_pool_on_tree_intersection": 15,
+    "key_format_findings": [
+      "叶描述口径标准：Petiole ...; leaf blade lanceolate-oblong to oblong, 2.5–5.5 × 1–2.4 cm（leaf blade 优先+宽×长双维）",
+      "叶形首现分布 4 态温和多态：lanceolate 8/ovate 15/elliptic 2/linear 1",
+      "生活型种级不写（基生莲座草本属级 autapomorphy）——跳过（检6/检38 先例）",
+      "高度不写（基生草本）——logH 悬置；logL leaf cm 8/27 边缘抽样 15 预计 n<8 悬置（如实）",
+      "候选筛选史：Galium 果词 1/Rubia 口径需三处定制/Thladiantha 果为形描述+Achyranthes 3 块均次优"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果苦苣苔科多数派共衍征；只用显式种判定，2 缺省如实）",
+      "calibrated": "单态 capsule（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "数据不可判跳过（种级生活型不写——基生莲座草本属级 autapomorphy 不在种级重复）",
+      "calibrated": "数据不可判跳过（同 generic）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（预检 4 态：ovate 15/lanceolate 8/elliptic 2/linear 1）",
+      "calibrated": "3-5 态带内（温和多态）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（如可判）",
+      "calibrated": "OU 剧目（叶长定向选择）",
+      "divergence_note": "预检 leaf cm 8/27——抽样 15 预计 n<8 悬置（如实）"
+    },
+    "logH": {
+      "generic": "数据不可判悬置（基生草本不写高度）",
+      "calibrated": "数据不可判悬置（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池∩上树 15 全取（小于惯例 30 如实标注）；leaf blade 优先+宽×长双维取长；habit/logH 跳过；logL n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=显式种全部 capsule；命中=显式池零例外",
+    "habit": "跳过（不可判不计 n_ev）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "n<8 悬置（如实）",
+    "logH": "悬置（不可判不计 n_ev）"
+  }
+}
