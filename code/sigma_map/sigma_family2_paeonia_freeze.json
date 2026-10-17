@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检44 真盲评第四十四属 Paeonia 芍药属（PAEONIACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Paeonia",
+    "family": "PAEONIACEAE（芍药科首属——新科跨科验证；芍药科从毛茛科独立的经典案例）",
+    "pdf": "Paeoniaceae.pdf",
+    "n_blocks": 15,
+    "follicle_explicit": "15/15（100% 宪章可判性并列系列最高——检30 Lysimachia 138/138 比例口径、检38 Carex 528/528 绝对数口径）",
+    "gbottb_paeonia_tips": 36,
+    "explicit_pool_on_tree_intersection": 15,
+    "key_format_findings": [
+      "生活型两态：shrubs 8（木本牡丹组 sect. Moutan）+perennial 7（草本芍药组）——经典分类学两分近对半",
+      "cm tall 仅木本有——logH 预计 n<8 悬置",
+      "shape 15/15 全显式",
+      "候选筛选史：Boehmeria 果词口径不合（PDF 亦 zlib 损坏警告）/Galium 无 fruit 段均次优"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（蓇葖果芍药科共衍征——100% 显式）",
+      "calibrated": "单态 follicle（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（shrub/perennial）——木本牡丹组对草本芍药组经典两分近对半（检40 教训：写状态数下界 ≥2 态，不设主导份额门槛——对半分布）",
+      "calibrated": "两态剧目（同 generic，双集趋同——经典分类学两分本身即预测）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（shape 15/15 全显式，芍药叶多回分裂描述复杂）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "数据边缘悬置预计（cm tall 仅木本 8 种有——抽样后 n<8 悬置如实）",
+      "calibrated": "数据边缘悬置预计（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池（follicle 15）∩上树 15 全取（小于惯例 30 如实标注）；habit shrub/perennial 两态判定（检40 状态数下界判据：≥2 态即剧目，不设主导份额）；leaf_shape generic ≥3/calibrated 3-5；logH n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 follicle；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态（下界口径）；calibrated 命中=恰两态 {shrub, perennial}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "n<8 悬置（不计 n_ev）"
+  }
+}
