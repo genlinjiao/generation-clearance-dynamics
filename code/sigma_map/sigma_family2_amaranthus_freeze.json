@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检60 真盲评第六十属 Amaranthus 苋属（AMARANTHACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Amaranthus",
+    "family": "AMARANTHACEAE（苋科首属——新科跨科验证）",
+    "pdf": "Amaranthaceae.pdf",
+    "n_species_blocks": 14,
+    "fruit_explicit": "utricle 块内显式 14/14（100% 宪章可判性满格——胞果苋科共衍征；与检38 Carex 果囊同词异义：两个 utricle 形态不同但都是各自科的共衍征——果型目录 utricle 行将扩为两科跨科案例）",
+    "gbottb_tips": "11 amaranthus tips",
+    "explicit_pool_on_tree_intersection": 11,
+    "key_format_findings": [
+      "生活型：种级开头 'Stem to 2 m tall'——属级草本 autapomorphy 不在种级重复（检38/检56/检59 先例）——habit 双集跳过预登记",
+      "高度：单值 'to X m tall' 格式（12/14）——需 to 单值 fallback（检40 Salvia 先例）",
+      "leaf shape 14/14 可判（ovate/rhombic/elliptic/oblong/linear 候选态——rhombic 菱形为苋属特征候选新词）",
+      "候选筛选史：Verbenaceae Callicarpa 交 7/Proteaceae Helicia 交 7/AUCUBACEAE Aucuba 交 5 均交不足；Amaranthus 交 11 充足"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 utricle（胞果苋科共衍征——100% 显式；与 Carex 果囊同词异义跨科案例）",
+      "calibrated": "单态 utricle（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级草本 autapomorphy 不在种级重复——检38/检56/检59 先例，数据可判性边界）",
+      "calibrated": "跳过（同 generic——双集趋同跳过）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（ovate/rhombic/elliptic/oblong/linear 候选态——苋属叶形中等多样，rhombic 为候选新词）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 14 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "可判预计（to 单值 fallback 后 n≥8——m tall 单值 12/14）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 14∩GBOTB 交 11 全取（小于惯例 30 如实标注）；fruit_type 宪章判定 utricle 显式口径；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5（词表含 rhombic）；logL/logH n≥8 判定（高度 to 单值 fallback）n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 utricle；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}
