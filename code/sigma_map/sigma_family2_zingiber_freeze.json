@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检62 真盲评第六十二属 Zingiber 姜属（ZINGIBERACEAE 第三属科内对照）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Zingiber",
+    "family": "ZINGIBERACEAE（姜科第三属——capsule 宪章科内第三属链）",
+    "pdf": "ZINGIBERACEAE.published.pdf",
+    "n_species_blocks": 42,
+    "fruit_explicit": "Capsule 大写词显式 16/42（38%——姜科三属显式率属间差异：Alpinia 74%/Amomum 82%/Zingiber 38%，判定池仍足）",
+    "gbottb_tips": "10 zingiber tips",
+    "explicit_pool_on_tree_intersection": 10,
+    "key_format_findings": [
+      "生活型：属级草本 autapomorphy 不在种级重复（检38/56/59/60/61 先例第六例）——habit 双集跳过预登记",
+      "m tall 1/42——高度悬置预计（同 Alpinia 格式）——logH 双集悬置预登记",
+      "leaf shape 41/42 可判（lanceolate/elliptic/oblong/linear 候选态）",
+      "候选筛选史：Curcuma 12 块交 10 次优；Zingiber 池最大（42 块交 10）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果姜科共衍征科内第三属——Capsule 大写词显式判定池）",
+      "calibrated": "单态 capsule（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级草本 autapomorphy 不在种级重复——先例第六例）",
+      "calibrated": "跳过（同 generic）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（姜科叶片 lanceolate/elliptic/oblong/linear 候选态）",
+      "calibrated": "3-5 态带内（注：检61 后 calibrated 带宽先验偏窄已记录——照常预登记，超带宽则第四+1 例）"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 41 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "双集悬置预登记（m tall 1/42——同 Alpinia 格式）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 42∩GBOTB 交 10 全取（n=10 如实标注）；fruit_type 宪章判定 Capsule 大写显式口径；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5；logL n≥8 判定；logH 双集悬置（冻结预登记）",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 capsule；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "跳过（冻结预登记——高度格式不符）"
+  }
+}

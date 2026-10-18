@@ -1,0 +1,111 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Zingiber 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 42,
+ "n_explicit": 19,
+ "n_sample": 7,
+ "species": [
+  "densissimum",
+  "ellipticum",
+  "mioga",
+  "orbiculatum",
+  "recurvatum",
+  "striolatum",
+  "zerumbet"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 7,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 7,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate"
+   ],
+   "counts": {
+    "lanceolate": 5,
+    "elliptic": 2
+   },
+   "mk1_q": 13.1476,
+   "mk1_ll": -4.852,
+   "n": 7
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（蒴果姜科共衍征科内第三属——Capsule 大写词显式判定池）",
+   "calibrated_pred": "单态 capsule（双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 0 可判）",
+   "generic_pred": "跳过（属级草本 autapomorphy 不在种级重复——先例第六例）",
+   "calibrated_pred": "跳过（同 generic）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 7 可判）",
+   "generic_pred": "剧目 ≥3 态（姜科叶片 lanceolate/elliptic/oblong/linear 候选态）",
+   "calibrated_pred": "3-5 态带内（注：检61 后 calibrated 带宽先验偏窄已记录——照常预登记，超带宽则第四+1 例）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/1",
+ "calibrated_score": "1/1",
+ "verdict": "真盲评通过（generic 1/1）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（蒴果姜科共衍征科内第三属——Capsule 大写词显式判定池）",
+   "calibrated": "单态 capsule（双集趋同）"
+  },
+  "habit": {
+   "generic": "跳过（属级草本 autapomorphy 不在种级重复——先例第六例）",
+   "calibrated": "跳过（同 generic）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（姜科叶片 lanceolate/elliptic/oblong/linear 候选态）",
+   "calibrated": "3-5 态带内（注：检61 后 calibrated 带宽先验偏窄已记录——照常预登记，超带宽则第四+1 例）"
+  },
+  "logL": {
+   "generic": "可判预计（n≥8——shape 41 充足）",
+   "calibrated": "同 generic"
+  },
+  "logH": {
+   "generic": "双集悬置预登记（m tall 1/42——同 Alpinia 格式）",
+   "calibrated": "同 generic"
+  }
+ }
+}
