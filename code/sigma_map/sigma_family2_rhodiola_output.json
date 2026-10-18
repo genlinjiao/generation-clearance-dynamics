@@ -1,0 +1,139 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Rhodiola 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 55,
+ "n_explicit": 35,
+ "n_sample": 27,
+ "species": [
+  "alsia",
+  "angusta",
+  "atsaensis",
+  "bupleuroides",
+  "chrysanthemifolia",
+  "coccinea",
+  "crenulata",
+  "discolor",
+  "fastigiata",
+  "gelida",
+  "heterodonta",
+  "hobsonii",
+  "kirilowii",
+  "liciae",
+  "litwinowii",
+  "nobilis",
+  "purpureoviridis",
+  "recticaulis",
+  "sacra",
+  "semenovii",
+  "sexifolia",
+  "sinuata",
+  "smithii",
+  "subopposita",
+  "tangutica",
+  "wallichiana",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 27,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "lanceolate": 4,
+    "ovate": 3,
+    "oblong": 2,
+    "elliptic": 3,
+    "linear": 3,
+    "obovate": 1
+   },
+   "mk1_q": 19.7895,
+   "mk1_ll": -28.668,
+   "n": 16
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "单态 follicle（蓇葖果景天科共衍征科内复现——follicle 显式判定池）",
+   "calibrated_pred": "单态 follicle（双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 0 可判）",
+   "generic_pred": "跳过（属级多年生草本 autapomorphy 不在种级重复——先例第六例延续）",
+   "calibrated_pred": "跳过（同 generic）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=19.7895（6 态 ['elliptic', 'lanceolate', 'linear', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（景天科叶片 lanceolate/elliptic/oblong/ovate 候选态）",
+   "calibrated_pred": "3-5 态带内（检61 后带宽先验偏窄已记录——照常预登记）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "1/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 follicle（蓇葖果景天科共衍征科内复现——follicle 显式判定池）",
+   "calibrated": "单态 follicle（双集趋同）"
+  },
+  "habit": {
+   "generic": "跳过（属级多年生草本 autapomorphy 不在种级重复——先例第六例延续）",
+   "calibrated": "跳过（同 generic）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（景天科叶片 lanceolate/elliptic/oblong/ovate 候选态）",
+   "calibrated": "3-5 态带内（检61 后带宽先验偏窄已记录——照常预登记）"
+  },
+  "logL": {
+   "generic": "可判预计（n≥8——shape 18 边缘充足）",
+   "calibrated": "同 generic"
+  },
+  "logH": {
+   "generic": "双集悬置预登记（cm tall 口径非现役管线）",
+   "calibrated": "同 generic"
+  }
+ }
+}
