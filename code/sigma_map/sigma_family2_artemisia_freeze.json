@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检64 真盲评第六十四属 Artemisia 蒿属（ASTERACEAE 第二属科内对照——系列最大属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Artemisia",
+    "family": "ASTERACEAE（菊科第二属——achene 宪章科内第二属验证，Saussurea 检35 后科内对照；系列最大属 186 块）",
+    "pdf": "Asteraceae.pdf",
+    "n_species_blocks": 186,
+    "fruit_explicit": "achene 显式 185/186（99.5% 宪章可判性近乎满格——瘦果菊科共衍征科内复现）",
+    "gbottb_tips": "70 artemisia tips",
+    "explicit_pool_on_tree_intersection": 70,
+    "key_format_findings": [
+      "生活型：herb 开头显式 113/186（草本属种级显式写 Herbs——与检59-63 属级 autapomorphy 跳过先例相反的生活型可判反例）——habit 双集可判预登记",
+      "tall 151/186（高度可判充足——cm/m 单位混杂需判定时注意）",
+      "leaf shape 158/186 可判（蒿属叶形多分裂——ovate/elliptic/oblong/lanceolate/linear 候选态）",
+      "候选筛选史：Ligularia 123 块交 49 强候选，Artemisia 池最大（186 块交 70——系列最大属）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（瘦果菊科共衍征科内复现——achene 显式判定池）",
+      "calibrated": "单态 achene（双集趋同）"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径——蒿属多年生/一年生并存候选）",
+      "calibrated": "恰两态 {perennial, annual}（双集趋同候选——草本属生活型两态）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（蒿属叶多分裂——ovate/elliptic/oblong/lanceolate/linear 候选态）",
+      "calibrated": "3-5 态带内（检61/检63 后带宽先验偏窄已记录——蒿属叶分裂多样或超带宽，照常预登记）"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 158 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "可判预计（n≥8——tall 151 充足）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 186∩GBOTB 交 70 抽样 30；fruit_type 宪章判定 achene 显式口径；habit generic ≥2 态下界（检40 口径）/calibrated 恰两态 {perennial, annual}；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 achene；命中=显式池单一果型",
+    "habit": "generic 命中=≥2 态（状态数下界）；calibrated 命中=恰两态 {perennial, annual}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}
