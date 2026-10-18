@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检59 真盲评第五十九属 Alpinia 山姜属（ZINGIBERACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Alpinia",
+    "family": "ZINGIBERACEAE（姜科首属——新科跨科验证）",
+    "pdf": "ZINGIBERACEAE.published.pdf",
+    "n_species_blocks": 51,
+    "fruit_explicit": "Capsule 大写词显式 36/51（71%——姜科蒴果共衍征，种级惯用 'Capsule + 颜色/形状' 开头；大写敏感口径同检56 Vitis Berry）",
+    "gbottb_tips": "28 alpinia tips",
+    "explicit_pool_on_tree_intersection": 28,
+    "key_format_findings": [
+      "生活型：Herbs 开头仅 1/51——属级草本 autapomorphy 不在种级重复（检38 Carex/检56 Vitis 先例）——habit 双集跳过预登记",
+      "m tall 1/51——高度格式不符（cm tall 25 或省略）——logH 双集悬置预登记",
+      "leaf shape 49/51 可判（姜科叶片 oval/elliptic/lanceolate/linear 候选态）",
+      "候选筛选史：Santalaceae/Sapotaceae/Verbenaceae/Polemoniaceae/Portulacaceae 各属 n 或交不足；Camellia 已测（检5）；Alpinia 池最大（51 块交 28）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果姜科共衍征——Capsule 大写词种级显式）",
+      "calibrated": "单态 capsule（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级草本 autapomorphy 不在种级重复——检38/检56 先例，数据可判性边界）",
+      "calibrated": "跳过（同 generic——双集趋同跳过）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（姜科叶片 oval/elliptic/lanceolate/linear 候选态——山姜属叶形中等多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 49 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "双集悬置预登记（m tall 1/51——高度格式不符，cm 口径非现役管线范围）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 51∩GBOTB 交 28 抽样 28；fruit_type 宪章判定 Capsule 大写显式口径（检56 Berry 同款）；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5；logL n≥8 判定；logH 双集悬置（冻结预登记）",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 capsule；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "跳过（冻结预登记——高度格式不符）"
+  }
+}
