@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 61,
+ "n_genera": 65,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "184/215",
- "cumulative_rate": 0.856,
- "cumulative_calibrated": "169/215",
+ "cumulative_generic": "194/225",
+ "cumulative_rate": 0.862,
+ "cumulative_calibrated": "177/225",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,15 +18,16 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 18,
+  "双松散": 19,
   "分离": 8,
-  "单侧悬置": 20,
-  "双侧悬置": 14,
+  "单侧悬置": 21,
+  "双侧悬置": 16,
   "双守恒": 1
  },
  "three_mode_members": {
   "双松散": [
    "Abies",
+   "Amomum",
    "Bupleurum",
    "Cerasus",
    "Cornus",
@@ -59,6 +60,7 @@
    "Alpinia",
    "Amaranthus",
    "Anemone",
+   "Artemisia",
    "Carex",
    "Clematis",
    "Cynanchum",
@@ -87,11 +89,13 @@
    "Crataegus",
    "Ipomoea",
    "Paeonia",
+   "Rhodiola",
    "Sedum",
    "Sorbus",
    "Syringa",
    "Ulmus",
-   "Zanthoxylum"
+   "Zanthoxylum",
+   "Zingiber"
   ],
   "双守恒": [
    "Rosa"
@@ -189,12 +193,14 @@
    "Aconitum",
    "Cynanchum",
    "Paeonia",
+   "Rhodiola",
    "Sedum",
    "Spiraea",
    "Zanthoxylum"
   ],
   "capsule": [
    "Alpinia",
+   "Amomum",
    "Dioscorea",
    "Euphorbia",
    "Ipomoea",
@@ -204,7 +210,8 @@
    "Populus",
    "Primula",
    "Silene",
-   "Syringa"
+   "Syringa",
+   "Zingiber"
   ],
   "utricle": [
    "Amaranthus",
@@ -212,6 +219,7 @@
   ],
   "achene": [
    "Anemone",
+   "Artemisia",
    "Clematis",
    "Pilea",
    "Polygonum",
@@ -274,6 +282,10 @@
   {
    "genus": "Anemone",
    "state": "perennial"
+  },
+  {
+   "genus": "Artemisia",
+   "state": "shrub"
   },
   {
    "genus": "Cotoneaster",
@@ -519,6 +531,12 @@
    "c": "2/5"
   },
   {
+   "genus": "Amomum",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
+  },
+  {
    "genus": "Anemone",
    "winner": "generic",
    "g": "4/4",
@@ -577,6 +595,12 @@
    "winner": "generic",
    "g": "5/5",
    "c": "4/5"
+  },
+  {
+   "genus": "Rhodiola",
+   "winner": "generic",
+   "g": "2/2",
+   "c": "1/2"
   },
   {
    "genus": "Rubia",
@@ -764,6 +788,46 @@
    }
   },
   {
+   "file": "sigma_family2_amomum_output.json",
+   "genus": "Amomum",
+   "test": "族2检53 真盲评第五十三属 Amomum 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 22,
+   "leaf_q": 19.7079,
+   "logL": {
+    "cls": "OU",
+    "n": 20,
+    "lam": 0.29,
+    "alpha": 12.589254117941687,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 17,
+    "lam": 0.0,
+    "alpha": 7.943282347242821,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_anemone_output.json",
    "genus": "Anemone",
    "test": "族2检25 真盲评第廿五属 Anemone 银莲花属",
@@ -804,6 +868,46 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8（height 1/53 冻结预登记）"
+   }
+  },
+  {
+   "file": "sigma_family2_artemisia_output.json",
+   "genus": "Artemisia",
+   "test": "族2检53 真盲评第五十三属 Artemisia 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 23,
+   "leaf_q": 12.182,
+   "logL": {
+    "cls": "white_noise",
+    "n": 16,
+    "lam": 0.0,
+    "alpha": 79.43282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -2266,6 +2370,46 @@
    }
   },
   {
+   "file": "sigma_family2_rhodiola_output.json",
+   "genus": "Rhodiola",
+   "test": "族2检53 真盲评第五十三属 Rhodiola 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "1/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "follicle",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 16,
+   "leaf_q": 19.7895,
+   "logL": {
+    "cls": null,
+    "n": 3,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_rosa_output.json",
    "genus": "Rosa",
    "test": "族2检33 真盲评第卅三属 Rosa 蔷薇属",
@@ -3081,6 +3225,42 @@
    "logH": {
     "cls": null,
     "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_zingiber_output.json",
+   "genus": "Zingiber",
+   "test": "族2检53 真盲评第五十三属 Zingiber 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate"
+   ],
+   "leaf_n": 7,
+   "leaf_q": 13.1476,
+   "logL": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
