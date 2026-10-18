@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检58 真盲评第五十八属 Ulmus 榆属（ULMACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Ulmus",
+    "family": "ULMACEAE（榆科首属——新科跨科验证）",
+    "pdf": "Ulmaceae.pdf",
+    "n_species_blocks": 20,
+    "fruit_explicit": "samara 块内显式 20/20（100% 宪章可判性满格——翅果榆科共衍征，果型目录第 13 型候选）",
+    "gbottb_tips": "8 ulmus tips",
+    "explicit_pool_on_tree_intersection": 8,
+    "key_format_findings": [
+      "生活型：tree 18/shrub 1（单态 tree 宪章化候选 dom 95% 例外 1——检19/检34 宪章化加例外容差口径）",
+      "m tall 17/20（充足）",
+      "leaf shape 20/20 可判（ovate/elliptic/oblong/obovate 候选态）",
+      "候选筛选史：Tilia 交 6/Grewia 交 1/Pittosporum 交 4 均交不足放弃；Ulmus 交 8 为 n≥8 边缘可判（如实预登记）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 samara（翅果榆科共衍征——100% 显式，新果型第 13 型）",
+      "calibrated": "单态 samara（双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化（dom≥0.8 且例外≤4——检19/检34 宪章化加例外容差口径）",
+      "calibrated": "单态 tree（双集趋同候选）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（ovate/elliptic/oblong/obovate 候选态——榆属叶形中等多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "数据边缘可判预计（交 8 为 n≥8 下限——如实预登记）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "数据边缘可判预计（同 generic）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 20∩GBOTB 交 8 全取（n=8 判定下限如实标注——统计功效边缘）；fruit_type 宪章判定 samara 显式口径；habit generic 单态宪章化（dom≥0.8 例外≤4）/calibrated 单态；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 samara；命中=显式池单一果型",
+    "habit": "generic 命中=单态 tree（dom≥0.8 且例外≤4）；calibrated 命中=单态 tree；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}
