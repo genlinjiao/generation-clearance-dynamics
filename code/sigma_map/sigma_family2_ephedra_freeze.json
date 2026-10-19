@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_ephedra",
+  "genus": "Ephedra",
+  "family": "EPHEDRACEAE (首属, 裸子植物第三属: Pinus/Cycas/Ephedra)",
+  "date": "2026-10-17",
+  "note": "检78 真盲评——裸子植物第三属+种子宪章+叶退化天然不可判首例",
+  "precheck": {
+    "blocks": 14,
+    "seed_explicit": "13/14 + cone 14/14",
+    "shrub": 6,
+    "tall": 1,
+    "leaf_note": "麻黄叶退化鳞片状——叶形天然不可判"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 seed（裸子植物种子宪章——麻黄科种子+球果共衍征科内第二属链 Cycas/Ephedra）",
+      "calibrated": "单态 seed"
+    },
+    "habit": {
+      "generic": "单态 shrub 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+      "calibrated": "单态 shrub"
+    },
+    "leaf_shape": {
+      "generic": "天然不可判（叶退化鳞片状——裸子植物叶形窄谱极端案例）",
+      "calibrated": "天然不可判"
+    },
+    "logL": {"generic": "双集悬置预登记（无叶可测）", "calibrated": "同"},
+    "logH": {"generic": "双集悬置预登记（tall 1 不足）", "calibrated": "同"}
+  }
+}
