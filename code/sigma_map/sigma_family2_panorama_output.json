@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 76,
+ "n_genera": 81,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "225/258",
- "cumulative_rate": 0.872,
- "cumulative_calibrated": "205/258",
+ "cumulative_generic": "239/272",
+ "cumulative_rate": 0.879,
+ "cumulative_calibrated": "218/272",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,10 +18,10 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 20,
+  "双松散": 21,
   "分离": 8,
-  "单侧悬置": 28,
-  "双侧悬置": 19,
+  "单侧悬置": 29,
+  "双侧悬置": 22,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -35,6 +35,7 @@
    "Cotoneaster",
    "Euphorbia",
    "Ficus",
+   "Gaultheria",
    "Malus",
    "Pilea",
    "Pinus",
@@ -58,6 +59,7 @@
    "Saxifraga"
   ],
   "单侧悬置": [
+   "Ainsliaea",
    "Alpinia",
    "Amaranthus",
    "Anemone",
@@ -98,8 +100,11 @@
    "Cardamine",
    "Crataegus",
    "Draba",
+   "Ephedra",
    "Ipomoea",
+   "Leontopodium",
    "Paeonia",
+   "Phyllanthus",
    "Rhodiola",
    "Sedum",
    "Sorbus",
@@ -215,6 +220,22 @@
    "Spiraea",
    "Zanthoxylum"
   ],
+  "achene": [
+   "Ainsliaea",
+   "Anaphalis",
+   "Anemone",
+   "Artemisia",
+   "Clematis",
+   "Leontopodium",
+   "Ligularia",
+   "Pilea",
+   "Polygonum",
+   "Potentilla",
+   "Ranunculus",
+   "Saussurea",
+   "Sinosenecio",
+   "Thalictrum"
+  ],
   "capsule": [
    "Alpinia",
    "Amomum",
@@ -224,10 +245,12 @@
    "Dioscorea",
    "Draba",
    "Euphorbia",
+   "Gaultheria",
    "Ipomoea",
    "Lysimachia",
    "Oreocharis",
    "Pedicularis",
+   "Phyllanthus",
    "Populus",
    "Primula",
    "Silene",
@@ -237,20 +260,6 @@
   "utricle": [
    "Amaranthus",
    "Carex"
-  ],
-  "achene": [
-   "Anaphalis",
-   "Anemone",
-   "Artemisia",
-   "Clematis",
-   "Ligularia",
-   "Pilea",
-   "Polygonum",
-   "Potentilla",
-   "Ranunculus",
-   "Saussurea",
-   "Sinosenecio",
-   "Thalictrum"
   ],
   "nut": [
    "Betula",
@@ -275,7 +284,8 @@
    "Sorbus"
   ],
   "seed": [
-   "Cycas"
+   "Cycas",
+   "Ephedra"
   ],
   "berry": [
    "Diospyros",
@@ -344,11 +354,19 @@
    "state": "tree"
   },
   {
+   "genus": "Ephedra",
+   "state": "shrub"
+  },
+  {
    "genus": "Ipomoea",
    "state": "vine"
   },
   {
    "genus": "Lonicera",
+   "state": "shrub"
+  },
+  {
+   "genus": "Phyllanthus",
    "state": "shrub"
   },
   {
@@ -454,6 +472,11 @@
    "genus": "Ficus",
    "k": 3,
    "q": 3.4903
+  },
+  {
+   "genus": "Gaultheria",
+   "k": 2,
+   "q": 12.1825
   },
   {
    "genus": "Juniperus",
@@ -648,6 +671,12 @@
    "c": "3/5"
   },
   {
+   "genus": "Phyllanthus",
+   "winner": "generic",
+   "g": "3/3",
+   "c": "2/3"
+  },
+  {
    "genus": "Pilea",
    "winner": "generic",
    "g": "5/5",
@@ -779,6 +808,44 @@
     "lam": 0.0,
     "alpha": 501.18723362727246,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_ainsliaea_output.json",
+   "genus": "Ainsliaea",
+   "test": "族2检53 真盲评第五十三属 Ainsliaea 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 16,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "white_noise",
+    "n": 16,
+    "lam": 0.0,
+    "alpha": 199.5262314968883,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -1991,6 +2058,41 @@
    }
   },
   {
+   "file": "sigma_family2_ephedra_output.json",
+   "genus": "Ephedra",
+   "test": "族2检53 真盲评第五十三属 Ephedra 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "seed",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [],
+   "leaf_n": 0,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_euphorbia_output.json",
    "genus": "Euphorbia",
    "test": "族2检37 真盲评第卅七属 Euphorbia 大戟属（EUPHORBIACEAE 首属）",
@@ -2087,6 +2189,51 @@
    }
   },
   {
+   "file": "sigma_family2_gaultheria_output.json",
+   "genus": "Gaultheria",
+   "test": "族2检53 真盲评第五十三属 Gaultheria 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 23,
+    "tree": 2
+   },
+   "habit_q": 12.1825,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 26,
+   "leaf_q": 8.8203,
+   "logL": {
+    "cls": "white_noise",
+    "n": 18,
+    "lam": 0.74,
+    "alpha": 1000.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_ipomoea_output.json",
    "genus": "Ipomoea",
    "test": "族2检29 真盲评第廿九属 Ipomoea 牵牛属（旋花科首属）",
@@ -2155,6 +2302,43 @@
    "logH": {
     "cls": null,
     "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_leontopodium_output.json",
+   "genus": "Leontopodium",
+   "test": "族2检53 真盲评第五十三属 Leontopodium 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "lanceolate",
+    "linear",
+    "oblong"
+   ],
+   "leaf_n": 10,
+   "leaf_q": 4.097,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
@@ -2448,6 +2632,46 @@
     "lam": 1.0,
     "alpha": 1.0,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_phyllanthus_output.json",
+   "genus": "Phyllanthus",
+   "test": "族2检53 真盲评第五十三属 Phyllanthus 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "2/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate"
+   ],
+   "leaf_n": 13,
+   "leaf_q": 7.3839,
+   "logL": {
+    "cls": null,
+    "n": 4,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
