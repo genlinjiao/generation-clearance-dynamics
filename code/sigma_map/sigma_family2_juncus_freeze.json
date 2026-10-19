@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_juncus",
+  "genus": "Juncus",
+  "family": "JUNCACEAE (首属, 第53科)",
+  "date": "2026-10-19",
+  "note": "检95 真盲评第九十五属——蒴果宪章跨科第九科（灯心草科），95 属节点",
+  "precheck": {
+    "blocks": 76,
+    "capsule_explicit": "74/76 (97%)",
+    "explicit_on_tree": "11/74 (15%——覆盖低，如实入账)",
+    "habit_on_tree": "herb-perennial 8 / herb-annual 2",
+    "height_stems_cm": "7/11——门槛边缘，预期悬置",
+    "shape": "0/11（叶描述以 flat/terete/canaliculate 主导，形状词表不适配——预期悬置）",
+    "leaf_cm": "3/11——预期悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（灯心草科蒴果共衍征——capsule 跨科第九科：十字花科/姜科/马兜铃科/苏铁科/杜鹃花科/大戟科/鸢尾科/百合科/灯心草科）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态命中（多年生主导+一年生少数）",
+      "calibrated": "宪章化+少数例外（dom≥0.8 且例外≤4，检19/检36 口径）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中（预期悬置——flat/terete 非形状词）",
+      "calibrated": "3-6 态带内命中（同上）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检 3——预期悬置）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Stems + A–B cm 口径——第十三种高度写法；预检 7，门槛边缘）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树池仅 11 种（15% 覆盖）——抽样 11，统计功效如实标注",
+    "叶形词表不适配（flat/terete/canaliculate）——预期悬置，不作生物学解读",
+    "高度预检 7 为门槛边缘——不足 8 则如实悬置",
+    "灯心草属为 JUNCACEAE 首属（第 53 科），capsule 跨科链第九科"
+  ]
+}

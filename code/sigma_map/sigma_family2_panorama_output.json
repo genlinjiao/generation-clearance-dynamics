@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 91,
+ "n_genera": 96,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "271/309",
- "cumulative_rate": 0.877,
- "cumulative_calibrated": "251/309",
+ "cumulative_generic": "287/326",
+ "cumulative_rate": 0.88,
+ "cumulative_calibrated": "267/326",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,10 +18,10 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 23,
-  "分离": 11,
-  "单侧悬置": 33,
-  "双侧悬置": 23,
+  "双松散": 24,
+  "分离": 12,
+  "单侧悬置": 34,
+  "双侧悬置": 25,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -36,6 +36,7 @@
    "Euphorbia",
    "Ficus",
    "Gaultheria",
+   "Mallotus",
    "Malus",
    "Pilea",
    "Pinus",
@@ -54,6 +55,7 @@
    "Aconitum",
    "Betula",
    "Camellia",
+   "Cyperus",
    "Iris",
    "Lilium",
    "Lysimachia",
@@ -84,6 +86,7 @@
    "Ligularia",
    "Lonicera",
    "Oreocharis",
+   "Pimpinella",
    "Primula",
    "Quercus",
    "Ranunculus",
@@ -111,6 +114,7 @@
    "Draba",
    "Ephedra",
    "Ipomoea",
+   "Juncus",
    "Leontopodium",
    "Paeonia",
    "Phyllanthus",
@@ -120,6 +124,7 @@
    "Sorbus",
    "Syringa",
    "Ulmus",
+   "Vaccinium",
    "Zanthoxylum",
    "Zingiber"
   ],
@@ -149,6 +154,12 @@
   {
    "genus": "Carex",
    "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Cyperus",
+   "trait": "logL",
    "lam": 1.0,
    "range_note": ""
   },
@@ -237,7 +248,7 @@
    "range_note": ""
   }
  ],
- "n_conserved_traits": 18,
+ "n_conserved_traits": 19,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -279,8 +290,10 @@
    "Gaultheria",
    "Ipomoea",
    "Iris",
+   "Juncus",
    "Lilium",
    "Lysimachia",
+   "Mallotus",
    "Oreocharis",
    "Pedicularis",
    "Phyllanthus",
@@ -303,6 +316,7 @@
   ],
   "nutlet": [
    "Carpinus",
+   "Cyperus",
    "Salvia"
   ],
   "drupe": [
@@ -331,10 +345,14 @@
    "Rubia",
    "Schefflera",
    "Solanum",
+   "Vaccinium",
    "Vitis"
   ],
   "syconium": [
    "Ficus"
+  ],
+  "cremocarp": [
+   "Pimpinella"
   ],
   "hip": [
    "Rosa"
@@ -520,6 +538,11 @@
    "q": 20.0855
   },
   {
+   "genus": "Cyperus",
+   "k": 2,
+   "q": 6.8692
+  },
+  {
    "genus": "Euphorbia",
    "k": 4,
    "q": 7.3438
@@ -535,6 +558,11 @@
    "q": 12.1825
   },
   {
+   "genus": "Juncus",
+   "k": 2,
+   "q": 2.8094
+  },
+  {
    "genus": "Juniperus",
    "k": 2,
    "q": 7.3891
@@ -543,6 +571,11 @@
    "genus": "Lysimachia",
    "k": 2,
    "q": 19.2634
+  },
+  {
+   "genus": "Mallotus",
+   "k": 2,
+   "q": 2.7183
   },
   {
    "genus": "Malus",
@@ -563,6 +596,11 @@
    "genus": "Pilea",
    "k": 2,
    "q": 5.7546
+  },
+  {
+   "genus": "Pimpinella",
+   "k": 2,
+   "q": 14.5421
   },
   {
    "genus": "Polygonum",
@@ -633,6 +671,11 @@
    "genus": "Toxicodendron",
    "k": 2,
    "q": 19.7426
+  },
+  {
+   "genus": "Vaccinium",
+   "k": 2,
+   "q": 20.1656
   },
   {
    "genus": "Zanthoxylum",
@@ -2104,6 +2147,45 @@
    }
   },
   {
+   "file": "sigma_family2_cyperus_output.json",
+   "genus": "Cyperus",
+   "test": "族2检94 真盲评第九十四属 Cyperus 莎草属（CYPERACEAE 第二属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "nutlet",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-perennial": 10,
+    "herb-annual": 13
+   },
+   "habit_q": 6.8692,
+   "habit_note": null,
+   "leaf_states": [],
+   "leaf_n": 0,
+   "leaf_q": null,
+   "logL": {
+    "cls": "conserved",
+    "n": 15,
+    "lam": 1.0,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 21,
+    "lam": 0.0,
+    "alpha": 25.11886431509582,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_dioscorea_output.json",
    "genus": "Dioscorea",
    "test": "族2检13 真盲评第十四属 Dioscorea（藤本属样本外）",
@@ -2472,6 +2554,47 @@
    }
   },
   {
+   "file": "sigma_family2_juncus_output.json",
+   "genus": "Juncus",
+   "test": "族2检95 真盲评第九十五属 Juncus 灯心草属（JUNCACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-perennial": 8,
+    "herb-annual": 2
+   },
+   "habit_q": 2.8094,
+   "habit_note": null,
+   "leaf_states": [
+    "linear"
+   ],
+   "leaf_n": 2,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 6,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_juniperus_output.json",
    "genus": "Juniperus",
    "test": "族2检24 真盲评第廿四属 Juniperus 刺柏属（裸子植物第二属）",
@@ -2710,6 +2833,50 @@
     "n": 26,
     "lam": 1.0,
     "alpha": 1.9952623149688808,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_mallotus_output.json",
+   "genus": "Mallotus",
+   "test": "族2检93 真盲评第九十三属 Mallotus 野桐属（EUPHORBIACEAE 第三属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "tree": 8,
+    "shrub": 2
+   },
+   "habit_q": 2.7183,
+   "habit_note": null,
+   "leaf_states": [
+    "oblong",
+    "obovate",
+    "ovate",
+    "rhombic"
+   ],
+   "leaf_n": 10,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "white_noise",
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 794.3282347242822,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 10,
+    "lam": 0.0,
+    "alpha": 794.3282347242822,
     "skipped": null
    }
   },
@@ -2959,6 +3126,49 @@
     "n": 20,
     "lam": 0.0,
     "alpha": 63.09573444801943,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_pimpinella_output.json",
+   "genus": "Pimpinella",
+   "test": "族2检91 真盲评第九十一属 Pimpinella 茴芹属（APIACEAE 第二属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "cremocarp",
+   "fruit_default": true,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-perennial": 19,
+    "herb-annual": 4
+   },
+   "habit_q": 14.5421,
+   "habit_note": null,
+   "leaf_states": [
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 7,
+   "leaf_q": 4.2642,
+   "logL": {
+    "cls": null,
+    "n": 4,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 21,
+    "lam": 0.0,
+    "alpha": 1000.0,
     "skipped": null
    }
   },
@@ -4340,6 +4550,51 @@
    "logH": {
     "cls": null,
     "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_vaccinium_output.json",
+   "genus": "Vaccinium",
+   "test": "族2检92 真盲评第九十二属 Vaccinium 越桔属（ERICACEAE 第四属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 9,
+    "tree": 1
+   },
+   "habit_q": 20.1656,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 10,
+   "leaf_q": 15.6426,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 6,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
