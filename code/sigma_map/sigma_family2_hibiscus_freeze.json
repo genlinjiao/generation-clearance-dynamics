@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_hibiscus",
+  "genus": "Hibiscus",
+  "family": "MALVACEAE (首属, 第 54 科; 蒴果)",
+  "date": "2026-10-19",
+  "note": "检98 真盲评——锦葵科首属；生活型四态谱（乔木/灌木/多年生草本/一年生草本）",
+  "precheck": {
+    "blocks": 25,
+    "capsule_explicit": "21/25 (84%)",
+    "explicit_on_tree": "10/21 (48%)",
+    "habit_states": "tree / shrub / herb-perennial / herb-annual（4 态）",
+    "height": 7,
+    "leaf_cm": 8,
+    "shape": "ovate 5 / obovate 1 / cordate 1（3 态，n=7）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（锦葵科蒴果共衍征，科内首属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "多态剧目（乔木/灌木/草本并存，≥3 态——锦葵属生活型谱）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中",
+      "risk": "预检判定池仅 7 可判（低于 n≥8 门槛）——预计悬置"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检恰好 8，门槛边缘）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（预检 7——可能悬置，如实入账）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "生活型四态——按首现生活型词判定（Trees/Shrubs/Herbs），不做优先级覆盖",
+    "高度与叶形判定池接近门槛（7/8），可能悬置",
+    "锦葵属叶形三态（含心形 cordate）——cordate 词表已在检 75 恢复"
+  ]
+}

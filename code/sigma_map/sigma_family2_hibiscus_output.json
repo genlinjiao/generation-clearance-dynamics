@@ -1,0 +1,130 @@
+{
+ "date": "2026-10-19",
+ "test": "族2检98 真盲评第九十八属 Hibiscus 木槿属（MALVACEAE 首属）",
+ "n_blocks": 25,
+ "n_explicit": 21,
+ "n_sample": 10,
+ "species": [
+  "cannabinus",
+  "hamabo",
+  "macrophyllus",
+  "moscheutos",
+  "mutabilis",
+  "rosa-sinensis",
+  "sabdariffa",
+  "surattensis",
+  "syriacus",
+  "trionum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 7,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 7,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 10,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb-annual",
+    "herb-perennial",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "herb-annual": 4,
+    "tree": 2,
+    "herb-perennial": 1,
+    "shrub": 3
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -13.863,
+   "n": 10
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 1,
+    "cordate": 1,
+    "ovate": 5
+   },
+   "mk1_q": 0.6052,
+   "mk1_ll": -7.69,
+   "n": 7
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（锦葵科蒴果共衍征，科内首属）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "4 态 ['herb-annual', 'herb-perennial', 'shrub', 'tree'] 计 {'herb-annual': 4, 'tree': 2, 'herb-perennial': 1, 'shrub': 3}",
+   "generic_pred": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated_pred": "多态剧目（乔木/灌木/草本并存，≥3 态——锦葵属生活型谱）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 7 可判）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内命中",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（锦葵科蒴果共衍征，科内首属）",
+   "calibrated": "单态 capsule",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated": "多态剧目（乔木/灌木/草本并存，≥3 态——锦葵属生活型谱）"
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内命中",
+   "risk": "预检判定池仅 7 可判（低于 n≥8 门槛）——预计悬置"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8（预检恰好 8，门槛边缘）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判预计 n≥8（预检 7——可能悬置，如实入账）",
+   "calibrated": "同"
+  }
+ }
+}
