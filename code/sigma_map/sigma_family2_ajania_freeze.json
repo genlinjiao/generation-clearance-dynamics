@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_ajania",
+  "genus": "Ajania",
+  "family": "ASTERACEAE (第十一属, achene 科内对照链)",
+  "date": "2026-10-17",
+  "note": "检87 真盲评——achene 宪章科内第十一属链（…Taraxacum/Blumea/Ajania）",
+  "precheck": {
+    "blocks": 35,
+    "achene_explicit": "28/35 (80%)",
+    "perennial_subshrub": 28,
+    "cm_tall": 27,
+    "shape": 27
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征科内第十一属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "混合 subshrub/herb 多态候选（亚菊属半灌木与多年生草本混合，高山属）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（cm 口径预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "GBOTB 交不足 10 时连续性状如实悬置（预登记）",
+    "Ajania 异名列表长（菊科惯例），异名区占块首",
+    "亚菊属叶常分裂（羽状裂），形状词可能以末级裂片描述——判定池以脚本词表为准"
+  ]
+}
