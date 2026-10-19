@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_mallotus",
+  "genus": "Mallotus",
+  "family": "EUPHORBIACEAE (第三属, 蒴果科内三属链)",
+  "date": "2026-10-19",
+  "note": "检93 真盲评第九十三属——蒴果宪章大戟科科内三属链（大戟/叶下珠/野桐）",
+  "precheck": {
+    "blocks": 28,
+    "capsule_explicit": "23/28 (82%)",
+    "explicit_on_tree": "10/23 (43%)",
+    "habit_on_tree": "tree 8 / shrub 2",
+    "shape_on_tree": "3 态（ovate 7/oblong 1/rhombic 1——n=8，2 种无形状词）",
+    "height_m_tall": "10/10",
+    "leaf_cm": "7/10——门槛边缘，预期悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（大戟科蒴果共衍征，科内三属链：大戟/叶下珠/野桐）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态命中（乔木主导+灌木少数）",
+      "calibrated": "宪章化+少数例外（dom≥0.8 且例外≤4，检19/检36 口径）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检 7，门槛边缘——不足则如实悬置）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Trees/Shrubs + A–B m tall 口径）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "叶长预检 7 为判定门槛边缘——不足则如实悬置（检29/62 口径）",
+    "叶形词表含 rhombic（检60 苋属新增词），野桐 rhombic 首次在木本属命中",
+    "复叶类属（部分种 leaflet blade 句式）——实现 leaf blade / leaflets blade / leaves 三路兜底",
+    "生活型 tree > subshrub > shrub 优先级（检55 口径）"
+  ]
+}
