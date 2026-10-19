@@ -1,0 +1,46 @@
+{
+  "test": "sigma_family2_swertia",
+  "genus": "Swertia",
+  "family": "GENTIANACEAE (首属, 第 55 科; 蒴果)",
+  "date": "2026-10-19",
+  "note": "检99 真盲评——龙胆科首属；生活型一年生/多年生草本两态（上树池 7/2）",
+  "precheck": {
+    "blocks": 75,
+    "capsule_explicit": "57/75 (76%)",
+    "explicit_on_tree": "9/57 (16%)",
+    "habit": "herb-annual 7 / herb-perennial 2（上树池）",
+    "height": 8,
+    "leaf_cm": 1,
+    "shape": "lanceolate 2 / linear 1（n=3）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（龙胆科蒴果共衍征，科内首属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "两态剧目（一年生主导 7、多年生 2——dom 0.78 低于宪章化门槛，预登记为两态剧目）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中",
+      "risk": "预检判定池仅 3 可判——预计悬置"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同",
+      "risk": "预检叶长仅 1 可判——预计悬置"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（A–B cm tall 口径——预检 8，门槛边缘）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树覆盖 16%——判定池 9 种，统计功效有限如实入账",
+    "habit dom 0.78 低于宪章化门槛 0.8——预登记为两态剧目",
+    "叶形与叶长判定池极小（3/1）——预计双悬置"
+  ]
+}
