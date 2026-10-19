@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 81,
+ "n_genera": 86,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "239/272",
+ "cumulative_generic": "254/289",
  "cumulative_rate": 0.879,
- "cumulative_calibrated": "218/272",
+ "cumulative_calibrated": "233/289",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,10 +18,10 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 21,
-  "分离": 8,
-  "单侧悬置": 29,
-  "双侧悬置": 22,
+  "双松散": 22,
+  "分离": 9,
+  "单侧悬置": 31,
+  "双侧悬置": 23,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -41,6 +41,7 @@
    "Pinus",
    "Populus",
    "Potentilla",
+   "Pyrola",
    "Salvia",
    "Schefflera",
    "Solanum",
@@ -56,7 +57,8 @@
    "Pedicularis",
    "Polygonum",
    "Saussurea",
-   "Saxifraga"
+   "Saxifraga",
+   "Taraxacum"
   ],
   "单侧悬置": [
    "Ainsliaea",
@@ -66,6 +68,7 @@
    "Aristolochia",
    "Artemisia",
    "Asarum",
+   "Blumea",
    "Carex",
    "Carpinus",
    "Clematis",
@@ -83,6 +86,7 @@
    "Rubia",
    "Silene",
    "Sinosenecio",
+   "Suaeda",
    "Symplocos",
    "Thladiantha",
    "Toxicodendron",
@@ -106,6 +110,7 @@
    "Paeonia",
    "Phyllanthus",
    "Rhodiola",
+   "Salsola",
    "Sedum",
    "Sorbus",
    "Syringa",
@@ -203,13 +208,19 @@
    "range_note": ""
   },
   {
+   "genus": "Taraxacum",
+   "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
    "genus": "Trichosanthes",
    "trait": "logL",
    "lam": 0.93,
    "range_note": ""
   }
  ],
- "n_conserved_traits": 15,
+ "n_conserved_traits": 16,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -225,6 +236,7 @@
    "Anaphalis",
    "Anemone",
    "Artemisia",
+   "Blumea",
    "Clematis",
    "Leontopodium",
    "Ligularia",
@@ -234,6 +246,7 @@
    "Ranunculus",
    "Saussurea",
    "Sinosenecio",
+   "Taraxacum",
    "Thalictrum"
   ],
   "capsule": [
@@ -253,6 +266,7 @@
    "Phyllanthus",
    "Populus",
    "Primula",
+   "Pyrola",
    "Silene",
    "Syringa",
    "Zingiber"
@@ -285,7 +299,9 @@
   ],
   "seed": [
    "Cycas",
-   "Ephedra"
+   "Ephedra",
+   "Salsola",
+   "Suaeda"
   ],
   "berry": [
    "Diospyros",
@@ -390,6 +406,10 @@
    "state": "perennial"
   },
   {
+   "genus": "Salsola",
+   "state": "shrub"
+  },
+  {
    "genus": "Saxifraga",
    "state": "perennial"
   },
@@ -408,6 +428,10 @@
   {
    "genus": "Syringa",
    "state": "shrub"
+  },
+  {
+   "genus": "Taraxacum",
+   "state": "herb-perennial"
   },
   {
    "genus": "Thalictrum",
@@ -432,6 +456,11 @@
    "genus": "Betula",
    "k": 2,
    "q": 20.0855
+  },
+  {
+   "genus": "Blumea",
+   "k": 3,
+   "q": 4.6656
   },
   {
    "genus": "Bupleurum",
@@ -557,6 +586,11 @@
    "genus": "Styrax",
    "k": 2,
    "q": 12.183
+  },
+  {
+   "genus": "Suaeda",
+   "k": 2,
+   "q": 4.8161
   },
   {
    "genus": "Symplocos",
@@ -1401,6 +1435,52 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_blumea_output.json",
+   "genus": "Blumea",
+   "test": "族2检85 真盲评第八十五属 Blumea 艾纳香属（ASTERACEAE 第十属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial",
+    "subshrub"
+   ],
+   "habit_counts": {
+    "subshrub": 5,
+    "herb-annual": 4,
+    "herb-perennial": 1
+   },
+   "habit_q": 4.6656,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 9,
+   "leaf_q": 13.1927,
+   "logL": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 11,
+    "lam": 0.81,
+    "alpha": 1.584893192461114,
+    "skipped": null
    }
   },
   {
@@ -2924,6 +3004,46 @@
    }
   },
   {
+   "file": "sigma_family2_pyrola_output.json",
+   "genus": "Pyrola",
+   "test": "族2检83 真盲评第八十三属 Pyrola 鹿蹄草属（ERICACEAE 第三属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "oblong",
+    "orbicular",
+    "ovate",
+    "reniform"
+   ],
+   "leaf_n": 11,
+   "leaf_q": 10.0645,
+   "logL": {
+    "cls": "BM",
+    "n": 10,
+    "lam": 0.0,
+    "alpha": 3.1622776601683795,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 398.1071705534977,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_quercus_output.json",
    "genus": "Quercus",
    "test": "族2检7 真盲评第八属 Quercus 栎属（双预测集对照）",
@@ -3125,6 +3245,44 @@
     "lam": null,
     "alpha": null,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_salsola_output.json",
+   "genus": "Salsola",
+   "test": "族2检53 真盲评第五十三属 Salsola 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "seed",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "filiform",
+    "lanceolate"
+   ],
+   "leaf_n": 3,
+   "leaf_q": 3.7458,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -3592,6 +3750,48 @@
    }
   },
   {
+   "file": "sigma_family2_suaeda_output.json",
+   "genus": "Suaeda",
+   "test": "族2检84 真盲评第八十四属 Suaeda 碱蓬属（CHENOPODIACEAE 第二属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "seed",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "shrub"
+   ],
+   "habit_counts": {
+    "herb-annual": 10,
+    "shrub": 1
+   },
+   "habit_q": 4.8161,
+   "habit_note": null,
+   "leaf_states": [
+    "filiform",
+    "linear"
+   ],
+   "leaf_n": 12,
+   "leaf_q": 4.8161,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_symplocos_output.json",
    "genus": "Symplocos",
    "test": "族2检53 真盲评第五十三属 Symplocos 山矾属（SYMPLOCACEAE 首属）",
@@ -3670,6 +3870,45 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_taraxacum_output.json",
+   "genus": "Taraxacum",
+   "test": "族2检82 真盲评第八十二属 Taraxacum 蒲公英属（ASTERACEAE 第九属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-perennial"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong"
+   ],
+   "leaf_n": 13,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 79.43282347242821,
+    "skipped": null
    }
   },
   {
