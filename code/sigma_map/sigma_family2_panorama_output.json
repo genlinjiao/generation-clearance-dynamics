@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 65,
+ "n_genera": 71,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "194/225",
- "cumulative_rate": 0.862,
- "cumulative_calibrated": "177/225",
+ "cumulative_generic": "213/245",
+ "cumulative_rate": 0.869,
+ "cumulative_calibrated": "194/245",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,10 +18,10 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 19,
+  "双松散": 20,
   "分离": 8,
-  "单侧悬置": 21,
-  "双侧悬置": 16,
+  "单侧悬置": 25,
+  "双侧悬置": 17,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -29,6 +29,7 @@
    "Abies",
    "Amomum",
    "Bupleurum",
+   "Castanopsis",
    "Cerasus",
    "Cornus",
    "Cotoneaster",
@@ -60,13 +61,17 @@
    "Alpinia",
    "Amaranthus",
    "Anemone",
+   "Aristolochia",
    "Artemisia",
+   "Asarum",
    "Carex",
    "Clematis",
+   "Cycas",
    "Cynanchum",
    "Dioscorea",
    "Diospyros",
    "Juniperus",
+   "Ligularia",
    "Lonicera",
    "Oreocharis",
    "Primula",
@@ -87,6 +92,7 @@
    "Rubus",
    "Salix",
    "Crataegus",
+   "Draba",
    "Ipomoea",
    "Paeonia",
    "Rhodiola",
@@ -201,7 +207,10 @@
   "capsule": [
    "Alpinia",
    "Amomum",
+   "Aristolochia",
+   "Asarum",
    "Dioscorea",
+   "Draba",
    "Euphorbia",
    "Ipomoea",
    "Lysimachia",
@@ -221,6 +230,7 @@
    "Anemone",
    "Artemisia",
    "Clematis",
+   "Ligularia",
    "Pilea",
    "Polygonum",
    "Potentilla",
@@ -230,6 +240,7 @@
   ],
   "nut": [
    "Betula",
+   "Castanopsis",
    "Quercus"
   ],
   "drupe": [
@@ -244,6 +255,9 @@
    "Crataegus",
    "Malus",
    "Sorbus"
+  ],
+  "seed": [
+   "Cycas"
   ],
   "berry": [
    "Diospyros",
@@ -284,8 +298,16 @@
    "state": "perennial"
   },
   {
+   "genus": "Aristolochia",
+   "state": "shrub"
+  },
+  {
    "genus": "Artemisia",
    "state": "shrub"
+  },
+  {
+   "genus": "Castanopsis",
+   "state": "tree"
   },
   {
    "genus": "Cotoneaster",
@@ -543,6 +565,12 @@
    "c": "3/4"
   },
   {
+   "genus": "Aristolochia",
+   "winner": "generic",
+   "g": "4/4",
+   "c": "3/4"
+  },
+  {
    "genus": "Betula",
    "winner": "generic",
    "g": "3/5",
@@ -571,6 +599,12 @@
    "winner": "generic",
    "g": "4/4",
    "c": "3/4"
+  },
+  {
+   "genus": "Draba",
+   "winner": "generic",
+   "g": "2/2",
+   "c": "1/2"
   },
   {
    "genus": "Lysimachia",
@@ -871,6 +905,45 @@
    }
   },
   {
+   "file": "sigma_family2_aristolochia_output.json",
+   "genus": "Aristolochia",
+   "test": "族2检53 真盲评第五十三属 Aristolochia 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 19,
+   "leaf_q": 4.4817,
+   "logL": {
+    "cls": "white_noise",
+    "n": 21,
+    "lam": 0.0,
+    "alpha": 100.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_artemisia_output.json",
    "genus": "Artemisia",
    "test": "族2检53 真盲评第五十三属 Artemisia 山矾属（SYMPLOCACEAE 首属）",
@@ -900,6 +973,43 @@
     "n": 16,
     "lam": 0.0,
     "alpha": 79.43282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_asarum_output.json",
+   "genus": "Asarum",
+   "test": "族2检53 真盲评第五十三属 Asarum 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 22,
+   "leaf_q": 4.5652,
+   "logL": {
+    "cls": "white_noise",
+    "n": 29,
+    "lam": 0.0,
+    "alpha": 1000.0,
     "skipped": null
    },
    "logH": {
@@ -1270,6 +1380,47 @@
    }
   },
   {
+   "file": "sigma_family2_castanopsis_output.json",
+   "genus": "Castanopsis",
+   "test": "族2检53 真盲评第五十三属 Castanopsis 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 5/5）",
+   "generic": "5/5",
+   "calibrated": "5/5",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "nut",
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 18,
+   "leaf_q": 23.7874,
+   "logL": {
+    "cls": "OU",
+    "n": 25,
+    "lam": 0.74,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 11,
+    "lam": 0.0,
+    "alpha": 25.11886431509582,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_cerasus_output.json",
    "genus": "Cerasus",
    "test": "族2检32 真盲评第卅二属 Cerasus 樱属",
@@ -1486,6 +1637,42 @@
    }
   },
   {
+   "file": "sigma_family2_cycas_output.json",
+   "genus": "Cycas",
+   "test": "族2检53 真盲评第五十三属 Cycas 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评失配（generic 2/3）",
+   "generic": "2/3",
+   "calibrated": "2/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "seed",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 10,
+   "leaf_q": 9.3737,
+   "logL": {
+    "cls": "BM",
+    "n": 8,
+    "lam": 0.0,
+    "alpha": 79.43282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_cynanchum_output.json",
    "genus": "Cynanchum",
    "test": "族2检16 真盲评第十六属 Cynanchum（双判据正域第二例）",
@@ -1611,6 +1798,46 @@
    "logH": {
     "cls": null,
     "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_draba_output.json",
+   "genus": "Draba",
+   "test": "族2检53 真盲评第五十三属 Draba 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "1/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 28,
+   "leaf_q": 19.8156,
+   "logL": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
@@ -1781,6 +2008,46 @@
    "logH": {
     "cls": null,
     "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_ligularia_output.json",
+   "genus": "Ligularia",
+   "test": "族2检53 真盲评第五十三属 Ligularia 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "linear",
+    "oblong",
+    "ovate",
+    "reniform"
+   ],
+   "leaf_n": 29,
+   "leaf_q": 16.2542,
+   "logL": {
+    "cls": "white_noise",
+    "n": 22,
+    "lam": 0.22,
+    "alpha": 158.48931924611142,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
