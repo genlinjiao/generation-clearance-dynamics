@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_ardisia",
+  "genus": "Ardisia",
+  "family": "MYRSINACEAE (首属, 第 57 科; 核果属级默认)",
+  "date": "2026-10-19",
+  "note": "检102 真盲评——紫金牛科首属；drupe 属级默认（核果词仅 2 显式，Fruit 段 64/65）+生活型灌木主导",
+  "precheck": {
+    "blocks": 65,
+    "fruit_section": "64/65 (98%)",
+    "drupe_word": "2/65",
+    "on_tree_all": "26/65 (40%)",
+    "habit": "shrub 18 / tree 1（上树池）",
+    "height": 7,
+    "leaf_cm": 19,
+    "shape": "elliptic 11 / obovate 4 / oblong 3 / oblanceolate 1 / ovate 1（5 态，n=20）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（紫金牛科核果共衍征，属级默认——检8/10/24/42 先例）",
+      "calibrated": "单态 drupe",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "宪章化+少数例外（灌木主导 dom≥0.8、例外≤4——检19/检36 口径）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检 19）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（预检 7——可能悬置，如实入账）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "核果词显式率极低（2/65）——按属级定义特征默认，Fruit 段 64/65 作佐证",
+    "高度判定池 7 低于门槛——预计悬置",
+    "生活型灌木 18/乔木 1——宪章化+少数例外与两态剧目两口径可能同时成立"
+  ]
+}
