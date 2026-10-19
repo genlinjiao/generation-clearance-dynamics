@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 71,
+ "n_genera": 76,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "213/245",
- "cumulative_rate": 0.869,
- "cumulative_calibrated": "194/245",
+ "cumulative_generic": "225/258",
+ "cumulative_rate": 0.872,
+ "cumulative_calibrated": "205/258",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -20,8 +20,8 @@
  "three_mode_panorama": {
   "双松散": 20,
   "分离": 8,
-  "单侧悬置": 25,
-  "双侧悬置": 17,
+  "单侧悬置": 28,
+  "双侧悬置": 19,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -65,6 +65,7 @@
    "Artemisia",
    "Asarum",
    "Carex",
+   "Carpinus",
    "Clematis",
    "Cycas",
    "Cynanchum",
@@ -79,18 +80,22 @@
    "Ranunculus",
    "Rubia",
    "Silene",
+   "Sinosenecio",
    "Symplocos",
    "Thladiantha",
    "Toxicodendron",
+   "Trichosanthes",
    "Vitis"
   ],
   "双侧悬置": [
+   "Anaphalis",
    "Cotoneaster",
    "Ilex",
    "Pyrus",
    "Rhododendron",
    "Rubus",
    "Salix",
+   "Cardamine",
    "Crataegus",
    "Draba",
    "Ipomoea",
@@ -191,9 +196,15 @@
    "trait": "logL",
    "lam": 1.0,
    "range_note": ""
+  },
+  {
+   "genus": "Trichosanthes",
+   "trait": "logL",
+   "lam": 0.93,
+   "range_note": ""
   }
  ],
- "n_conserved_traits": 14,
+ "n_conserved_traits": 15,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -209,6 +220,7 @@
    "Amomum",
    "Aristolochia",
    "Asarum",
+   "Cardamine",
    "Dioscorea",
    "Draba",
    "Euphorbia",
@@ -227,6 +239,7 @@
    "Carex"
   ],
   "achene": [
+   "Anaphalis",
    "Anemone",
    "Artemisia",
    "Clematis",
@@ -236,12 +249,17 @@
    "Potentilla",
    "Ranunculus",
    "Saussurea",
+   "Sinosenecio",
    "Thalictrum"
   ],
   "nut": [
    "Betula",
    "Castanopsis",
    "Quercus"
+  ],
+  "nutlet": [
+   "Carpinus",
+   "Salvia"
   ],
   "drupe": [
    "Cerasus",
@@ -273,11 +291,11 @@
   "hip": [
    "Rosa"
   ],
-  "nutlet": [
-   "Salvia"
-  ],
   "baccate": [
    "Thladiantha"
+  ],
+  "pepo": [
+   "Trichosanthes"
   ],
   "samara": [
    "Ulmus"
@@ -304,6 +322,10 @@
   {
    "genus": "Artemisia",
    "state": "shrub"
+  },
+  {
+   "genus": "Carpinus",
+   "state": "tree"
   },
   {
    "genus": "Castanopsis",
@@ -543,6 +565,13 @@
     "ovate"
    ],
    "n": 15
+  },
+  {
+   "genus": "Trichosanthes",
+   "states": [
+    "ovate"
+   ],
+   "n": 17
   }
  ],
  "divergent_pairs": [
@@ -665,6 +694,12 @@
    "winner": "generic",
    "g": "4/4",
    "c": "2/4"
+  },
+  {
+   "genus": "Trichosanthes",
+   "winner": "generic",
+   "g": "2/3",
+   "c": "1/3"
   }
  ],
  "per_genus": [
@@ -859,6 +894,44 @@
     "lam": 0.0,
     "alpha": 7.943282347242821,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_anaphalis_output.json",
+   "genus": "Anaphalis",
+   "test": "族2检53 真盲评第五十三属 Anaphalis 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate"
+   ],
+   "leaf_n": 8,
+   "leaf_q": 20.0854,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -1345,6 +1418,41 @@
    }
   },
   {
+   "file": "sigma_family2_cardamine_output.json",
+   "genus": "Cardamine",
+   "test": "族2检53 真盲评第五十三属 Cardamine 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 1/1）",
+   "generic": "1/1",
+   "calibrated": "1/1",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "ovate"
+   ],
+   "leaf_n": 2,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 4,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_carex_output.json",
    "genus": "Carex",
    "test": "族2检38 真盲评第卅八属 Carex 薹草属（CYPERACEAE 首属）",
@@ -1377,6 +1485,45 @@
     "lam": 1.0,
     "alpha": 0.3981071705534973,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_carpinus_output.json",
+   "genus": "Carpinus",
+   "test": "族2检53 真盲评第五十三属 Carpinus 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "nutlet",
+   "fruit_default": false,
+   "habit_states": [
+    "tree"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 13,
+   "leaf_q": 9.4877,
+   "logL": {
+    "cls": "BM",
+    "n": 12,
+    "lam": 0.78,
+    "alpha": 1.584893192461114,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 4,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -3011,6 +3158,44 @@
    }
   },
   {
+   "file": "sigma_family2_sinosenecio_output.json",
+   "genus": "Sinosenecio",
+   "test": "族2检53 真盲评第五十三属 Sinosenecio 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "ovate",
+    "reniform"
+   ],
+   "leaf_n": 24,
+   "leaf_q": 7.3891,
+   "logL": {
+    "cls": "white_noise",
+    "n": 27,
+    "lam": 0.0,
+    "alpha": 31.622776601683793,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
    "file": "sigma_family2_solanum_output.json",
    "genus": "Solanum",
    "test": "族2检18 真盲评第十八属 Solanum 茄属",
@@ -3373,6 +3558,41 @@
    "logH": {
     "cls": null,
     "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_trichosanthes_output.json",
+   "genus": "Trichosanthes",
+   "test": "族2检53 真盲评第五十三属 Trichosanthes 山矾属（SYMPLOCACEAE 首属）",
+   "verdict": "真盲评失配（generic 2/3）",
+   "generic": "2/3",
+   "calibrated": "1/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "pepo",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "ovate"
+   ],
+   "leaf_n": 17,
+   "leaf_q": null,
+   "logL": {
+    "cls": "conserved",
+    "n": 18,
+    "lam": 0.93,
+    "alpha": 1.9952623149688808,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 0,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
