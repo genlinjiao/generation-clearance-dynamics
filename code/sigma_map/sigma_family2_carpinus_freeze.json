@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_carpinus",
+  "genus": "Carpinus",
+  "family": "BETULACEAE (第二属, 科内对照: Betula/Carpinus)",
+  "date": "2026-10-17",
+  "note": "检72 真盲评——nutlet 宪章跨科第二例同词异义对照（唇形科/桦木科）",
+  "precheck": {
+    "blocks": 33,
+    "nutlet_explicit": "32/33 (97%)",
+    "tall": 27,
+    "shape": 33
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（小坚果桦木科共衍征——nutlet 链跨科第二例同词异义对照）",
+      "calibrated": "单态 nutlet"
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+      "calibrated": "单态 tree",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "可判预计 n≥8", "calibrated": "同"}
+  }
+}
