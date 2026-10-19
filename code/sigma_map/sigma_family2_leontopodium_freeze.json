@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_leontopodium",
+  "genus": "Leontopodium",
+  "family": "ASTERACEAE (第八属, achene 链: Saussurea/Artemisia/Ligularia/Anaphalis/Sinosenecio/Ainsliaea/Leontopodium)",
+  "date": "2026-10-17",
+  "note": "检79 真盲评——achene 宪章科内第八属链+叶形悬置预计（火绒草叶描述不用 blade 词）",
+  "precheck": {
+    "blocks": 37,
+    "achene_explicit": "33/37 (89%)",
+    "herb_perennial": 26,
+    "tall": 13,
+    "shape": 3
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征科内第八属）",
+      "calibrated": "单态 achene"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "单态 perennial 宪章化候选（dom≥0.8 例外≤4）"
+    },
+    "leaf_shape": {
+      "generic": "双集悬置预登记（shape 3 不足判定下限——火绒草叶描述不用 blade 词）",
+      "calibrated": "双集悬置预登记"
+    },
+    "logL": {"generic": "可判预计 n≥8（边缘）", "calibrated": "同"},
+    "logH": {"generic": "双集悬置预登记（tall 13 边缘可能不足）", "calibrated": "同"}
+  }
+}
