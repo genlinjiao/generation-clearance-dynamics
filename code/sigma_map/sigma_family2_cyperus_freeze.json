@@ -1,0 +1,48 @@
+{
+  "test": "sigma_family2_cyperus",
+  "genus": "Cyperus",
+  "family": "CYPERACEAE (第二属, 果型判定对象科内对照)",
+  "date": "2026-10-19",
+  "note": "检94 真盲评第九十四属——小坚果宪章（莎草科：Carex 果囊 vs Cyperus 小坚果，同科两属判定对象不同）",
+  "precheck": {
+    "blocks": 62,
+    "nutlet_explicit": "62/62 (100%)",
+    "explicit_on_tree": "24/62 (39%)",
+    "habit_full": "perennial 42 / annual 19（全库多年生主导）",
+    "habit_on_tree": "perennial 10 / annual 13（上树池一年生略多——抽样分布差异预登记）",
+    "height_culms_cm": "21/24 上树池（Culms A–B cm tall 句式）",
+    "shape": "0/24（叶描述以 flat/canaliculate 主导，形状词表不适配——预期悬置）",
+    "leaf_cm": "2/24（预期悬置）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（莎草科小坚果共衍征——Carex 果囊 vs Cyperus 小坚果，同科两属判定对象不同）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态命中（多年生/一年生两态）",
+      "calibrated": "两态剧目（全库多年生主导、上树池一年生略多——抽样分布差异预登记，不预测主导方向）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中（预期悬置——flat/canaliculate 非形状词）",
+      "calibrated": "3-6 态带内命中（同上）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检 2——预期悬置）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Culms + A–B cm tall 口径——第十二种高度写法）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树池一年生略多而全库多年生主导——抽样分布差异预登记，生活型判据不预测主导方向",
+    "叶形词表不适配（flat/canaliculate/terete）——预期悬置，不作生物学解读",
+    "叶长仅 2 可判——预期悬置",
+    "nutlet 与 Carex 的 utricle（果囊）是同科两属不同判定对象，台账按同科果型对照记录"
+  ]
+}
