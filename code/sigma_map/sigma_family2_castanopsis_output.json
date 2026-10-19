@@ -1,0 +1,191 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Castanopsis 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 58,
+ "n_explicit": 58,
+ "n_sample": 28,
+ "species": [
+  "amabilis",
+  "argyrophylla",
+  "boisii",
+  "calathiformis",
+  "carlesii",
+  "ceratacantha",
+  "cerebrina",
+  "chinensis",
+  "chunii",
+  "delavayi",
+  "echinocarpa",
+  "eyrei",
+  "fargesii",
+  "ferox",
+  "fissa",
+  "fleuryi",
+  "fordii",
+  "hystrix",
+  "indica",
+  "lamontii",
+  "mekongensis",
+  "orthacantha",
+  "platyacantha",
+  "remotidenticulata",
+  "rockii",
+  "sclerophylla",
+  "tibetana",
+  "wattii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": 6.370999734801032,
+    "aic": -8.741999469602064,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.754821392222045,
+    "aic": -7.50964278444409,
+    "k": 3,
+    "alpha": 25.11886431509582
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.754821388461304,
+    "aic": -7.5096427769226075,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 25.11886431509582,
+   "lambda_hat": 0.0,
+   "range_dex": 0.4960065988800362
+  },
+  "logL": {
+   "n": 25,
+   "BM": {
+    "model": "BM",
+    "loglik": 11.061611461177655,
+    "aic": -18.12322292235531,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 15.653268032715431,
+    "aic": -25.306536065430862,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 16.117954581716443,
+    "aic": -26.235909163432886,
+    "k": 3,
+    "lam": 0.74
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.74,
+   "range_dex": 0.45593195564972433
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "nut"
+   ],
+   "n": 28,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "n": 27,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "lanceolate": 6,
+    "oblong": 3,
+    "ovate": 5,
+    "obovate": 1,
+    "elliptic": 3
+   },
+   "mk1_q": 23.7874,
+   "mk1_ll": -28.97,
+   "n": 18
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nut']",
+   "generic_pred": "单态 nut（壳斗科坚果共衍征科内第二属）",
+   "calibrated_pred": "单态 nut",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['tree']（宪章化 dom=27/27）",
+   "generic_pred": "单态 tree 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+   "calibrated_pred": "单态 tree",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=23.7874（5 态 ['elliptic', 'lanceolate', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内命中（检65 放宽新口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=5.01）",
+   "generic_pred": "可判预计 n≥8",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "可判预计 n≥8",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 nut（壳斗科坚果共衍征科内第二属）",
+   "calibrated": "单态 nut"
+  },
+  "habit": {
+   "generic": "单态 tree 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+   "calibrated": "单态 tree",
+   "divergent": false
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内命中（检65 放宽新口径）"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  }
+ }
+}

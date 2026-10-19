@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_castanopsis",
+  "genus": "Castanopsis",
+  "family": "FAGACEAE (第二属, nut 链第三属: Betula/Quercus/Castanopsis)",
+  "date": "2026-10-17",
+  "note": "检67 真盲评——坚果宪章科内第二属验证（nut 链第三属）",
+  "precheck": {
+    "blocks": 58,
+    "nut_explicit": "58/58 (100% 满格)",
+    "tall": 34,
+    "shape": 39
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nut（壳斗科坚果共衍征科内第二属）",
+      "calibrated": "单态 nut"
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+      "calibrated": "单态 tree",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（检65 放宽新口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "可判预计 n≥8", "calibrated": "同"}
+  }
+}
