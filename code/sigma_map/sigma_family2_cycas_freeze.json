@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_cycas",
+  "genus": "Cycas",
+  "family": "CYCADACEAE (首属, 裸子植物第二属: Pinus/Cycas)",
+  "date": "2026-10-17",
+  "note": "检70 真盲评——裸子植物种子宪章候选（seed 新判定对象第14型候选）",
+  "precheck": {
+    "blocks": 16,
+    "seed_explicit": "15/16 + megasporophyll 16/16",
+    "tall": 0,
+    "shape": 14
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 seed（裸子植物种子裸露无果实——种子形态苏铁科共衍征，seed 为果型目录第14型候选）",
+      "calibrated": "单态 seed"
+    },
+    "habit": {
+      "generic": "单态 tree/Trunk 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+      "calibrated": "单态 tree",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "双集悬置预登记（tall 0——Trunk cm 格式非现役）", "calibrated": "同"}
+  }
+}
