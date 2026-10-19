@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 96,
+ "n_genera": 101,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "287/326",
- "cumulative_rate": 0.88,
- "cumulative_calibrated": "267/326",
+ "cumulative_generic": "299/341",
+ "cumulative_rate": 0.877,
+ "cumulative_calibrated": "279/341",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -19,9 +19,9 @@
  },
  "three_mode_panorama": {
   "双松散": 24,
-  "分离": 12,
-  "单侧悬置": 34,
-  "双侧悬置": 25,
+  "分离": 13,
+  "单侧悬置": 37,
+  "双侧悬置": 26,
   "双守恒": 1
  },
  "three_mode_members": {
@@ -57,6 +57,7 @@
    "Camellia",
    "Cyperus",
    "Iris",
+   "Ligusticum",
    "Lilium",
    "Lysimachia",
    "Pedicularis",
@@ -82,6 +83,8 @@
    "Cynanchum",
    "Dioscorea",
    "Diospyros",
+   "Eleocharis",
+   "Fimbristylis",
    "Juniperus",
    "Ligularia",
    "Lonicera",
@@ -95,6 +98,7 @@
    "Sinosenecio",
    "Stellaria",
    "Suaeda",
+   "Swertia",
    "Symplocos",
    "Thladiantha",
    "Toxicodendron",
@@ -113,6 +117,7 @@
    "Crataegus",
    "Draba",
    "Ephedra",
+   "Hibiscus",
    "Ipomoea",
    "Juncus",
    "Leontopodium",
@@ -182,6 +187,12 @@
    "range_note": ""
   },
   {
+   "genus": "Ligusticum",
+   "trait": "logH",
+   "lam": 0.96,
+   "range_note": ""
+  },
+  {
    "genus": "Lilium",
    "trait": "logH",
    "lam": 1.0,
@@ -236,6 +247,12 @@
    "range_note": ""
   },
   {
+   "genus": "Swertia",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
    "genus": "Taraxacum",
    "trait": "logL",
    "lam": 1.0,
@@ -248,7 +265,7 @@
    "range_note": ""
   }
  ],
- "n_conserved_traits": 19,
+ "n_conserved_traits": 21,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -288,6 +305,7 @@
    "Draba",
    "Euphorbia",
    "Gaultheria",
+   "Hibiscus",
    "Ipomoea",
    "Iris",
    "Juncus",
@@ -302,6 +320,7 @@
    "Pyrola",
    "Silene",
    "Stellaria",
+   "Swertia",
    "Syringa",
    "Zingiber"
   ],
@@ -317,6 +336,8 @@
   "nutlet": [
    "Carpinus",
    "Cyperus",
+   "Eleocharis",
+   "Fimbristylis",
    "Salvia"
   ],
   "drupe": [
@@ -352,6 +373,7 @@
    "Ficus"
   ],
   "cremocarp": [
+   "Ligusticum",
    "Pimpinella"
   ],
   "hip": [
@@ -543,6 +565,11 @@
    "q": 6.8692
   },
   {
+   "genus": "Eleocharis",
+   "k": 2,
+   "q": 15.7398
+  },
+  {
    "genus": "Euphorbia",
    "k": 4,
    "q": 7.3438
@@ -553,9 +580,19 @@
    "q": 3.4903
   },
   {
+   "genus": "Fimbristylis",
+   "k": 2,
+   "q": 19.8998
+  },
+  {
    "genus": "Gaultheria",
    "k": 2,
    "q": 12.1825
+  },
+  {
+   "genus": "Hibiscus",
+   "k": 4,
+   "q": 7.3891
   },
   {
    "genus": "Juncus",
@@ -661,6 +698,11 @@
    "genus": "Suaeda",
    "k": 2,
    "q": 4.8161
+  },
+  {
+   "genus": "Swertia",
+   "k": 2,
+   "q": 12.1825
   },
   {
    "genus": "Symplocos",
@@ -2308,6 +2350,45 @@
    }
   },
   {
+   "file": "sigma_family2_eleocharis_output.json",
+   "genus": "Eleocharis",
+   "test": "族2检96 真盲评第九十六属 Eleocharis 荸荠属（CYPERACEAE 第三属）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "nutlet",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-annual": 3,
+    "herb-perennial": 9
+   },
+   "habit_q": 15.7398,
+   "habit_note": null,
+   "leaf_states": [],
+   "leaf_n": 0,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 0,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 12,
+    "lam": 0.6900000000000001,
+    "alpha": 25.11886431509582,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_ephedra_output.json",
    "genus": "Ephedra",
    "test": "族2检53 真盲评第五十三属 Ephedra 山矾属（SYMPLOCACEAE 首属）",
@@ -2439,6 +2520,47 @@
    }
   },
   {
+   "file": "sigma_family2_fimbristylis_output.json",
+   "genus": "Fimbristylis",
+   "test": "族2检100 真盲评第一百属 Fimbristylis 飘拂草属（CYPERACEAE 第四属；100 属里程碑）",
+   "verdict": "真盲评通过（generic 3/3）",
+   "generic": "3/3",
+   "calibrated": "3/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "nutlet",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-annual": 8,
+    "herb-perennial": 5
+   },
+   "habit_q": 19.8998,
+   "habit_note": null,
+   "leaf_states": [
+    "linear"
+   ],
+   "leaf_n": 2,
+   "leaf_q": null,
+   "logL": {
+    "cls": null,
+    "n": 3,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_gaultheria_output.json",
    "genus": "Gaultheria",
    "test": "族2检53 真盲评第五十三属 Gaultheria 山矾属（SYMPLOCACEAE 首属）",
@@ -2481,6 +2603,53 @@
     "lam": 0.0,
     "alpha": 1000.0,
     "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_hibiscus_output.json",
+   "genus": "Hibiscus",
+   "test": "族2检98 真盲评第九十八属 Hibiscus 木槿属（MALVACEAE 首属）",
+   "verdict": "真盲评通过（generic 2/2）",
+   "generic": "2/2",
+   "calibrated": "2/2",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial",
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "herb-annual": 4,
+    "tree": 2,
+    "herb-perennial": 1,
+    "shrub": 3
+   },
+   "habit_q": 7.3891,
+   "habit_note": null,
+   "leaf_states": [
+    "cordate",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 7,
+   "leaf_q": 0.6052,
+   "logL": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -2708,6 +2877,42 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_ligusticum_output.json",
+   "genus": "Ligusticum",
+   "test": "族2检97 真盲评第九十七属 Ligusticum 藁本属（APIACEAE 第三属）",
+   "verdict": "真盲评失配（generic 2/4）",
+   "generic": "2/4",
+   "calibrated": "2/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "cremocarp",
+   "fruit_default": false,
+   "habit_states": [],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 14,
+   "leaf_q": 15.6544,
+   "logL": {
+    "cls": "white_noise",
+    "n": 12,
+    "lam": 0.0,
+    "alpha": 398.1071705534977,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 14,
+    "lam": 0.96,
+    "alpha": 125.89254117941688,
+    "skipped": null
    }
   },
   {
@@ -4242,6 +4447,49 @@
     "n": 9,
     "lam": 0.0,
     "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_swertia_output.json",
+   "genus": "Swertia",
+   "test": "族2检99 真盲评第九十九属 Swertia 獐牙菜属（GENTIANACEAE 首属）",
+   "verdict": "真盲评失配（generic 2/3）",
+   "generic": "2/3",
+   "calibrated": "2/3",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-annual": 7,
+    "herb-perennial": 2
+   },
+   "habit_q": 12.1825,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong"
+   ],
+   "leaf_n": 6,
+   "leaf_q": 21.3768,
+   "logL": {
+    "cls": null,
+    "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 8,
+    "lam": 1.0,
+    "alpha": 2.5118864315095824,
     "skipped": null
    }
   },
