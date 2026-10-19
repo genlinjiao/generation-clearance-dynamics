@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_suaeda",
+  "genus": "Suaeda",
+  "family": "CHENOPODIACEAE (第二属, seed 科内对照链)",
+  "date": "2026-10-17",
+  "note": "检84 真盲评——seed 宪章科内第二属链（Salsola/Suaeda——检81 后科内对照）",
+  "precheck": {
+    "blocks": 20,
+    "seed_explicit": "19/20 (95%)",
+    "herb_subshrub_shrub": 16,
+    "cm_tall": 13,
+    "shape": 0
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 seed（藜科种子共衍征科内第二属）",
+      "calibrated": "单态 seed",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "混合 herb/subshrub 多态候选（碱蓬属草本半灌木混合，滨海盐生境）"
+    },
+    "leaf_shape": {
+      "generic": "悬置预计（检81 词表不适配先例——藜科叶描述不用 blade 词）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（cm 口径预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "GBOTB 交不足 10 时连续性状如实悬置（预登记）",
+    "Suaeda 盐生适应形态（肉质叶），叶形可能同质",
+    "shape 0/20 预检——leaf_shape 预计悬置（检81 同款）"
+  ]
+}
