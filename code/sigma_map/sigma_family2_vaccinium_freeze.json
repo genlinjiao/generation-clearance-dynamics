@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_vaccinium",
+  "genus": "Vaccinium",
+  "family": "ERICACEAE (第四属, 科内果型分化第二例)",
+  "date": "2026-10-19",
+  "note": "检92 真盲评第九十二属——浆果宪章（杜鹃花科三属蒴果 vs 越桔属浆果），科内果型分化第二例",
+  "precheck": {
+    "blocks": 92,
+    "berry_explicit": "72/92 (78%)",
+    "explicit_on_tree": "10/72 (14%——覆盖低，如实入账)",
+    "habit_on_tree": "shrub 9 / tree 1",
+    "shape_on_tree": "5 态（elliptic 3/obovate 3/ovate 2/lanceolate 1/oblong 1）",
+    "height_m_tall": "5/10——不足 8，预期悬置",
+    "leaf_cm": "0/10——叶长段以句点切分与小数冲突（4–6.5 cm），提取受限如实悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry（越桔属浆果——杜鹃花科科内果型分化第二例：杜鹃属/白珠树属/鹿蹄草属蒴果 vs 越桔属浆果）",
+      "calibrated": "单态 berry",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态命中（灌木主导+乔木少数）",
+      "calibrated": "两态剧目（灌木主导、乔木少数）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（leaf blade 段；小数点位截断限制预登记）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Shrubs/Trees + A–B m tall 口径——第十一种高度写法）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树池仅 10 种（14% 覆盖）——抽样 10，统计功效如实标注",
+    "叶长提取受段切分限制（小数点位 4–6.5 cm 被句点截断）——预登记悬置，不作生物学解读",
+    "生活型树/灌木按 tree > subshrub > shrub 优先级提取（检55 cornus 口径）",
+    "高度口径为「灌木/乔木 + A–B m tall」——m→cm 归一"
+  ]
+}
