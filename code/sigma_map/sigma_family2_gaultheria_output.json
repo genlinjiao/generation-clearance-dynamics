@@ -1,0 +1,194 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Gaultheria 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 32,
+ "n_explicit": 27,
+ "n_sample": 26,
+ "species": [
+  "borneensis",
+  "brevistipes",
+  "cardiosepala",
+  "codonantha",
+  "cuneata",
+  "dolichopoda",
+  "dumicola",
+  "fragrantissima",
+  "griffithiana",
+  "hookeri",
+  "hypochlora",
+  "leucocarpa",
+  "longibracteolata",
+  "notabilis",
+  "nummularioides",
+  "praticola",
+  "pseudonotabilis",
+  "pyrolifolia",
+  "semi-infera",
+  "sinensis",
+  "straminea",
+  "suborbicularis",
+  "tetramera",
+  "trichophylla",
+  "trigonoclada",
+  "wardii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.233572751668676,
+    "aic": 14.467145503337353,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.873730311080051,
+    "aic": -9.747460622160101,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.873730311080051,
+    "aic": -9.747460622160101,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5228787452803375
+  },
+  "logL": {
+   "n": 18,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.259135137645188,
+    "aic": 14.518270275290377,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.02756743316289345,
+    "aic": 6.055134866325787,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.07479912820171108,
+    "aic": 5.850401743596578,
+    "k": 3,
+    "lam": 0.74
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.74,
+   "range_dex": 0.8750612633917001
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 26,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 23,
+    "tree": 2
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -17.329,
+   "n": 25
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 13,
+    "ovate": 5,
+    "linear": 1,
+    "obovate": 2,
+    "oblong": 5
+   },
+   "mk1_q": 8.8203,
+   "mk1_ll": -41.845,
+   "n": 26
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（蒴果杜鹃花科共衍征——capsule 跨科新记录）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 23, 'tree': 2} q=12.1825",
+   "generic_pred": "单态 shrub 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+   "calibrated_pred": "单态 shrub",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=8.8203（5 态 ['elliptic', 'linear', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内命中（放宽口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "可判预计 n≥8",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "可判预计 n≥8",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（蒴果杜鹃花科共衍征——capsule 跨科新记录）",
+   "calibrated": "单态 capsule"
+  },
+  "habit": {
+   "generic": "单态 shrub 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+   "calibrated": "单态 shrub"
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内命中（放宽口径）"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  }
+ }
+}

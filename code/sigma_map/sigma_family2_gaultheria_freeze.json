@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_gaultheria",
+  "genus": "Gaultheria",
+  "family": "ERICACEAE (第二属, 科内对照: Rhododendron/Gaultheria)",
+  "date": "2026-10-17",
+  "note": "检77 真盲评——蒴果 capsule 宪章跨科新记录（杜鹃花科）+shrub 单态宪章化候选",
+  "precheck": {
+    "blocks": 32,
+    "capsule_explicit": "25/32 (78%)",
+    "shrub": 30,
+    "tall": 26,
+    "shape": 32
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果杜鹃花科共衍征——capsule 跨科新记录）",
+      "calibrated": "单态 capsule"
+    },
+    "habit": {
+      "generic": "单态 shrub 宪章化候选（dom≥0.8 例外≤4 检19/34 口径）",
+      "calibrated": "单态 shrub"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "可判预计 n≥8", "calibrated": "同"}
+  }
+}
