@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 86,
+ "n_genera": 91,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "254/289",
- "cumulative_rate": 0.879,
- "cumulative_calibrated": "233/289",
+ "cumulative_generic": "271/309",
+ "cumulative_rate": 0.877,
+ "cumulative_calibrated": "251/309",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -18,9 +18,9 @@
   "genus_count_note": "文件级聚合 39 属（含 Cynanchum 检16）——纲领叙述口径\"卅八属\"为检号累计叙述（检4 一条记录含四属），集合核对零缺失"
  },
  "three_mode_panorama": {
-  "双松散": 22,
-  "分离": 9,
-  "单侧悬置": 31,
+  "双松散": 23,
+  "分离": 11,
+  "单侧悬置": 33,
   "双侧悬置": 23,
   "双守恒": 1
  },
@@ -39,6 +39,7 @@
    "Malus",
    "Pilea",
    "Pinus",
+   "Polygonatum",
    "Populus",
    "Potentilla",
    "Pyrola",
@@ -53,6 +54,8 @@
    "Aconitum",
    "Betula",
    "Camellia",
+   "Iris",
+   "Lilium",
    "Lysimachia",
    "Pedicularis",
    "Polygonum",
@@ -62,6 +65,7 @@
   ],
   "单侧悬置": [
    "Ainsliaea",
+   "Ajania",
    "Alpinia",
    "Amaranthus",
    "Anemone",
@@ -86,6 +90,7 @@
    "Rubia",
    "Silene",
    "Sinosenecio",
+   "Stellaria",
    "Suaeda",
    "Symplocos",
    "Thladiantha",
@@ -154,8 +159,20 @@
    "range_note": ""
   },
   {
+   "genus": "Iris",
+   "trait": "logH",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
    "genus": "Juniperus",
    "trait": "logL",
+   "lam": 1.0,
+   "range_note": ""
+  },
+  {
+   "genus": "Lilium",
+   "trait": "logH",
    "lam": 1.0,
    "range_note": ""
   },
@@ -220,7 +237,7 @@
    "range_note": ""
   }
  ],
- "n_conserved_traits": 16,
+ "n_conserved_traits": 18,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -233,6 +250,7 @@
   ],
   "achene": [
    "Ainsliaea",
+   "Ajania",
    "Anaphalis",
    "Anemone",
    "Artemisia",
@@ -260,6 +278,8 @@
    "Euphorbia",
    "Gaultheria",
    "Ipomoea",
+   "Iris",
+   "Lilium",
    "Lysimachia",
    "Oreocharis",
    "Pedicularis",
@@ -268,6 +288,7 @@
    "Primula",
    "Pyrola",
    "Silene",
+   "Stellaria",
    "Syringa",
    "Zingiber"
   ],
@@ -306,6 +327,7 @@
   "berry": [
    "Diospyros",
    "Lonicera",
+   "Polygonatum",
    "Rubia",
    "Schefflera",
    "Solanum",
@@ -453,6 +475,11 @@
    "q": 15.6413
   },
   {
+   "genus": "Ajania",
+   "k": 2,
+   "q": 0.0
+  },
+  {
    "genus": "Betula",
    "k": 2,
    "q": 20.0855
@@ -583,6 +610,11 @@
    "q": 7.3891
   },
   {
+   "genus": "Stellaria",
+   "k": 2,
+   "q": 4.4817
+  },
+  {
    "genus": "Styrax",
    "k": 2,
    "q": 12.183
@@ -615,6 +647,13 @@
     "linear"
    ],
    "n": 13
+  },
+  {
+   "genus": "Iris",
+   "states": [
+    "linear"
+   ],
+   "n": 27
   },
   {
    "genus": "Thladiantha",
@@ -691,6 +730,12 @@
    "winner": "generic",
    "g": "2/2",
    "c": "1/2"
+  },
+  {
+   "genus": "Iris",
+   "winner": "calibrated",
+   "g": "2/4",
+   "c": "3/4"
   },
   {
    "genus": "Lysimachia",
@@ -877,6 +922,49 @@
    "logH": {
     "cls": null,
     "n": 1,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_ajania_output.json",
+   "genus": "Ajania",
+   "test": "族2检87 真盲评第八十七属 Ajania 亚菊属（ASTERACEAE 第十一属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "achene",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-perennial",
+    "subshrub"
+   ],
+   "habit_counts": {
+    "herb-perennial": 4,
+    "subshrub": 5
+   },
+   "habit_q": 0.0,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "linear",
+    "ovate"
+   ],
+   "leaf_n": 8,
+   "leaf_q": 20.3132,
+   "logL": {
+    "cls": "white_noise",
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 1000.0,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 6,
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
@@ -2349,6 +2437,41 @@
    }
   },
   {
+   "file": "sigma_family2_iris_output.json",
+   "genus": "Iris",
+   "test": "族2检88 真盲评第八十八属 Iris 鸢尾属（IRIDACEAE 首属）",
+   "verdict": "真盲评失配（generic 2/4）",
+   "generic": "2/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": [
+    "linear"
+   ],
+   "leaf_n": 27,
+   "leaf_q": null,
+   "logL": {
+    "cls": "OU",
+    "n": 20,
+    "lam": 0.55,
+    "alpha": 3.981071705534973,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 11,
+    "lam": 1.0,
+    "alpha": 1.2589254117941675,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_juniperus_output.json",
    "genus": "Juniperus",
    "test": "族2检24 真盲评第廿四属 Juniperus 刺柏属（裸子植物第二属）",
@@ -2462,6 +2585,45 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8"
+   }
+  },
+  {
+   "file": "sigma_family2_lilium_output.json",
+   "genus": "Lilium",
+   "test": "族2检89 真盲评第八十九属 Lilium 百合属（LILIACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate"
+   ],
+   "leaf_n": 29,
+   "leaf_q": 2.6894,
+   "logL": {
+    "cls": "BM",
+    "n": 8,
+    "lam": 0.0,
+    "alpha": 7.943282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "conserved",
+    "n": 25,
+    "lam": 1.0,
+    "alpha": 2.5118864315095824,
+    "skipped": null
    }
   },
   {
@@ -2832,6 +2994,45 @@
     "n": 25,
     "lam": 0.0,
     "alpha": 10.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_polygonatum_output.json",
+   "genus": "Polygonatum",
+   "test": "族2检90 真盲评第九十属 Polygonatum 黄精属（LILIACEAE 第二属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "berry",
+   "fruit_default": false,
+   "habit_states": null,
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 22,
+   "leaf_q": 9.6707,
+   "logL": {
+    "cls": "OU",
+    "n": 9,
+    "lam": 0.0,
+    "alpha": 7.943282347242821,
+    "skipped": null
+   },
+   "logH": {
+    "cls": "OU",
+    "n": 17,
+    "lam": 0.61,
+    "alpha": 5.011872336272725,
     "skipped": null
    }
   },
@@ -3702,6 +3903,49 @@
     "n": 22,
     "lam": 0.0,
     "alpha": 1000.0,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_stellaria_output.json",
+   "genus": "Stellaria",
+   "test": "族2检86 真盲评第八十六属 Stellaria 繁缕属（CARYOPHYLLACEAE 第二属）",
+   "verdict": "真盲评通过（generic 4/4）",
+   "generic": "4/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "habit_counts": {
+    "herb-perennial": 6,
+    "herb-annual": 3
+   },
+   "habit_q": 4.4817,
+   "habit_note": null,
+   "leaf_states": [
+    "linear",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 8,
+   "leaf_q": 7.3904,
+   "logL": {
+    "cls": null,
+    "n": 2,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 9,
+    "lam": 0.07,
+    "alpha": 6.309573444801936,
     "skipped": null
    }
   },

@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_polygonatum",
+  "genus": "Polygonatum",
+  "family": "LILIACEAE (第二属, 科内果型分化对照)",
+  "date": "2026-10-19",
+  "note": "检90 真盲评第九十属——90 属里程碑；浆果宪章（百合科科内果型分化：百合属蒴果 vs 黄精属浆果）",
+  "precheck": {
+    "blocks": 39,
+    "berry_explicit": "25/39 (64%)",
+    "explicit_on_tree": "22/25 (88%)",
+    "habit_explicit": "0/39 —— 根状茎多年生草本属级 autapomorphy 不在种级重复",
+    "shape_states": "linear 6/elliptic 5/ovate 4/oblong 4/lanceolate 3（leaf blade 句式 22/22 可判）",
+    "leaf_cm": "18/22 上树池",
+    "height_stem": "17/22 上树池（Stem arching, A–B cm 句式）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry（黄精属浆果——百合科科内果型分化：百合属蒴果 vs 黄精属浆果）",
+      "calibrated": "单态 berry",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "跳过（根状茎多年生草本 autapomorphy 不在种级重复——显式生活型词 0/39，检59/62/89 口径）",
+      "calibrated": "跳过",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（leaf blade 句式优先，A–B × C–D 首维，mm 归一）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Stem + 描述词 + A–B cm 句式——第九种高度写法）",
+      "calibrated": "同（Stem arching, A–B cm 口径）"
+    }
+  },
+  "risk_register": [
+    "叶描述以 leaf blade 单数句式为主（检74 假阴性差异同源）——实现 leaf blade 优先、leaves 兜底",
+    "高度句式 Stem arching, 20–50 cm（Stem 与数值之间有描述词）——窗口放宽至 60 字符",
+    "生活型显式词 0——双集跳过而非默认赋值",
+    "叶形复合词按首现词算法取最靠前词，词表预登记 oblanceolate/lanceolate/linear/elliptic/oblong/obovate/ovate/oval"
+  ]
+}
