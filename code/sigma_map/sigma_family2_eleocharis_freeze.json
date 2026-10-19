@@ -1,0 +1,46 @@
+{
+  "test": "sigma_family2_eleocharis",
+  "genus": "Eleocharis",
+  "family": "CYPERACEAE (第三属, 小坚果科内三属链)",
+  "date": "2026-10-19",
+  "note": "检96 真盲评——莎草科第三属：Carex 果囊 / Cyperus 小坚果 / Eleocharis 小坚果 科内链",
+  "precheck": {
+    "blocks": 35,
+    "nutlet_explicit": "35/35 (100%)",
+    "explicit_on_tree": "12/35 (34%)",
+    "habit": "herb-perennial 9 / herb-annual 3（上树池）",
+    "height_culms_cm": 12,
+    "shape": 0,
+    "leaf_cm": 0
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（莎草科小坚果共衍征，科内第三属）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "两态剧目（多年生主导、一年生常见，上树池 9/3）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内",
+      "expected": "悬置——莎草属类叶片描述为 flat/terete，形状词表不适配（预检 shape 0）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同",
+      "expected": "悬置——叶片尺寸描述稀少（预检 leaf 0）"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Culms A–B cm tall 口径）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树覆盖 34%——判定池 12 种，统计功效有限如实入账",
+    "habit 主导份额 0.75 低于宪章化门槛 0.8——预登记为两态剧目而非宪章化",
+    "叶形与叶长预期双悬置（莎草科叶片形态词与词表不适配）"
+  ]
+}
