@@ -1,0 +1,46 @@
+{
+ "note": "零对照预注册（correspondence null）：家族匹配对照揭示 correspondence 未测背景率后，按评审要求测量随机家族在相同性状起源带上的重合率。两个零对照：N1 草带不对称（全在盘）；N2 Rosaceae 拷贝数对应（Ensembl Compara REST，因 Results_Oct11 OG 表已被 tmp 清除，网络辅助）。冻结于运行前。",
+ "seed": 20261029,
+ "N1_grass_asymmetry": {
+  "data": "all40_v3 OrthoFinder Results_Oct28_1 Orthogroups.tsv（重建聚类）",
+  "exclusions": "34 charter OGs（charter_v3_locate.json）+ 10 family-matched OGs（family_matched_control_ogs.json）",
+  "inclusion": "OG 在 >=6 个不同 BOP 物种与 >=6 个不同 PACMAD 物种中各有 >=1 个序列",
+  "sample": "N=200 无放回随机抽样（不足则全取）",
+  "statistic": "r = median(每 BOP 物种序列数) / median(每 PACMAD 物种序列数)（仅计 >=1 的物种）",
+  "events": {
+   "PACMAD_expansion": "r <= 0.5",
+   "BOP_expansion": "r >= 2.0",
+   "threshold_rationale": "2.0x 与手稿 Maleae 行操作阈值一致"
+  },
+  "charter_comparison": "charter_v3_stats.json 的 per_og_ratios（33 OG，同口径 PACMAD/BOP）计算同事件率与中位数，报告 charter 中位数在 null 分布中的经验百分位",
+  "reading": "背景率高（>=charter 率）则草带扩张不对称是跨带家族普遍性质；背景率低则 charter 不对称特殊"
+ },
+ "N2_rosaceae_correspondence": {
+  "data": "Ensembl Plants REST（当前 release，实测 267 种）",
+  "rosaceae_species": {
+   "maleae": [
+    "malus_domestica_golden"
+   ],
+   "sister": [
+    "prunus_persica",
+    "prunus_avium",
+    "prunus_dulcis",
+    "rosa_chinensis"
+   ],
+   "note": "pyrus/fragaria 不在当前 REST；Maleae 侧仅 malus 一个物种，靠种内 WGD 旁系计数读取 Maleae 侧倍增——诚实记录为设计限制"
+  },
+  "seed_sampling": "80 个随机窗口（malus_domestica_golden，染色体名单来自 /info/assembly，随机 200kb 窗），每窗取第一个 protein_coding 基因",
+  "family_profile": "GET /homology/id/malus_domestica_golden/<gene>?type=homologues；maleae 计数=1(自身)+同物种旁系记录数；sister 计数=各物种 homologue 记录数",
+  "statistic": "r = maleae 计数 / median(sister 4 种计数)",
+  "qualifying": "sister median >= 1（家族在姊妹类群存在）",
+  "events": {
+   "Maleae_expansion": "r >= 2.0",
+   "reverse": "r <= 0.5",
+   "threshold_rationale": "手稿 Rosaceae 行的 >=2.0x 操作阈值；charter 参照值 SEP3/STM/LFY 2.25-2.75x"
+  },
+  "reading": "背景率即'任何 Maleae WGD 乘客家族'都会表现出的对应率——量化 by-construction 背景重合；若背景率高，Table 2 Rosaceae 行的对应不含家族特异信息"
+ },
+ "scope_honesty": "N2 只覆盖四科对应中 Rosaceae 行（唯一以拷贝数倍数为口径的行）；Fabaceae/Brassicaceae/Asteraceae 行是节点计数口径，其零对照需要按科的随机家族 OG 表（Results_Oct11 已被 tmp 清除），登记为剩余研究层工作",
+ "frozen_at": "2026-10-30",
+ "erratum": "冻结文本的 N1 events 标签与 r 方向定义矛盾（r=PACMAD/BOP：r>=2 为 PACMAD 侧扩张、r<=0.5 为 BOP 侧扩张）。数值判定按 r 定义执行，标签勘误记录于此，不回改冻结正文。"
+}

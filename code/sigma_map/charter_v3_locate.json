@@ -1,0 +1,523 @@
+{
+ "frozen_note": "v3 panel (40 species, proteome-audit-fixed) charter OG location; AT IDs from endpoint-verified maps",
+ "n_at_total": 40,
+ "n_at_found": 40,
+ "n_at_missing": [
+  "AG",
+  "AGL12",
+  "AP1",
+  "AP2",
+  "AP3",
+  "ARF5",
+  "ARF6",
+  "ARF8",
+  "ATHB8",
+  "BP",
+  "FAMA",
+  "FLC",
+  "IAA1",
+  "IAA12",
+  "IAA28",
+  "KAN1",
+  "KAN2",
+  "LFY",
+  "MUTE",
+  "PHB",
+  "PHV",
+  "PI",
+  "PIN1",
+  "REV",
+  "SEP1",
+  "SEP3",
+  "SEP4",
+  "SHY2",
+  "SOC1",
+  "SPCH",
+  "SVP",
+  "TCP1",
+  "TCP15",
+  "TCP17",
+  "TCP24",
+  "TCP3",
+  "TCP4",
+  "TFL1",
+  "VND7",
+  "WUS"
+ ],
+ "n_ogs_with_charter": 34,
+ "groups": [
+  {
+   "og": "OG0000229",
+   "families": [
+    "ATHB8",
+    "PHB",
+    "PHV",
+    "REV"
+   ],
+   "n_total_seqs": 593,
+   "at_map": {
+    "PHV": [
+     "AT1G30490.1"
+    ],
+    "PHB": [
+     "AT2G34710.1"
+    ],
+    "ATHB8": [
+     "AT4G32880.1"
+    ],
+    "REV": [
+     "AT5G60690.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0000414",
+   "families": [
+    "SEP1",
+    "SEP3",
+    "SEP4"
+   ],
+   "n_total_seqs": 470,
+   "at_map": {
+    "SEP3": [
+     "AT1G24260.1",
+     "AT1G24260.2",
+     "AT1G24260.3"
+    ],
+    "SEP4": [
+     "AT2G03710.1",
+     "AT2G03710.2",
+     "AT2G03710.3"
+    ],
+    "SEP1": [
+     "AT5G15800.1",
+     "AT5G15800.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0000492",
+   "families": [
+    "AG"
+   ],
+   "n_total_seqs": 434,
+   "at_map": {
+    "AG": [
+     "AT4G18960.1",
+     "AT4G18960.2",
+     "AT4G18960.3",
+     "AT4G18960.4"
+    ]
+   }
+  },
+  {
+   "og": "OG0000643",
+   "families": [
+    "SOC1"
+   ],
+   "n_total_seqs": 377,
+   "at_map": {
+    "SOC1": [
+     "AT2G45660.1",
+     "AT2G45660.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0000781",
+   "families": [
+    "PIN1"
+   ],
+   "n_total_seqs": 348,
+   "at_map": {
+    "PIN1": [
+     "AT1G73590.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0000817",
+   "families": [
+    "AP1"
+   ],
+   "n_total_seqs": 342,
+   "at_map": {
+    "AP1": [
+     "AT1G69120.1",
+     "AT1G69120.2",
+     "AT1G69120.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0000848",
+   "families": [
+    "SVP"
+   ],
+   "n_total_seqs": 335,
+   "at_map": {
+    "SVP": [
+     "AT2G22540.1",
+     "AT2G22540.2",
+     "AT2G22540.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0000878",
+   "families": [
+    "WUS"
+   ],
+   "n_total_seqs": 330,
+   "at_map": {
+    "WUS": [
+     "AT2G17950.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0001324",
+   "families": [
+    "ARF6"
+   ],
+   "n_total_seqs": 274,
+   "at_map": {
+    "ARF6": [
+     "AT1G30330.1",
+     "AT1G30330.2",
+     "AT1G30330.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0001612",
+   "families": [
+    "ARF5"
+   ],
+   "n_total_seqs": 252,
+   "at_map": {
+    "ARF5": [
+     "AT2G33860.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0001792",
+   "families": [
+    "IAA1",
+    "SHY2"
+   ],
+   "n_total_seqs": 238,
+   "at_map": {
+    "SHY2": [
+     "AT1G04240.1",
+     "AT1G04240.2"
+    ],
+    "IAA1": [
+     "AT4G14560.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0002450",
+   "families": [
+    "TFL1"
+   ],
+   "n_total_seqs": 204,
+   "at_map": {
+    "TFL1": [
+     "AT5G03840.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0002577",
+   "families": [
+    "ARF5"
+   ],
+   "n_total_seqs": 199,
+   "at_map": {
+    "ARF5": [
+     "AT2G33860.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0002672",
+   "families": [
+    "ARF8"
+   ],
+   "n_total_seqs": 195,
+   "at_map": {
+    "ARF8": [
+     "AT5G37020.1",
+     "AT5G37020.2",
+     "AT5G37020.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0002733",
+   "families": [
+    "IAA28"
+   ],
+   "n_total_seqs": 193,
+   "at_map": {
+    "IAA28": [
+     "AT5G25890.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0002980",
+   "families": [
+    "VND7"
+   ],
+   "n_total_seqs": 186,
+   "at_map": {
+    "VND7": [
+     "AT1G71930.1",
+     "AT1G71930.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0003004",
+   "families": [
+    "AGL12"
+   ],
+   "n_total_seqs": 185,
+   "at_map": {
+    "AGL12": [
+     "AT1G71692.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0003127",
+   "families": [
+    "TCP17"
+   ],
+   "n_total_seqs": 182,
+   "at_map": {
+    "TCP17": [
+     "AT5G08070.1",
+     "AT5G08070.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0004271",
+   "families": [
+    "KAN2"
+   ],
+   "n_total_seqs": 155,
+   "at_map": {
+    "KAN2": [
+     "AT1G32240.1",
+     "AT1G32240.2",
+     "AT1G32240.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0004724",
+   "families": [
+    "TCP24"
+   ],
+   "n_total_seqs": 147,
+   "at_map": {
+    "TCP24": [
+     "AT1G30210.1",
+     "AT1G30210.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0004880",
+   "families": [
+    "IAA12"
+   ],
+   "n_total_seqs": 144,
+   "at_map": {
+    "IAA12": [
+     "AT1G04250.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0005142",
+   "families": [
+    "PI"
+   ],
+   "n_total_seqs": 140,
+   "at_map": {
+    "PI": [
+     "AT5G20240.1",
+     "AT5G20240.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0005388",
+   "families": [
+    "KAN1"
+   ],
+   "n_total_seqs": 136,
+   "at_map": {
+    "KAN1": [
+     "AT5G16560.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0005572",
+   "families": [
+    "AP2"
+   ],
+   "n_total_seqs": 133,
+   "at_map": {
+    "AP2": [
+     "AT4G36920.1",
+     "AT4G36920.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0006518",
+   "families": [
+    "TCP15"
+   ],
+   "n_total_seqs": 120,
+   "at_map": {
+    "TCP15": [
+     "AT1G69690.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0007153",
+   "families": [
+    "TCP1"
+   ],
+   "n_total_seqs": 112,
+   "at_map": {
+    "TCP1": [
+     "AT1G67260.1",
+     "AT1G67260.2",
+     "AT1G67260.3"
+    ]
+   }
+  },
+  {
+   "og": "OG0007510",
+   "families": [
+    "TCP3",
+    "TCP4"
+   ],
+   "n_total_seqs": 108,
+   "at_map": {
+    "TCP3": [
+     "AT1G53230.1",
+     "AT1G53230.2"
+    ],
+    "TCP4": [
+     "AT3G15030.1",
+     "AT3G15030.2",
+     "AT3G15030.3",
+     "AT3G15030.4"
+    ]
+   }
+  },
+  {
+   "og": "OG0008937",
+   "families": [
+    "BP"
+   ],
+   "n_total_seqs": 94,
+   "at_map": {
+    "BP": [
+     "AT4G08150.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0008990",
+   "families": [
+    "SPCH"
+   ],
+   "n_total_seqs": 94,
+   "at_map": {
+    "SPCH": [
+     "AT5G53210.1",
+     "AT5G53210.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0009601",
+   "families": [
+    "FAMA"
+   ],
+   "n_total_seqs": 88,
+   "at_map": {
+    "FAMA": [
+     "AT3G24140.1",
+     "AT3G24140.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0009720",
+   "families": [
+    "AP3"
+   ],
+   "n_total_seqs": 87,
+   "at_map": {
+    "AP3": [
+     "AT3G54340.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0013592",
+   "families": [
+    "MUTE"
+   ],
+   "n_total_seqs": 58,
+   "at_map": {
+    "MUTE": [
+     "AT3G06120.1"
+    ]
+   }
+  },
+  {
+   "og": "OG0013745",
+   "families": [
+    "LFY"
+   ],
+   "n_total_seqs": 57,
+   "at_map": {
+    "LFY": [
+     "AT5G61850.1",
+     "AT5G61850.2"
+    ]
+   }
+  },
+  {
+   "og": "OG0016695",
+   "families": [
+    "FLC"
+   ],
+   "n_total_seqs": 32,
+   "at_map": {
+    "FLC": [
+     "AT5G10140.1",
+     "AT5G10140.2",
+     "AT5G10140.3",
+     "AT5G10140.4"
+    ]
+   }
+  }
+ ]
+}

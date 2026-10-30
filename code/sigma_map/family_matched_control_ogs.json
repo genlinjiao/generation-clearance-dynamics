@@ -1,0 +1,12 @@
+{
+ "histone_H3": "OG0000066",
+ "ubiquitin": "OG0000115",
+ "tubulin_b": "OG0000130",
+ "actin": "OG0000133",
+ "histone_H4": "OG0000195",
+ "EF1a": "OG0000222",
+ "GAPDH": "OG0000435",
+ "ATP_synth": "OG0000494",
+ "tubulin_a": "OG0000496",
+ "ribosomal_L2": "OG0003891"
+}

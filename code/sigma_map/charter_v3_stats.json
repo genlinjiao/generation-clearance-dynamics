@@ -1,0 +1,151 @@
+{
+ "bootstrap_ci": {
+  "point_estimate": 1.636,
+  "ci95": [
+   1.25,
+   1.75
+  ],
+  "n_orthogroups": 33,
+  "n_bootstrap": 2000,
+  "ci_lower_excludes_1": true,
+  "per_og_ratios": {
+   "OG0000229": 1.25,
+   "OG0000414": 0.947,
+   "OG0000492": 1.062,
+   "OG0000643": 1.0,
+   "OG0000781": 1.6,
+   "OG0000817": 1.154,
+   "OG0000848": 1.25,
+   "OG0000878": 1.636,
+   "OG0001324": 1.333,
+   "OG0001612": 1.0,
+   "OG0001792": 1.75,
+   "OG0002450": 1.75,
+   "OG0002577": 1.667,
+   "OG0002672": 1.0,
+   "OG0002733": 1.5,
+   "OG0002980": 0.75,
+   "OG0003004": 1.667,
+   "OG0003127": 2.5,
+   "OG0004271": 0.8,
+   "OG0004724": 2.0,
+   "OG0004880": 1.167,
+   "OG0005142": 2.0,
+   "OG0005388": 2.0,
+   "OG0005572": 1.667,
+   "OG0006518": 1.5,
+   "OG0007153": 2.0,
+   "OG0007510": 2.0,
+   "OG0008937": 2.0,
+   "OG0008990": 1.75,
+   "OG0009601": 2.0,
+   "OG0009720": 1.333,
+   "OG0013592": 2.0,
+   "OG0013745": 2.0
+  }
+ },
+ "dose_response": {
+  "40": {
+   "n_rep": 10,
+   "disjoint_rate_median": 1.0,
+   "disjoint_rate_range": [
+    1.0,
+    1.0
+   ],
+   "adjudicated_rate_median": 1.0,
+   "adjudicated_rate_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "30": {
+   "n_rep": 10,
+   "disjoint_rate_median": 1.0,
+   "disjoint_rate_range": [
+    1.0,
+    1.0
+   ],
+   "adjudicated_rate_median": 1.0,
+   "adjudicated_rate_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "21": {
+   "n_rep": 10,
+   "disjoint_rate_median": 1.0,
+   "disjoint_rate_range": [
+    0.97,
+    1.0
+   ],
+   "adjudicated_rate_median": 1.0,
+   "adjudicated_rate_range": [
+    0.939,
+    1.0
+   ]
+  },
+  "15": {
+   "n_rep": 10,
+   "disjoint_rate_median": 1.0,
+   "disjoint_rate_range": [
+    0.97,
+    1.0
+   ],
+   "adjudicated_rate_median": 0.985,
+   "adjudicated_rate_range": [
+    0.939,
+    1.0
+   ]
+  },
+  "10": {
+   "n_rep": 10,
+   "disjoint_rate_median": 1.0,
+   "disjoint_rate_range": [
+    0.97,
+    1.0
+   ],
+   "adjudicated_rate_median": 0.985,
+   "adjudicated_rate_range": [
+    0.909,
+    1.0
+   ]
+  }
+ },
+ "time_calibration": {
+  "note": "文献锚点值均为已发表系统发育研究的时间估计，本研究未重新定年；宪章 OG 树为相对时间（FastTree 无钟），只做层级对齐判定。",
+  "rows": [
+   {
+    "family": "Fabaceae",
+    "charter_expansion_band": "蝶形花亚科冠群（CYC2 TCP1 4 节点）",
+    "trait_origin_band": "蝶形花冠（龙骨瓣机制）",
+    "literature_anchor": "蝶形花亚科冠群 ~50–55 Ma（LPWG 2017 等，文献值）",
+    "alignment": "一致（同冠群层级）",
+    "grade": "层级一致"
+   },
+   {
+    "family": "Asteraceae",
+    "charter_expansion_band": "菊科冠群（CYC2 高支持 11 OG）",
+    "trait_origin_band": "头状花序（capitulum）",
+    "literature_anchor": "菊科冠群 ~69–76 Ma（文献值，本研究未重新定年）",
+    "alignment": "一致（同冠群层级）",
+    "grade": "层级一致"
+   },
+   {
+    "family": "Rosaceae",
+    "charter_expansion_band": "苹果部（Maleae）WGD 带 ~17.5 Ma（松弛钟本稿实测）",
+    "trait_origin_band": "梨果（pome）",
+    "literature_anchor": "Maleae 冠群与 WGD ~17–21 Ma（Xiang et al. 2017 MBE）",
+    "alignment": "一致（同 WGD 带）",
+    "grade": "层级一致"
+   },
+   {
+    "family": "Brassicaceae",
+    "charter_expansion_band": "Camelineae–Brassiceae 分化带（3 高支持节点）",
+    "trait_origin_band": "四强雄蕊与长角果",
+    "literature_anchor": "芸薹族冠群晚于 α/β WGD（文献值）",
+    "alignment": "方向一致（分化带内）",
+    "grade": "层级一致"
+   }
+  ]
+ }
+}
