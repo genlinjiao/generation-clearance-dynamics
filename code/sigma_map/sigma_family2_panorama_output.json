@@ -1,15 +1,15 @@
 {
  "date": "2026-10-16",
  "test": "族2 属级真盲评阶段性小结（卅八属全景聚合）",
- "n_genera": 101,
+ "n_genera": 104,
  "n_blocked": 2,
  "blocked": [
   "Sorbus n=2 不计（检15 λ 全景口径）",
   "检14 纲领记录 BLOCKED（树上 3/248）——output 文件为计划外产物不入台账"
  ],
- "cumulative_generic": "299/341",
- "cumulative_rate": 0.877,
- "cumulative_calibrated": "279/341",
+ "cumulative_generic": "308/353",
+ "cumulative_rate": 0.873,
+ "cumulative_calibrated": "290/353",
  "ledger_reference": {
   "note": "纲领台账口径（检2-检38 系列，悬置不计数项）",
   "cumulative": "67/95",
@@ -20,7 +20,7 @@
  "three_mode_panorama": {
   "双松散": 24,
   "分离": 13,
-  "单侧悬置": 37,
+  "单侧悬置": 40,
   "双侧悬置": 26,
   "双守恒": 1
  },
@@ -72,6 +72,7 @@
    "Alpinia",
    "Amaranthus",
    "Anemone",
+   "Ardisia",
    "Aristolochia",
    "Artemisia",
    "Asarum",
@@ -79,8 +80,10 @@
    "Carex",
    "Carpinus",
    "Clematis",
+   "Clerodendrum",
    "Cycas",
    "Cynanchum",
+   "Deutzia",
    "Dioscorea",
    "Diospyros",
    "Eleocharis",
@@ -142,6 +145,12 @@
    "genus": "Aconitum",
    "trait": "logL",
    "lam": 0.96,
+   "range_note": ""
+  },
+  {
+   "genus": "Ardisia",
+   "trait": "logL",
+   "lam": 1.0,
    "range_note": ""
   },
   {
@@ -265,7 +274,7 @@
    "range_note": ""
   }
  ],
- "n_conserved_traits": 21,
+ "n_conserved_traits": 22,
  "fruit_charter_catalog": {
   "follicle": [
    "Aconitum",
@@ -301,6 +310,7 @@
    "Aristolochia",
    "Asarum",
    "Cardamine",
+   "Deutzia",
    "Dioscorea",
    "Draba",
    "Euphorbia",
@@ -328,6 +338,15 @@
    "Amaranthus",
    "Carex"
   ],
+  "drupe": [
+   "Ardisia",
+   "Cerasus",
+   "Clerodendrum",
+   "Cornus",
+   "Styrax",
+   "Symplocos",
+   "Toxicodendron"
+  ],
   "nut": [
    "Betula",
    "Castanopsis",
@@ -339,13 +358,6 @@
    "Eleocharis",
    "Fimbristylis",
    "Salvia"
-  ],
-  "drupe": [
-   "Cerasus",
-   "Cornus",
-   "Styrax",
-   "Symplocos",
-   "Toxicodendron"
   ],
   "pome": [
    "Cotoneaster",
@@ -420,7 +432,15 @@
    "state": "tree"
   },
   {
+   "genus": "Clerodendrum",
+   "state": "shrub"
+  },
+  {
    "genus": "Cotoneaster",
+   "state": "shrub"
+  },
+  {
+   "genus": "Deutzia",
    "state": "shrub"
   },
   {
@@ -518,6 +538,11 @@
    "genus": "Ajania",
    "k": 2,
    "q": 0.0
+  },
+  {
+   "genus": "Ardisia",
+   "k": 2,
+   "q": 10.0645
   },
   {
    "genus": "Betula",
@@ -799,10 +824,22 @@
    "c": "4/5"
   },
   {
+   "genus": "Clerodendrum",
+   "winner": "calibrated",
+   "g": "3/4",
+   "c": "4/4"
+  },
+  {
    "genus": "Cynanchum",
    "winner": "generic",
    "g": "4/4",
    "c": "3/4"
+  },
+  {
+   "genus": "Deutzia",
+   "winner": "calibrated",
+   "g": "3/4",
+   "c": "4/4"
   },
   {
    "genus": "Dioscorea",
@@ -1249,6 +1286,51 @@
     "lam": null,
     "alpha": null,
     "skipped": "n<8（height 1/53 冻结预登记）"
+   }
+  },
+  {
+   "file": "sigma_family2_ardisia_output.json",
+   "genus": "Ardisia",
+   "test": "族2检102 真盲评第一百〇二属 Ardisia 紫金牛属（MYRSINACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "3/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "drupe",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub",
+    "tree"
+   ],
+   "habit_counts": {
+    "shrub": 18,
+    "tree": 1
+   },
+   "habit_q": 10.0645,
+   "habit_note": null,
+   "leaf_states": [
+    "elliptic",
+    "oblanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "leaf_n": 25,
+   "leaf_q": 20.0858,
+   "logL": {
+    "cls": "conserved",
+    "n": 10,
+    "lam": 1.0,
+    "alpha": 2.5118864315095824,
+    "skipped": null
+   },
+   "logH": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
    }
   },
   {
@@ -1980,6 +2062,47 @@
    }
   },
   {
+   "file": "sigma_family2_clerodendrum_output.json",
+   "genus": "Clerodendrum",
+   "test": "族2检101 真盲评第一百〇一属 Clerodendrum 大青属（VERBENACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "drupe",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "cordate",
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 11,
+   "leaf_q": 12.1825,
+   "logL": {
+    "cls": null,
+    "n": 7,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "BM",
+    "n": 8,
+    "lam": 0.0,
+    "alpha": 5.011872336272725,
+    "skipped": null
+   }
+  },
+  {
    "file": "sigma_family2_cornus_output.json",
    "genus": "Cornus",
    "test": "族2检53 真盲评第五十三属 Cornus 山矾属（SYMPLOCACEAE 首属）",
@@ -2224,6 +2347,46 @@
     "n": 21,
     "lam": 0.0,
     "alpha": 25.11886431509582,
+    "skipped": null
+   }
+  },
+  {
+   "file": "sigma_family2_deutzia_output.json",
+   "genus": "Deutzia",
+   "test": "族2检103 真盲评第一百〇三属 Deutzia 溲疏属（HYDRANGEACEAE 首属）",
+   "verdict": "真盲评失配（generic 3/4）",
+   "generic": "3/4",
+   "calibrated": "4/4",
+   "fruit_singleton": true,
+   "fruit_dual": false,
+   "fruit_type": "capsule",
+   "fruit_default": false,
+   "habit_states": [
+    "shrub"
+   ],
+   "habit_counts": null,
+   "habit_q": null,
+   "habit_note": "单态（无变异）——Mk 不适用",
+   "leaf_states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "leaf_n": 29,
+   "leaf_q": 12.042,
+   "logL": {
+    "cls": null,
+    "n": 6,
+    "lam": null,
+    "alpha": null,
+    "skipped": "n<8"
+   },
+   "logH": {
+    "cls": "white_noise",
+    "n": 28,
+    "lam": 0.0,
+    "alpha": 199.5262314968883,
     "skipped": null
    }
   },
