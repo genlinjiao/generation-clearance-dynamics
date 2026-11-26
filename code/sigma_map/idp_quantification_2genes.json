@@ -1,0 +1,38 @@
+{
+ "AT3G14670.1": {
+  "length": 232,
+  "low_complexity_frac": 0.13,
+  "top4_residue_frac": 0.5,
+  "ASGQPET_frac": 0.59
+ },
+ "AT3G14670.2": {
+  "length": 231,
+  "low_complexity_frac": 0.17,
+  "top4_residue_frac": 0.49,
+  "ASGQPET_frac": 0.59
+ },
+ "AT3G14670.3": {
+  "length": 237,
+  "low_complexity_frac": 0.13,
+  "top4_residue_frac": 0.49,
+  "ASGQPET_frac": 0.58
+ },
+ "AT4G01985.1": {
+  "length": 579,
+  "low_complexity_frac": 0.85,
+  "top4_residue_frac": 0.9,
+  "ASGQPET_frac": 0.79
+ },
+ "AT4G01985.2": {
+  "length": 524,
+  "low_complexity_frac": 0.88,
+  "top4_residue_frac": 0.9,
+  "ASGQPET_frac": 0.79
+ },
+ "AT4G01985.3": {
+  "length": 429,
+  "low_complexity_frac": 0.79,
+  "top4_residue_frac": 0.87,
+  "ASGQPET_frac": 0.77
+ }
+}
