@@ -1,0 +1,1921 @@
+{
+ "protocol": "三通道(区分度/速率谱/干预效应) × 五条件",
+ "seed": 42,
+ "n_per_group": 12,
+ "passed": 53,
+ "total": 53,
+ "all_pass": true,
+ "conditions": [
+  {
+   "condition": "osteoporosis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.02,
+    "disease_mean": 0.819,
+    "relative_separation": 0.197,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 0.92,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.0051,
+    "unit": "g/cm²",
+    "published_range_abs": [
+     -0.007,
+     -0.003
+    ],
+    "published_range_pct": [
+     -0.7,
+     -0.3
+    ],
+    "rate_pct": -0.55,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "双膦酸盐(FIT)",
+    "intervention_rate": 0.0399,
+    "natural_rate": -0.0051,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.028,
+     0.056
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "osteoarthritis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 3.533,
+    "disease_mean": 2.447,
+    "relative_separation": 0.307,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.1657,
+    "unit": "mm",
+    "published_range_abs": [
+     -0.3,
+     -0.1
+    ],
+    "published_range_pct": null,
+    "rate_pct": -6.63,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "体重管理(bmi 1.3→1.05)",
+    "intervention_rate": -0.1471,
+    "natural_rate": -0.3962,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.25,
+     -0.05
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "sarcopenia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 46.583,
+    "disease_mean": 36.375,
+    "relative_separation": 0.219,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 0.92,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.4125,
+    "unit": "cm²",
+    "published_range_abs": [
+     -0.46,
+     -0.23
+    ],
+    "published_range_pct": null,
+    "rate_pct": -0.9,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "抗阻训练+蛋白(Liao 2019)",
+    "intervention_rate": 1.1512,
+    "natural_rate": -0.4125,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.5,
+     4.6
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "obesity",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 47.158,
+    "disease_mean": 123.975,
+    "relative_separation": 1.629,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 7.1994,
+    "unit": "cm²",
+    "published_range_abs": [
+     5.0,
+     11.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 8.0,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "低碳水+运动(Volek/Irwin)",
+    "intervention_rate": -9.9903,
+    "natural_rate": 7.1994,
+    "direction_ok": true,
+    "published_range_abs": [
+     -15.0,
+     -5.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "bph",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 21.175,
+    "disease_mean": 41.433,
+    "relative_separation": 0.957,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.8379,
+    "unit": "mL",
+    "published_range_abs": [
+     0.7,
+     1.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.09,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "非那雄胺(PLESS)",
+    "intervention_rate": -4.0335,
+    "natural_rate": 0.8379,
+    "direction_ok": true,
+    "published_range_abs": [
+     -6.0,
+     -2.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "ckd",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 95.25,
+    "disease_mean": 46.317,
+    "relative_separation": 0.514,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -3.8683,
+    "unit": "mL/min/1.73m²",
+    "published_range_abs": [
+     -5.0,
+     -3.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": -8.6,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "SGLT2i+RAS 阻断( DAPA-CKD 量级 )",
+    "intervention_rate": -1.1565,
+    "natural_rate": -3.8683,
+    "direction_ok": true,
+    "published_range_abs": [
+     -3.0,
+     -0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "nafld",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 4.05,
+    "disease_mean": 32.133,
+    "relative_separation": 6.934,
+    "healthy_stage_accuracy": 0.92,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 3.0143,
+    "unit": "%",
+    "published_range_abs": [
+     1.0,
+     5.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 10.05,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "减重 7-10%+运动",
+    "intervention_rate": -10.1309,
+    "natural_rate": 3.0143,
+    "direction_ok": true,
+    "published_range_abs": [
+     -15.0,
+     -8.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "fracture_risk",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 8.058,
+    "disease_mean": 14.908,
+    "relative_separation": 0.85,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3529,
+    "unit": "%",
+    "published_range_abs": [
+     0.2,
+     1.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.35,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "双膦酸盐+跌倒预防( HORIZON 量级 )",
+    "intervention_rate": -0.8912,
+    "natural_rate": 0.3529,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "chf",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 90.167,
+    "disease_mean": 2977.333,
+    "relative_separation": 32.02,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 93.4783,
+    "unit": "pg/mL",
+    "published_range_abs": [
+     0.0,
+     500.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 3.12,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "ARNI+β阻滞剂( PARADIGM-HF 量级 )",
+    "intervention_rate": -99.82,
+    "natural_rate": 93.4783,
+    "direction_ok": true,
+    "published_range_abs": [
+     -500.0,
+     0.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "peptic_ulcer",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.0,
+    "disease_mean": 34.95,
+    "relative_separation": 34950000000.0,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 5.42,
+    "unit": "mm²",
+    "published_range_abs": [
+     0.0,
+     10.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 15.49,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "PPI+Hp根除",
+    "intervention_rate": -35.0,
+    "natural_rate": 5.42,
+    "direction_ok": true,
+    "published_range_abs": [
+     -40.0,
+     -5.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "vitd_deficiency",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 35.433,
+    "disease_mean": 16.408,
+    "relative_separation": 0.537,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -1.7158,
+    "unit": "ng/mL",
+    "published_range_abs": [
+     -2.0,
+     2.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": -11.44,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "VD3 2000IU",
+    "intervention_rate": 23.2788,
+    "natural_rate": -1.7158,
+    "direction_ok": true,
+    "published_range_abs": [
+     3.0,
+     25.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "gout",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 4.008,
+    "disease_mean": 8.442,
+    "relative_separation": 1.106,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_steady": 8.41,
+    "unit": "mg/dL",
+    "published_steady": [
+     7.0,
+     10.0
+    ],
+    "mode": "steady_state",
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "别嘌醇达标治疗",
+    "treated_steady": 2.07,
+    "natural_steady": 8.41,
+    "treated_steady_range": [
+     2.0,
+     6.5
+    ],
+    "direction_ok": true,
+    "mode": "steady_state",
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "copd",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 95.367,
+    "disease_mean": 55.275,
+    "relative_separation": 0.42,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -1.2428,
+    "unit": "%预测",
+    "published_range_abs": [
+     -1.6,
+     -1.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": -2.26,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "戒烟+支气管扩张剂吸入",
+    "intervention_rate": 0.3485,
+    "natural_rate": -1.2428,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.5,
+     0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "psa_monitor",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.052,
+    "disease_mean": 0.358,
+    "relative_separation": 5.825,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3516,
+    "unit": "ng/mL",
+    "published_range_abs": [
+     0.1,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 100.46,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "挽救放疗+ADT",
+    "intervention_rate": -0.3124,
+    "natural_rate": 0.3516,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.1
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "atherosclerosis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.769,
+    "disease_mean": 1.071,
+    "relative_separation": 0.392,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.0174,
+    "unit": "mm",
+    "published_range_abs": [
+     0.005,
+     0.035
+    ],
+    "published_range_pct": null,
+    "rate_pct": 1.74,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "高强度他汀±PCSK9( RAPID meta )",
+    "intervention_rate": -0.016,
+    "natural_rate": 0.0174,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.025,
+     -0.003
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "anemia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 13.942,
+    "disease_mean": 9.417,
+    "relative_separation": 0.325,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2841,
+    "unit": "g/dL",
+    "published_range_abs": [
+     -1.5,
+     1.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.99,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "口服铁剂+VitC",
+    "intervention_rate": 5.3458,
+    "natural_rate": 0.2841,
+    "direction_ok": true,
+    "published_range_abs": [
+     3.0,
+     7.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "thyroid",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.334,
+    "disease_mean": 0.537,
+    "relative_separation": 0.597,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2501,
+    "unit": "ng/dL",
+    "published_range_abs": [
+     -0.3,
+     0.3
+    ],
+    "published_range_pct": null,
+    "rate_pct": 45.48,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "左甲状腺素替代",
+    "intervention_rate": 0.9894,
+    "natural_rate": 0.2501,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.4,
+     1.5
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "glaucoma",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 15.333,
+    "disease_mean": 26.05,
+    "relative_separation": 0.699,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_steady": 22.4,
+    "unit": "mmHg",
+    "published_steady": [
+     22.0,
+     29.0
+    ],
+    "mode": "steady_state",
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "拉坦前列素+噻吗洛尔",
+    "treated_steady": 13.93,
+    "natural_steady": 22.4,
+    "treated_steady_range": [
+     13.0,
+     18.0
+    ],
+    "direction_ok": true,
+    "mode": "steady_state",
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "kidney_stone",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.0,
+    "disease_mean": 6.467,
+    "relative_separation": 6466666666.667,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.743,
+    "unit": "mm",
+    "published_range_abs": [
+     0.3,
+     1.2
+    ],
+    "published_range_pct": null,
+    "rate_pct": 12.38,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "饮水+枸橼酸钾( nominal )",
+    "intervention_rate": -0.5959,
+    "natural_rate": 0.743,
+    "direction_ok": true,
+    "published_range_abs": [
+     -2.5,
+     -0.3
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "gallstone",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.0,
+    "disease_mean": 7.533,
+    "relative_separation": 7533333333.333,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 1.5273,
+    "unit": "mm",
+    "published_range_abs": [
+     0.8,
+     2.2
+    ],
+    "published_range_pct": null,
+    "rate_pct": 19.09,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "UDCA 溶石( nominal )",
+    "intervention_rate": -1.518,
+    "natural_rate": 1.5273,
+    "direction_ok": true,
+    "published_range_abs": [
+     -3.0,
+     -0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "bladder_stone",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.0,
+    "disease_mean": 11.892,
+    "relative_separation": 11891666666.667,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 2.509,
+    "unit": "mm",
+    "published_range_abs": [
+     1.5,
+     4.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 20.91,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "治疗 BPH 原发病( nominal )",
+    "intervention_rate": -0.0099,
+    "natural_rate": 2.509,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     0.5
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "asthma",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 22.417,
+    "disease_mean": 13.7,
+    "relative_separation": 0.389,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.5,
+    "unit": "分",
+    "published_range_abs": [
+     -0.7,
+     -0.3
+    ],
+    "published_range_pct": null,
+    "rate_pct": -3.13,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "ICS+LABA 规律吸入",
+    "intervention_rate": 1.9533,
+    "natural_rate": -0.5,
+    "direction_ok": true,
+    "published_range_abs": [
+     1.0,
+     3.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "rheuma",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 2.033,
+    "disease_mean": 4.967,
+    "relative_separation": 1.443,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.146,
+    "unit": "分",
+    "published_range_abs": [
+     0.0,
+     0.4
+    ],
+    "published_range_pct": null,
+    "rate_pct": 3.24,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "MTX±生物制剂达标治疗",
+    "intervention_rate": -0.4216,
+    "natural_rate": 0.146,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.8,
+     -0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "depression",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 3.717,
+    "disease_mean": 15.758,
+    "relative_separation": 3.24,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3285,
+    "unit": "分",
+    "published_range_abs": [
+     0.0,
+     0.8
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.35,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "SSRI±心理治疗",
+    "intervention_rate": -2.9693,
+    "natural_rate": 0.3285,
+    "direction_ok": true,
+    "published_range_abs": [
+     -4.5,
+     -1.5
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "cirrhosis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 5.85,
+    "disease_mean": 11.817,
+    "relative_separation": 1.02,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1825,
+    "unit": "分",
+    "published_range_abs": [
+     0.0,
+     0.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.61,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "病因治疗(抗病毒/戒酒)",
+    "intervention_rate": -0.3212,
+    "natural_rate": 0.1825,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.8,
+     0.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "stroke_rehab",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.092,
+    "disease_mean": 3.383,
+    "relative_separation": 2.099,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.073,
+    "unit": "级",
+    "published_range_abs": [
+     -0.3,
+     0.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": -2.09,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "强化康复(黄金期)",
+    "intervention_rate": -0.5694,
+    "natural_rate": -0.073,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.3
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "dfu",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0,
+    "disease_mean": 1.667,
+    "relative_separation": 1666666666.667,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1825,
+    "unit": "级",
+    "published_range_abs": [
+     0.0,
+     0.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 9.13,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "血糖控制+减压鞋+清创",
+    "intervention_rate": -0.511,
+    "natural_rate": 0.1825,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "falls",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 9.158,
+    "disease_mean": 15.483,
+    "relative_separation": 0.691,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.292,
+    "unit": "秒",
+    "published_range_abs": [
+     0.0,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.43,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "抗阻平衡训练+家居改造",
+    "intervention_rate": -1.0768,
+    "natural_rate": 0.292,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.8,
+     -0.4
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "pressure_ulcer",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0,
+    "disease_mean": 2,
+    "relative_separation": 2000000000.0,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2555,
+    "unit": "期",
+    "published_range_abs": [
+     0.0,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 12.78,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "q2h翻身+减压垫+蛋白营养",
+    "intervention_rate": -0.5183,
+    "natural_rate": 0.2555,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.8,
+     -0.3
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "dysphagia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.033,
+    "disease_mean": 3.142,
+    "relative_separation": 2.04,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1825,
+    "unit": "级",
+    "published_range_abs": [
+     0.0,
+     0.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 7.3,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "吞咽康复训练+增稠剂代偿",
+    "intervention_rate": -0.5931,
+    "natural_rate": 0.1825,
+    "direction_ok": true,
+    "published_range_abs": [
+     -2.0,
+     -0.5
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "osa",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 3.683,
+    "disease_mean": 36.558,
+    "relative_separation": 8.925,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.5475,
+    "unit": "次/小时",
+    "published_range_abs": [
+     0.0,
+     2.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.49,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "减重治本±CPAP",
+    "intervention_rate": -2.1572,
+    "natural_rate": 0.5475,
+    "direction_ok": true,
+    "published_range_abs": [
+     -3.5,
+     -0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "constipation",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 5.633,
+    "disease_mean": 1.592,
+    "relative_separation": 0.717,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.219,
+    "unit": "次/周",
+    "published_range_abs": [
+     -0.5,
+     -0.1
+    ],
+    "published_range_pct": null,
+    "rate_pct": -8.76,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "纤维水分+运动一线",
+    "intervention_rate": -0.1618,
+    "natural_rate": -0.219,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.22,
+     -0.05
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "incontinence",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.708,
+    "disease_mean": 9.45,
+    "relative_separation": 4.532,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2555,
+    "unit": "分",
+    "published_range_abs": [
+     0.0,
+     0.7
+    ],
+    "published_range_pct": null,
+    "rate_pct": 2.84,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "盆底训练一线",
+    "intervention_rate": 0.1981,
+    "natural_rate": 0.2555,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.1,
+     0.25
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "ruti",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.442,
+    "disease_mean": 4.308,
+    "relative_separation": 8.755,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1825,
+    "unit": "次/年",
+    "published_range_abs": [
+     0.0,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 5.21,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "行为干预一线",
+    "intervention_rate": 0.1292,
+    "natural_rate": 0.1825,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.08,
+     0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "frailty",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 2.675,
+    "disease_mean": 4.883,
+    "relative_separation": 0.826,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3285,
+    "unit": "级",
+    "published_range_abs": [
+     0.0,
+     0.8
+    ],
+    "published_range_pct": null,
+    "rate_pct": 7.3,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "CGA 综合+抗阻营养",
+    "intervention_rate": 0.2709,
+    "natural_rate": 0.3285,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.22,
+     0.4
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "af",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.142,
+    "disease_mean": 30.858,
+    "relative_separation": 26.029,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2555,
+    "unit": "%天数",
+    "published_range_abs": [
+     0.0,
+     0.8
+    ],
+    "published_range_pct": null,
+    "rate_pct": 1.28,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "消融±抗心律失常药",
+    "intervention_rate": 0.2385,
+    "natural_rate": 0.2555,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.1,
+     1.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "ipf",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 93.217,
+    "disease_mean": 65.158,
+    "relative_separation": 0.301,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.2555,
+    "unit": "%预测",
+    "published_range_abs": [
+     0.0,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 0.34,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "抗纤维化药(减缓下降=改善)",
+    "intervention_rate": 0.2323,
+    "natural_rate": 0.2555,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.1,
+     0.4
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "epilepsy",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.283,
+    "disease_mean": 4.608,
+    "relative_separation": 15.265,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.219,
+    "unit": "次/年",
+    "published_range_abs": [
+     0.0,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 5.48,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "抗癫痫药规律服用",
+    "intervention_rate": 0.2034,
+    "natural_rate": 0.219,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.05,
+     0.3
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "myopia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.393,
+    "disease_mean": -2.645,
+    "relative_separation": 7.739,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3285,
+    "unit": "D",
+    "published_range_abs": [
+     0.15,
+     0.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 32.85,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "户外+阿托品/OK 镜(减缓进展)",
+    "intervention_rate": 0.2478,
+    "natural_rate": 0.3285,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.1,
+     0.35
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "caries",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.183,
+    "disease_mean": 3.05,
+    "relative_separation": 15.636,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1825,
+    "unit": "颗",
+    "published_range_abs": [
+     0.05,
+     0.35
+    ],
+    "published_range_pct": null,
+    "rate_pct": 7.3,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "氟+窝沟封闭+减糖",
+    "intervention_rate": 0.1342,
+    "natural_rate": 0.1825,
+    "direction_ok": true,
+    "published_range_abs": [
+     0.05,
+     0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "diabetes",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 5.158,
+    "disease_mean": 8.708,
+    "relative_separation": 0.688,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.0143,
+    "unit": "%",
+    "published_range_abs": [
+     -0.05,
+     0.05
+    ],
+    "published_range_pct": null,
+    "rate_pct": -0.17,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "二甲双胍(UKPDS 首年 HbA1c 降 1.0-1.5 量级)",
+    "intervention_rate": -1.1251,
+    "natural_rate": -0.0143,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "hypertension",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 113.333,
+    "disease_mean": 152.667,
+    "relative_separation": 0.347,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.0,
+    "unit": "mmHg",
+    "published_range_abs": [
+     -1.5,
+     1.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 0.0,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "单药 CCB/ACEI(ALLHAT/SPRINT 量级; 平衡流温和乘数)",
+    "intervention_rate": -7.8351,
+    "natural_rate": 0.0,
+    "direction_ok": true,
+    "published_range_abs": [
+     -12.0,
+     -6.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "dyslipidemia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 110.417,
+    "disease_mean": 164.667,
+    "relative_separation": 0.491,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.3448,
+    "unit": "mg/dL",
+    "published_range_abs": [
+     -0.5,
+     0.1
+    ],
+    "published_range_pct": null,
+    "rate_pct": -0.22,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "中强他汀(LDL-C 降 40-50%, 绝对降幅受弱归稳结构限制)",
+    "intervention_rate": -66.4705,
+    "natural_rate": -0.3448,
+    "direction_ok": true,
+    "published_range_abs": [
+     -90.0,
+     -40.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "low_hdl",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 55.025,
+    "disease_mean": 34.55,
+    "relative_separation": 0.372,
+    "healthy_stage_accuracy": 0.83,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.0825,
+    "unit": "mg/dL",
+    "published_range_abs": [
+     -2.0,
+     2.0
+    ],
+    "published_range_pct": null,
+    "rate_pct": 0.22,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "规律运动(HDL +5-10%; 药物升 HDL 无获益——标志物悖论, 不设药物臂)",
+    "intervention_rate": 3.1223,
+    "natural_rate": 0.0825,
+    "direction_ok": true,
+    "published_range_abs": [
+     1.5,
+     4.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "amd",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.997,
+    "disease_mean": 0.338,
+    "relative_separation": 0.661,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.0365,
+    "unit": "视力",
+    "published_range_abs": [
+     -0.1,
+     -0.02
+    ],
+    "published_range_pct": null,
+    "rate_pct": -3.65,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "AREDS2+抗VEGF(活动期, 需眼科处方)( nominal )",
+    "intervention_rate": 0.0365,
+    "natural_rate": -0.0365,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.05,
+     0.1
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "chronic_pain",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.467,
+    "disease_mean": 6.517,
+    "relative_separation": 3.443,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.3652,
+    "unit": "分",
+    "published_range_abs": [
+     0.1,
+     0.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 7.3,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "多学科镇痛(康复+CBT±加巴喷丁类)( nominal )",
+    "intervention_rate": -1.3067,
+    "natural_rate": 0.3652,
+    "direction_ok": true,
+    "published_range_abs": [
+     -1.5,
+     -0.2
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "cognitive_mci",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 28.167,
+    "disease_mean": 22.608,
+    "relative_separation": 0.197,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": -0.6935,
+    "unit": "分",
+    "published_range_abs": [
+     -1.2,
+     -0.3
+    ],
+    "published_range_pct": null,
+    "rate_pct": -2.57,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "多域干预(FINGER 量级; 胆碱酯酶抑制剂需处方)( nominal )",
+    "intervention_rate": -0.2373,
+    "natural_rate": -0.6935,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.3,
+     0.3
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "dr",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0,
+    "disease_mean": 1.333,
+    "relative_separation": 1333333333.333,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1204,
+    "unit": "期",
+    "published_range_abs": [
+     0.05,
+     0.25
+    ],
+    "published_range_pct": null,
+    "rate_pct": 12.04,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "血糖强化控制(DCCT 量级)+每年眼底( nominal )",
+    "intervention_rate": 0.0106,
+    "natural_rate": 0.1204,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.02,
+     0.06
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "gerd",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 0.225,
+    "disease_mean": 4.775,
+    "relative_separation": 20.222,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.0365,
+    "unit": "次/周",
+    "published_range_abs": [
+     0.0,
+     0.2
+    ],
+    "published_range_pct": null,
+    "rate_pct": 1.22,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "PPI+生活方式(需医生处方)( nominal )",
+    "intervention_rate": -1.241,
+    "natural_rate": 0.0365,
+    "direction_ok": true,
+    "published_range_abs": [
+     -2.5,
+     -1.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "insomnia",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 5.367,
+    "disease_mean": 16.767,
+    "relative_separation": 2.124,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.4015,
+    "unit": "分",
+    "published_range_abs": [
+     0.1,
+     0.7
+    ],
+    "published_range_pct": null,
+    "rate_pct": 5.02,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "CBT-I(一线根治路径)( nominal )",
+    "intervention_rate": -4.7815,
+    "natural_rate": 0.4015,
+    "direction_ok": true,
+    "published_range_abs": [
+     -8.0,
+     -2.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "nash_fibrosis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.025,
+    "disease_mean": 2.087,
+    "relative_separation": 1.036,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.1823,
+    "unit": "FIB-4",
+    "published_range_abs": [
+     0.05,
+     0.3
+    ],
+    "published_range_pct": null,
+    "rate_pct": 7.59,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "resmetirom+减重( nominal )",
+    "intervention_rate": -0.0076,
+    "natural_rate": 0.1823,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.15,
+     0.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "parkinson",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 1.092,
+    "disease_mean": 28.067,
+    "relative_separation": 24.71,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 2.5003,
+    "unit": "分",
+    "published_range_abs": [
+     1.5,
+     4.5
+    ],
+    "published_range_pct": null,
+    "rate_pct": 50.01,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "L-dopa 最小有效剂量(需医生处方)( nominal )",
+    "intervention_rate": -0.5734,
+    "natural_rate": 2.5003,
+    "direction_ok": true,
+    "published_range_abs": [
+     -6.0,
+     1.0
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  },
+  {
+   "condition": "presbycusis",
+   "n": 24,
+   "channel_a_discrimination": {
+    "healthy_mean": 13.733,
+    "disease_mean": 43.558,
+    "relative_separation": 2.172,
+    "healthy_stage_accuracy": 1.0,
+    "disease_stage_accuracy": 1.0,
+    "pass_": true
+   },
+   "channel_b_natural_rate": {
+    "natural_rate": 0.803,
+    "unit": "dB",
+    "published_range_abs": [
+     0.4,
+     1.6
+    ],
+    "published_range_pct": null,
+    "rate_pct": 4.01,
+    "pass_": true
+   },
+   "channel_c_intervention": {
+    "intervention": "避噪+避耳毒性药+助听器验配( nominal )",
+    "intervention_rate": 0.219,
+    "natural_rate": 0.803,
+    "direction_ok": true,
+    "published_range_abs": [
+     -0.2,
+     0.8
+    ],
+    "in_published_range": true,
+    "pass_": true
+   },
+   "passed": true
+  }
+ ]
+}
