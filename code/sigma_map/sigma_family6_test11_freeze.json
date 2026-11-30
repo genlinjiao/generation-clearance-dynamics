@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检11 多维 D 统一面板 v3：CAM 并入 + 章级锚点判别力检验 + 缺章申报（检前冻结）",
+  "note": "检9 多维 D 原型（28 基因三源合并 PASS-multidim-prototype）+ 检10 CAM 本体入面板（PASS-cam-panel 3/3，检7 失配闭合）共同遗留：完整 v3 待锚点坐标扩展。检11 做统一面板正式化：CAM 四基因并入检9 面板（纯本地重分析零新查询），密象限参考线沿用检9 burden=1 组中位（dom_ratio 1.421 / cv_in 0.172，跨检可比不重算），对可映射密档章的锚点基因组做判别力检验，并申报 burden=1 十六章的锚点家族覆盖缺口（检12 补拉清单）。预测在运行前冻结；判定规则字面执行。",
+  "panel_sources": {
+    "core_28": "sigma_family6_test9_output.json merged（三源：检18 tandem_frac × 检25 域比值 × 检27 CV_in）",
+    "cam_4": "sigma_family6_test10_output.json rows（PPC1/PPDK/CA1/NADP-ME2，AT ID 端点双证）",
+    "reference_line": "检9 burden=1 组中位 dom_ratio=1.421, cv_in=0.172（n_grp=15）"
+  },
+  "pre_registered": {
+    "J1_unified_panel": {
+      "prediction": "28+4 合并后 AT 零重叠，≥30 基因有 tandem_frac + 至少一维域指标（PPC1 dom_ratio=null 系域外<50 位计算边界，如实记录不补算）",
+      "rationale": "检9/检10 面板构建自不同数据流，重叠概率低但必须核实"
+    },
+    "J2_orthogonality": {
+      "prediction": "统一面板 |Spearman ρ(tandem_frac, dom_ratio)|<0.5 且 |ρ(tandem_frac, cv_in)|<0.5",
+      "rationale": "检9 原型 ρ1=-0.060 ρ2=-0.030；统一面板加入 4 个代谢酶基因不应破坏正交性（代谢酶 tandem 与域变异无先验耦合）"
+    },
+    "J3_dense_anchor_discrimination": {
+      "prediction": "可映射密档章 ≥4 个（气孔发育←SPCH；CAM←PPDK/CA1/NADP-ME2；叶序←LFY/BP；叶片平展+叶缘失稳←PHB/PHV/REV/KAN1）中，锚点基因 dom_ratio 中位低于参考线 1.421 的章 ≥3/4",
+      "rationale": "检15/18：HD-ZIP III/SEP 属发育调控核心小家族（tandem 低端+域变异少）；检9 MADS-E 0.936 密代理；检5 气孔级联锚点在族6空间跨律一致；密档章语义=实现负担高→功能约束强→域变异应受限",
+      "confidence": "中——域比值口径名义（检26 全长均匀加速修正后比值≈1 波动），章级组中位可能被个别基因拉动"
+    },
+    "J4_cam_closure": {
+      "prediction": "CAM 双维齐备基因（PPDK/CA1/NADP-ME2）≥2 个落密象限（dom_ratio<1.421 且 cv_in<0.172）——检10 结论在统一面板复核",
+      "rationale": "检10 已在检9 组中位参考线下验证 2/3 落密象限；统一面板不改变参考线，结论应复制"
+    },
+    "J5_negative_control": {
+      "prediction": "TCP 大家族 6 基因（ tandem_frac 全家族普查最高段，检12 谱最宽家族）落密象限 ≤1 个——密象限由功能约束基因占据而非大 tandem 家族（与 J2 正交性自洽：tandem 高者域变异不受限，不应双低）",
+      "rationale": "检18：TCP 是谱系带主体家族 tandem 高端；检12：TCP 谱宽居前=拷贝变异常态→功能约束弱→域变异应偏疏侧"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL",
+  "gap_declaration_note": "缺章申报为产出物非判定项：burden=1 十六章逐章列锚点家族，分 已在面板/需补拉/物理自执行无专属家族 三类，供检12 补拉排期"
+}
