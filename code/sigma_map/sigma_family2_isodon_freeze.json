@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_isodon",
+  "genus": "Isodon",
+  "family": "LAMIACEAE (唇形科第二属, 第 60 科已测——Salvia 检40 后科内对照; nutlet 77/77=100% 满格)",
+  "date": "2026-11-30",
+  "note": "检108 真盲评——新科扫描选型（未测属上树率批量扫描：dendrobium 70/smilax 50/delphinium 43/isodon 42/aster 40/eurya 31/androsace 31/veronica 31/rheum 31/liparis 29）——Isodon 以 nutlet 100% 满格+Salvia 科内对照价值胜出。上树 42。生活型窗口现象第三例（检64/65/66 同款：herb 词在判定池外 5/42）。冻结先行双预测集。",
+  "precheck": {
+    "blocks": 77,
+    "nutlet_explicit": "77/77 (100% 满格——宪章可判性最高档)",
+    "on_tree": "42/77 (55%)",
+    "habit": "5/42（窗口现象——生活型判定悬置预期）",
+    "height_cm": "4/42（悬置预期）",
+    "leaf_shape": "13/42（全库 6 态：ovate 16 主导）",
+    "leaf_cm": "1/42（悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（唇形科小坚果共衍征——nutlet 链第二属 Salvia 后）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（上树内 5 可判 <8——窗口现象第三例）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（预检上树 13 可判——态数抽样后定）",
+      "calibrated": "2-4 态带内命中"
+    },
+    "logL": {
+      "generic": "悬置预期（上树内 leaf_cm 1——冻结预登记）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（上树内 height 4——冻结预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "生活型窗口现象第三例（检64 Artemisia/检65 Draba/检66 Ligularia 同款——预检全库 100% 显式但判定窗口内稀疏）",
+    "leaf_cm/logH 全库显式（185/4）但上树内少——连续性状大概率双悬置",
+    "Salvia（检40 generic 5/5 系列全绿）科内对照：nutlet 链第二属+唇形科杂交系速率指纹待检"
+  ]
+}
