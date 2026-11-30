@@ -1,0 +1,126 @@
+{
+ "date": "2026-11-30",
+ "test": "族2检106 真盲评第一百零六属 Cyclobalanopsis 青冈属（FAGACEAE 第四属——科内四属对照完整化）",
+ "n_blocks": 69,
+ "n_explicit": 69,
+ "n_sample": 12,
+ "species": [
+  "championii",
+  "gilva",
+  "glauca",
+  "lamellosa",
+  "longinux",
+  "lungmaiensis",
+  "multinervis",
+  "myrsinifolia",
+  "oxyodon",
+  "pachyloma",
+  "sessilifolia",
+  "stewardiana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "nut"
+   ],
+   "n": 12,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 3,
+    "oblanceolate": 1,
+    "ovate": 3,
+    "oblong": 3,
+    "elliptic": 2
+   },
+   "mk1_q": 24.3122,
+   "mk1_ll": -19.313,
+   "n": 12
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nut']",
+   "generic_pred": "单态 nut（壳斗科坚果共衍征——nut 链壳斗科内第三属）",
+   "calibrated_pred": "单态 nut",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 4 可判）",
+   "generic_pred": "状态数下界：≥2 态多态即命中",
+   "calibrated_pred": "单态 tree 宪章化（常绿乔木属——检67 Castanopsis/检105 Lithocarpus 纯态先例）——预期命中",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=24.3122（5 态 ['elliptic', 'oblanceolate', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内命中",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 nut（壳斗科坚果共衍征——nut 链壳斗科内第三属）",
+   "calibrated": "单态 nut",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中",
+   "calibrated": "单态 tree 宪章化（常绿乔木属——检67 Castanopsis/检105 Lithocarpus 纯态先例）——预期命中",
+   "divergent": true
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内命中"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8（上树 12 内边缘——如实声明）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判预计 n<8 悬置风险（检105 同款——如实声明）",
+   "calibrated": "同"
+  }
+ }
+}
