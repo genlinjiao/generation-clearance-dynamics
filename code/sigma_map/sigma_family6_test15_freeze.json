@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检15 TF 网络轴定量化——调控层级×dom_ratio（检14 遗留第二根轴，纯本地重分析，检前冻结）",
+  "note": "检14 边界：年代轴解释信号/代谢子集（ρ=-0.445 p=0.026），发育 TF 组年代同档（极差 150 Mya）而 dom_ratio 极差 2.65——需第二根轴。检15 用调控层级（nominal 文献锚三级）×dom_ratio。层级定义（网络角色而非年代）：组织者层=干细胞/分生组织/位置信息主控（WUS/SPCH/KAN1/PHB/PHV/REV/BP）；中间层=全局形态与环境响应调控（TCP×6/ARF×3/LFY/AP2）；终端身份层=分化执行与末端身份（MADS×9/VND7）。已知格局外推（检11/13/18：SPCH 3.46/KAN 2.47/HD-ZIP III 2.1-3.5 热点、MADS 0.8-1.5 均匀）——层级预测非新数据偷看。已知反例如实入判据：WUS（组织者）0.97 均匀，检14 已示。",
+  "tier_assignment": {
+    "organizer": ["WUS", "SPCH", "KAN1", "PHB", "PHV", "REV", "BP"],
+    "mid": ["TCP1", "TCP3", "TCP4", "TCP15", "TCP17", "TCP24",
+            "ARF5", "ARF6", "ARF8", "LFY", "AP2"],
+    "terminal": ["AP1", "AP3", "PI", "AG", "SEP1", "SEP3", "SEP4",
+                 "SOC1", "SVP", "VND7"]
+  },
+  "tier_code": {"terminal": 1, "mid": 2, "organizer": 3},
+  "pre_registered": {
+    "J1_tier_coverage": {
+      "prediction": "TF 组 28 基因全部有层级赋值（检13 面板 dev_tf 组）",
+      "rationale": "三级覆盖全部发育 TF"
+    },
+    "J2_tier_median": {
+      "prediction": "组织者层 dom_ratio 中位 > 终端身份层中位（两端差）",
+      "rationale": "组织者层主控位置/干细胞命运，物种间亚功能化变异集中于 DNA 结合/互作域（热点语义）；终端身份基因（花器官四元体机制深保守）域结构均匀",
+      "confidence": "中高——已知热点格局的组织者层富集（SPCH/KAN/HD-ZIP III 全热点）"
+    },
+    "J3_tier_correlation": {
+      "prediction": "层级码（1 终端/2 中间/3 组织者）与 dom_ratio 的 Spearman ρ>0——层级轴在 TF 组内的判别力",
+      "rationale": "与 J2 同向的连续化；对照轴=年代轴在 TF 组内 ρ=-0.256 p=0.19 不显著（检14）"
+    },
+    "J4_contrast_with_age": {
+      "prediction": "层级轴 ρ 的显著性优于年代轴（|ρ_tier| 大且 p 小于检14 组内年代 p=0.19）——双轴拼合判据中层级轴承担 TF 组内判别",
+      "rationale": "检14 边界的正面补全"
+    },
+    "J5_wus_exception": {
+      "prediction": "组织者层内部分化如实记录：WUS（短蛋白单域）落在层内 dom 最低端——层级轴非逐基因决定论，蛋白长度/域结构为共同变量",
+      "rationale": "检14 家族级表已示 WUS 0.971；诚实边界=层级是统计趋势非逐基因定律"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL"
+}

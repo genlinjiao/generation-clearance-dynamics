@@ -1,0 +1,377 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检15 TF 网络轴定量化——调控层级×dom_ratio",
+ "rows": {
+  "WUS": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 0.971,
+   "fam": "其他"
+  },
+  "SPCH": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 3.4635,
+   "fam": "bHLH"
+  },
+  "KAN1": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 2.4699999999999998,
+   "fam": "KAN"
+  },
+  "PHB": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 2.224,
+   "fam": "HD-ZIP III"
+  },
+  "PHV": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 1.366,
+   "fam": "HD-ZIP III"
+  },
+  "REV": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 2.043,
+   "fam": "HD-ZIP III"
+  },
+  "BP": {
+   "tier": "organizer",
+   "code": 3,
+   "dom": 1.529,
+   "fam": "其他"
+  },
+  "TCP1": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.0785,
+   "fam": "TCP"
+  },
+  "TCP3": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.026,
+   "fam": "TCP"
+  },
+  "TCP4": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.057,
+   "fam": "TCP"
+  },
+  "TCP15": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.001,
+   "fam": "TCP"
+  },
+  "TCP17": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.184,
+   "fam": "TCP"
+  },
+  "TCP24": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.4215,
+   "fam": "TCP"
+  },
+  "ARF5": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.515,
+   "fam": "ARF"
+  },
+  "ARF6": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 0.98,
+   "fam": "ARF"
+  },
+  "ARF8": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.255,
+   "fam": "ARF"
+  },
+  "LFY": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 2.07,
+   "fam": "其他"
+  },
+  "AP2": {
+   "tier": "mid",
+   "code": 2,
+   "dom": 1.475,
+   "fam": "其他"
+  },
+  "AP1": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.8155,
+   "fam": "MADS-A"
+  },
+  "AP3": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 1.092,
+   "fam": "MADS-B"
+  },
+  "PI": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.8505,
+   "fam": "MADS-B"
+  },
+  "AG": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 1.387,
+   "fam": "MADS-C"
+  },
+  "SEP1": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.8665,
+   "fam": "MADS-E"
+  },
+  "SEP3": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 1.456,
+   "fam": "MADS-E"
+  },
+  "SEP4": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.936,
+   "fam": "MADS-E"
+  },
+  "SOC1": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.8759999999999999,
+   "fam": "其他"
+  },
+  "SVP": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 0.879,
+   "fam": "其他"
+  },
+  "VND7": {
+   "tier": "terminal",
+   "code": 1,
+   "dom": 1.241,
+   "fam": "其他"
+  }
+ },
+ "n": 28,
+ "tier_median": {
+  "organizer": 2.043,
+  "mid": 1.184,
+  "terminal": 0.9075
+ },
+ "tier_corr": {
+  "rho": 0.621,
+  "p": 0.0004
+ },
+ "tier_detail": {
+  "organizer": [
+   [
+    "SPCH",
+    3.463
+   ],
+   [
+    "KAN1",
+    2.47
+   ],
+   [
+    "PHB",
+    2.224
+   ],
+   [
+    "REV",
+    2.043
+   ],
+   [
+    "BP",
+    1.529
+   ],
+   [
+    "PHV",
+    1.366
+   ],
+   [
+    "WUS",
+    0.971
+   ]
+  ],
+  "mid": [
+   [
+    "LFY",
+    2.07
+   ],
+   [
+    "ARF5",
+    1.515
+   ],
+   [
+    "AP2",
+    1.475
+   ],
+   [
+    "TCP24",
+    1.421
+   ],
+   [
+    "ARF8",
+    1.255
+   ],
+   [
+    "TCP17",
+    1.184
+   ],
+   [
+    "TCP1",
+    1.079
+   ],
+   [
+    "TCP4",
+    1.057
+   ],
+   [
+    "TCP3",
+    1.026
+   ],
+   [
+    "TCP15",
+    1.001
+   ],
+   [
+    "ARF6",
+    0.98
+   ]
+  ],
+  "terminal": [
+   [
+    "SEP3",
+    1.456
+   ],
+   [
+    "AG",
+    1.387
+   ],
+   [
+    "VND7",
+    1.241
+   ],
+   [
+    "AP3",
+    1.092
+   ],
+   [
+    "SEP4",
+    0.936
+   ],
+   [
+    "SVP",
+    0.879
+   ],
+   [
+    "SOC1",
+    0.876
+   ],
+   [
+    "SEP1",
+    0.867
+   ],
+   [
+    "PI",
+    0.851
+   ],
+   [
+    "AP1",
+    0.816
+   ]
+  ]
+ },
+ "judged": {
+  "J1_tier_coverage": {
+   "pred": "TF 组 28 基因全部有层级赋值（检13 面板 dev_tf 组）",
+   "observed": "28/28",
+   "hit": true
+  },
+  "J2_tier_median": {
+   "pred": "组织者层 dom_ratio 中位 > 终端身份层中位（两端差）",
+   "observed": {
+    "organizer": 2.043,
+    "mid": 1.184,
+    "terminal": 0.9075
+   },
+   "hit": true
+  },
+  "J3_tier_correlation": {
+   "pred": "层级码（1 终端/2 中间/3 组织者）与 dom_ratio 的 Spearman ρ>0——层级轴在 TF 组内的判别力",
+   "observed": {
+    "rho": 0.621,
+    "p": 0.0004
+   },
+   "hit": true
+  },
+  "J4_contrast_with_age": {
+   "pred": "层级轴 ρ 的显著性优于年代轴（|ρ_tier| 大且 p 小于检14 组内年代 p=0.19）——双轴拼合判据中层级轴承担 TF 组内判别",
+   "observed": {
+    "tier_rho": 0.621,
+    "tier_p": 0.0004,
+    "age_rho": -0.256,
+    "age_p": 0.189
+   },
+   "hit": true
+  },
+  "J5_wus_exception": {
+   "pred": "组织者层内部分化如实记录：WUS（短蛋白单域）落在层内 dom 最低端——层级轴非逐基因决定论，蛋白长度/域结构为共同变量",
+   "observed": {
+    "organizer_ascending": [
+     [
+      "WUS",
+      0.971
+     ],
+     [
+      "PHV",
+      1.366
+     ],
+     [
+      "BP",
+      1.529
+     ],
+     [
+      "REV",
+      2.043
+     ],
+     [
+      "PHB",
+      2.224
+     ],
+     [
+      "KAN1",
+      2.4699999999999998
+     ],
+     [
+      "SPCH",
+      3.4635
+     ]
+    ],
+    "wus_rank": 0
+   },
+   "hit": true
+  }
+ },
+ "verdict": "PASS-tier-axis (5/5)",
+ "n_hit": 5
+}
