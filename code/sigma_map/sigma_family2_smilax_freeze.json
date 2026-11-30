@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_smilax",
+  "genus": "Smilax",
+  "family": "LILIACEAE (百合科第三属——Lilium/Allium 后; 菝葜属浆果 berries/baccate 78% 显式; 单性花雌雄异株攀援灌木)",
+  "date": "2026-11-30",
+  "note": "检109 真盲评——新科扫描选型三候选预检（Delphinium 果型 2%+叶形 0 放弃/Eurya 果型 33% 中等放弃/Smilax 浆果 78%+上树 50 胜出）。冻结先行双预测集。叶形悬置预期（Smilax 叶弧形脉描述格式与词表不适配——预检 0 可判）。攀援灌木高度口径待检（climbing vines 数 m 惯例）。",
+  "precheck": {
+    "blocks": 79,
+    "fruit_explicit": "62/79 (78%——berries/baccate 浆果系)",
+    "on_tree": "50/79 (63%)",
+    "habit": "12/79（少——smilax 攀援木本词表外悬置预期）",
+    "leaf_shape": "0（词表不适配——悬置预期）",
+    "height_m": "61/79"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry/baccate 浆果宪章（菝葜属浆果共衍征——baccate 检42 后浆果系第二例）",
+      "calibrated": "单态 berry/baccate",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（攀援木本词表外）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（叶形词表不适配——预检 0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（叶形不可判则叶长同步不可判）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（高度 m 61/79 显式——攀援长度口径如实声明）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29 口径——判定数由数据可判性决定）",
+  "risk_register": [
+    "logH 口径=攀援茎长而非直立株高——菝葜属攀援灌木的 m 数值是藤本长度，语义与直立乔木 m tall 不同（判定时口径注记）",
+    "叶形悬置为 Smilax 描述格式（弧形脉主脉基出）决定——结构性悬置检50/51 先例的第三例（复叶与弧形脉两类）",
+    "浆果目录 baccate/berries 词形并存（检42 Thladiantha baccate 后 berries 词形首例——同义目录行合并处理）"
+  ]
+}
