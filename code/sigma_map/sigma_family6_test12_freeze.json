@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检12 锚点家族补拉（ABA 通路）+ 章级判别力全量版·类型分层判据（检前冻结）",
+  "note": "检11 缺章申报的直接执行：花对称 DIV/RAD/DRIF 为金鱼草特化研究基因，拟南芥无文献级 1:1 同源（AT 花辐射对称），如实申报不补；向重力性 LAZY 编号经 symbol/lookup-id 端点与网络检索均未定，如实降级为 ARF 弱锚；ABA 通路十基因全部经 Ensembl lookup/symbol 端点自证（2026-11-30，非记忆猜测）。检11 J3 否证确立判别力泛化边界后，本检不再预测「密档→域内保守」的泛化桥接，改为类型分层假说：判别力边界是家族类型依赖的——信号转导/代谢类（CAM、ABA 通路）密侧、形态 TF 类热点侧。参考线沿用检9 burden=1 组中位（dom_ratio 1.421/cv_in 0.172）跨检可比。",
+  "gene_panel": {
+    "NCED3": "AT3G14440 九-顺式环氧类胡萝卜素双加氧酶 3（ABA 合成限速酶，端点自证）",
+    "NCED6": "AT3G24220 NCED 6（种子特异 ABA 合成，端点自证）",
+    "NCED9": "AT1G78390 NCED 9（端点自证）",
+    "PYR1": "AT4G17870 ABA 受体 PYR1（端点自证）",
+    "PYL4": "AT2G38310 PYR1-like 4（端点自证）",
+    "PYL6": "AT2G40330 PYR1-like 6（端点自证）",
+    "SnRK2.2": "AT3G50500 SNF1-related kinase 2.2（ABA 信号主激酶，端点自证）",
+    "OST1": "AT4G33950 SnRK2.6/OST1（气孔 ABA 信号激酶，端点自证）",
+    "CYP707A1": "AT4G19230 ABA 8'-羟化酶（ABA 代谢，端点自证）",
+    "CYP707A2": "AT2G29090 ABA 8'-羟化酶 2（种子后熟 ABA 衰减主效，端点自证）"
+  },
+  "pre_registered": {
+    "J1_data_entry": {
+      "prediction": "≥7/10 基因四维齐备（homology 谱 ≥80 物种 + 多拷贝对 ≥10 + align_seq 比对 + PFAM 域覆盖）",
+      "rationale": "NCED/CYP707/PYR/SnRK2 均为光合植物通用元件，Compara 覆盖应广；风险=PYL 家族 orthologue 口径窄"
+    },
+    "J2_type_layered": {
+      "prediction": "ABA 通路组 dom_ratio 中位 < 形态 TF 组（SPCH/LFY/BP/PHB/PHV/REV/KAN1）dom_ratio 中位——判别力边界=家族类型依赖：信号转导/代谢类密侧、形态 TF 类热点侧",
+      "rationale": "检11 CAM（代谢酶 1.339）密侧 vs 形态 TF（2.13-3.46）热点的既有格局外推；风险=受体/激酶互作界面约束形式异于催化酶",
+      "confidence": "中"
+    },
+    "J3_chapter_full": {
+      "prediction": "补拉后可映射密档章 ≥7 章（新增种子休眠←NCED/PYR/SnRK2 组、后熟动力学←CYP707A+NCED 组）；类型分层预期：信号转导类新章 ≥1/2 密方向（dom_ratio 中位<组中位），形态 TF 类章维持热点方向（不因扩板反转）",
+      "rationale": "种子休眠与后熟动力学的锚点家族正是 ABA 合成/代谢/信号链——本检补拉使两章从「需补拉」变为可判"
+    },
+    "J4_orthogonality": {
+      "prediction": "合并面板（32+新增 ok 基因）|Spearman ρ(tandem,dom)|<0.5 且 |ρ(tandem,cv_in)|<0.5",
+      "rationale": "检11 统一面板 ρ=-0.026/-0.077，信号转导类加入不应破坏正交性"
+    },
+    "J5_dense_quadrant": {
+      "prediction": "ABA 通路 ≥2 基因落密象限（dom_ratio<1.421 且 cv_in<0.172）",
+      "rationale": "与 J2 同向的象限级检验；弱于 J2（组中位 vs 个体）"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL",
+  "declarations": {
+    "flower_symmetry": "DIV/RAD/DRIF 拟南芥无文献级 1:1 同源（AT 花辐射对称、两侧化机制不保守）——花对称章保留 TCP1 弱锚，申报不补拉",
+    "lateral_gravity": "LAZY 编号经 lookup/symbol 端点（LZY1-4/DRO1/AT5G65980）与网络检索均未定——向重力性章维持 ARF5/6/8 弱锚",
+    "chapter_map_update": "种子休眠←NCED3/NCED6/NCED9/PYR1/PYL4/SnRK2.2/OST1；后熟动力学←CYP707A1/CYP707A2+NCED3（合成-代谢双侧）"
+  }
+}
