@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_veronica",
+  "genus": "Veronica",
+  "family": "SCROPHULARIACEAE (玄参科第二属——Pedicularis 检21 后 capsule 链科内第二属; capsule 显式 94%=50/53 独立证据)",
+  "date": "2026-11-30",
+  "note": "检111 真盲评——三候选预检选型（Rheum achene 显式 3%+上树1 放弃/Smilax 检109 刚测/Delphinium 果型需属级默认放弃）——Veronica capsule 94% 显式独立证据+上树 31 胜出。可判性收窄单性状判定预期（检48 Crataegus 先例第 2 例）——叶形 4/31 低可判率悬置预期、生活型全库仅 1 显式悬置预期、logL/logH 悬置预期。",
+  "precheck": {
+    "blocks": 53,
+    "capsule_explicit": "50/53 (94% 独立证据)",
+    "on_tree": "31/50 (62%)",
+    "habit": "0/31（全库仅 1 显式——悬置预期）",
+    "height_cm": "4/31（悬置预期）",
+    "leaf_shape": "4/31（低可判率——悬置预期）",
+    "leaf_cm": "0/31（悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（玄参科蒴果共衍征——capsule 链科内第二属 Pedicularis 后）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（全库仅 1 显式）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（上树内 4 可判 n<8——低可判率）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（上树内 0 可判）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（上树内 4 可判 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48 口径——单性状判定毕业形态）",
+  "risk_register": [
+    "单性状判定毕业形态（检48 Crataegus 上树4 单性状先例第 2 例）——capsule 宪章为唯一可判性状，独立证据满格（94% 显式）",
+    "叶形低可判率 4/31——Veronica 叶描述格式待检（可能叶对生描述格式与词表不适配）",
+    "玄参科 capsule 链科内对照：Pedicularis（检21 capsule 单态+草本株高守恒首例）后第二属"
+  ]
+}
