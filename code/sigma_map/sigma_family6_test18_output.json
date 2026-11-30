@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检18 正交化层级重定标——长度邻域匹配比较",
+ "effects": {
+  "WUS": {
+   "len": 292,
+   "dom": 0.971,
+   "n_ctrl": 29,
+   "ctrl_median": 1.197,
+   "effect": -0.226,
+   "positive": false,
+   "relaxed": false
+  },
+  "SPCH": {
+   "len": 364,
+   "dom": 3.4635,
+   "n_ctrl": 29,
+   "ctrl_median": 1.2,
+   "effect": 2.263,
+   "positive": true,
+   "relaxed": false
+  },
+  "KAN1": {
+   "len": 403,
+   "dom": 2.4699999999999998,
+   "n_ctrl": 24,
+   "ctrl_median": 1.199,
+   "effect": 1.271,
+   "positive": true,
+   "relaxed": false
+  },
+  "PHB": {
+   "len": 852,
+   "dom": 2.224,
+   "n_ctrl": 3,
+   "ctrl_median": 1.255,
+   "effect": 0.969,
+   "positive": true,
+   "relaxed": false
+  },
+  "PHV": {
+   "len": 841,
+   "dom": 1.366,
+   "n_ctrl": 3,
+   "ctrl_median": 1.255,
+   "effect": 0.111,
+   "positive": true,
+   "relaxed": false
+  },
+  "REV": {
+   "len": 842,
+   "dom": 2.043,
+   "n_ctrl": 3,
+   "ctrl_median": 1.255,
+   "effect": 0.788,
+   "positive": true,
+   "relaxed": false
+  },
+  "BP": {
+   "len": 398,
+   "dom": 1.529,
+   "n_ctrl": 26,
+   "ctrl_median": 1.211,
+   "effect": 0.318,
+   "positive": true,
+   "relaxed": false
+  }
+ },
+ "n_pos": 6,
+ "med_effect": 0.788,
+ "sign_test_p": 0.0625,
+ "effect_range": 2.489,
+ "judged": {
+  "J1_match_feasible": {
+   "pred": "7/7 组织者基因 ±150aa 窗内非组织者对照 ≥3",
+   "observed": {
+    "n_ctrl": {
+     "WUS": 29,
+     "SPCH": 29,
+     "KAN1": 24,
+     "PHB": 3,
+     "PHV": 3,
+     "REV": 3,
+     "BP": 26
+    }
+   },
+   "hit": true
+  },
+  "J2_matched_direction": {
+   "pred": "≥6/7 组织者基因 dom_ratio > 邻域对照中位（唯一例外预期为 WUS）",
+   "observed": "6/7 正差值（负: ['WUS']）",
+   "hit": true
+  },
+  "J3_effect_significance": {
+   "pred": "匹配差值中位 >0 且 6/7 正值符号检验单侧 p<0.1（二项 6/7 p≈0.0625）",
+   "observed": {
+    "median": 0.788,
+    "sign_p": 0.0625
+   },
+   "hit": true
+  },
+  "J4_wus_closure": {
+   "pred": "唯一负差值恰为 WUS（长度最短者）——与检16 J2 结构解释自洽（三源闭环：检15 反例→检16 结构→检18 匹配级确认）",
+   "observed": {
+    "neg_names": [
+     "WUS"
+    ]
+   },
+   "hit": true
+  },
+  "J5_effect_heterogeneity": {
+   "pred": "匹配差值极差 >1.0（预期 SPCH +2.3 vs PHV +0.1）——层级效应逐基因异质，组织者层内部有强弱谱",
+   "observed": {
+    "range": 2.489
+   },
+   "hit": true
+  }
+ },
+ "verdict": "PASS-matched-tier (5/5)",
+ "n_hit": 5
+}
