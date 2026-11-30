@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检13 激酶类面板扩展（CDPK/MAPK/SnRK1/受体激酶）——「互作调控→域内热点」泛化验证（检前冻结）",
+  "note": "检12 组内异质性发现：SnRK2 激酶（SnRK2.2 3.955/OST1 3.9）与形态 TF 同款域内热点，NCED 催化酶（0.70-1.12）域内保守。检13 预测：互作调控类（激酶——磷酸化位点/底物结合沟/蛋白互作界面在域结构内部）普遍热点，催化类（活性位点化学约束把变异推到域外）普遍密。激酶面板十三基因端点自证：CDPK/MPK/MKK 十基因经 lookup/symbol 端点命中；SnRK1.1/SnRK1.2/FLS2 三基因 lookup/symbol 不可用（SnRK1 符号缺、FLS2 symbol 撞名黄酮醇合酶——同词异义陷阱），改 homology 端点存在性自证+管线内 UniProt protein_name 语义确认。对照：催化酶组（检10/12 已入 8 基因有效 dom_ratio）、形态 TF 组（检11 7 基因）、受体中带（PYR/PYL）。参考线沿用检9 burden=1 组中位（1.421/0.172）。",
+  "gene_panel": {
+    "CPK1": "AT5G04870 钙依赖蛋白激酶 1（lookup/symbol 自证）",
+    "CPK5": "AT4G35310 calmodulin-domain protein kinase 5（自证）",
+    "CPK17": "AT5G12180 calcium-dependent protein kinase 17（自证）",
+    "MPK3": "AT3G45640 mitogen-activated protein kinase 3（自证）",
+    "MPK4": "AT4G01370 MAP kinase 4（自证）",
+    "MPK6": "AT2G43790 MAP kinase 6（自证）",
+    "MKK4": "AT1G51660 MAP kinase kinase 4（自证）",
+    "MKK5": "AT3G21220 MAP kinase kinase 5（自证）",
+    "SnRK1.1": "AT3G01090 SNF1-related kinase 1.1/KIN10（homology 存在性自证+UniProt 语义确认）",
+    "SnRK1.2": "AT3G29160 SNF1-related kinase 1.2/KIN11（同上）",
+    "BRI1": "AT4G39400 LRR 受体激酶（油菜素内酯受体，自证）",
+    "FLS2": "AT5G46330 FLAGELLIN SENSING 2 免疫受体激酶（同词异义陷阱：symbol FLS2 撞黄酮醇合酶——homology+UniProt 语义双确认）",
+    "EF-Tu 受体激酶 EFR 候选未列": "EFR 未入面板（symbol 未查），留检14"
+  },
+  "pre_registered": {
+    "J1_data_entry": {
+      "prediction": "≥10/13 新激酶四维齐备（homology 谱 + 多拷贝对 + align_seq + PFAM 域覆盖）",
+      "rationale": "激酶为通用信号元件 Compara 覆盖应广；FLS2/BRI1 受体激酶跨膜大蛋白 align 较慢但不影响齐备判定"
+    },
+    "J2_generalization": {
+      "prediction": "激酶组 dom_ratio 中位 > 催化酶对照组中位（PPC1/PPDK/CA1/NADP-ME2/NCED3/NCED6/NCED9/CYP707A1/CYP707A2 的有效 dom_ratio）——「互作调控→域内热点，催化→域外」泛化成立",
+      "rationale": "检12 SnRK2 3.9 外推到 CDPK/MAPK/SnRK1/受体激酶全体；激酶的互作面（底物沟/调控环/蛋白对接）远大于催化化学约束的小亚区",
+      "confidence": "中——MPK/MKK 级联组件互作面窄（上下游各一），热点强度可能弱于 SnRK2"
+    },
+    "J3_hot_direction": {
+      "prediction": "激酶组 dom_ratio 中位 > 参考线 1.421（热点侧）",
+      "rationale": "与 J2 同向的绝对判据"
+    },
+    "J4_orthogonality": {
+      "prediction": "合并面板（42+新增 ok）|ρ(tandem,dom)|<0.5 且 |ρ(tandem,cv_in)|<0.5",
+      "rationale": "扩板不破坏正交性（检12 ρ=-0.032/-0.089）"
+    },
+    "J5_quadrant": {
+      "prediction": "新激酶落密象限 ≤2 个（dom_ratio<1.421 且 cv_in<0.172）——热点方向的象限级检验",
+      "rationale": "互作调控假说的反面：激酶不应聚集在密象限"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL",
+  "descriptive_outputs": {
+    "sub_type_contrast": "受体激酶（BRI1/FLS2 胞外域+激酶域）vs 胞质激酶（MPK/MKK/CPK/SnRK）dom_ratio 对照——描述性非判定",
+    "semantics": "UniProt protein_name 回显记录（SnRK1.1/SnRK1.2/FLS2 语义确认）",
+    "kinase_family_detail": "逐基因 dom_ratio/cv_in/tandem 全表"
+  }
+}

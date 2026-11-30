@@ -1,0 +1,693 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检13 激酶类面板扩展——「互作调控→域内热点」泛化验证",
+ "reference_line": {
+  "dom_ratio": 1.421,
+  "cv_in": 0.172
+ },
+ "kinase_rows": {
+  "MKK4": {
+   "at": "AT1G51660",
+   "name": "MKK4",
+   "status": "ok",
+   "n_species": 111,
+   "n_multi": 238,
+   "tandem_frac": 0.252,
+   "dom_ratio": 1.117,
+   "cv_in": 0.623,
+   "pfam_n": 1,
+   "dom_res": 253,
+   "at_len": 366,
+   "uniprot": "O80397",
+   "prot_name": "Mitogen-activated protein kinase kinase 4"
+  },
+  "MPK6": {
+   "at": "AT2G43790",
+   "name": "MPK6",
+   "status": "ok",
+   "n_species": 117,
+   "n_multi": 210,
+   "tandem_frac": 0.137,
+   "dom_ratio": 1.271,
+   "cv_in": 0.063,
+   "pfam_n": 1,
+   "dom_res": 281,
+   "at_len": 395,
+   "uniprot": "Q39026",
+   "prot_name": "Mitogen-activated protein kinase 6"
+  },
+  "SnRK1.1": {
+   "at": "AT3G01090",
+   "name": "SnRK1.1",
+   "status": "ok",
+   "n_species": 122,
+   "n_multi": 357,
+   "tandem_frac": 0.27,
+   "dom_ratio": 1.186,
+   "cv_in": 0.321,
+   "pfam_n": 3,
+   "dom_res": 333,
+   "at_len": 535,
+   "uniprot": "Q38997",
+   "prot_name": "SNF1-related protein kinase catalytic subunit alpha KIN10"
+  },
+  "MKK5": {
+   "at": "AT3G21220",
+   "name": "MKK5",
+   "status": "ok",
+   "n_species": 111,
+   "n_multi": 241,
+   "tandem_frac": 0.252,
+   "dom_ratio": 1.0,
+   "cv_in": 0.649,
+   "pfam_n": 1,
+   "dom_res": 255,
+   "at_len": 348,
+   "uniprot": "Q8RXG3",
+   "prot_name": "Mitogen-activated protein kinase kinase 5"
+  },
+  "SnRK1.2": {
+   "at": "AT3G29160",
+   "name": "SnRK1.2",
+   "status": "ok",
+   "n_species": 44,
+   "n_multi": 78,
+   "tandem_frac": 0.182,
+   "dom_ratio": 1.222,
+   "cv_in": 0.355,
+   "pfam_n": 3,
+   "dom_res": 334,
+   "at_len": 512,
+   "uniprot": "P92958",
+   "prot_name": "SNF1-related protein kinase catalytic subunit alpha KIN11"
+  },
+  "MPK3": {
+   "at": "AT3G45640",
+   "name": "MPK3",
+   "status": "ok",
+   "n_species": 120,
+   "n_multi": 192,
+   "tandem_frac": 0.092,
+   "dom_ratio": 1.2,
+   "cv_in": 0.105,
+   "pfam_n": 1,
+   "dom_res": 281,
+   "at_len": 370,
+   "uniprot": "Q39023",
+   "prot_name": "Mitogen-activated protein kinase 3"
+  },
+  "MPK4": {
+   "at": "AT4G01370",
+   "name": "MPK4",
+   "status": "ok",
+   "n_species": 121,
+   "n_multi": 273,
+   "tandem_frac": 0.281,
+   "dom_ratio": 1.197,
+   "cv_in": 0.071,
+   "pfam_n": 1,
+   "dom_res": 283,
+   "at_len": 376,
+   "uniprot": "Q39024",
+   "prot_name": "Mitogen-activated protein kinase 4"
+  },
+  "CPK5": {
+   "at": "AT4G35310",
+   "name": "CPK5",
+   "status": "ok",
+   "n_species": 21,
+   "n_multi": 34,
+   "tandem_frac": 0.048,
+   "dom_ratio": 1.275,
+   "cv_in": 0.079,
+   "pfam_n": 3,
+   "dom_res": 382,
+   "at_len": 556,
+   "uniprot": "Q38871",
+   "prot_name": "Calcium-dependent protein kinase 5"
+  },
+  "BRI1": {
+   "at": "AT4G39400",
+   "name": "BRI1",
+   "status": "ok",
+   "n_species": 106,
+   "n_multi": 168,
+   "tandem_frac": 0.123,
+   "dom_ratio": 1.206,
+   "cv_in": 0.115,
+   "pfam_n": 11,
+   "dom_res": 602,
+   "at_len": 1196,
+   "uniprot": "O22476",
+   "prot_name": "Protein BRASSINOSTEROID INSENSITIVE 1"
+  },
+  "CPK1": {
+   "at": "AT5G04870",
+   "name": "CPK1",
+   "status": "ok",
+   "n_species": 115,
+   "n_multi": 242,
+   "tandem_frac": 0.27,
+   "dom_ratio": 1.386,
+   "cv_in": 0.062,
+   "pfam_n": 3,
+   "dom_res": 383,
+   "at_len": 610,
+   "uniprot": "Q06850",
+   "prot_name": "Calcium-dependent protein kinase 1"
+  },
+  "CPK17": {
+   "at": "AT5G12180",
+   "name": "CPK17",
+   "status": "ok",
+   "n_species": 114,
+   "n_multi": 365,
+   "tandem_frac": 0.281,
+   "dom_ratio": 1.022,
+   "cv_in": 0.516,
+   "pfam_n": 3,
+   "dom_res": 384,
+   "at_len": 528,
+   "uniprot": "Q9FMP5",
+   "prot_name": "Calcium-dependent protein kinase 17"
+  },
+  "FLS2": {
+   "at": "AT5G46330",
+   "name": "FLS2",
+   "status": "ok",
+   "n_species": 110,
+   "n_multi": 183,
+   "tandem_frac": 0.136,
+   "dom_ratio": 0.93,
+   "cv_in": 0.423,
+   "pfam_n": 12,
+   "dom_res": 699,
+   "at_len": 1173,
+   "uniprot": "Q9FL28",
+   "prot_name": "LRR receptor-like serine/threonine-protein kinase FLS2"
+  }
+ },
+ "n_ok": 12,
+ "n_full": 12,
+ "panel": {
+  "n": 54,
+  "genes": {
+   "SEP3": {
+    "fam": "MADS-E",
+    "tandem": 0.198,
+    "dom": 1.456,
+    "cv": 0.299,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP24": {
+    "fam": "TCP",
+    "tandem": 0.185,
+    "dom": 1.4215,
+    "cv": 0.172,
+    "src": "test9",
+    "prot_name": null
+   },
+   "ARF6": {
+    "fam": "ARF",
+    "tandem": 0.275,
+    "dom": 0.98,
+    "cv": 0.08,
+    "src": "test9",
+    "prot_name": null
+   },
+   "PHV": {
+    "fam": "HD-ZIP III",
+    "tandem": 0.059,
+    "dom": 1.366,
+    "cv": 0.251,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP3": {
+    "fam": "TCP",
+    "tandem": 0.125,
+    "dom": 1.026,
+    "cv": 0.317,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP1": {
+    "fam": "TCP",
+    "tandem": 0.288,
+    "dom": 1.0785,
+    "cv": 0.255,
+    "src": "test9",
+    "prot_name": null
+   },
+   "AP1": {
+    "fam": "MADS-A",
+    "tandem": 0.252,
+    "dom": 0.8155,
+    "cv": 0.821,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP15": {
+    "fam": "TCP",
+    "tandem": 0.047,
+    "dom": 1.001,
+    "cv": 0.229,
+    "src": "test9",
+    "prot_name": null
+   },
+   "VND7": {
+    "fam": "其他",
+    "tandem": 0.228,
+    "dom": 1.241,
+    "cv": 0.158,
+    "src": "test9",
+    "prot_name": null
+   },
+   "SEP4": {
+    "fam": "MADS-E",
+    "tandem": 0.13,
+    "dom": 0.936,
+    "cv": 0.616,
+    "src": "test9",
+    "prot_name": null
+   },
+   "WUS": {
+    "fam": "其他",
+    "tandem": 0.071,
+    "dom": 0.971,
+    "cv": 0.136,
+    "src": "test9",
+    "prot_name": null
+   },
+   "SVP": {
+    "fam": "其他",
+    "tandem": 0.241,
+    "dom": 0.879,
+    "cv": 0.503,
+    "src": "test9",
+    "prot_name": null
+   },
+   "ARF5": {
+    "fam": "ARF",
+    "tandem": 0.248,
+    "dom": 1.515,
+    "cv": 0.063,
+    "src": "test9",
+    "prot_name": null
+   },
+   "PHB": {
+    "fam": "HD-ZIP III",
+    "tandem": 0.059,
+    "dom": 2.224,
+    "cv": 0.223,
+    "src": "test9",
+    "prot_name": null
+   },
+   "SOC1": {
+    "fam": "其他",
+    "tandem": 0.111,
+    "dom": 0.8759999999999999,
+    "cv": 0.655,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP4": {
+    "fam": "TCP",
+    "tandem": 0.125,
+    "dom": 1.057,
+    "cv": 0.203,
+    "src": "test9",
+    "prot_name": null
+   },
+   "AP3": {
+    "fam": "MADS-B",
+    "tandem": 0.142,
+    "dom": 1.092,
+    "cv": 0.34,
+    "src": "test9",
+    "prot_name": null
+   },
+   "BP": {
+    "fam": "其他",
+    "tandem": 0.28,
+    "dom": 1.529,
+    "cv": 0.099,
+    "src": "test9",
+    "prot_name": null
+   },
+   "AG": {
+    "fam": "MADS-C",
+    "tandem": 0.108,
+    "dom": 1.387,
+    "cv": 0.119,
+    "src": "test9",
+    "prot_name": null
+   },
+   "AP2": {
+    "fam": "其他",
+    "tandem": 0.291,
+    "dom": 1.475,
+    "cv": 0.077,
+    "src": "test9",
+    "prot_name": null
+   },
+   "TCP17": {
+    "fam": "TCP",
+    "tandem": 0.189,
+    "dom": 1.184,
+    "cv": 0.457,
+    "src": "test9",
+    "prot_name": null
+   },
+   "SEP1": {
+    "fam": "MADS-E",
+    "tandem": 0.071,
+    "dom": 0.8665,
+    "cv": 0.704,
+    "src": "test9",
+    "prot_name": null
+   },
+   "KAN1": {
+    "fam": "KAN",
+    "tandem": 0.174,
+    "dom": 2.4699999999999998,
+    "cv": 0.075,
+    "src": "test9",
+    "prot_name": null
+   },
+   "PI": {
+    "fam": "MADS-B",
+    "tandem": 0.295,
+    "dom": 0.8505,
+    "cv": 0.734,
+    "src": "test9",
+    "prot_name": null
+   },
+   "ARF8": {
+    "fam": "ARF",
+    "tandem": 0.115,
+    "dom": 1.255,
+    "cv": 0.074,
+    "src": "test9",
+    "prot_name": null
+   },
+   "SPCH": {
+    "fam": "bHLH",
+    "tandem": 0.162,
+    "dom": 3.4635,
+    "cv": 0.456,
+    "src": "test9",
+    "prot_name": null
+   },
+   "REV": {
+    "fam": "HD-ZIP III",
+    "tandem": 0.19,
+    "dom": 2.043,
+    "cv": 0.165,
+    "src": "test9",
+    "prot_name": null
+   },
+   "LFY": {
+    "fam": "其他",
+    "tandem": 0.041,
+    "dom": 2.07,
+    "cv": 0.162,
+    "src": "test9",
+    "prot_name": null
+   },
+   "PPC1": {
+    "fam": "CAM",
+    "tandem": 0.116,
+    "dom": null,
+    "cv": 0.271,
+    "src": "test10",
+    "prot_name": null
+   },
+   "CA1": {
+    "fam": "CAM",
+    "tandem": 0.278,
+    "dom": 1.84,
+    "cv": 0.247,
+    "src": "test10",
+    "prot_name": null
+   },
+   "PPDK": {
+    "fam": "CAM",
+    "tandem": 0.195,
+    "dom": 1.339,
+    "cv": 0.086,
+    "src": "test10",
+    "prot_name": null
+   },
+   "NADP-ME2": {
+    "fam": "CAM",
+    "tandem": 0.202,
+    "dom": 1.134,
+    "cv": 0.061,
+    "src": "test10",
+    "prot_name": null
+   },
+   "NCED9": {
+    "fam": "ABA",
+    "tandem": 0.238,
+    "dom": 1.124,
+    "cv": 0.833,
+    "src": "test12",
+    "prot_name": null
+   },
+   "CYP707A2": {
+    "fam": "ABA",
+    "tandem": 0.045,
+    "dom": 1.693,
+    "cv": 0.071,
+    "src": "test12",
+    "prot_name": null
+   },
+   "PYL4": {
+    "fam": "ABA",
+    "tandem": 0.303,
+    "dom": 1.459,
+    "cv": 0.1,
+    "src": "test12",
+    "prot_name": null
+   },
+   "PYL6": {
+    "fam": "ABA",
+    "tandem": 0.352,
+    "dom": 1.393,
+    "cv": 0.112,
+    "src": "test12",
+    "prot_name": null
+   },
+   "NCED3": {
+    "fam": "ABA",
+    "tandem": 0.24,
+    "dom": 0.783,
+    "cv": 0.837,
+    "src": "test12",
+    "prot_name": null
+   },
+   "NCED6": {
+    "fam": "ABA",
+    "tandem": 0.044,
+    "dom": 0.703,
+    "cv": 0.877,
+    "src": "test12",
+    "prot_name": null
+   },
+   "SnRK2.2": {
+    "fam": "ABA",
+    "tandem": 0.103,
+    "dom": 3.955,
+    "cv": 0.282,
+    "src": "test12",
+    "prot_name": null
+   },
+   "PYR1": {
+    "fam": "ABA",
+    "tandem": 0.137,
+    "dom": 1.303,
+    "cv": 0.121,
+    "src": "test12",
+    "prot_name": null
+   },
+   "CYP707A1": {
+    "fam": "ABA",
+    "tandem": 0.136,
+    "dom": 2.042,
+    "cv": 0.077,
+    "src": "test12",
+    "prot_name": null
+   },
+   "OST1": {
+    "fam": "ABA",
+    "tandem": 0.15,
+    "dom": 3.9,
+    "cv": 0.296,
+    "src": "test12",
+    "prot_name": null
+   },
+   "MKK4": {
+    "fam": "KIN",
+    "tandem": 0.252,
+    "dom": 1.117,
+    "cv": 0.623,
+    "src": "test13",
+    "prot_name": "Mitogen-activated protein kinase kinase 4"
+   },
+   "MPK6": {
+    "fam": "KIN",
+    "tandem": 0.137,
+    "dom": 1.271,
+    "cv": 0.063,
+    "src": "test13",
+    "prot_name": "Mitogen-activated protein kinase 6"
+   },
+   "SnRK1.1": {
+    "fam": "KIN",
+    "tandem": 0.27,
+    "dom": 1.186,
+    "cv": 0.321,
+    "src": "test13",
+    "prot_name": "SNF1-related protein kinase catalytic subunit alpha KIN10"
+   },
+   "MKK5": {
+    "fam": "KIN",
+    "tandem": 0.252,
+    "dom": 1.0,
+    "cv": 0.649,
+    "src": "test13",
+    "prot_name": "Mitogen-activated protein kinase kinase 5"
+   },
+   "SnRK1.2": {
+    "fam": "KIN",
+    "tandem": 0.182,
+    "dom": 1.222,
+    "cv": 0.355,
+    "src": "test13",
+    "prot_name": "SNF1-related protein kinase catalytic subunit alpha KIN11"
+   },
+   "MPK3": {
+    "fam": "KIN",
+    "tandem": 0.092,
+    "dom": 1.2,
+    "cv": 0.105,
+    "src": "test13",
+    "prot_name": "Mitogen-activated protein kinase 3"
+   },
+   "MPK4": {
+    "fam": "KIN",
+    "tandem": 0.281,
+    "dom": 1.197,
+    "cv": 0.071,
+    "src": "test13",
+    "prot_name": "Mitogen-activated protein kinase 4"
+   },
+   "CPK5": {
+    "fam": "KIN",
+    "tandem": 0.048,
+    "dom": 1.275,
+    "cv": 0.079,
+    "src": "test13",
+    "prot_name": "Calcium-dependent protein kinase 5"
+   },
+   "BRI1": {
+    "fam": "KIN",
+    "tandem": 0.123,
+    "dom": 1.206,
+    "cv": 0.115,
+    "src": "test13",
+    "prot_name": "Protein BRASSINOSTEROID INSENSITIVE 1"
+   },
+   "CPK1": {
+    "fam": "KIN",
+    "tandem": 0.27,
+    "dom": 1.386,
+    "cv": 0.062,
+    "src": "test13",
+    "prot_name": "Calcium-dependent protein kinase 1"
+   },
+   "CPK17": {
+    "fam": "KIN",
+    "tandem": 0.281,
+    "dom": 1.022,
+    "cv": 0.516,
+    "src": "test13",
+    "prot_name": "Calcium-dependent protein kinase 17"
+   },
+   "FLS2": {
+    "fam": "KIN",
+    "tandem": 0.136,
+    "dom": 0.93,
+    "cv": 0.423,
+    "src": "test13",
+    "prot_name": "LRR receptor-like serine/threonine-protein kinase FLS2"
+   }
+  }
+ },
+ "type_median": {
+  "kin_dom": 1.1985000000000001,
+  "cat_dom": 1.2365,
+  "tf_dom": 2.07,
+  "n_kin": 12,
+  "n_cat": 8
+ },
+ "subtype_contrast": {
+  "cyto_median": 1.1985000000000001,
+  "receptor_median": 1.068,
+  "n_cyto": 10,
+  "n_receptor": 2
+ },
+ "kin_dense_quadrant": [
+  "MPK6",
+  "MPK3",
+  "MPK4",
+  "CPK5",
+  "BRI1",
+  "CPK1"
+ ],
+ "judged": {
+  "J1_data_entry": {
+   "pred": "≥10/13 新激酶四维齐备（homology 谱 + 多拷贝对 + align_seq + PFAM 域覆盖）",
+   "observed": "12/12 四维齐备",
+   "hit": true
+  },
+  "J2_generalization": {
+   "pred": "激酶组 dom_ratio 中位 > 催化酶对照组中位（PPC1/PPDK/CA1/NADP-ME2/NCED3/NCED6/NCED9/CYP707A1/CYP707A2 的有效 dom_ratio）——「互作调控→域内热点，催化→域外」泛化成立",
+   "observed": {
+    "kin_median": 1.1985000000000001,
+    "catalytic_median": 1.2365,
+    "tf_median": 2.07
+   },
+   "hit": false
+  },
+  "J3_hot_direction": {
+   "pred": "激酶组 dom_ratio 中位 > 参考线 1.421（热点侧）",
+   "observed": "激酶中位 1.1985000000000001 vs 参考线 1.421",
+   "hit": false
+  },
+  "J4_orthogonality": {
+   "pred": "合并面板（42+新增 ok）|ρ(tandem,dom)|<0.5 且 |ρ(tandem,cv_in)|<0.5",
+   "observed": {
+    "rho_tandem_dom": -0.042,
+    "rho_tandem_cv": -0.008
+   },
+   "hit": true
+  },
+  "J5_quadrant": {
+   "pred": "新激酶落密象限 ≤2 个（dom_ratio<1.421 且 cv_in<0.172）——热点方向的象限级检验",
+   "observed": [
+    "MPK6",
+    "MPK3",
+    "MPK4",
+    "CPK5",
+    "BRI1",
+    "CPK1"
+   ],
+   "hit": false
+  }
+ },
+ "verdict": "FAIL (2/5)",
+ "n_hit": 2
+}
