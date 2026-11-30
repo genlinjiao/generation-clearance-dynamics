@@ -1,0 +1,501 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检14 家族演化史位定量化——起源年代×dom_ratio 相关轴",
+ "subset_rows": {
+  "SEP3": {
+   "fam": "MADS-E",
+   "age": 500,
+   "dom": 1.456,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "TCP24": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.4215,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "ARF6": {
+   "fam": "ARF",
+   "age": 500,
+   "dom": 0.98,
+   "grp": "ARF",
+   "subset": "dev_tf"
+  },
+  "PHV": {
+   "fam": "HD-ZIP III",
+   "age": 450,
+   "dom": 1.366,
+   "grp": "HDZIP3",
+   "subset": "dev_tf"
+  },
+  "TCP3": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.026,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "TCP1": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.0785,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "AP1": {
+   "fam": "MADS-A",
+   "age": 500,
+   "dom": 0.8155,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "TCP15": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.001,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "VND7": {
+   "fam": "其他",
+   "age": 450,
+   "dom": 1.241,
+   "grp": "VND7",
+   "subset": "dev_tf"
+  },
+  "SEP4": {
+   "fam": "MADS-E",
+   "age": 500,
+   "dom": 0.936,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "WUS": {
+   "fam": "其他",
+   "age": 450,
+   "dom": 0.971,
+   "grp": "WUS",
+   "subset": "dev_tf"
+  },
+  "SVP": {
+   "fam": "其他",
+   "age": 500,
+   "dom": 0.879,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "ARF5": {
+   "fam": "ARF",
+   "age": 500,
+   "dom": 1.515,
+   "grp": "ARF",
+   "subset": "dev_tf"
+  },
+  "PHB": {
+   "fam": "HD-ZIP III",
+   "age": 450,
+   "dom": 2.224,
+   "grp": "HDZIP3",
+   "subset": "dev_tf"
+  },
+  "SOC1": {
+   "fam": "其他",
+   "age": 500,
+   "dom": 0.8759999999999999,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "TCP4": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.057,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "AP3": {
+   "fam": "MADS-B",
+   "age": 500,
+   "dom": 1.092,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "BP": {
+   "fam": "其他",
+   "age": 550,
+   "dom": 1.529,
+   "grp": "BP",
+   "subset": "dev_tf"
+  },
+  "AG": {
+   "fam": "MADS-C",
+   "age": 500,
+   "dom": 1.387,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "AP2": {
+   "fam": "其他",
+   "age": 450,
+   "dom": 1.475,
+   "grp": "AP2",
+   "subset": "dev_tf"
+  },
+  "TCP17": {
+   "fam": "TCP",
+   "age": 450,
+   "dom": 1.184,
+   "grp": "TCP",
+   "subset": "dev_tf"
+  },
+  "SEP1": {
+   "fam": "MADS-E",
+   "age": 500,
+   "dom": 0.8665,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "KAN1": {
+   "fam": "KAN",
+   "age": 450,
+   "dom": 2.4699999999999998,
+   "grp": "KAN",
+   "subset": "dev_tf"
+  },
+  "PI": {
+   "fam": "MADS-B",
+   "age": 500,
+   "dom": 0.8505,
+   "grp": "MADS",
+   "subset": "dev_tf"
+  },
+  "ARF8": {
+   "fam": "ARF",
+   "age": 500,
+   "dom": 1.255,
+   "grp": "ARF",
+   "subset": "dev_tf"
+  },
+  "SPCH": {
+   "fam": "bHLH",
+   "age": 400,
+   "dom": 3.4635,
+   "grp": "SPCH",
+   "subset": "dev_tf"
+  },
+  "REV": {
+   "fam": "HD-ZIP III",
+   "age": 450,
+   "dom": 2.043,
+   "grp": "HDZIP3",
+   "subset": "dev_tf"
+  },
+  "LFY": {
+   "fam": "其他",
+   "age": 550,
+   "dom": 2.07,
+   "grp": "LFY",
+   "subset": "dev_tf"
+  },
+  "CA1": {
+   "fam": "CAM",
+   "age": 2700,
+   "dom": 1.84,
+   "grp": "CA1",
+   "subset": "signal"
+  },
+  "PPDK": {
+   "fam": "CAM",
+   "age": 3500,
+   "dom": 1.339,
+   "grp": "PPDK",
+   "subset": "signal"
+  },
+  "NADP-ME2": {
+   "fam": "CAM",
+   "age": 2500,
+   "dom": 1.134,
+   "grp": "NADP-ME2",
+   "subset": "signal"
+  },
+  "NCED9": {
+   "fam": "ABA",
+   "age": 1000,
+   "dom": 1.124,
+   "grp": "NCED",
+   "subset": "signal"
+  },
+  "CYP707A2": {
+   "fam": "ABA",
+   "age": 450,
+   "dom": 1.693,
+   "grp": "CYP707A",
+   "subset": "signal"
+  },
+  "PYL4": {
+   "fam": "ABA",
+   "age": 500,
+   "dom": 1.459,
+   "grp": "PYL",
+   "subset": "signal"
+  },
+  "PYL6": {
+   "fam": "ABA",
+   "age": 500,
+   "dom": 1.393,
+   "grp": "PYL",
+   "subset": "signal"
+  },
+  "NCED3": {
+   "fam": "ABA",
+   "age": 1000,
+   "dom": 0.783,
+   "grp": "NCED",
+   "subset": "signal"
+  },
+  "NCED6": {
+   "fam": "ABA",
+   "age": 1000,
+   "dom": 0.703,
+   "grp": "NCED",
+   "subset": "signal"
+  },
+  "SnRK2.2": {
+   "fam": "ABA",
+   "age": 450,
+   "dom": 3.955,
+   "grp": "SnRK2",
+   "subset": "signal"
+  },
+  "PYR1": {
+   "fam": "ABA",
+   "age": 500,
+   "dom": 1.303,
+   "grp": "PYL",
+   "subset": "signal"
+  },
+  "CYP707A1": {
+   "fam": "ABA",
+   "age": 450,
+   "dom": 2.042,
+   "grp": "CYP707A",
+   "subset": "signal"
+  },
+  "OST1": {
+   "fam": "ABA",
+   "age": 450,
+   "dom": 3.9,
+   "grp": "SnRK2",
+   "subset": "signal"
+  },
+  "MKK4": {
+   "fam": "KIN",
+   "age": 1200,
+   "dom": 1.117,
+   "grp": "MKK",
+   "subset": "signal"
+  },
+  "MPK6": {
+   "fam": "KIN",
+   "age": 1200,
+   "dom": 1.271,
+   "grp": "MPK",
+   "subset": "signal"
+  },
+  "SnRK1.1": {
+   "fam": "KIN",
+   "age": 1500,
+   "dom": 1.186,
+   "grp": "SnRK1",
+   "subset": "signal"
+  },
+  "MKK5": {
+   "fam": "KIN",
+   "age": 1200,
+   "dom": 1.0,
+   "grp": "MKK",
+   "subset": "signal"
+  },
+  "SnRK1.2": {
+   "fam": "KIN",
+   "age": 1500,
+   "dom": 1.222,
+   "grp": "SnRK1",
+   "subset": "signal"
+  },
+  "MPK3": {
+   "fam": "KIN",
+   "age": 1200,
+   "dom": 1.2,
+   "grp": "MPK",
+   "subset": "signal"
+  },
+  "MPK4": {
+   "fam": "KIN",
+   "age": 1200,
+   "dom": 1.197,
+   "grp": "MPK",
+   "subset": "signal"
+  },
+  "CPK5": {
+   "fam": "KIN",
+   "age": 700,
+   "dom": 1.275,
+   "grp": "CPK",
+   "subset": "signal"
+  },
+  "BRI1": {
+   "fam": "KIN",
+   "age": 700,
+   "dom": 1.206,
+   "grp": "RLK",
+   "subset": "signal"
+  },
+  "CPK1": {
+   "fam": "KIN",
+   "age": 700,
+   "dom": 1.386,
+   "grp": "CPK",
+   "subset": "signal"
+  },
+  "CPK17": {
+   "fam": "KIN",
+   "age": 700,
+   "dom": 1.022,
+   "grp": "CPK",
+   "subset": "signal"
+  },
+  "FLS2": {
+   "fam": "KIN",
+   "age": 700,
+   "dom": 0.93,
+   "grp": "RLK",
+   "subset": "signal"
+  }
+ },
+ "n_rows": 53,
+ "subset_corr": {
+  "rho": -0.445,
+  "p": 0.0256,
+  "n": 25
+ },
+ "band_median": {
+  "b1_gt1000": 1.1985000000000001,
+  "b3_le450": 1.44825,
+  "n_b1": 10,
+  "n_b3": 18
+ },
+ "family_level": {
+  "rho": -0.295,
+  "n": 12,
+  "table": [
+   {
+    "fam": "CYP707A",
+    "age": 450,
+    "dom_med": 1.867
+   },
+   {
+    "fam": "SnRK2",
+    "age": 450,
+    "dom_med": 3.928
+   },
+   {
+    "fam": "PYL",
+    "age": 500,
+    "dom_med": 1.393
+   },
+   {
+    "fam": "RLK",
+    "age": 700,
+    "dom_med": 1.068
+   },
+   {
+    "fam": "CPK",
+    "age": 700,
+    "dom_med": 1.275
+   },
+   {
+    "fam": "NCED",
+    "age": 1000,
+    "dom_med": 0.783
+   },
+   {
+    "fam": "MKK",
+    "age": 1200,
+    "dom_med": 1.058
+   },
+   {
+    "fam": "MPK",
+    "age": 1200,
+    "dom_med": 1.2
+   },
+   {
+    "fam": "SnRK1",
+    "age": 1500,
+    "dom_med": 1.204
+   },
+   {
+    "fam": "NADP-ME2",
+    "age": 2500,
+    "dom_med": 1.134
+   },
+   {
+    "fam": "CA1",
+    "age": 2700,
+    "dom_med": 1.84
+   },
+   {
+    "fam": "PPDK",
+    "age": 3500,
+    "dom_med": 1.339
+   }
+  ]
+ },
+ "tf_boundary": {
+  "age_range": 150,
+  "dom_range": 2.65,
+  "within_tf_rho": -0.256,
+  "within_tf_p": 0.189
+ },
+ "judged": {
+  "J1_age_coverage": {
+   "pred": "面板 54 基因全部有家族年代赋值，≥52 个有效 dom_ratio 入相关计算",
+   "observed": "53/54 有效",
+   "hit": true
+  },
+  "J2_subset_correlation": {
+   "pred": "信号/代谢子集 Spearman ρ(起源年代, dom_ratio)<0 且 p<0.1——古老家族域结构均匀、特化分支域内热点",
+   "observed": {
+    "rho": -0.445,
+    "p": 0.0256
+   },
+   "hit": true
+  },
+  "J3_two_end": {
+   "pred": "档1（>1000 Mya）dom_ratio 中位 < 档3（≤450 Mya）dom_ratio 中位——两端分化（档2 混合不预设单调）",
+   "observed": {
+    "b1_median": 1.1985000000000001,
+    "b3_median": 1.44825
+   },
+   "hit": true
+  },
+  "J4_family_level": {
+   "pred": "信号/代谢子集家族级（每家族 dom 中位）ρ<0——去除成员数加权后方向维持",
+   "observed": {
+    "rho": -0.295
+   },
+   "hit": true
+  },
+  "J5_tf_boundary": {
+   "pred": "发育 TF 组年代极差 <150 Mya（同档）而组内 dom_ratio 极差 >2.0——年代轴不解释 TF 组内分化，两轴拼合（年代轴+TF 网络轴）才是完整判别的诚实边界记录",
+   "observed": {
+    "age_range": 150,
+    "dom_range": 2.65
+   },
+   "hit": false
+  }
+ },
+ "verdict": "PASS-age-axis (4/5)",
+ "n_hit": 4
+}

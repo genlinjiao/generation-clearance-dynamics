@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检14 家族演化史位定量化——起源年代×dom_ratio 相关轴（纯本地重分析，检前冻结）",
+  "note": "检13 三型格局的定量化：把「古老保守 vs 特化/特有」从定性三分变成连续变量（家族文献级起源年代 Mya，nominal 锚）。面板 54 基因（检10-13 合并）按家族赋年代。关键预注册风险如实声明：形态 TF 家族（MADS/TCP/HD-ZIP III/KAN/SPCH 等）年代集中于 400-550 Mya 同档，但 dom_ratio 跨度 0.8-3.5——年代轴预测不解释 TF 组内分化（检13 已示 SPCH 3.46 vs TCP 1.0-1.4 同档悬殊）；年代轴的预测域是信号/代谢子集（催化酶+激酶+受体）。 therefore 判定按子集分层：J2/J3/J4 限信号代谢子集，J5 为 TF 边界的诚实产出。年代为 nominal 文献锚（档位式粗粒度，不追求精度，追求方向与秩相关）。",
+  "age_anchors_mya": {
+    "_comment": "家族文献级起源年代（nominal，档位式）。原核古老酶>2500；真核信号组件 1200-1500；光合谱系酶 ~1000；植物谱系特化 500-700；陆生植物特化 400-450。",
+    "PPDK": 3500, "CA1": 2700, "NADP-ME2": 2500,
+    "SnRK1.1": 1500, "SnRK1.2": 1500,
+    "MPK3": 1200, "MPK4": 1200, "MPK6": 1200, "MKK4": 1200, "MKK5": 1200,
+    "NCED3": 1000, "NCED6": 1000, "NCED9": 1000,
+    "CPK1": 700, "CPK5": 700, "CPK17": 700,
+    "BRI1": 700, "FLS2": 700,
+    "MADS-A_AP1": 500, "MADS-B_AP3": 500, "MADS-B_PI": 500,
+    "MADS-C_AG": 500, "MADS-E_SEP1": 500, "MADS-E_SEP3": 500,
+    "MADS-E_SEP4": 500, "SOC1": 500, "SVP": 500,
+    "ARF5": 500, "ARF6": 500, "ARF8": 500,
+    "BP": 550, "LFY": 550,
+    "PYR1": 500, "PYL4": 500, "PYL6": 500,
+    "TCP1": 450, "TCP3": 450, "TCP4": 450, "TCP15": 450, "TCP17": 450, "TCP24": 450,
+    "PHB": 450, "PHV": 450, "REV": 450, "KAN1": 450,
+    "AP2": 450, "WUS": 450, "VND7": 450,
+    "SnRK2.2": 450, "OST1": 450,
+    "CYP707A1": 450, "CYP707A2": 450,
+    "SPCH": 400,
+    "PPC1": 3500
+  },
+  "subset_signal_metab": "PPDK/CA1/NADP-ME2/NCED×3/SnRK1×2/MPK×3/MKK×2/CPK×3/BRI1/FLS2/PYR1/PYL4/PYL6/SnRK2×2/CYP707A×2（催化酶+激酶+受体，25 基因有效 dom）",
+  "subset_dev_tf": "MADS×9/TCP×6/ARF×3/HD-ZIP III×3/KAN/AP2/BP/LFY/WUS/VND7/SPCH（发育 TF，年代同档 400-550）",
+  "pre_registered": {
+    "J1_age_coverage": {
+      "prediction": "面板 54 基因全部有家族年代赋值，≥52 个有效 dom_ratio 入相关计算",
+      "rationale": "锚定表按面板家族逐条编制"
+    },
+    "J2_subset_correlation": {
+      "prediction": "信号/代谢子集 Spearman ρ(起源年代, dom_ratio)<0 且 p<0.1——古老家族域结构均匀、特化分支域内热点",
+      "rationale": "检13 三型格局的连续化：档内老家族（NCED 1000/MPK/MKK/SnRK1 1200-1500/PPDK/CA 2500-3500）均匀，新家族（SnRK2/CYP707 450）热点；CA1 例外（功能约束松，检10 已标）如实计入",
+      "confidence": "中——CA1 1.84 与 NCED 组内方差可能稀释；nominal 锚粗粒度"
+    },
+    "J3_two_end_divergence": {
+      "prediction": "档1（>1000 Mya）dom_ratio 中位 < 档3（≤450 Mya）dom_ratio 中位——两端分化（档2 混合不预设单调）",
+      "rationale": "三型格局的直接读数"
+    },
+    "J4_family_level": {
+      "prediction": "信号/代谢子集家族级（每家族 dom 中位）ρ<0——去除成员数加权后方向维持",
+      "rationale": "TCP×6/MADS×9 的成员数加权不在子集内但子集内 NCED×3/MPK×3/CPK×3 有家族内相关样本；家族级 12 点相关方向应维持"
+    },
+    "J5_tf_boundary": {
+      "prediction": "发育 TF 组年代极差 <150 Mya（同档）而组内 dom_ratio 极差 >2.0——年代轴不解释 TF 组内分化，两轴拼合（年代轴+TF 网络轴）才是完整判别的诚实边界记录",
+      "rationale": "检11/13 已示 SPCH 3.46 与 TCP 1.0-1.4 同档悬殊；本检量化该边界"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL"
+}
