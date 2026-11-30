@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检16 短蛋白/域结构修正变量——蛋白长度×dom_ratio，量化 WUS 反例（纯本地重分析，检前冻结）",
+  "note": "检15 J5 遗留：WUS（组织者层内最低位，短蛋白单域）——层级是统计趋势非逐基因定律，蛋白长度/域结构为共同修正变量。检16 量化：面板 53 基因长度变量=检27 len_eff（n_in_sites+n_out_sites，28 基因）+检10-13 at_len（25 基因）混合口径（语义近似=比对有效长度，如实声明）。判定五项：WUS 结构量化+层内修正+全面板主变量排除+层级轴稳健性。",
+  "pre_registered": {
+    "J1_len_coverage": {
+      "prediction": "≥50/53 有效基因有长度变量（检27 len_eff + 检10-13 at_len 混合口径）",
+      "rationale": "两源覆盖检9 系与检10-13 系全部分支"
+    },
+    "J2_wus_shortest": {
+      "prediction": "WUS 的 len_eff 位于组织者层最短或前 2 短——「短蛋白无域外空间→比值口径趋均匀」的结构解释成立",
+      "rationale": "检15 已示 WUS dom 0.97 层内最低；结构归因=长度位次量化"
+    },
+    "J3_organizer_len_dom": {
+      "prediction": "组织者层（7 基因）内 Spearman ρ(len, dom_ratio)>0——层内修正方向：长蛋白热点（SPCH/KAN1/HD-ZIP III）、短蛋白均匀（WUS）",
+      "rationale": "n=7 弱检验，只判方向；域外空间越大数据热点在比值口径越可见"
+    },
+    "J4_not_global": {
+      "prediction": "全面板 |ρ(len, dom)|<0.4 或 p≥0.01——长度是修正变量而非全局主变量（主判别力归层级轴 ρ=0.621 与年代轴 ρ=-0.445）",
+      "rationale": "修正变量的定位：不推翻双轴主判别"
+    },
+    "J5_tier_robust": {
+      "prediction": "长度分层（中位切分短/长两组）内组织者层 dom 中位 > 终端层中位的方向在两组均维持——层级轴对长度修正稳健",
+      "rationale": "层级轴稳健性检验：若某组内方向反转则层级轴被长度混杂"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL",
+  "descriptive": "全面板 len×dom 散点与域覆盖率（检10-13 dom_res/at_len）描述性报告，不设判定"
+}
