@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "test": "族2检110 藤本属 logH 口径协议化——攀援茎长单独目录行（纯本地重分析+协议定型，检前冻结）",
+  "note": "检109 Smilax logH 判读暴露的口径差异正式协议化：藤本/攀援属的 logH 数值语义=攀援茎长（藤本可达长度），与直立属 m tall 株高不同。检110 性质=协议定型+历史回溯标注（描述性编目毕业形态——非假说检验）。六藤本属历史 logH/logL 状态盘点已完成（Lonicera 无判定/Ipomoea 无判定/Trichosanthes 悬置/Dioscorea 悬置+检13 冻结已有'藤本属无高度描述'预登记——口径意识先例/Clematis 无判定/Smilax conserved 唯一判定）。",
+  "protocol_climbing_stem_length": {
+    "definition": "藤本/攀援属的 logH 数值语义=攀援茎长（植株可达总长度，含缠绕/攀援路径），与直立属的 m tall 株高（垂直高度）不同",
+    "applicable_genera_known": ["Smilax", "Dioscorea", "Lonicera", "Ipomoea", "Trichosanthes", "Clematis（藤本种）"],
+    "future_use": "后续藤本属盲评（如 Sargentodoxa/Actinidia/Akebia/Kadsura 等候选）冻结时引用本口径行",
+    "verdict_semantics": "攀援茎长的 conserved=茎长受系统发育承载（近缘种藤长相似）；white_noise=藤长快速演化（生境可塑性）；OU=定向选择（生境适应）——判定结构与直立株高一致，仅数值语义不同",
+    "logL_exemption": "logL（叶长）口径与直立属一致不受攀援习性影响——藤本属 logL 判定有效（检6 Lonicera BM/检73 Trichosanthes conserved/检13 Dioscorea OU/检11 Clematis OU 四属已判）"
+  },
+  "pre_registered": {
+    "J1_protocol_entry": {
+      "prediction": "攀援茎长口径行正式入册（协议 JSON 落盘+纲领记录）",
+      "rationale": "检109 判读的协议化兑现"
+    },
+    "J2_retro_annotation": {
+      "prediction": "六藤本属 logH 状态回溯标注完成——判定率 1/6（仅 Smilax conserved）如实记录：攀援茎长描述稀疏是藤本属固有特征（FOC 种级描述惯例不写总长或写法多样）",
+      "rationale": "描述性编目——检48/52/62/71/107/108 可判性收窄样本先例链的藤本版"
+    },
+    "J3_logL_consistency": {
+      "prediction": "藤本属 logL 判定谱（BM/OU/conserved 各有）与直立属 logL 谱结构一致——logL 口径不受攀援习性影响的描述性确认",
+      "rationale": "叶长是叶片本体尺寸非攀援路径，口径天然一致"
+    },
+    "J4_template_ready": {
+      "prediction": "冻结模板含攀援茎长口径行（下藤本属冻结直接引用）",
+      "rationale": "协议化的模板复用价值"
+    },
+    "J5_smilax_semantics": {
+      "prediction": "Smilax conserved 0.90 语义确认：攀援茎长受系统发育承载（判定结构一致仅数值语义不同）——口径注记后判定语义明确",
+      "rationale": "检109 判读的语义级确认"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL"
+}
