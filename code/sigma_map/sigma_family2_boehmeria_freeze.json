@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_boehmeria",
+  "genus": "Boehmeria",
+  "family": "URTICACEAE 第二属（Pilea 检47 后——荨麻科属间对照首例，achene 系科内对照候选）",
+  "date": "2026-12-01",
+  "note": "检127 真盲评——苎麻属。二候选预检选型（Boehmeria achene 显式 5+habit 3 态 8 可判 vs Calanthe 兰科第 6 属全弱档 21%/0 可判放弃）。上树池门控变体标准（检120 首例延续）。判定力弱档预期（fruit 29% 显式+shape/leaf 全零——单性状+生活型判定）。",
+  "precheck": {
+    "blocks": "25 真块",
+    "on_tree_pool": "17 种",
+    "fifth_check_upgraded": "上树池 17：fruit achene 5/17=29% 显式 | habit 8（subshrub 3+shrub 3+herb 2 三态均匀候选）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene 显式池判定（荨麻科瘦果共衍征——n=5 达判定门下限）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（3 态均匀候选 herb/subshrub/shrub）",
+      "calibrated": "多态剧目 dom≤0.7 命中（dom 0.375 均匀——veronica 模板多态剧目分支）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本/灌木无统一株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126 口径）",
+  "risk_register": [
+    "荨麻科第二属属间对照首例——Pilea 检47 achene 后科内对照候选",
+    "habit 3 态均匀 dom 0.375——多态剧目 vs 宪章化判据分支（veronica 模板 dom≤0.7 剧目分支）",
+    "fruit 显式 n=5 判定门下限——Mk 判定边缘如实"
+  ]
+}
