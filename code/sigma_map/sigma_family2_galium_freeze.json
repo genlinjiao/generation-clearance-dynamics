@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_galium",
+  "genus": "Galium",
+  "family": "RUBIACEAE 第二属（Rubia 检43 后——茜草科属间对照首例；同科两属果型属间分化：Rubia berry 系 vs Galium mericarp 系）",
+  "date": "2026-12-01",
+  "note": "检118 真盲评——achene/mericarp 系第 11 属。**FOC 引言区干扰过滤方法论首例**：FOC Galium 属有 synopsis/key 引言区同名条目（126 匹配中 63 为引言条目），块首 400 字符含汉字或 Herbs/Shrubs 才取真块——引言区干扰过滤入管线标准清单。",
+  "precheck": {
+    "raw_matches": 126,
+    "real_blocks": "63/126（引言区 63 条过滤）",
+    "fruit_explicit": "mericarp 61/63=97% 满格（独立显式——mericarp 目录行第 2 属，检43 Rubia 为 berry+mericarp 佐证）",
+    "on_tree": "unique 10 种（上树 20 条含同名重复，去重后 10）",
+    "precheck_fifth_check": "上树池：mericarp 9/10 + habit 10/10 全 herbs（单态抽样池——检45 第五检查执行）",
+    "habit_all_library": "47/63=75%（herbs 46+subshrub 1 例外——herb 主导 98%）",
+    "leaf_shape": "轮生叶描述格式叶形词 0/40——悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 mericarp（茜草科拉拉藤族瘦果状分果共衍征——mericarp 系独立显式）",
+      "calibrated": "单态 mericarp",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 判据范围教训——若实测单态则失配如实）",
+      "calibrated": "宪章化 herbs 主导（dom≥0.8 且例外≤4——检105 单态属宪章化先例）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（轮生叶描述格式叶形词表外——前 40 块 0 命中）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "可判边缘（n=10 全取——叶 cm 口径可判数待跑，n<8 悬置如实）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判边缘（Stems X cm high 口径——aparine 样例 30-90 cm；n<8 悬置如实）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116 口径）",
+  "risk_register": [
+    "引言区干扰：126 匹配含 63 引言条目——过滤规则首例入管线",
+    "上树覆盖 16%（10/63）——样本量小如实声明（Mk n=10 达下限、连续性状边缘）",
+    "mericarp vs achene 目录行归属：拉拉藤属瘦果状分果归 mericarp 行（检43 先例）",
+    "habit 分歧点：generic 多态门槛 vs calibrated 宪章化——单态抽样池预期 calibrated 胜（检105 先例重现候选）"
+  ]
+}
