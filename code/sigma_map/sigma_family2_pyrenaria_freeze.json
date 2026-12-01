@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_pyrenaria",
+  "genus": "Pyrenaria",
+  "family": "THEACEAE 第三属（Camellia 检5/Stewartia 检132 后——山茶科三属对照完成候选，capsule 系科内三属）",
+  "date": "2026-12-01",
+  "note": "检140 真盲评——紫茎茶属。四候选预检选型（Pyrenaria 双性状 capsule 8/12+habit 2 态 7 可判 vs Lactuca 单性状/Parasenecio 单性状/Hoya 6 池不达门放弃）。山茶科三属对照完成候选。上树池门控变体标准（检120 首例延续）。派生四条纪律。",
+  "precheck": {
+    "blocks": "13 真块",
+    "on_tree_pool": "12 种",
+    "fifth_check_upgraded": "上树池 12：fruit capsule 8/12=67% 显式（8 显式种 n≥5 达门）| habit 7（trees 5+shrubs 2——2 态 n<8 边缘）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（紫茎茶属蒴果共衍征——山茶科 capsule 系科内第三属：Camellia/Stewartia 后）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（tree/shrub 2 态候选）",
+      "calibrated": "宪章化 tree 主导（dom≥0.8）或 2 态剧目（dom≤0.7）——dom 0.71 边界候选（判据边界样本）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（乔木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139 口径）",
+  "risk_register": [
+    "山茶科三属对照完成候选——capsule 系科内三属（Camellia/Stewartia/Pyrenaria）",
+    "habit dom 0.71 判据边界候选（0.7 线上 1 个百分点——宪章化与剧目双不达的边界样本候选）",
+    "capsule 显式 67% 中档——显式池 8 种 n≥5 达门"
+  ]
+}
