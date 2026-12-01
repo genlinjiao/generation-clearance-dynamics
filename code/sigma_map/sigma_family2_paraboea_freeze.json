@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_paraboea",
+  "genus": "Paraboea",
+  "family": "GESNERIACEAE 第二属（Oreocharis 检92 后——苦苣苔科属间对照首例，capsule 科内对照候选）",
+  "date": "2026-12-01",
+  "note": "检147 真盲评——瑶山苣苔属（唇柱苣苔类）。四档扫描选型。预检：capsule 9/9=100% 满格+habit 2 态 dom=0.80 恰过宪章化线（subshrub 主导+herb 例外——判据边界样本候选）。上树池门控变体标准（检120 首例延续）。派生五条纪律。",
+  "precheck": {
+    "blocks": "17 真块（18 匹配引言区过滤后）",
+    "on_tree_pool": "9 种（n≥8 达 Mk 门下限）",
+    "fifth_check_upgraded": "上树池 9：fruit capsule 9/9=100% 满格 | habit 5 可判（subshrub 4+herb 1——2 态 dom=0.80 恰过宪章化线）| shape 待检 | leaf_seg 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——Oreocharis 检92 后科内第二属确认候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（subshrub/herb 2 态候选）",
+      "calibrated": "宪章化 subshrub 主导（dom≥0.8 例外≤4——dom 0.80 恰过线判据边界样本候选）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（待检）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本/亚灌木无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146 口径）",
+  "risk_register": [
+    "苦苣苔科属间对照首例——Oreocharis capsule（检92）vs Paraboea capsule（科内对照确认候选）",
+    "habit dom 0.80 恰过宪章化线——判据边界样本候选（检47 Pilea 双命中罕见形态对照）",
+    "9 池 n≥8 下限——Mk 判定达下限如实"
+  ]
+}
