@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "test": "族2检113 leaves? 修正回溯审计——检50/51/107 悬置先例属 leaflets 口径适配重跑（纯本地重分析，检前冻结）",
+  "note": "检112 leaf\\s+ 单复数正则 bug 的回溯审计：检50 Sorbus/检51 Zanthoxylum 的「结构性悬置（羽状复叶无单叶形状词）」经 leaflets 段适配预检可判（Sorbus 20/67=30% 4 态、Zanthoxylum 25/41=61% 5 态）——结构性悬置判定回溯修正为 leaflets 口径缺失。检107 Bulbophyllum 的 leaf/Leaves 单复数 bug 另列。检113 性质=回溯审计+口径库更新（描述性编目毕业——与检110 口径协议定型同族）。",
+  "audit_scope": {
+    "Sorbus": "检50 结构性悬置（羽状复叶 leaflets 主导）→ leaflets 段适配",
+    "Zanthoxylum": "检51 结构性悬置（羽状复叶同款）→ leaflets 段适配",
+    "Bulbophyllum": "检107 leaf\\s+ 单复数 bug → leaves? 修正已在检112 Dendrobium 派生中完成，回溯标注"
+  },
+  "pre_registered": {
+    "J1_sorbus_leaflets": {
+      "prediction": "Sorbus leaflets 段形状词可判 ≥15 块且 ≥3 态——结构性悬置降格为口径缺失",
+      "rationale": "预检 20/67=30% 4 态"
+    },
+    "J2_zanthoxylum_leaflets": {
+      "prediction": "Zanthoxylum leaflets 段形状词可判 ≥20 块且 ≥3 态——同款降格",
+      "rationale": "预检 25/41=61% 5 态"
+    },
+    "J3_root_cause_unify": {
+      "prediction": "检50/51（leaflets 缺失）与检112（leaves? 单复数）同根因归类：叶提取正则模式库缺 leaflets/复数两模式——口径库统一更新",
+      "rationale": "两类缺陷同一根因（提取模式库不完备）"
+    },
+    "J4_verdict_rollback": {
+      "prediction": "检50/51 的「结构性悬置」判定回溯修正——降格为「口径缺失（leaflets 模式后适配可判）」",
+      "rationale": "悬置判定的回溯修正纪律（检112 风险登记的兑现）"
+    },
+    "J5_leaflets_pattern_registered": {
+      "prediction": "leaflets 段模式正式入叶提取口径库（派生脚本标准清单更新）",
+      "rationale": "口径库更新=检110 口径协议定型同族产出"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL"
+}

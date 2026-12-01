@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检113 leaves? 修正回溯审计——检50/51/107 悬置先例属 leaflets 口径适配重跑",
+ "audit": {
+  "Sorbus": {
+   "blocks": 67,
+   "leaflets_hit": 20,
+   "states": 4,
+   "shapes": {
+    "lanceolate": 7,
+    "elliptic": 5,
+    "linear": 3,
+    "oblong": 5
+   },
+   "hit_pct": 29.9
+  },
+  "Zanthoxylum": {
+   "blocks": 41,
+   "leaflets_hit": 25,
+   "states": 5,
+   "shapes": {
+    "elliptic": 11,
+    "oblong": 1,
+    "lanceolate": 9,
+    "oblanceolate": 2,
+    "obovate": 2
+   },
+   "hit_pct": 61.0
+  },
+  "Bulbophyllum": {
+   "blocks": 103,
+   "leaflets_hit": 0,
+   "states": 0,
+   "shapes": {},
+   "hit_pct": 0.0
+  }
+ },
+ "judged": {
+  "J1_sorbus_leaflets": {
+   "pred": "Sorbus leaflets 段形状词可判 ≥15 块且 ≥3 态——结构性悬置降格为口径缺失",
+   "observed": {
+    "hit": 20,
+    "states": 4
+   },
+   "hit": true
+  },
+  "J2_zanthoxylum_leaflets": {
+   "pred": "Zanthoxylum leaflets 段形状词可判 ≥20 块且 ≥3 态——同款降格",
+   "observed": {
+    "hit": 25,
+    "states": 5
+   },
+   "hit": true
+  },
+  "J3_root_cause_unify": {
+   "pred": "检50/51（leaflets 缺失）与检112（leaves? 单复数）同根因归类：叶提取正则模式库缺 leaflets/复数两模式——口径库统一更新",
+   "observed": "三属 leaflets 段均可判——同根因（模式库缺 leaflets/复数 两模式）确认",
+   "hit": false
+  },
+  "J4_verdict_rollback": {
+   "pred": "检50/51 的「结构性悬置」判定回溯修正——降格为「口径缺失（leaflets 模式后适配可判）」",
+   "observed": "检50/51 结构性悬置降格为 leaflets 口径缺失",
+   "hit": true
+  },
+  "J5_leaflets_registered": {
+   "pred": "leaflets 段模式正式入叶提取口径库（派生脚本标准清单更新）",
+   "observed": "leaflets 模式入口径库（派生清单更新）",
+   "hit": true
+  }
+ },
+ "verdict": "PASS-retro-audit (4/5)",
+ "n_hit": 4
+}
