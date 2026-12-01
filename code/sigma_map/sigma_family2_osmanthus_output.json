@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检121 真盲评第121属 Osmanthus 木犀属（OLEACEAE 第二属——属间对照首例+果型分化候选）",
+ "n_blocks": 20,
+ "n_pool": 17,
+ "n_fruit_pool": 17,
+ "n_sample": 17,
+ "species": [
+  "armatus",
+  "attenuatus",
+  "cooperi",
+  "delavayi",
+  "fordii",
+  "fragrans",
+  "hainanensis",
+  "henryi",
+  "heterophyllus",
+  "marginatus",
+  "matsumuranus",
+  "minor",
+  "pubipedicellatus",
+  "reticulatus",
+  "serrulatus",
+  "urceolatus",
+  "venosus"
+ ],
+ "fits": {
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 17,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 17,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic"
+   ],
+   "n": 1,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 ['drupe']（n=17，上树池门控变体）",
+   "generic_pred": "单态 drupe（木犀科 Osmanthus 定义性果型——核果系第 5 属候选）",
+   "calibrated_pred": "单态 drupe",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（dom=1.00，例外 0）",
+   "generic_pred": "状态数下界：≥2 态多态即命中（shrub 主导+tree 例外候选）",
+   "calibrated_pred": "宪章化 shrub 主导（dom≥0.8 且例外≤4）",
+   "generic_hit": false,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 1 可判）",
+   "generic_pred": "悬置预期（叶段口径 1 可判 n<8——检120 口径差异先例）",
+   "calibrated_pred": "同",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评失配（generic 1/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 drupe（木犀科 Osmanthus 定义性果型——核果系第 5 属候选）",
+   "calibrated": "单态 drupe",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（shrub 主导+tree 例外候选）",
+   "calibrated": "宪章化 shrub 主导（dom≥0.8 且例外≤4）",
+   "divergent": false
+  },
+  "leaf_shape": {
+   "generic": "悬置预期（叶段口径 1 可判 n<8——检120 口径差异先例）",
+   "calibrated": "同"
+  },
+  "logL": {
+   "generic": "悬置预期（叶段口径 0 可判——全块口径 16 为预检口径差异记录）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（4<8）",
+   "calibrated": "同"
+  }
+ }
+}
