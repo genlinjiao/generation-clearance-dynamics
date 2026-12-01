@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_aster",
+  "genus": "Aster",
+  "family": "ASTERACEAE (菊科——achene 链科内第 10 属 Saussurea/Artemisia/Ligularia/Anaphalis/Sinosenecio/Ainsliaea/Leontopodium/Blumea/Taraxacum 后; achene 121/123=98% 满格档)",
+  "date": "2026-12-01",
+  "note": "检114 真盲评——新科扫描选型复核（检104 全库扫描 Astragalus 460/Elatostema 146/Allium 138 后 Aster 123 未测属 achene 98% 显式）。冻结先行双预测集。上树 40（33%）。生活型三态多态候选（herb 21 主导/shrub 4/subshrub 2——全库 herb 63 主导）。",
+  "precheck": {
+    "blocks": 123,
+    "achene_explicit": "121/123 (98% 满格档)",
+    "on_tree": "40/121 (33%)",
+    "habit": "27/40（三态：herb 21/shrub 4/subshrub 2）",
+    "leaf_shape": "2/40（低可判——菊科叶形词少）",
+    "leaf_cm": "0/40"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征——achene 链科内第 10 属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中",
+      "calibrated": "3 态多态剧目命中（herb 主导——预检 27 可判三态）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（预检 2/40 低可判率）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（预检 0/40）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（菊科草本无 m tall 惯例——cm 口径不适用 logH）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48/检111 口径）",
+  "risk_register": [
+    "菊科 achene 链科内第 10 属——菊科内多属链最长（achene 系 10 属确认）",
+    "叶形低可判 2/40——菊科叶描述可能以叶分段（基生叶/茎生叶）描述而非整段形状词（悬置如实）",
+    "生活型三态判定（检40 口径状态数下界）——generic 与 calibrated 首次趋同（均命中三态）"
+  ]
+}
