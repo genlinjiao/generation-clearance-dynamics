@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_cymbidium",
+  "genus": "Cymbidium",
+  "family": "ORCHIDACEAE 第 5 属（兰科判定力谱系第 5 坐标：Bulbophyllum 弱/Dendrobium 3/3/Oberonia 失配轮/Liparis 通过/Cymbidium 待判）",
+  "date": "2026-12-01",
+  "note": "检126 真盲评——兰属（国兰）。上树池门控变体标准（检120 首例延续）。预检：capsule 52% 显式（种级显式中档）、habit 2 态候选（epiphytic 8+lithophytic 4——兰属附生/岩生）、shape 2 可判 n<8 悬置预期、leaf_seg 0 悬置预期。",
+  "precheck": {
+    "blocks": "49 真块",
+    "on_tree_pool": "29 种",
+    "fifth_check_upgraded": "上树池 29：fruit capsule 15/29=52% 显式 | habit 12（epiphytic 8+lithophytic 4）| shape 2（oblong/oblanceolate）| leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule 显式池判定（兰科蒴果共衍征——只判显式种缺省不计检19/21 策略）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（epiphyte/lithophyte 2 态候选）",
+      "calibrated": "宪章化 epiphyte 主导（dom≥0.8 例外≤4）或 2 态剧目",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（2 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（leaf_seg 0——兰带叶描述 cm 在叶段窗口外检120 口径差异先例）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（附生草本无株高惯例检29/42 先例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125 口径）",
+  "risk_register": [
+    "兰科判定力谱系第 5 坐标——四属四型后第五型",
+    "habit 2 态候选：兰属附生/岩生并存（epiphyte 主导宪章化 vs lithophyte 例外）",
+    "capsule 显式 52% 中档——显式池判定 n 待确认（上树池 29 内显式 15）"
+  ]
+}
