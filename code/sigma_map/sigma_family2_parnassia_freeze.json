@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_parnassia",
+  "genus": "Parnassia",
+  "family": "SAXIFRAGACEAE (虎耳草科第二属——Saxifraga 检46 后 capsule 链科内第二属; capsule 显式 94%=59/63 独立证据)",
+  "date": "2026-12-01",
+  "note": "检116 真盲评——新科扫描选型（虎耳草科属间对照首例：Saxifraga 检46 capsule 链后 Parnassia capsule 94% 显式独立证据）。冻结先行双预测集。梅花草属全属草本（生活型属级 autapomorphy 不写——悬置预期）。叶形低可判预期（基生叶心形描述格式与词表不适配）。",
+  "precheck": {
+    "blocks": 63,
+    "capsule_explicit": "59/63 (94% 独立证据)",
+    "on_tree": "27/59 (46%)",
+    "habit": "0/63（全属草本——属级 autapomorphy 不写）",
+    "leaf_shape": "0/63（基生叶心形描述格式——悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（虎耳草科蒴果共衍征——capsule 链科内第二属 Saxifraga 后）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（全属草本属级 autapomorphy 不写）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（心形描述格式词表不适配）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（叶形不可判同步）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无 m tall 惯例——cm 花葶口径不适用 logH）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48/检107/检111/检115 口径）",
+  "risk_register": [
+    "虎耳草科属间对照首例——Saxifraga 检46 capsule 链后 Parnassia capsule 94% 独立证据（capsule 链科内第二属）",
+    "单性状判定毕业形态（检48/检111/检115 先例链第 4 例）",
+    "叶形心形描述格式——词表不含 cordate 外的心形近似词（结构性悬置）"
+  ]
+}
