@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_corylopsis",
+  "genus": "Corylopsis",
+  "family": "HAMAMELIDACEAE 首属（第 55 科——新科首属跨科验证；capsule 系第 9 科候选）",
+  "date": "2026-12-01",
+  "note": "检143 真盲评——蜡瓣花属。降低阈值第四档扫描选型：果型 100% 档+新科首属第 55 科。上树池门控变体标准（检120 首例延续）。预检：capsule 9/9=100% 满格+habit shrubs 8 可判达门（shrub 单态 dom=1.00 候选——分歧点校准胜第 18 例候选）。派生五条纪律。",
+  "precheck": {
+    "blocks": "20 真块（20 匹配全真——无引言干扰）",
+    "on_tree_pool": "9 种（n≥8 达 Mk 门下限）",
+    "fifth_check_upgraded": "上树池 9：fruit capsule 9/9=100% 满格 | habit shrubs 8 可判（n≥8 达门）| shape 0 | leaf_seg 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蜡瓣花属蒴果共衍征——capsule 系第 9 科候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 shrub 主导（dom≥0.8 例外≤4——灌木纯态候选检124/130/131/135/137/138 先例）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（灌木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142 口径）",
+  "risk_register": [
+    "新科首属第 55 科——HAMAMELIDACEAE 跨科验证+capsule 系第 9 科候选",
+    "habit 分歧点校准胜第 18 例候选（shrub 纯态 dom=1.00——8 可判达门）",
+    "9 池 n≥8 下限——Mk 判定达下限如实"
+  ]
+}
