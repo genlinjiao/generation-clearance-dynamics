@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检144 真盲评第144属 Schima 木荷属（THEACEAE 第四属——山茶科四属对照完成候选）",
+ "n_blocks": 13,
+ "n_pool": 9,
+ "n_fruit_pool": 9,
+ "n_sample": 9,
+ "species": [
+  "argentea",
+  "crenata",
+  "khasiana",
+  "noronhae",
+  "remotiserrata",
+  "sericans",
+  "sinensis",
+  "superba",
+  "wallichii"
+ ],
+ "fits": {
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 9,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 ['capsule']（n=9，上树池门控变体）",
+   "generic_pred": "单态 capsule（木荷属蒴果共衍征——山茶科 capsule 系科内第四属）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 0 可判）",
+   "generic_pred": "悬置预期（6 可判 n<8 边缘）",
+   "calibrated_pred": "同",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 0 可判）",
+   "generic_pred": "悬置预期（待检）",
+   "calibrated_pred": "同",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/1",
+ "calibrated_score": "1/1",
+ "verdict": "真盲评通过（generic 1/1）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（木荷属蒴果共衍征——山茶科 capsule 系科内第四属）",
+   "calibrated": "单态 capsule",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "悬置预期（6 可判 n<8 边缘）",
+   "calibrated": "同"
+  },
+  "leaf_shape": {
+   "generic": "悬置预期（待检）",
+   "calibrated": "同"
+  },
+  "logL": {
+   "generic": "悬置预期（待检）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（乔木 m tall 口径待检）",
+   "calibrated": "同"
+  }
+ }
+}
