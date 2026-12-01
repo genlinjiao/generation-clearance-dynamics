@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_eriobotrya",
+  "genus": "Eriobotrya",
+  "family": "ROSACEAE（苹果组 pome 宪章族系第 6 属延伸：Sorbus 检4/Pyrus 检4/Malus 检34/Crataegus 检48 后——蔷薇科属间对照）",
+  "date": "2026-12-01",
+  "note": "检136 真盲评——枇杷属。四候选预检选型（Eriobotrya pome 10/10 满格双性状候选 vs Philadelphia 7 可判边缘/Lactuca 单性状/Glochidion 单性状）。pome 系第 5 属候选（苹果组族系延伸）。上树池门控变体标准（检120 首例延续）。派生四条纪律（检135 补齐）：PDF 路径+提取内联+判定字面量+大小写一致。",
+  "precheck": {
+    "blocks": "14 真块",
+    "on_tree_pool": "10 种",
+    "fifth_check_upgraded": "上树池 10：fruit pome 10/10=100% 满格 | habit 6（trees 5+shrubs 1——2 态 n<8 边缘）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 pome（苹果组梨果共衍征——pome 族系第 6 属延伸）",
+      "calibrated": "单态 pome",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（tree/shrub 2 态候选）",
+      "calibrated": "宪章化 tree 主导（dom≥0.8 例外≤4）或 2 态剧目",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（乔木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135 口径）",
+  "risk_register": [
+    "pome 系第 5 属候选——苹果组宪章族系第 6 属延伸（蔷薇科属间对照）",
+    "habit 6 可判 n<8 边缘——全块搜索待试（判定/悬置如实）",
+    "10 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}
