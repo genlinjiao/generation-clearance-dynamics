@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_liparis",
+  "genus": "Liparis",
+  "family": "ORCHIDACEAE 第 4 属（Bulbophyllum 检107/Dendrobium 检112/Oberonia 检119 后——兰科属间判定力谱系第 4 例）",
+  "date": "2026-12-01",
+  "note": "检120 真盲评——检119 显式池门控发现的立即应用：**上树池门控变体**（fruit 判定域与抽样域解耦——抽样走全上树池 29 种，fruit 判定只对显式种 19 种，其余性状全池判定）。沼兰属陆生/附生草本。63 真块无引言干扰。",
+  "precheck": {
+    "blocks": "63 真块（63 匹配全真——无引言干扰）",
+    "fruit_explicit": "capsule 全库 26/63=41% | 上树池内 19/29=66%",
+    "on_tree_pool": "29 种",
+    "fifth_check_upgraded": "上树池（检119 升级版——全性状核对）：capsule 显式 19 | habit 29（herb 28+annual 1）| shape 8（elliptic 4 主导+4 零星=5 态）| leaf_cm 28"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule 显式种判定（19 显式种零混型即命中——缺省种如实不计）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（herb 28+annual 1 候选）",
+      "calibrated": "宪章化 herb 主导（dom≥0.8 且例外≤4）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（5 态候选——elliptic 主导）",
+      "calibrated": "2-4 态带内（5 态则超带宽失配如实——检13/16/25 超带宽趋势候选）",
+      "divergent": true
+    },
+    "logL": {
+      "generic": "可判充足（leaf_cm 28——四模型判定可跑）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119 口径）",
+  "risk_register": [
+    "上树池门控变体首例——检119 发现的管线级修正（判定力增益可量化对照：显式池 19 vs 上树池 29）",
+    "leaf_shape 5 态超带宽候选（检13 Dioscorea/检16 Cynanchum/检25 Anemone 三例趋势——兰科首例候选）",
+    "habit annual 1 例外——herb 宪章化 vs 2 态多态的判据边界（dom 0.97 过宪章化线）"
+  ]
+}
