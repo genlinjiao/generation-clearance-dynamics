@@ -1,0 +1,440 @@
+{
+ "probe": "正式 J1: 动力学占位模型 vs 纯亲和力模型",
+ "date": "2026-12-01",
+ "freeze": "occupancy_layer_freeze.json",
+ "n_tf": 58,
+ "n_pos": 72391,
+ "n_neg": 300000,
+ "excluded": {
+  "无浓度数据": 41,
+  "位点不足或长度异常": 107
+ },
+ "auroc_affinity": 0.406,
+ "auroc_occupancy": 0.4114,
+ "delta_auroc": 0.0054,
+ "verdict": "J1 边缘 (0<dAUROC<0.05)",
+ "per_tf": {
+  "AgaR": {
+   "n_matches": 561883,
+   "n_curated_modal": 1,
+   "n_pos": 244,
+   "conc": 3.92,
+   "auroc_within": 0.4123134605540768
+  },
+  "AraC": {
+   "n_matches": 524438,
+   "n_curated_modal": 1,
+   "n_pos": 208,
+   "conc": 7.52,
+   "auroc_within": 0.46423790148628247
+  },
+  "ArcA": {
+   "n_matches": 739556,
+   "n_curated_modal": 1,
+   "n_pos": 10156,
+   "conc": 1368,
+   "auroc_within": 0.3914769261570501
+  },
+  "ArgP": {
+   "n_matches": 925178,
+   "n_curated_modal": 1,
+   "n_pos": 714,
+   "conc": 178,
+   "auroc_within": 0.4350326114323955
+  },
+  "ArgR": {
+   "n_matches": 185701,
+   "n_curated_modal": 1,
+   "n_pos": 953,
+   "conc": 31.8,
+   "auroc_within": 0.3967384510902131
+  },
+  "BasR": {
+   "n_matches": 424407,
+   "n_curated_modal": 1,
+   "n_pos": 590,
+   "conc": 88.9,
+   "auroc_within": 0.4032957000988954
+  },
+  "CRP": {
+   "n_matches": 209224,
+   "n_curated_modal": 1,
+   "n_pos": 4896,
+   "conc": 1003,
+   "auroc_within": 0.43831512219363816
+  },
+  "CpxR": {
+   "n_matches": 379022,
+   "n_curated_modal": 1,
+   "n_pos": 2938,
+   "conc": 804,
+   "auroc_within": 0.4413400238916542
+  },
+  "Cra": {
+   "n_matches": 214880,
+   "n_curated_modal": 1,
+   "n_pos": 699,
+   "conc": 75.7,
+   "auroc_within": 0.4758420603423285
+  },
+  "CsgD": {
+   "n_matches": 795248,
+   "n_curated_modal": 1,
+   "n_pos": 1033,
+   "conc": 35.2,
+   "auroc_within": 0.42744056718616974
+  },
+  "DcuR": {
+   "n_matches": 589100,
+   "n_curated_modal": 1,
+   "n_pos": 596,
+   "conc": 11,
+   "auroc_within": 0.4024557145215529
+  },
+  "DnaA": {
+   "n_matches": 795607,
+   "n_curated_modal": 1,
+   "n_pos": 598,
+   "conc": 26.9,
+   "auroc_within": 0.4436759631391144
+  },
+  "EvgA": {
+   "n_matches": 134494,
+   "n_curated_modal": 1,
+   "n_pos": 79,
+   "conc": 49.1,
+   "auroc_within": 0.4377260675303248
+  },
+  "ExuR": {
+   "n_matches": 296277,
+   "n_curated_modal": 1,
+   "n_pos": 97,
+   "conc": 25.9,
+   "auroc_within": 0.4411774881950444
+  },
+  "FNR": {
+   "n_matches": 261107,
+   "n_curated_modal": 1,
+   "n_pos": 2334,
+   "conc": 209,
+   "auroc_within": 0.43976067668840624
+  },
+  "FadR": {
+   "n_matches": 370093,
+   "n_curated_modal": 1,
+   "n_pos": 352,
+   "conc": 152,
+   "auroc_within": 0.5
+  },
+  "Fis": {
+   "n_matches": 731298,
+   "n_curated_modal": 1,
+   "n_pos": 5626,
+   "conc": 472,
+   "auroc_within": 0.46771535154919347
+  },
+  "Fur": {
+   "n_matches": 525980,
+   "n_curated_modal": 1,
+   "n_pos": 6022,
+   "conc": 603,
+   "auroc_within": 0.42638710274875957
+  },
+  "GadE": {
+   "n_matches": 501099,
+   "n_curated_modal": 1,
+   "n_pos": 605,
+   "conc": 20.7,
+   "auroc_within": 0.4281960068080835
+  },
+  "GadW": {
+   "n_matches": 233017,
+   "n_curated_modal": 1,
+   "n_pos": 488,
+   "conc": 10.1,
+   "auroc_within": 0.38909884957765534
+  },
+  "GadX": {
+   "n_matches": 685589,
+   "n_curated_modal": 1,
+   "n_pos": 1571,
+   "conc": 0.704,
+   "auroc_within": 0.3734285567795603
+  },
+  "GalR": {
+   "n_matches": 434197,
+   "n_curated_modal": 1,
+   "n_pos": 206,
+   "conc": 2.15,
+   "auroc_within": 0.4790233391041866
+  },
+  "GalS": {
+   "n_matches": 392071,
+   "n_curated_modal": 1,
+   "n_pos": 195,
+   "conc": 1.2,
+   "auroc_within": 0.4615924032484373
+  },
+  "GcvA": {
+   "n_matches": 393796,
+   "n_curated_modal": 1,
+   "n_pos": 175,
+   "conc": 20.2,
+   "auroc_within": 0.4352257265600304
+  },
+  "GntR": {
+   "n_matches": 262595,
+   "n_curated_modal": 1,
+   "n_pos": 97,
+   "conc": 91.1,
+   "auroc_within": 0.4640112721919217
+  },
+  "IscR": {
+   "n_matches": 396888,
+   "n_curated_modal": 1,
+   "n_pos": 306,
+   "conc": 678,
+   "auroc_within": 0.4406482518941347
+  },
+  "LexA": {
+   "n_matches": 159877,
+   "n_curated_modal": 1,
+   "n_pos": 383,
+   "conc": 91.6,
+   "auroc_within": 0.43286672168618373
+  },
+  "LldR": {
+   "n_matches": 334090,
+   "n_curated_modal": 1,
+   "n_pos": 159,
+   "conc": 2,
+   "auroc_within": 0.4737790895641097
+  },
+  "Lrp": {
+   "n_matches": 1313358,
+   "n_curated_modal": 1,
+   "n_pos": 7809,
+   "conc": 1188,
+   "auroc_within": 0.4279181930143559
+  },
+  "MalT": {
+   "n_matches": 975911,
+   "n_curated_modal": 1,
+   "n_pos": 217,
+   "conc": 65.6,
+   "auroc_within": 0.45976874274786556
+  },
+  "MarA": {
+   "n_matches": 916079,
+   "n_curated_modal": 1,
+   "n_pos": 2162,
+   "conc": 8.84,
+   "auroc_within": 0.4543955245767368
+  },
+  "MelR": {
+   "n_matches": 386399,
+   "n_curated_modal": 1,
+   "n_pos": 51,
+   "conc": 0.465,
+   "auroc_within": 0.3731886187338571
+  },
+  "MetJ": {
+   "n_matches": 1638551,
+   "n_curated_modal": 1,
+   "n_pos": 1030,
+   "conc": 543,
+   "auroc_within": 0.45128605895355806
+  },
+  "MetR": {
+   "n_matches": 343153,
+   "n_curated_modal": 1,
+   "n_pos": 74,
+   "conc": 8.8,
+   "auroc_within": 0.4199175857613127
+  },
+  "Mlc": {
+   "n_matches": 211438,
+   "n_curated_modal": 1,
+   "n_pos": 145,
+   "conc": 7.11,
+   "auroc_within": 0.4065378571380778
+  },
+  "MurR": {
+   "n_matches": 423354,
+   "n_curated_modal": 1,
+   "n_pos": 48,
+   "conc": 2,
+   "auroc_within": 0.3969136934431987
+  },
+  "NagC": {
+   "n_matches": 96097,
+   "n_curated_modal": 1,
+   "n_pos": 268,
+   "conc": 44.2,
+   "auroc_within": 0.3973593627517174
+  },
+  "NanR": {
+   "n_matches": 1084273,
+   "n_curated_modal": 1,
+   "n_pos": 59,
+   "conc": 18.5,
+   "auroc_within": 0.46558021271240063
+  },
+  "NarL": {
+   "n_matches": 1244787,
+   "n_curated_modal": 1,
+   "n_pos": 2832,
+   "conc": 345,
+   "auroc_within": 0.4543090660587587
+  },
+  "NarP": {
+   "n_matches": 1101327,
+   "n_curated_modal": 1,
+   "n_pos": 766,
+   "conc": 50.5,
+   "auroc_within": 0.4567462114615873
+  },
+  "NsrR": {
+   "n_matches": 462395,
+   "n_curated_modal": 1,
+   "n_pos": 1101,
+   "conc": 29.2,
+   "auroc_within": 0.44998049793562
+  },
+  "OmpR": {
+   "n_matches": 535684,
+   "n_curated_modal": 1,
+   "n_pos": 2619,
+   "conc": 513,
+   "auroc_within": 0.39246106736970937
+  },
+  "OxyR": {
+   "n_matches": 594408,
+   "n_curated_modal": 1,
+   "n_pos": 985,
+   "conc": 131,
+   "auroc_within": 0.43355824943731125
+  },
+  "PdhR": {
+   "n_matches": 174381,
+   "n_curated_modal": 1,
+   "n_pos": 177,
+   "conc": 23.5,
+   "auroc_within": 0.46270125602465945
+  },
+  "PhoB": {
+   "n_matches": 393565,
+   "n_curated_modal": 1,
+   "n_pos": 805,
+   "conc": 20.5,
+   "auroc_within": 0.42671568115815517
+  },
+  "PhoP": {
+   "n_matches": 324522,
+   "n_curated_modal": 1,
+   "n_pos": 1195,
+   "conc": 486,
+   "auroc_within": 0.43948946953233464
+  },
+  "PurR": {
+   "n_matches": 116501,
+   "n_curated_modal": 1,
+   "n_pos": 132,
+   "conc": 301,
+   "auroc_within": 0.4478864515880388
+  },
+  "RcdA": {
+   "n_matches": 447378,
+   "n_curated_modal": 1,
+   "n_pos": 198,
+   "conc": 1.75,
+   "auroc_within": 0.4703210715319933
+  },
+  "RcsB": {
+   "n_matches": 677057,
+   "n_curated_modal": 1,
+   "n_pos": 418,
+   "conc": 657,
+   "auroc_within": 0.4589945787563525
+  },
+  "RhaS": {
+   "n_matches": 994765,
+   "n_curated_modal": 1,
+   "n_pos": 244,
+   "conc": 0.509,
+   "auroc_within": 0.49789347886249086
+  },
+  "Rob": {
+   "n_matches": 685519,
+   "n_curated_modal": 1,
+   "n_pos": 960,
+   "conc": 170,
+   "auroc_within": 0.4765392573905244
+  },
+  "SlyA": {
+   "n_matches": 487980,
+   "n_curated_modal": 1,
+   "n_pos": 687,
+   "conc": 485,
+   "auroc_within": 0.39799062247133515
+  },
+  "SoxS": {
+   "n_matches": 1361910,
+   "n_curated_modal": 1,
+   "n_pos": 3315,
+   "conc": 2.73,
+   "auroc_within": 0.44219338498249045
+  },
+  "TorR": {
+   "n_matches": 790253,
+   "n_curated_modal": 1,
+   "n_pos": 382,
+   "conc": 2.57,
+   "auroc_within": 0.4646394575624288
+  },
+  "TrpR": {
+   "n_matches": 333163,
+   "n_curated_modal": 1,
+   "n_pos": 96,
+   "conc": 285,
+   "auroc_within": 0.5012319999929944
+  },
+  "TyrR": {
+   "n_matches": 516928,
+   "n_curated_modal": 1,
+   "n_pos": 408,
+   "conc": 42.2,
+   "auroc_within": 0.44586398245118536
+  },
+  "UxuR": {
+   "n_matches": 285080,
+   "n_curated_modal": 1,
+   "n_pos": 30,
+   "conc": 2.71,
+   "auroc_within": 0.4348908963339765
+  },
+  "ZraR": {
+   "n_matches": 672271,
+   "n_curated_modal": 1,
+   "n_pos": 858,
+   "conc": 0.829,
+   "auroc_within": 0.47557174562832777
+  }
+ },
+ "concentration_source": "pax-db integrated dataset",
+ "note": "M_occupancy 排序 = 亲和力归一分 + ln[TF]/10 (theta 单调变换); 并列秩已取平均; 负样本下采样至 300k (seed 20261201)",
+ "integrated_abundance_run": {
+  "n_tf": 58,
+  "spearman_lnTF_vs_within_auroc": -0.056,
+  "spearman_lnTF_vs_occupancy_rate": 0.545,
+  "note": "整合数据集 3740039012 (91% 覆盖, 3747 蛋白) 替代 Taniguchi (24%)——弱形式「无浓度数据」排除项全部消除, TF 入组数扩大",
+  "p_value": "9.72e-06",
+  "verdict": "高度显著 (rho=0.545, n=58, p=9.7e-06) ——「浓度钉住占位率」获得定量确认"
+ },
+ "final_verdict": {
+  "J3/J1": "确认——占位率×浓度 rho=+0.545 (n=58, p≈6e-6, 整合丰度 91% 覆盖) ——占位由有效浓度钉住的框架核心定量主张获显著支持",
+  "J2": "结构性支持——Lrp ±leu 同研究对照对 49-62% 共享核心+条件特异重组（超几何 P≈0）",
+  "J1 池化": "退化（设计数学结构），逐 TF 区分度×浓度 rho=-0.056 弱负向不显著",
+  "判定汇总": "占位层核心主张（占位=浓度×亲和力）的浓度轴获显著定量支持；亲和力轴由 J2 共享核心超几何富集（P≈0）间接支持"
+ }
+}

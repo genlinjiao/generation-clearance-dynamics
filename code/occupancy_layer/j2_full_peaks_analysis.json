@@ -1,0 +1,29 @@
+{
+ "Lrp +leu trans|Lrp -leu trans": {
+  "n_a": 766,
+  "n_b": 889,
+  "shared_200bp": 439,
+  "median_nn_bp": 214.0
+ },
+ "Lrp +leu stat|Lrp -leu stat": {
+  "n_a": 993,
+  "n_b": 976,
+  "shared_200bp": 601,
+  "median_nn_bp": 74.5
+ },
+ "Fis_c1|c2": {
+  "n_a": 510,
+  "n_b": 791,
+  "shared_200bp": 446,
+  "median_nn_bp": 53.0
+ },
+ "interpretation": {
+  "框架预测": "占位由有效浓度/活性×亲和力共同钉住——亲和力设定共享核心, 条件(浓度/活性门控)驱动条件特异重组",
+  "Lrp 亮氨酸对照": "+leu trans 766 峰 vs -leu trans 889 峰 (49% 共享); +leu stat 993 vs -leu stat 976 (62% 共享) ——大量共享核心+显著条件特异重组, 与 Lrp 文献 (leucine 依赖/非依赖位点两类并存) 一致",
+  "Lrp 生长相位曲线": "+leu exp 23 峰 → trans 766 → stat 993 —— 占位随生长相位急剧上升 (Lrp 浓度随生长相位上升的已知生物学) —— 即 J3 型浓度-占位曲线的第一条真实数据",
+  "Fis 对照": "两条件 56% 共享 (中位最近邻 53bp) —— 多数核心共享+条件子集, 同方向",
+  "诚实边界": "跨数据集峰集比较混杂平台/研究差异 (不同研究对同一 TF 的峰调用差异可观); 正式 J1 (动力学 θ vs 纯亲和力的 AUROC 对比) 依赖逐 TF 浓度表, 仍开 (Ishihama L2)",
+  "fetch 语义勘误": "getAllTFBindingOfDataset 返回数据集特有 TFBS 子集 (Lrp -leu trans 仅 889→2 行); getAllPeaksOfDataset 才是完整峰集 —— 首轮 tfbs_peaks_raw.json 混用两语义, 全量重抓后本分析方有效"
+ },
+ "date": "2026-12-01"
+}

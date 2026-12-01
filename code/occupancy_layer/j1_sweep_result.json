@@ -1,0 +1,882 @@
+{
+ "table": [
+  {
+   "mode": "ic_weighted",
+   "thresh": 0.65,
+   "n_tf": 10,
+   "n_pos": 136605,
+   "n_neg_sampled": 1938282,
+   "auroc_aff": 0.5608,
+   "auroc_occ": 0.5613,
+   "delta": 0.0005
+  },
+  {
+   "mode": "logodds",
+   "thresh": 0.65,
+   "n_tf": 10,
+   "n_pos": 127175,
+   "n_neg_sampled": 1895712,
+   "auroc_aff": 0.5097,
+   "auroc_occ": 0.5136,
+   "delta": 0.0039
+  },
+  {
+   "mode": "ic_weighted",
+   "thresh": 0.7,
+   "n_tf": 10,
+   "n_pos": 136605,
+   "n_neg_sampled": 1938282,
+   "auroc_aff": 0.5606,
+   "auroc_occ": 0.5611,
+   "delta": 0.0005
+  },
+  {
+   "mode": "logodds",
+   "thresh": 0.7,
+   "n_tf": 10,
+   "n_pos": 127175,
+   "n_neg_sampled": 1895712,
+   "auroc_aff": 0.5096,
+   "auroc_occ": 0.5135,
+   "delta": 0.0039
+  },
+  {
+   "mode": "ic_weighted",
+   "thresh": 0.75,
+   "n_tf": 10,
+   "n_pos": 136605,
+   "n_neg_sampled": 1938282,
+   "auroc_aff": 0.5608,
+   "auroc_occ": 0.5613,
+   "delta": 0.0005
+  },
+  {
+   "mode": "logodds",
+   "thresh": 0.75,
+   "n_tf": 10,
+   "n_pos": 127175,
+   "n_neg_sampled": 1895712,
+   "auroc_aff": 0.5097,
+   "auroc_occ": 0.5136,
+   "delta": 0.0039
+  },
+  {
+   "mode": "ic_weighted",
+   "thresh": 0.8,
+   "n_tf": 10,
+   "n_pos": 136605,
+   "n_neg_sampled": 1938282,
+   "auroc_aff": 0.5608,
+   "auroc_occ": 0.5614,
+   "delta": 0.0005
+  },
+  {
+   "mode": "logodds",
+   "thresh": 0.8,
+   "n_tf": 10,
+   "n_pos": 127175,
+   "n_neg_sampled": 1895712,
+   "auroc_aff": 0.5098,
+   "auroc_occ": 0.5137,
+   "delta": 0.0039
+  },
+  {
+   "mode": "ic_weighted",
+   "thresh": 0.85,
+   "n_tf": 10,
+   "n_pos": 136605,
+   "n_neg_sampled": 1938282,
+   "auroc_aff": 0.5609,
+   "auroc_occ": 0.5615,
+   "delta": 0.0005
+  },
+  {
+   "mode": "logodds",
+   "thresh": 0.85,
+   "n_tf": 10,
+   "n_pos": 127175,
+   "n_neg_sampled": 1895712,
+   "auroc_aff": 0.5097,
+   "auroc_occ": 0.5136,
+   "delta": 0.0039
+  }
+ ],
+ "details": {
+  "logodds_0.65": {
+   "n_pos": 127175,
+   "n_neg": 1895712,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 16689,
+     "n_neg": 200000,
+     "auroc_aff": 0.427,
+     "auroc_occ": 0.427
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 745,
+     "n_neg": 200000,
+     "auroc_aff": 0.417,
+     "auroc_occ": 0.417
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1141,
+     "n_neg": 200000,
+     "auroc_aff": 0.469,
+     "auroc_occ": 0.469
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 42887,
+     "n_neg": 200000,
+     "auroc_aff": 0.457,
+     "auroc_occ": 0.457
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 50329,
+     "n_neg": 200000,
+     "auroc_aff": 0.509,
+     "auroc_occ": 0.509
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2223,
+     "n_neg": 200000,
+     "auroc_aff": 0.479,
+     "auroc_occ": 0.479
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 254,
+     "n_neg": 95712,
+     "auroc_aff": 0.437,
+     "auroc_occ": 0.437
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 289,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12209,
+     "n_neg": 200000,
+     "auroc_aff": 0.415,
+     "auroc_occ": 0.415
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 409,
+     "n_neg": 200000,
+     "auroc_aff": 0.445,
+     "auroc_occ": 0.445
+    }
+   ]
+  },
+  "logodds_0.7": {
+   "n_pos": 127175,
+   "n_neg": 1895712,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 16689,
+     "n_neg": 200000,
+     "auroc_aff": 0.427,
+     "auroc_occ": 0.427
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 745,
+     "n_neg": 200000,
+     "auroc_aff": 0.417,
+     "auroc_occ": 0.417
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1141,
+     "n_neg": 200000,
+     "auroc_aff": 0.469,
+     "auroc_occ": 0.469
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 42887,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 50329,
+     "n_neg": 200000,
+     "auroc_aff": 0.508,
+     "auroc_occ": 0.508
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2223,
+     "n_neg": 200000,
+     "auroc_aff": 0.479,
+     "auroc_occ": 0.479
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 254,
+     "n_neg": 95712,
+     "auroc_aff": 0.437,
+     "auroc_occ": 0.437
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 289,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12209,
+     "n_neg": 200000,
+     "auroc_aff": 0.415,
+     "auroc_occ": 0.415
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 409,
+     "n_neg": 200000,
+     "auroc_aff": 0.445,
+     "auroc_occ": 0.445
+    }
+   ]
+  },
+  "logodds_0.75": {
+   "n_pos": 127175,
+   "n_neg": 1895712,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 16689,
+     "n_neg": 200000,
+     "auroc_aff": 0.427,
+     "auroc_occ": 0.427
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 745,
+     "n_neg": 200000,
+     "auroc_aff": 0.417,
+     "auroc_occ": 0.417
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1141,
+     "n_neg": 200000,
+     "auroc_aff": 0.469,
+     "auroc_occ": 0.469
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 42887,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 50329,
+     "n_neg": 200000,
+     "auroc_aff": 0.509,
+     "auroc_occ": 0.509
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2223,
+     "n_neg": 200000,
+     "auroc_aff": 0.479,
+     "auroc_occ": 0.479
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 254,
+     "n_neg": 95712,
+     "auroc_aff": 0.437,
+     "auroc_occ": 0.437
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 289,
+     "n_neg": 200000,
+     "auroc_aff": 0.458,
+     "auroc_occ": 0.458
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12209,
+     "n_neg": 200000,
+     "auroc_aff": 0.416,
+     "auroc_occ": 0.416
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 409,
+     "n_neg": 200000,
+     "auroc_aff": 0.445,
+     "auroc_occ": 0.445
+    }
+   ]
+  },
+  "logodds_0.8": {
+   "n_pos": 127175,
+   "n_neg": 1895712,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 16689,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 745,
+     "n_neg": 200000,
+     "auroc_aff": 0.417,
+     "auroc_occ": 0.417
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1141,
+     "n_neg": 200000,
+     "auroc_aff": 0.469,
+     "auroc_occ": 0.469
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 42887,
+     "n_neg": 200000,
+     "auroc_aff": 0.458,
+     "auroc_occ": 0.458
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 50329,
+     "n_neg": 200000,
+     "auroc_aff": 0.508,
+     "auroc_occ": 0.508
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2223,
+     "n_neg": 200000,
+     "auroc_aff": 0.479,
+     "auroc_occ": 0.479
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 254,
+     "n_neg": 95712,
+     "auroc_aff": 0.437,
+     "auroc_occ": 0.437
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 289,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12209,
+     "n_neg": 200000,
+     "auroc_aff": 0.416,
+     "auroc_occ": 0.416
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 409,
+     "n_neg": 200000,
+     "auroc_aff": 0.445,
+     "auroc_occ": 0.445
+    }
+   ]
+  },
+  "logodds_0.85": {
+   "n_pos": 127175,
+   "n_neg": 1895712,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 16689,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 745,
+     "n_neg": 200000,
+     "auroc_aff": 0.417,
+     "auroc_occ": 0.417
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1141,
+     "n_neg": 200000,
+     "auroc_aff": 0.47,
+     "auroc_occ": 0.47
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 42887,
+     "n_neg": 200000,
+     "auroc_aff": 0.457,
+     "auroc_occ": 0.457
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 50329,
+     "n_neg": 200000,
+     "auroc_aff": 0.509,
+     "auroc_occ": 0.509
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2223,
+     "n_neg": 200000,
+     "auroc_aff": 0.479,
+     "auroc_occ": 0.479
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 254,
+     "n_neg": 95712,
+     "auroc_aff": 0.437,
+     "auroc_occ": 0.437
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 289,
+     "n_neg": 200000,
+     "auroc_aff": 0.458,
+     "auroc_occ": 0.458
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12209,
+     "n_neg": 200000,
+     "auroc_aff": 0.415,
+     "auroc_occ": 0.415
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 409,
+     "n_neg": 200000,
+     "auroc_aff": 0.445,
+     "auroc_occ": 0.445
+    }
+   ]
+  },
+  "ic_weighted_0.65": {
+   "n_pos": 136605,
+   "n_neg": 1938282,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 20243,
+     "n_neg": 200000,
+     "auroc_aff": 0.45,
+     "auroc_occ": 0.45
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 852,
+     "n_neg": 200000,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1225,
+     "n_neg": 200000,
+     "auroc_aff": 0.468,
+     "auroc_occ": 0.468
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 39734,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 58650,
+     "n_neg": 200000,
+     "auroc_aff": 0.507,
+     "auroc_occ": 0.507
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2347,
+     "n_neg": 200000,
+     "auroc_aff": 0.477,
+     "auroc_occ": 0.477
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 305,
+     "n_neg": 138282,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 300,
+     "n_neg": 200000,
+     "auroc_aff": 0.458,
+     "auroc_occ": 0.458
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12511,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 438,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    }
+   ]
+  },
+  "ic_weighted_0.7": {
+   "n_pos": 136605,
+   "n_neg": 1938282,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 20243,
+     "n_neg": 200000,
+     "auroc_aff": 0.45,
+     "auroc_occ": 0.45
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 852,
+     "n_neg": 200000,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1225,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 39734,
+     "n_neg": 200000,
+     "auroc_aff": 0.466,
+     "auroc_occ": 0.466
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 58650,
+     "n_neg": 200000,
+     "auroc_aff": 0.507,
+     "auroc_occ": 0.507
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2347,
+     "n_neg": 200000,
+     "auroc_aff": 0.477,
+     "auroc_occ": 0.477
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 305,
+     "n_neg": 138282,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 300,
+     "n_neg": 200000,
+     "auroc_aff": 0.458,
+     "auroc_occ": 0.458
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12511,
+     "n_neg": 200000,
+     "auroc_aff": 0.429,
+     "auroc_occ": 0.429
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 438,
+     "n_neg": 200000,
+     "auroc_aff": 0.466,
+     "auroc_occ": 0.466
+    }
+   ]
+  },
+  "ic_weighted_0.75": {
+   "n_pos": 136605,
+   "n_neg": 1938282,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 20243,
+     "n_neg": 200000,
+     "auroc_aff": 0.452,
+     "auroc_occ": 0.452
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 852,
+     "n_neg": 200000,
+     "auroc_aff": 0.422,
+     "auroc_occ": 0.422
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1225,
+     "n_neg": 200000,
+     "auroc_aff": 0.468,
+     "auroc_occ": 0.468
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 39734,
+     "n_neg": 200000,
+     "auroc_aff": 0.466,
+     "auroc_occ": 0.466
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 58650,
+     "n_neg": 200000,
+     "auroc_aff": 0.508,
+     "auroc_occ": 0.508
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2347,
+     "n_neg": 200000,
+     "auroc_aff": 0.477,
+     "auroc_occ": 0.477
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 305,
+     "n_neg": 138282,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 300,
+     "n_neg": 200000,
+     "auroc_aff": 0.457,
+     "auroc_occ": 0.457
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12511,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 438,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    }
+   ]
+  },
+  "ic_weighted_0.8": {
+   "n_pos": 136605,
+   "n_neg": 1938282,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 20243,
+     "n_neg": 200000,
+     "auroc_aff": 0.451,
+     "auroc_occ": 0.451
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 852,
+     "n_neg": 200000,
+     "auroc_aff": 0.422,
+     "auroc_occ": 0.422
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1225,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 39734,
+     "n_neg": 200000,
+     "auroc_aff": 0.466,
+     "auroc_occ": 0.466
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 58650,
+     "n_neg": 200000,
+     "auroc_aff": 0.508,
+     "auroc_occ": 0.508
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2347,
+     "n_neg": 200000,
+     "auroc_aff": 0.478,
+     "auroc_occ": 0.478
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 305,
+     "n_neg": 138282,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 300,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12511,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 438,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    }
+   ]
+  },
+  "ic_weighted_0.85": {
+   "n_pos": 136605,
+   "n_neg": 1938282,
+   "n_tf": 10,
+   "tf": [
+    {
+     "tf": "ArgP",
+     "n_pos": 20243,
+     "n_neg": 200000,
+     "auroc_aff": 0.451,
+     "auroc_occ": 0.451
+    },
+    {
+     "tf": "BasR",
+     "n_pos": 852,
+     "n_neg": 200000,
+     "auroc_aff": 0.422,
+     "auroc_occ": 0.422
+    },
+    {
+     "tf": "CpxR",
+     "n_pos": 1225,
+     "n_neg": 200000,
+     "auroc_aff": 0.468,
+     "auroc_occ": 0.468
+    },
+    {
+     "tf": "CsgD",
+     "n_pos": 39734,
+     "n_neg": 200000,
+     "auroc_aff": 0.465,
+     "auroc_occ": 0.465
+    },
+    {
+     "tf": "Fur",
+     "n_pos": 58650,
+     "n_neg": 200000,
+     "auroc_aff": 0.507,
+     "auroc_occ": 0.507
+    },
+    {
+     "tf": "MelR",
+     "n_pos": 2347,
+     "n_neg": 200000,
+     "auroc_aff": 0.478,
+     "auroc_occ": 0.478
+    },
+    {
+     "tf": "NagC",
+     "n_pos": 305,
+     "n_neg": 138282,
+     "auroc_aff": 0.421,
+     "auroc_occ": 0.421
+    },
+    {
+     "tf": "NsrR",
+     "n_pos": 300,
+     "n_neg": 200000,
+     "auroc_aff": 0.459,
+     "auroc_occ": 0.459
+    },
+    {
+     "tf": "OmpR",
+     "n_pos": 12511,
+     "n_neg": 200000,
+     "auroc_aff": 0.428,
+     "auroc_occ": 0.428
+    },
+    {
+     "tf": "TyrR",
+     "n_pos": 438,
+     "n_neg": 200000,
+     "auroc_aff": 0.467,
+     "auroc_occ": 0.467
+    }
+   ]
+  }
+ },
+ "interpretation": {
+  "阈值维度": "AUROC 对阈值完全不敏感 (65%→85% 三位小数稳定)——AUROC 是秩统计, 阈值只改变入池集合不改排序; 65% 阈值下负池 491 万的担忧在 AUROC 口径下无实际影响",
+  "打分模式维度": "IC 加权 PWM 显著优于纯 log-odds (亲和力模型 0.51→0.56, +0.05)——保守列权重上调/可变列权重下调是真实的信息增益, 仪器级改进",
+  "浓度项维度": "Δ(occ-aff) 在所有格均 ≤ +0.004——池化口径下浓度项对判别的增量趋近于零; 框架的浓度效应不走池化 AUROC 通道, 而走占位率通道 (T1 +0.236) 与解耦通道 (T2 -0.309)",
+  "定版结论": "J1 强形式定版判定=三读数方向全对但不显著 (T1 +0.236/T2 -0.309/T3 +0.0035); IC 加权 PWM 为仪器级改进入册 (0.51→0.56); 浓度项的检验通道应为占位率关联而非池化 AUROC 差"
+ }
+}

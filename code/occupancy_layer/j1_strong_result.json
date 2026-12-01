@@ -1,0 +1,188 @@
+{
+ "probe": "J1 强形式: 独立正负集 (ChIP 峰 vs 未占据匹配) + 逐 TF 浓度",
+ "date": "2026-12-01",
+ "n_tf": 10,
+ "n_pos_pool": 127092,
+ "n_neg_pool": 4912734,
+ "T1_occupancy_rate_vs_lnTF": {
+  "rho": 0.236,
+  "n": 10,
+  "expected": "positive (框架: 浓度钉住占位率)"
+ },
+ "T2_occupied_median_affinity_vs_lnTF": {
+  "rho": -0.309,
+  "n": 10,
+  "expected": "negative (亲和力-占位解耦方向)"
+ },
+ "T3_pooled": {
+  "auroc_affinity": 0.5173,
+  "auroc_occupancy": 0.5208,
+  "delta": 0.0035,
+  "verdict": "T3 边缘 (0<d<0.05)"
+ },
+ "per_tf": {
+  "ArgP": {
+   "n_matches": 925178,
+   "n_occupied": 16644,
+   "occupancy_rate": 0.01799,
+   "auroc_within": 0.426,
+   "median_aff_occupied": -34.43,
+   "median_aff_unoccupied": -26.026,
+   "conc": 353,
+   "n_sites_modal": 19
+  },
+  "BasR": {
+   "n_matches": 424407,
+   "n_occupied": 744,
+   "occupancy_rate": 0.00175,
+   "auroc_within": 0.416,
+   "median_aff_occupied": -9.461,
+   "median_aff_unoccupied": -6.824,
+   "conc": 692,
+   "n_sites_modal": 12
+  },
+  "CpxR": {
+   "n_matches": 379022,
+   "n_occupied": 1151,
+   "occupancy_rate": 0.00304,
+   "auroc_within": 0.47,
+   "median_aff_occupied": -7.891,
+   "median_aff_unoccupied": -7.197,
+   "conc": 351,
+   "n_sites_modal": 88
+  },
+  "CsgD": {
+   "n_matches": 795248,
+   "n_occupied": 42809,
+   "occupancy_rate": 0.05383,
+   "auroc_within": 0.458,
+   "median_aff_occupied": -2.94,
+   "median_aff_unoccupied": -2.44,
+   "conc": 247,
+   "n_sites_modal": 32
+  },
+  "CysB": {
+   "excluded": "sites/conc/peaks 不足",
+   "n_sites_modal": 14
+  },
+  "Fur": {
+   "n_matches": 525980,
+   "n_occupied": 50373,
+   "occupancy_rate": 0.09577,
+   "auroc_within": 0.509,
+   "median_aff_occupied": -7.178,
+   "median_aff_unoccupied": -7.463,
+   "conc": 2043,
+   "n_sites_modal": 118
+  },
+  "MelR": {
+   "n_matches": 386399,
+   "n_occupied": 2223,
+   "occupancy_rate": 0.00575,
+   "auroc_within": 0.479,
+   "median_aff_occupied": -5.043,
+   "median_aff_unoccupied": -4.69,
+   "conc": 7.11,
+   "n_sites_modal": 11
+  },
+  "NagC": {
+   "n_matches": 96097,
+   "n_occupied": 257,
+   "occupancy_rate": 0.00267,
+   "auroc_within": 0.438,
+   "median_aff_occupied": -22.367,
+   "median_aff_unoccupied": -17.725,
+   "conc": 399,
+   "n_sites_modal": 28
+  },
+  "NsrR": {
+   "n_matches": 462395,
+   "n_occupied": 288,
+   "occupancy_rate": 0.00062,
+   "auroc_within": 0.457,
+   "median_aff_occupied": -5.159,
+   "median_aff_unoccupied": -4.484,
+   "conc": 357,
+   "n_sites_modal": 38
+  },
+  "OmpR": {
+   "n_matches": 535684,
+   "n_occupied": 12183,
+   "occupancy_rate": 0.02274,
+   "auroc_within": 0.415,
+   "median_aff_occupied": -7.902,
+   "median_aff_unoccupied": -5.617,
+   "conc": 854,
+   "n_sites_modal": 58
+  },
+  "TyrR": {
+   "n_matches": 516928,
+   "n_occupied": 420,
+   "occupancy_rate": 0.00081,
+   "auroc_within": 0.443,
+   "median_aff_occupied": -8.628,
+   "median_aff_unoccupied": -7.11,
+   "conc": 109,
+   "n_sites_modal": 22
+  }
+ },
+ "note": "正集=ChIP 峰 ±200bp (独立于 RegulonDB 策展); 歧义=策展但无峰的匹配排除; 负集=既无峰又非策展的 PWM 匹配 (≥65% 阈值); 浓度=Taniguchi YFP 拷贝数",
+ "per_tf_sorted": [
+  {
+   "tf": "Fur",
+   "conc": 2043,
+   "rate": 0.09577
+  },
+  {
+   "tf": "OmpR",
+   "conc": 854,
+   "rate": 0.02274
+  },
+  {
+   "tf": "BasR",
+   "conc": 692,
+   "rate": 0.00175
+  },
+  {
+   "tf": "NagC",
+   "conc": 399,
+   "rate": 0.00267
+  },
+  {
+   "tf": "NsrR",
+   "conc": 357,
+   "rate": 0.00062
+  },
+  {
+   "tf": "ArgP",
+   "conc": 353,
+   "rate": 0.01799
+  },
+  {
+   "tf": "CpxR",
+   "conc": 351,
+   "rate": 0.00304
+  },
+  {
+   "tf": "CsgD",
+   "conc": 247,
+   "rate": 0.05383
+  },
+  {
+   "tf": "TyrR",
+   "conc": 109,
+   "rate": 0.00081
+  },
+  {
+   "tf": "MelR",
+   "conc": 7.11,
+   "rate": 0.00575
+  }
+ ],
+ "reading": {
+  "方向读数": "T1 +0.236(正)、T2 −0.309(负)、T3 +0.0035(正)——三读数方向全部与框架预测一致",
+  "显著性": "n=10 均不显著 (p<0.05 需 rho≥0.65)——方向一致证据弱, 既不确认也不证伪",
+  "亮点": "Fur(最高拷贝 2043)占位率 0.096 = 其余 TF 均值的 ~10 倍——浓度钉住占位率的极值例证",
+  "design_limit": "退化 PWM 在 65% 阈值产生数十万匹配 (负池 491 万)——强形式下轮候选: 提高阈值至 80%/收紧匹配数, 或用信息含量加权 PWM"
+ }
+}

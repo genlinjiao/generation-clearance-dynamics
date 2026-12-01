@@ -1,0 +1,141 @@
+{
+ "eligible": [
+  [
+   "ArgP",
+   1,
+   23,
+   353
+  ],
+  [
+   "BasR",
+   1,
+   14,
+   692
+  ],
+  [
+   "CpxR",
+   1,
+   163,
+   351
+  ],
+  [
+   "CsgD",
+   1,
+   37,
+   247
+  ],
+  [
+   "CysB",
+   1,
+   20,
+   487
+  ],
+  [
+   "Fur",
+   3,
+   287,
+   2043
+  ],
+  [
+   "MelR",
+   1,
+   11,
+   7
+  ],
+  [
+   "NagC",
+   1,
+   30,
+   399
+  ],
+  [
+   "NsrR",
+   1,
+   47,
+   357
+  ],
+  [
+   "OmpR",
+   2,
+   64,
+   854
+  ],
+  [
+   "TyrR",
+   1,
+   22,
+   109
+  ]
+ ],
+ "tf_datasets": {
+  "Fur": [
+   "RHTECOLIBSD00226",
+   "RHTECOLIBSD00227",
+   "RHTECOLIBSD00228"
+  ],
+  "OmpR": [
+   "RHTECOLIBSD00238",
+   "RHTECOLIBSD00482"
+  ],
+  "ArgP": [
+   "RHTECOLIBSD00421"
+  ],
+  "AsnC": [
+   "RHTECOLIBSD00425"
+  ],
+  "BasR": [
+   "RHTECOLIBSD00426"
+  ],
+  "CpxR": [
+   "RHTECOLIBSD00430"
+  ],
+  "CsgD": [
+   "RHTECOLIBSD00431"
+  ],
+  "CysB": [
+   "RHTECOLIBSD00435"
+  ],
+  "FabR": [
+   "RHTECOLIBSD00445"
+  ],
+  "MelR": [
+   "RHTECOLIBSD00469"
+  ],
+  "MlrA": [
+   "RHTECOLIBSD00472"
+  ],
+  "MraZ": [
+   "RHTECOLIBSD00475"
+  ],
+  "NagC": [
+   "RHTECOLIBSD00477"
+  ],
+  "NsrR": [
+   "RHTECOLIBSD00481"
+  ],
+  "PaaX": [
+   "RHTECOLIBSD00483"
+  ],
+  "TyrR": [
+   "RHTECOLIBSD00502"
+  ],
+  "UlaR": [
+   "RHTECOLIBSD00504"
+  ],
+  "UvrY": [
+   "RHTECOLIBSD00505"
+  ],
+  "YafC": [
+   "RHTECOLIBSD00507"
+  ],
+  "BluR": [
+   "RHTECOLIBSD00514"
+  ],
+  "YhaJ": [
+   "RHTECOLIBSD00537"
+  ],
+  "FrlR": [
+   "RHTECOLIBSD00539"
+  ]
+ }
+}

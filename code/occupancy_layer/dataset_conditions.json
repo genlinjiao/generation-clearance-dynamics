@@ -1,0 +1,122 @@
+{
+ "RHTECOLIBSD00225": {
+  "tf": "DNA-binding transcriptional dual regulator FNR",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "N2 95% and CO2 5%",
+  "phase": "mid exponential phase",
+  "supp": "glucose 0.2%",
+  "od": "OD600 of 0.3",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00226": {
+  "tf": "DNA-binding transcriptional dual regulator Fur",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "70% N2, 5% CO2, and O2 25%",
+  "phase": "mid exponential phase",
+  "supp": "glucose 0.2%; iron(2+) sulfate (anhydrous) 10 µM",
+  "od": "OD600 from 0.3 to 0.35",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00227": {
+  "tf": "DNA-binding transcriptional dual regulator Fur",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "N2 95% and CO2 5%",
+  "phase": "mid exponential phase",
+  "supp": "glucose 0.2%; iron(2+) sulfate (anhydrous) 10 µM",
+  "od": "OD600 from 0.3 to 0.35",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00228": {
+  "tf": "DNA-binding transcriptional dual regulator Fur",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "N2 95% and CO2 5%",
+  "phase": "mid exponential phase",
+  "supp": "glucose 0.2%; iron(2+) sulfate (anhydrous) 1.0 µM",
+  "od": "OD600 from 0.3 to 0.35",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00229": {
+  "tf": "DNA-binding transcriptional dual regulator H-NS",
+  "cond": "",
+  "medium": "LB medium, Luria-NaCl 0.5% ",
+  "aeration": "aerobic",
+  "phase": "early exponential phase",
+  "supp": "",
+  "od": "",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00230": {
+  "tf": "DNA-binding transcriptional dual regulator H-NS",
+  "cond": "",
+  "medium": "LB medium, Luria-NaCl 0.5% ",
+  "aeration": "aerobic",
+  "phase": "mid exponential phase",
+  "supp": "",
+  "od": "",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00239": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "exponential phase",
+  "supp": "glycerol 0.2%; leucine 0.2%; isoleucine 0.2%; valine 0.2% ",
+  "od": "OD600 from 0.15 to 0.25",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00240": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "transition point",
+  "supp": "glycerol 0.2%; leucine 0.2%; isoleucine 0.2%; valine 0.2% ",
+  "od": "OD600 from 1.8 to 2.2",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00241": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "stationary phase",
+  "supp": "glycerol 0.2%; leucine 0.2%; isoleucine 0.2%; valine 0.2% ",
+  "od": "",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00243": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "transition point",
+  "supp": "glycerol 0.4%; ACGU; EZ",
+  "od": "OD600 from 2.3 to 2.7",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00246": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "transition point",
+  "supp": "glycerol 0.2%",
+  "od": "OD600 from 1.8 to 2.2",
+  "temp": "37 °C"
+ },
+ "RHTECOLIBSD00247": {
+  "tf": "DNA-binding transcriptional dual regulator Lrp",
+  "cond": "",
+  "medium": "MOPS minimal medium",
+  "aeration": "",
+  "phase": "stationary phase",
+  "supp": "glycerol 0.2%",
+  "od": "",
+  "temp": "37 °C"
+ }
+}

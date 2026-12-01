@@ -1,0 +1,3071 @@
+{
+ "RHTECOLIBSD00023": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AcrR"
+  ]
+ },
+ "RHTECOLIBSD00024": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AgaR"
+  ]
+ },
+ "RHTECOLIBSD00025": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AllR"
+  ]
+ },
+ "RHTECOLIBSD00026": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator AllS"
+  ]
+ },
+ "RHTECOLIBSD00027": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AlsR"
+  ]
+ },
+ "RHTECOLIBSD00028": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArcA"
+  ]
+ },
+ "RHTECOLIBSD00029": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgP"
+  ]
+ },
+ "RHTECOLIBSD00030": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor ArsR"
+  ]
+ },
+ "RHTECOLIBSD00031": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AscG"
+  ]
+ },
+ "RHTECOLIBSD00032": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BasR"
+  ]
+ },
+ "RHTECOLIBSD00033": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor BluR"
+  ]
+ },
+ "RHTECOLIBSD00034": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator CadC"
+  ]
+ },
+ "RHTECOLIBSD00035": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator CdaR"
+  ]
+ },
+ "RHTECOLIBSD00036": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CecR"
+  ]
+ },
+ "RHTECOLIBSD00037": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA binding transcriptional dual regulator ChbR"
+  ]
+ },
+ "RHTECOLIBSD00038": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CpxR"
+  ]
+ },
+ "RHTECOLIBSD00039": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00040": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CsgD"
+  ]
+ },
+ "RHTECOLIBSD00041": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor GlaR"
+  ]
+ },
+ "RHTECOLIBSD00042": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "cold shock protein CspA"
+  ]
+ },
+ "RHTECOLIBSD00043": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator CusR"
+  ]
+ },
+ "RHTECOLIBSD00044": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CynR"
+  ]
+ },
+ "RHTECOLIBSD00045": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CysB"
+  ]
+ },
+ "RHTECOLIBSD00046": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "CytR"
+  ]
+ },
+ "RHTECOLIBSD00047": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor DeoR"
+  ]
+ },
+ "RHTECOLIBSD00048": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DhaR"
+  ]
+ },
+ "RHTECOLIBSD00049": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DicA"
+  ]
+ },
+ "RHTECOLIBSD00050": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "chromosomal replication initiator protein DnaA"
+  ]
+ },
+ "RHTECOLIBSD00051": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DpiA"
+  ]
+ },
+ "RHTECOLIBSD00052": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DsdC"
+  ]
+ },
+ "RHTECOLIBSD00053": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor ExuR"
+  ]
+ },
+ "RHTECOLIBSD00054": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator FadR"
+  ]
+ },
+ "RHTECOLIBSD00055": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator FhlA"
+  ]
+ },
+ "RHTECOLIBSD00056": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00057": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator FucR"
+  ]
+ },
+ "RHTECOLIBSD00058": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GcvA"
+  ]
+ },
+ "RHTECOLIBSD00059": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NtrC"
+  ]
+ },
+ "RHTECOLIBSD00060": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator GlrR"
+  ]
+ },
+ "RHTECOLIBSD00061": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor GntR"
+  ]
+ },
+ "RHTECOLIBSD00062": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "antitoxin/DNA-binding transcriptional repressor HigA"
+  ]
+ },
+ "RHTECOLIBSD00063": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "antitoxin/DNA-binding transcriptional repressor HipB"
+  ]
+ },
+ "RHTECOLIBSD00064": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00065": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator HyfR"
+  ]
+ },
+ "RHTECOLIBSD00066": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HypT"
+  ]
+ },
+ "RHTECOLIBSD00067": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor IclR"
+  ]
+ },
+ "RHTECOLIBSD00068": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IlvY"
+  ]
+ },
+ "RHTECOLIBSD00069": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IscR"
+  ]
+ },
+ "RHTECOLIBSD00070": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor KdgR"
+  ]
+ },
+ "RHTECOLIBSD00071": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator KdpE"
+  ]
+ },
+ "RHTECOLIBSD00072": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor LacI"
+  ]
+ },
+ "RHTECOLIBSD00073": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor LexA"
+  ]
+ },
+ "RHTECOLIBSD00074": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LldR"
+  ]
+ },
+ "RHTECOLIBSD00075": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LrhA"
+  ]
+ },
+ "RHTECOLIBSD00076": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00077": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LysR"
+  ]
+ },
+ "RHTECOLIBSD00078": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MalI"
+  ]
+ },
+ "RHTECOLIBSD00079": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator McbR"
+  ]
+ },
+ "RHTECOLIBSD00080": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MelR"
+  ]
+ },
+ "RHTECOLIBSD00081": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MetJ"
+  ]
+ },
+ "RHTECOLIBSD00082": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MetR"
+  ]
+ },
+ "RHTECOLIBSD00083": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor Mlc"
+  ]
+ },
+ "RHTECOLIBSD00084": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MngR"
+  ]
+ },
+ "RHTECOLIBSD00085": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MntR"
+  ]
+ },
+ "RHTECOLIBSD00086": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "antitoxin of the MqsRA TA system / DNA-binding transcriptional repressor MqsA"
+  ]
+ },
+ "RHTECOLIBSD00087": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MraZ"
+  ]
+ },
+ "RHTECOLIBSD00088": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MurR"
+  ]
+ },
+ "RHTECOLIBSD00089": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor/NMN adenylyltransferase NadR"
+  ]
+ },
+ "RHTECOLIBSD00090": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NagC"
+  ]
+ },
+ "RHTECOLIBSD00091": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NanR"
+  ]
+ },
+ "RHTECOLIBSD00092": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NarL"
+  ]
+ },
+ "RHTECOLIBSD00093": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator NhaR"
+  ]
+ },
+ "RHTECOLIBSD00094": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor NimR"
+  ]
+ },
+ "RHTECOLIBSD00095": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator NsrR"
+  ]
+ },
+ "RHTECOLIBSD00096": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OmpR"
+  ]
+ },
+ "RHTECOLIBSD00097": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OxyR"
+  ]
+ },
+ "RHTECOLIBSD00098": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PaaX"
+  ]
+ },
+ "RHTECOLIBSD00099": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator/c-di-GMP phosphodiesterase PdeL"
+  ]
+ },
+ "RHTECOLIBSD00100": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PdhR"
+  ]
+ },
+ "RHTECOLIBSD00101": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PgrR"
+  ]
+ },
+ "RHTECOLIBSD00102": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PhoB"
+  ]
+ },
+ "RHTECOLIBSD00103": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PspF"
+  ]
+ },
+ "RHTECOLIBSD00104": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PurR"
+  ]
+ },
+ "RHTECOLIBSD00105": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator RbsR"
+  ]
+ },
+ "RHTECOLIBSD00106": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA binding transcriptional dual regulator RcdA"
+  ]
+ },
+ "RHTECOLIBSD00107": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor RcnR"
+  ]
+ },
+ "RHTECOLIBSD00108": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Rob"
+  ]
+ },
+ "RHTECOLIBSD00109": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator RtcR"
+  ]
+ },
+ "RHTECOLIBSD00110": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator RutR"
+  ]
+ },
+ "RHTECOLIBSD00111": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SgrR"
+  ]
+ },
+ "RHTECOLIBSD00112": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SlyA"
+  ]
+ },
+ "RHTECOLIBSD00113": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor SrlR"
+  ]
+ },
+ "RHTECOLIBSD00114": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity"
+  ]
+ },
+ "RHTECOLIBSD00115": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TorR"
+  ]
+ },
+ "RHTECOLIBSD00116": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor TreR"
+  ]
+ },
+ "RHTECOLIBSD00117": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator Dan"
+  ]
+ },
+ "RHTECOLIBSD00118": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TyrR"
+  ]
+ },
+ "RHTECOLIBSD00119": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UidR"
+  ]
+ },
+ "RHTECOLIBSD00120": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UlaR"
+  ]
+ },
+ "RHTECOLIBSD00121": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YdeO"
+  ]
+ },
+ "RHTECOLIBSD00122": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00123": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YebK"
+  ]
+ },
+ "RHTECOLIBSD00124": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YhaJ"
+  ]
+ },
+ "RHTECOLIBSD00125": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PlaR"
+  ]
+ },
+ "RHTECOLIBSD00126": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YjjQ"
+  ]
+ },
+ "RHTECOLIBSD00127": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YqhC"
+  ]
+ },
+ "RHTECOLIBSD00128": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator ZraR"
+  ]
+ },
+ "RHTECOLIBSD00129": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor Zur"
+  ]
+ },
+ "RHTECOLIBSD00130": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator BaeR"
+  ]
+ },
+ "RHTECOLIBSD00131": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CpxR"
+  ]
+ },
+ "RHTECOLIBSD00132": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00133": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00134": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00135": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00136": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00137": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00138": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator GadE"
+  ]
+ },
+ "RHTECOLIBSD00139": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GadW"
+  ]
+ },
+ "RHTECOLIBSD00140": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GadX"
+  ]
+ },
+ "RHTECOLIBSD00141": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator KdpE"
+  ]
+ },
+ "RHTECOLIBSD00142": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PhoB"
+  ]
+ },
+ "RHTECOLIBSD00143": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator DecR"
+  ]
+ },
+ "RHTECOLIBSD00144": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00145": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YdcI"
+  ]
+ },
+ "RHTECOLIBSD00146": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YdcI"
+  ]
+ },
+ "RHTECOLIBSD00147": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YdcI"
+  ]
+ },
+ "RHTECOLIBSD00148": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00149": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00150": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00151": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YieP"
+  ]
+ },
+ "RHTECOLIBSD00152": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00153": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CsqR"
+  ]
+ },
+ "RHTECOLIBSD00154": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00155": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00156": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00157": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00158": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00159": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YqhC"
+  ]
+ },
+ "RHTECOLIBSD00160": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator ZraR"
+  ]
+ },
+ "RHTECOLIBSD00161": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00162": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00163": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00164": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00165": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HU"
+  ]
+ },
+ "RHTECOLIBSD00166": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HU"
+  ]
+ },
+ "RHTECOLIBSD00167": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HU"
+  ]
+ },
+ "RHTECOLIBSD00168": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HU"
+  ]
+ },
+ "RHTECOLIBSD00169": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Rob"
+  ]
+ },
+ "RHTECOLIBSD00170": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Rob"
+  ]
+ },
+ "RHTECOLIBSD00171": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity"
+  ]
+ },
+ "RHTECOLIBSD00172": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity"
+  ]
+ },
+ "RHTECOLIBSD00173": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NarL"
+  ]
+ },
+ "RHTECOLIBSD00174": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PuuR"
+  ]
+ },
+ "RHTECOLIBSD00175": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgR"
+  ]
+ },
+ "RHTECOLIBSD00176": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OmpR"
+  ]
+ },
+ "RHTECOLIBSD00177": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OxyR",
+   "DNA-binding transcriptional activator YiaU",
+   "DNA-binding transcriptional repressor Mlc",
+   "DNA-binding transcriptional dual regulator Nac",
+   "DNA-binding transcriptional repressor YcjW"
+  ]
+ },
+ "RHTECOLIBSD00178": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator YgaV",
+   "DNA-binding transcriptional dual regulator TyrR",
+   "DNA-binding transcriptional dual regulator NtrC",
+   "DNA-binding transcriptional dual regulator ArgR",
+   "DNA-binding transcriptional repressor PurR",
+   "DNA-binding transcriptional dual regulator PdhR",
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00179": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity",
+   "DLP12 prophage; DNA-binding transcriptional activator AppY",
+   "DNA-binding transcriptional repressor LsrR",
+   "DNA-binding transcriptional repressor YgbI"
+  ]
+ },
+ "RHTECOLIBSD00180": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxS",
+   "DNA-binding transcriptional dual regulator YfeC",
+   "DNA-binding transcriptional regulator YdiP",
+   "DNA-binding transcriptional dual regulator ArgP",
+   "DNA-binding transcriptional activator GadE"
+  ]
+ },
+ "RHTECOLIBSD00181": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YqhC",
+   "DNA-binding transcriptional dual regulator Rob",
+   "DNA-binding transcriptional dual regulator YciT",
+   "DNA-binding transcriptional dual regulator GadX"
+  ]
+ },
+ "RHTECOLIBSD00182": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YidZ",
+   "DNA-binding transcriptional dual regulator ArcA"
+  ]
+ },
+ "RHTECOLIBSD00183": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YebK"
+  ]
+ },
+ "RHTECOLIBSD00184": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArcA"
+  ]
+ },
+ "RHTECOLIBSD00185": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YidZ"
+  ]
+ },
+ "RHTECOLIBSD00186": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YcjW"
+  ]
+ },
+ "RHTECOLIBSD00187": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SutR"
+  ]
+ },
+ "RHTECOLIBSD00188": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YfeC"
+  ]
+ },
+ "RHTECOLIBSD00189": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YciT"
+  ]
+ },
+ "RHTECOLIBSD00190": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00191": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator PunR"
+  ]
+ },
+ "RHTECOLIBSD00192": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00193": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YebK"
+  ]
+ },
+ "RHTECOLIBSD00194": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00195": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HprR"
+  ]
+ },
+ "RHTECOLIBSD00196": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YiaU"
+  ]
+ },
+ "RHTECOLIBSD00197": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00198": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00199": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator YgaV"
+  ]
+ },
+ "RHTECOLIBSD00200": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator YdiP"
+  ]
+ },
+ "RHTECOLIBSD00201": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00202": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor NimR"
+  ]
+ },
+ "RHTECOLIBSD00203": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00204": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00205": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00206": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor ComR"
+  ]
+ },
+ "RHTECOLIBSD00207": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00208": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BtsR"
+  ]
+ },
+ "RHTECOLIBSD00209": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00210": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00211": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor YgbI"
+  ]
+ },
+ "RHTECOLIBSD00212": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00213": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator YafC"
+  ]
+ },
+ "RHTECOLIBSD00214": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CecR"
+  ]
+ },
+ "RHTECOLIBSD00215": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YeiE"
+  ]
+ },
+ "RHTECOLIBSD00216": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PlaR"
+  ]
+ },
+ "RHTECOLIBSD00217": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "CP4-6 prophage; DNA-binding transcriptional repressor XynR"
+  ]
+ },
+ "RHTECOLIBSD00218": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator UvrY"
+  ]
+ },
+ "RHTECOLIBSD00219": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OxyR"
+  ]
+ },
+ "RHTECOLIBSD00220": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxR"
+  ]
+ },
+ "RHTECOLIBSD00221": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxS"
+  ]
+ },
+ "RHTECOLIBSD00222": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00223": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00224": {
+  "peaks_in_dataset": 599,
+  "objects": [
+   "DNA-binding transcriptional repressor GlaR"
+  ]
+ },
+ "RHTECOLIBSD00225": {
+  "peaks_in_dataset": 157,
+  "objects": [
+   "DNA-binding transcriptional dual regulator FNR"
+  ]
+ },
+ "RHTECOLIBSD00226": {
+  "peaks_in_dataset": 455,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00227": {
+  "peaks_in_dataset": 385,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00228": {
+  "peaks_in_dataset": 906,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00229": {
+  "peaks_in_dataset": 564,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00230": {
+  "peaks_in_dataset": 627,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00231": {
+  "peaks_in_dataset": 657,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00232": {
+  "peaks_in_dataset": 701,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00233": {
+  "peaks_in_dataset": 510,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00234": {
+  "peaks_in_dataset": 791,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00235": {
+  "peaks_in_dataset": 499,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Nac"
+  ]
+ },
+ "RHTECOLIBSD00236": {
+  "peaks_in_dataset": 526,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NtrC"
+  ]
+ },
+ "RHTECOLIBSD00237": {
+  "peaks_in_dataset": 319,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NtrC"
+  ]
+ },
+ "RHTECOLIBSD00238": {
+  "peaks_in_dataset": 136,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OmpR"
+  ]
+ },
+ "RHTECOLIBSD00239": {
+  "peaks_in_dataset": 23,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00240": {
+  "peaks_in_dataset": 766,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00241": {
+  "peaks_in_dataset": 993,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00242": {
+  "peaks_in_dataset": 205,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00243": {
+  "peaks_in_dataset": 544,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00244": {
+  "peaks_in_dataset": 305,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00245": {
+  "peaks_in_dataset": 466,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00246": {
+  "peaks_in_dataset": 889,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00247": {
+  "peaks_in_dataset": 976,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00248": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator ZraR"
+  ]
+ },
+ "RHTECOLIBSD00249": {
+  "peaks_in_dataset": 35,
+  "objects": [
+   "FlhDC DNA-binding transcriptional dual regulator"
+  ]
+ },
+ "RHTECOLIBSD00250": {
+  "peaks_in_dataset": 12,
+  "objects": [
+   "FlhDC DNA-binding transcriptional dual regulator"
+  ]
+ },
+ "RHTECOLIBSD00251": {
+  "peaks_in_dataset": 25,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PhoB"
+  ]
+ },
+ "RHTECOLIBSD00252": {
+  "peaks_in_dataset": 96,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PhoB"
+  ]
+ },
+ "RHTECOLIBSD00253": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator AaeR"
+  ]
+ },
+ "RHTECOLIBSD00254": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator AaeR"
+  ]
+ },
+ "RHTECOLIBSD00255": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AlsR"
+  ]
+ },
+ "RHTECOLIBSD00256": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArcA"
+  ]
+ },
+ "RHTECOLIBSD00257": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgP"
+  ]
+ },
+ "RHTECOLIBSD00258": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgP"
+  ]
+ },
+ "RHTECOLIBSD00259": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgP"
+  ]
+ },
+ "RHTECOLIBSD00260": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgR"
+  ]
+ },
+ "RHTECOLIBSD00261": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor AscG"
+  ]
+ },
+ "RHTECOLIBSD00262": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator AsnC"
+  ]
+ },
+ "RHTECOLIBSD00263": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BasR"
+  ]
+ },
+ "RHTECOLIBSD00264": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BasR"
+  ]
+ },
+ "RHTECOLIBSD00265": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00266": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor BetI"
+  ]
+ },
+ "RHTECOLIBSD00267": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor BetI"
+  ]
+ },
+ "RHTECOLIBSD00268": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BtsR"
+  ]
+ },
+ "RHTECOLIBSD00269": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CecR"
+  ]
+ },
+ "RHTECOLIBSD00270": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor ComR"
+  ]
+ },
+ "RHTECOLIBSD00271": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00272": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator Cra"
+  ]
+ },
+ "RHTECOLIBSD00273": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator CreB"
+  ]
+ },
+ "RHTECOLIBSD00274": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CRP"
+  ]
+ },
+ "RHTECOLIBSD00275": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CRP"
+  ]
+ },
+ "RHTECOLIBSD00276": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CsqR"
+  ]
+ },
+ "RHTECOLIBSD00277": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator CusR"
+  ]
+ },
+ "RHTECOLIBSD00278": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator CusR"
+  ]
+ },
+ "RHTECOLIBSD00279": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CynR"
+  ]
+ },
+ "RHTECOLIBSD00280": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CynR"
+  ]
+ },
+ "RHTECOLIBSD00281": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "CytR"
+  ]
+ },
+ "RHTECOLIBSD00282": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator Dan"
+  ]
+ },
+ "RHTECOLIBSD00283": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator DcuR"
+  ]
+ },
+ "RHTECOLIBSD00284": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator DecR"
+  ]
+ },
+ "RHTECOLIBSD00285": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor DeoR"
+  ]
+ },
+ "RHTECOLIBSD00286": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DhaR"
+  ]
+ },
+ "RHTECOLIBSD00287": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DicA"
+  ]
+ },
+ "RHTECOLIBSD00288": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DpiA"
+  ]
+ },
+ "RHTECOLIBSD00289": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00290": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DsdC"
+  ]
+ },
+ "RHTECOLIBSD00291": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DsdC"
+  ]
+ },
+ "RHTECOLIBSD00292": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor EbgR"
+  ]
+ },
+ "RHTECOLIBSD00293": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator EvgA"
+  ]
+ },
+ "RHTECOLIBSD00294": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator EvgA"
+  ]
+ },
+ "RHTECOLIBSD00295": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor ExuR"
+  ]
+ },
+ "RHTECOLIBSD00296": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fis"
+  ]
+ },
+ "RHTECOLIBSD00297": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator FhlA"
+  ]
+ },
+ "RHTECOLIBSD00298": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator FhlA"
+  ]
+ },
+ "RHTECOLIBSD00299": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator FrlR"
+  ]
+ },
+ "RHTECOLIBSD00300": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Fur"
+  ]
+ },
+ "RHTECOLIBSD00301": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GalR"
+  ]
+ },
+ "RHTECOLIBSD00302": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HcaR"
+  ]
+ },
+ "RHTECOLIBSD00303": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HdfR"
+  ]
+ },
+ "RHTECOLIBSD00304": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00305": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "antitoxin/DNA-binding transcriptional repressor HipB"
+  ]
+ },
+ "RHTECOLIBSD00306": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00307": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator H-NS"
+  ]
+ },
+ "RHTECOLIBSD00308": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HprR"
+  ]
+ },
+ "RHTECOLIBSD00309": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HU"
+  ]
+ },
+ "RHTECOLIBSD00310": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HypT"
+  ]
+ },
+ "RHTECOLIBSD00311": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor IclR"
+  ]
+ },
+ "RHTECOLIBSD00312": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IHF"
+  ]
+ },
+ "RHTECOLIBSD00313": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IlvY"
+  ]
+ },
+ "RHTECOLIBSD00314": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IlvY"
+  ]
+ },
+ "RHTECOLIBSD00315": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator KdpE"
+  ]
+ },
+ "RHTECOLIBSD00316": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator KdpE"
+  ]
+ },
+ "RHTECOLIBSD00317": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00318": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor LacI"
+  ]
+ },
+ "RHTECOLIBSD00319": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LeuO"
+  ]
+ },
+ "RHTECOLIBSD00320": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LldR"
+  ]
+ },
+ "RHTECOLIBSD00321": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LldR"
+  ]
+ },
+ "RHTECOLIBSD00322": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LrhA"
+  ]
+ },
+ "RHTECOLIBSD00323": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00324": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Lrp"
+  ]
+ },
+ "RHTECOLIBSD00325": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MalI"
+  ]
+ },
+ "RHTECOLIBSD00326": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MalI"
+  ]
+ },
+ "RHTECOLIBSD00327": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MarR"
+  ]
+ },
+ "RHTECOLIBSD00328": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor MarR"
+  ]
+ },
+ "RHTECOLIBSD00329": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor Mlc"
+  ]
+ },
+ "RHTECOLIBSD00330": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator MlrA"
+  ]
+ },
+ "RHTECOLIBSD00331": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MntR"
+  ]
+ },
+ "RHTECOLIBSD00332": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MntR"
+  ]
+ },
+ "RHTECOLIBSD00333": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ModE"
+  ]
+ },
+ "RHTECOLIBSD00334": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ModE"
+  ]
+ },
+ "RHTECOLIBSD00335": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor/NMN adenylyltransferase NadR"
+  ]
+ },
+ "RHTECOLIBSD00336": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor/NMN adenylyltransferase NadR"
+  ]
+ },
+ "RHTECOLIBSD00337": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NanR"
+  ]
+ },
+ "RHTECOLIBSD00338": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NanR"
+  ]
+ },
+ "RHTECOLIBSD00339": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator NhaR"
+  ]
+ },
+ "RHTECOLIBSD00340": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator NhaR"
+  ]
+ },
+ "RHTECOLIBSD00341": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor NimR"
+  ]
+ },
+ "RHTECOLIBSD00342": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NorR"
+  ]
+ },
+ "RHTECOLIBSD00343": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NtrC"
+  ]
+ },
+ "RHTECOLIBSD00344": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OmpR"
+  ]
+ },
+ "RHTECOLIBSD00345": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OxyR"
+  ]
+ },
+ "RHTECOLIBSD00346": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator/c-di-GMP phosphodiesterase PdeL"
+  ]
+ },
+ "RHTECOLIBSD00347": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator/c-di-GMP phosphodiesterase PdeL"
+  ]
+ },
+ "RHTECOLIBSD00348": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PdhR"
+  ]
+ },
+ "RHTECOLIBSD00349": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PdhR"
+  ]
+ },
+ "RHTECOLIBSD00350": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "aminopeptidase A/I"
+  ]
+ },
+ "RHTECOLIBSD00351": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PgrR"
+  ]
+ },
+ "RHTECOLIBSD00352": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00353": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PhoB"
+  ]
+ },
+ "RHTECOLIBSD00354": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor PlaR"
+  ]
+ },
+ "RHTECOLIBSD00355": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PspF"
+  ]
+ },
+ "RHTECOLIBSD00356": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "fused DNA-binding transcriptional repressor / proline dehydrogenase / 1-pyrroline-5-carboxylate dehydrogenase PutA"
+  ]
+ },
+ "RHTECOLIBSD00357": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "fused DNA-binding transcriptional repressor / proline dehydrogenase / 1-pyrroline-5-carboxylate dehydrogenase PutA"
+  ]
+ },
+ "RHTECOLIBSD00358": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator PyrR"
+  ]
+ },
+ "RHTECOLIBSD00359": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator PyrR"
+  ]
+ },
+ "RHTECOLIBSD00360": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator QseB"
+  ]
+ },
+ "RHTECOLIBSD00361": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator QseB"
+  ]
+ },
+ "RHTECOLIBSD00362": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator RbsR"
+  ]
+ },
+ "RHTECOLIBSD00363": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator RbsR"
+  ]
+ },
+ "RHTECOLIBSD00364": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA binding transcriptional dual regulator RcdA"
+  ]
+ },
+ "RHTECOLIBSD00365": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator RclR"
+  ]
+ },
+ "RHTECOLIBSD00366": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator RcsB"
+  ]
+ },
+ "RHTECOLIBSD00367": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Rob"
+  ]
+ },
+ "RHTECOLIBSD00368": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00369": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator RutR"
+  ]
+ },
+ "RHTECOLIBSD00370": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00371": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00372": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00373": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00374": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SdiA"
+  ]
+ },
+ "RHTECOLIBSD00375": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00376": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00377": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00378": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxR"
+  ]
+ },
+ "RHTECOLIBSD00379": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxR"
+  ]
+ },
+ "RHTECOLIBSD00380": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxS"
+  ]
+ },
+ "RHTECOLIBSD00381": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SoxS"
+  ]
+ },
+ "RHTECOLIBSD00382": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor SrlR"
+  ]
+ },
+ "RHTECOLIBSD00383": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity"
+  ]
+ },
+ "RHTECOLIBSD00384": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SutR"
+  ]
+ },
+ "RHTECOLIBSD00385": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TorR"
+  ]
+ },
+ "RHTECOLIBSD00386": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TorR"
+  ]
+ },
+ "RHTECOLIBSD00387": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor TreR"
+  ]
+ },
+ "RHTECOLIBSD00388": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor TreR"
+  ]
+ },
+ "RHTECOLIBSD00389": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UidR"
+  ]
+ },
+ "RHTECOLIBSD00390": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UlaR"
+  ]
+ },
+ "RHTECOLIBSD00391": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UlaR"
+  ]
+ },
+ "RHTECOLIBSD00392": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator UvrY"
+  ]
+ },
+ "RHTECOLIBSD00393": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator UvrY"
+  ]
+ },
+ "RHTECOLIBSD00394": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UxuR"
+  ]
+ },
+ "RHTECOLIBSD00395": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor UxuR"
+  ]
+ },
+ "RHTECOLIBSD00396": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "CP4-6 prophage; DNA-binding transcriptional repressor XynR"
+  ]
+ },
+ "RHTECOLIBSD00397": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00398": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00399": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YciT"
+  ]
+ },
+ "RHTECOLIBSD00400": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00401": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional regulator GgaR"
+  ]
+ },
+ "RHTECOLIBSD00402": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00403": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00404": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00405": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00406": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00407": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YiaU"
+  ]
+ },
+ "RHTECOLIBSD00408": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YidZ"
+  ]
+ },
+ "RHTECOLIBSD00409": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00410": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00411": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00412": {
+  "peaks_in_dataset": null,
+  "objects": []
+ },
+ "RHTECOLIBSD00413": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator YqhC"
+  ]
+ },
+ "RHTECOLIBSD00414": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional activator ZraR"
+  ]
+ },
+ "RHTECOLIBSD00415": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor Zur"
+  ]
+ },
+ "RHTECOLIBSD00416": {
+  "peaks_in_dataset": null,
+  "objects": [
+   "DNA-binding transcriptional repressor Zur"
+  ]
+ },
+ "RHTECOLIBSD00417": {
+  "peaks_in_dataset": 69,
+  "objects": [
+   "DNA-binding transcriptional activator AaeR"
+  ]
+ },
+ "RHTECOLIBSD00418": {
+  "peaks_in_dataset": 8,
+  "objects": [
+   "DNA-binding transcriptional repressor AgaR"
+  ]
+ },
+ "RHTECOLIBSD00419": {
+  "peaks_in_dataset": 101,
+  "objects": [
+   "DNA-binding transcriptional repressor AllR"
+  ]
+ },
+ "RHTECOLIBSD00420": {
+  "peaks_in_dataset": 37,
+  "objects": [
+   "DNA-binding transcriptional activator AllS"
+  ]
+ },
+ "RHTECOLIBSD00421": {
+  "peaks_in_dataset": 113,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgP"
+  ]
+ },
+ "RHTECOLIBSD00422": {
+  "peaks_in_dataset": 30,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ArgR"
+  ]
+ },
+ "RHTECOLIBSD00423": {
+  "peaks_in_dataset": 65,
+  "objects": [
+   "DNA-binding transcriptional repressor ArsR"
+  ]
+ },
+ "RHTECOLIBSD00424": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor AscG"
+  ]
+ },
+ "RHTECOLIBSD00425": {
+  "peaks_in_dataset": 7,
+  "objects": [
+   "DNA-binding transcriptional dual regulator AsnC"
+  ]
+ },
+ "RHTECOLIBSD00426": {
+  "peaks_in_dataset": 8,
+  "objects": [
+   "DNA-binding transcriptional dual regulator BasR"
+  ]
+ },
+ "RHTECOLIBSD00427": {
+  "peaks_in_dataset": 18,
+  "objects": [
+   "DNA-binding transcriptional repressor BetI"
+  ]
+ },
+ "RHTECOLIBSD00428": {
+  "peaks_in_dataset": 27,
+  "objects": [
+   "DNA-binding transcriptional activator CadC"
+  ]
+ },
+ "RHTECOLIBSD00429": {
+  "peaks_in_dataset": 18,
+  "objects": [
+   "DNA-binding transcriptional activator Cbl"
+  ]
+ },
+ "RHTECOLIBSD00430": {
+  "peaks_in_dataset": 21,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CpxR"
+  ]
+ },
+ "RHTECOLIBSD00431": {
+  "peaks_in_dataset": 397,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CsgD"
+  ]
+ },
+ "RHTECOLIBSD00432": {
+  "peaks_in_dataset": 87,
+  "objects": [
+   "DNA-binding transcriptional repressor GlaR"
+  ]
+ },
+ "RHTECOLIBSD00433": {
+  "peaks_in_dataset": 4,
+  "objects": [
+   "DNA-binding transcriptional activator CusR"
+  ]
+ },
+ "RHTECOLIBSD00434": {
+  "peaks_in_dataset": 105,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CynR"
+  ]
+ },
+ "RHTECOLIBSD00435": {
+  "peaks_in_dataset": 171,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CysB"
+  ]
+ },
+ "RHTECOLIBSD00436": {
+  "peaks_in_dataset": 37,
+  "objects": [
+   "DNA-binding transcriptional repressor DeoR"
+  ]
+ },
+ "RHTECOLIBSD00437": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional regulator DgoR"
+  ]
+ },
+ "RHTECOLIBSD00438": {
+  "peaks_in_dataset": 5,
+  "objects": [
+   "DNA-binding transcriptional repressor Mlc"
+  ]
+ },
+ "RHTECOLIBSD00439": {
+  "peaks_in_dataset": 90,
+  "objects": [
+   "DNA-binding transcriptional dual regulator DicA"
+  ]
+ },
+ "RHTECOLIBSD00440": {
+  "peaks_in_dataset": 279,
+  "objects": []
+ },
+ "RHTECOLIBSD00441": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DinJ-YafQ antitoxin/toxin complex / DNA-binding transcriptional repressor"
+  ]
+ },
+ "RHTECOLIBSD00442": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor EbgR"
+  ]
+ },
+ "RHTECOLIBSD00443": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional activator EnvY"
+  ]
+ },
+ "RHTECOLIBSD00444": {
+  "peaks_in_dataset": 40,
+  "objects": [
+   "DNA-binding transcriptional repressor ExuR"
+  ]
+ },
+ "RHTECOLIBSD00445": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional repressor FabR"
+  ]
+ },
+ "RHTECOLIBSD00446": {
+  "peaks_in_dataset": 50,
+  "objects": [
+   "LuxR family transcriptional regulator FimZ"
+  ]
+ },
+ "RHTECOLIBSD00447": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional activator FucR"
+  ]
+ },
+ "RHTECOLIBSD00448": {
+  "peaks_in_dataset": 7,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GadW"
+  ]
+ },
+ "RHTECOLIBSD00449": {
+  "peaks_in_dataset": 178,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GadX"
+  ]
+ },
+ "RHTECOLIBSD00450": {
+  "peaks_in_dataset": 12,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GalR"
+  ]
+ },
+ "RHTECOLIBSD00451": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GalS"
+  ]
+ },
+ "RHTECOLIBSD00452": {
+  "peaks_in_dataset": 16,
+  "objects": [
+   "DNA-binding transcriptional dual regulator GcvA"
+  ]
+ },
+ "RHTECOLIBSD00453": {
+  "peaks_in_dataset": 3,
+  "objects": []
+ },
+ "RHTECOLIBSD00454": {
+  "peaks_in_dataset": 165,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NtrC"
+  ]
+ },
+ "RHTECOLIBSD00455": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor GlpR"
+  ]
+ },
+ "RHTECOLIBSD00456": {
+  "peaks_in_dataset": 8,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HcaR"
+  ]
+ },
+ "RHTECOLIBSD00457": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HdfR"
+  ]
+ },
+ "RHTECOLIBSD00458": {
+  "peaks_in_dataset": 20,
+  "objects": [
+   "HipAB toxin/antitoxin complex / DNA-binding transcriptional repressor"
+  ]
+ },
+ "RHTECOLIBSD00459": {
+  "peaks_in_dataset": 32,
+  "objects": [
+   "HipAB toxin/antitoxin complex / DNA-binding transcriptional repressor"
+  ]
+ },
+ "RHTECOLIBSD00460": {
+  "peaks_in_dataset": 4,
+  "objects": [
+   "DNA-binding transcriptional repressor IclR"
+  ]
+ },
+ "RHTECOLIBSD00461": {
+  "peaks_in_dataset": 109,
+  "objects": [
+   "DNA-binding transcriptional dual regulator IscR"
+  ]
+ },
+ "RHTECOLIBSD00462": {
+  "peaks_in_dataset": 96,
+  "objects": [
+   "DNA-binding transcriptional repressor KdgR"
+  ]
+ },
+ "RHTECOLIBSD00463": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor LacI"
+  ]
+ },
+ "RHTECOLIBSD00464": {
+  "peaks_in_dataset": 19,
+  "objects": [
+   "DNA-binding transcriptional repressor LexA"
+  ]
+ },
+ "RHTECOLIBSD00465": {
+  "peaks_in_dataset": 22,
+  "objects": [
+   "DNA-binding transcriptional dual regulator LldR"
+  ]
+ },
+ "RHTECOLIBSD00466": {
+  "peaks_in_dataset": 50,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MarA"
+  ]
+ },
+ "RHTECOLIBSD00467": {
+  "peaks_in_dataset": 6,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MatA"
+  ]
+ },
+ "RHTECOLIBSD00468": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "antitoxin of the MazF-MazE toxin-antitoxin system MazE"
+  ]
+ },
+ "RHTECOLIBSD00469": {
+  "peaks_in_dataset": 57,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MelR"
+  ]
+ },
+ "RHTECOLIBSD00470": {
+  "peaks_in_dataset": 10,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MetR"
+  ]
+ },
+ "RHTECOLIBSD00471": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional activator MhpR"
+  ]
+ },
+ "RHTECOLIBSD00472": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional activator MlrA"
+  ]
+ },
+ "RHTECOLIBSD00473": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor MngR"
+  ]
+ },
+ "RHTECOLIBSD00474": {
+  "peaks_in_dataset": 8,
+  "objects": [
+   "DNA-binding transcriptional dual regulator ModE"
+  ]
+ },
+ "RHTECOLIBSD00475": {
+  "peaks_in_dataset": 98,
+  "objects": [
+   "DNA-binding transcriptional repressor MraZ"
+  ]
+ },
+ "RHTECOLIBSD00476": {
+  "peaks_in_dataset": 504,
+  "objects": [
+   "DNA-binding transcriptional dual regulator Nac"
+  ]
+ },
+ "RHTECOLIBSD00477": {
+  "peaks_in_dataset": 12,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NagC"
+  ]
+ },
+ "RHTECOLIBSD00478": {
+  "peaks_in_dataset": 388,
+  "objects": [
+   "DNA-binding transcriptional dual regulator NanR"
+  ]
+ },
+ "RHTECOLIBSD00479": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional activator NhaR"
+  ]
+ },
+ "RHTECOLIBSD00480": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "NrdR"
+  ]
+ },
+ "RHTECOLIBSD00481": {
+  "peaks_in_dataset": 6,
+  "objects": [
+   "DNA-binding transcriptional regulator NsrR"
+  ]
+ },
+ "RHTECOLIBSD00482": {
+  "peaks_in_dataset": 17,
+  "objects": [
+   "DNA-binding transcriptional dual regulator OmpR"
+  ]
+ },
+ "RHTECOLIBSD00483": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor PaaX"
+  ]
+ },
+ "RHTECOLIBSD00484": {
+  "peaks_in_dataset": 347,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PdhR"
+  ]
+ },
+ "RHTECOLIBSD00485": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "aminopeptidase A/I"
+  ]
+ },
+ "RHTECOLIBSD00486": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional dual regulator PspF"
+  ]
+ },
+ "RHTECOLIBSD00487": {
+  "peaks_in_dataset": 23,
+  "objects": [
+   "DNA-binding transcriptional repressor PurR"
+  ]
+ },
+ "RHTECOLIBSD00488": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "Rac prophage; DNA-binding transcriptional regulator RacR"
+  ]
+ },
+ "RHTECOLIBSD00489": {
+  "peaks_in_dataset": 8,
+  "objects": []
+ },
+ "RHTECOLIBSD00490": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional regulator RstA"
+  ]
+ },
+ "RHTECOLIBSD00491": {
+  "peaks_in_dataset": 154,
+  "objects": [
+   "DNA-binding transcriptional regulator RutR"
+  ]
+ },
+ "RHTECOLIBSD00492": {
+  "peaks_in_dataset": 258,
+  "objects": []
+ },
+ "RHTECOLIBSD00493": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00494": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SgrR"
+  ]
+ },
+ "RHTECOLIBSD00495": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor SrlR"
+  ]
+ },
+ "RHTECOLIBSD00496": {
+  "peaks_in_dataset": 201,
+  "objects": [
+   "DNA-binding transcriptional repressor StpA with RNA chaperone activity"
+  ]
+ },
+ "RHTECOLIBSD00497": {
+  "peaks_in_dataset": 164,
+  "objects": [
+   "DNA-binding transcriptional  repressor CRP-Sxy"
+  ]
+ },
+ "RHTECOLIBSD00498": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TorR"
+  ]
+ },
+ "RHTECOLIBSD00499": {
+  "peaks_in_dataset": 48,
+  "objects": [
+   "DNA-binding transcriptional repressor TreR"
+  ]
+ },
+ "RHTECOLIBSD00500": {
+  "peaks_in_dataset": 6,
+  "objects": [
+   "DNA-binding transcriptional repressor TrpR"
+  ]
+ },
+ "RHTECOLIBSD00501": {
+  "peaks_in_dataset": 32,
+  "objects": []
+ },
+ "RHTECOLIBSD00502": {
+  "peaks_in_dataset": 6,
+  "objects": [
+   "DNA-binding transcriptional dual regulator TyrR"
+  ]
+ },
+ "RHTECOLIBSD00503": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor UidR"
+  ]
+ },
+ "RHTECOLIBSD00504": {
+  "peaks_in_dataset": 405,
+  "objects": [
+   "DNA-binding transcriptional repressor UlaR"
+  ]
+ },
+ "RHTECOLIBSD00505": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional activator UvrY"
+  ]
+ },
+ "RHTECOLIBSD00506": {
+  "peaks_in_dataset": 61,
+  "objects": [
+   "DNA-binding transcriptional repressor UxuR"
+  ]
+ },
+ "RHTECOLIBSD00507": {
+  "peaks_in_dataset": 37,
+  "objects": [
+   "DNA-binding transcriptional regulator YafC"
+  ]
+ },
+ "RHTECOLIBSD00508": {
+  "peaks_in_dataset": 225,
+  "objects": []
+ },
+ "RHTECOLIBSD00509": {
+  "peaks_in_dataset": 153,
+  "objects": [
+   "CP4-6 prophage; DNA-binding transcriptional repressor XynR"
+  ]
+ },
+ "RHTECOLIBSD00510": {
+  "peaks_in_dataset": 43,
+  "objects": []
+ },
+ "RHTECOLIBSD00511": {
+  "peaks_in_dataset": 16,
+  "objects": []
+ },
+ "RHTECOLIBSD00512": {
+  "peaks_in_dataset": 2,
+  "objects": []
+ },
+ "RHTECOLIBSD00513": {
+  "peaks_in_dataset": 5,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CecR"
+  ]
+ },
+ "RHTECOLIBSD00514": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor BluR"
+  ]
+ },
+ "RHTECOLIBSD00515": {
+  "peaks_in_dataset": 87,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YciT"
+  ]
+ },
+ "RHTECOLIBSD00516": {
+  "peaks_in_dataset": 120,
+  "objects": [
+   "DNA-binding transcriptional repressor YcjW"
+  ]
+ },
+ "RHTECOLIBSD00517": {
+  "peaks_in_dataset": 14,
+  "objects": [
+   "DNA-binding transcriptional repressor PgrR"
+  ]
+ },
+ "RHTECOLIBSD00518": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00519": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional dual regulator SutR"
+  ]
+ },
+ "RHTECOLIBSD00520": {
+  "peaks_in_dataset": 20,
+  "objects": []
+ },
+ "RHTECOLIBSD00521": {
+  "peaks_in_dataset": 20,
+  "objects": []
+ },
+ "RHTECOLIBSD00522": {
+  "peaks_in_dataset": 12,
+  "objects": [
+   "DNA-binding transcriptional repressor RspR"
+  ]
+ },
+ "RHTECOLIBSD00523": {
+  "peaks_in_dataset": 2,
+  "objects": []
+ },
+ "RHTECOLIBSD00524": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor NimR"
+  ]
+ },
+ "RHTECOLIBSD00525": {
+  "peaks_in_dataset": 2,
+  "objects": []
+ },
+ "RHTECOLIBSD00526": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional dual regulator HprR"
+  ]
+ },
+ "RHTECOLIBSD00527": {
+  "peaks_in_dataset": 167,
+  "objects": [
+   "DNA-binding transcriptional regulator GgaR"
+  ]
+ },
+ "RHTECOLIBSD00528": {
+  "peaks_in_dataset": 155,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YeiE"
+  ]
+ },
+ "RHTECOLIBSD00529": {
+  "peaks_in_dataset": 34,
+  "objects": []
+ },
+ "RHTECOLIBSD00530": {
+  "peaks_in_dataset": 4,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YfeC"
+  ]
+ },
+ "RHTECOLIBSD00531": {
+  "peaks_in_dataset": 28,
+  "objects": [
+   "DNA-binding transcriptional dual regulator MurR"
+  ]
+ },
+ "RHTECOLIBSD00532": {
+  "peaks_in_dataset": 2,
+  "objects": []
+ },
+ "RHTECOLIBSD00533": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00534": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional repressor YgbI"
+  ]
+ },
+ "RHTECOLIBSD00535": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00536": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "antitoxin of the MqsRA TA system / DNA-binding transcriptional repressor MqsA"
+  ]
+ },
+ "RHTECOLIBSD00537": {
+  "peaks_in_dataset": 4,
+  "objects": [
+   "DNA-binding transcriptional activator YhaJ"
+  ]
+ },
+ "RHTECOLIBSD00538": {
+  "peaks_in_dataset": 5,
+  "objects": []
+ },
+ "RHTECOLIBSD00539": {
+  "peaks_in_dataset": 92,
+  "objects": [
+   "DNA-binding transcriptional regulator FrlR"
+  ]
+ },
+ "RHTECOLIBSD00540": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00541": {
+  "peaks_in_dataset": 3,
+  "objects": []
+ },
+ "RHTECOLIBSD00542": {
+  "peaks_in_dataset": 233,
+  "objects": [
+   "DNA-binding transcriptional dual regulator YidZ"
+  ]
+ },
+ "RHTECOLIBSD00543": {
+  "peaks_in_dataset": 3,
+  "objects": [
+   "DNA-binding transcriptional dual regulator CsqR"
+  ]
+ },
+ "RHTECOLIBSD00544": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00545": {
+  "peaks_in_dataset": 1,
+  "objects": []
+ },
+ "RHTECOLIBSD00546": {
+  "peaks_in_dataset": 142,
+  "objects": []
+ },
+ "RHTECOLIBSD00547": {
+  "peaks_in_dataset": 367,
+  "objects": [
+   "DNA-binding transcriptional repressor YjjQ"
+  ]
+ },
+ "RHTECOLIBSD00548": {
+  "peaks_in_dataset": 2,
+  "objects": [
+   "DNA-binding transcriptional activator RclR"
+  ]
+ },
+ "RHTECOLIBSD00549": {
+  "peaks_in_dataset": 189,
+  "objects": [
+   "DNA-binding transcriptional dual regulator McbR"
+  ]
+ },
+ "RHTECOLIBSD00550": {
+  "peaks_in_dataset": 12,
+  "objects": []
+ },
+ "RHTECOLIBSD00551": {
+  "peaks_in_dataset": 160,
+  "objects": []
+ },
+ "RHTECOLIBSD00552": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional repressor NfeR"
+  ]
+ },
+ "RHTECOLIBSD00553": {
+  "peaks_in_dataset": 43,
+  "objects": []
+ },
+ "RHTECOLIBSD00554": {
+  "peaks_in_dataset": 1,
+  "objects": [
+   "DNA-binding transcriptional activator ZraR"
+  ]
+ },
+ "RHTECOLIBSD00555": {
+  "peaks_in_dataset": 6,
+  "objects": [
+   "DNA-binding transcriptional repressor Zur"
+  ]
+ }
+}

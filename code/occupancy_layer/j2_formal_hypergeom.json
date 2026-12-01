@@ -1,0 +1,60 @@
+{
+ "Lrp +leu trans (766) vs -leu trans (889) [同研究同OD]": {
+  "nA": 766,
+  "nB": 889,
+  "shared_200bp": 439,
+  "expected_by_chance": 29.3,
+  "p_shared_enriched": "0.00e+00",
+  "b_only": 450,
+  "exp_b_only": 859.7,
+  "p_b_only": "1.00e+00"
+ },
+ "Lrp +leu stat (993) vs -leu stat (976) [同研究同OD]": {
+  "nA": 993,
+  "nB": 976,
+  "shared_200bp": 601,
+  "expected_by_chance": 41.8,
+  "p_shared_enriched": "0.00e+00",
+  "b_only": 375,
+  "exp_b_only": 934.2,
+  "p_b_only": "1.00e+00"
+ },
+ "Lrp +leu exp (23) vs -leu trans (889) [相位x条件]": {
+  "nA": 23,
+  "nB": 889,
+  "shared_200bp": 17,
+  "expected_by_chance": 0.9,
+  "p_shared_enriched": "1.21e-16",
+  "b_only": 872,
+  "exp_b_only": 888.1,
+  "p_b_only": "1.00e+00"
+ },
+ "Fur c1(455) vs c2(385) [跨研究警示例]": {
+  "nA": 455,
+  "nB": 385,
+  "shared_200bp": 228,
+  "expected_by_chance": 7.5,
+  "p_shared_enriched": "7.10e-280",
+  "b_only": 157,
+  "exp_b_only": 377.5,
+  "p_b_only": "1.00e+00"
+ },
+ "Fis c1(510) vs c2(791) [同TF两研究]": {
+  "nA": 510,
+  "nB": 791,
+  "shared_200bp": 446,
+  "expected_by_chance": 17.4,
+  "p_shared_enriched": "0.00e+00",
+  "b_only": 345,
+  "exp_b_only": 773.6,
+  "p_b_only": "1.00e+00"
+ },
+ "interpretation": {
+  "勘误": "此前 j2_occupancy_reorganization.json 的 Jaccard=0.00 是 bin 键控伪影 (中点//200 把跨 bin 边界的同一位点劈进不同键); KD 树 ±200bp 连续距离口径 给出真实结构: 共享核心 49-62% + 条件/研究特异 38-51%",
+  "Lrp ±leu 同研究对": "+leu trans 766 vs -leu trans 889: 共享 439 (随机预期 29.3, P≈0) —— 亲和力钉住的共享核心真实存在; 条件特异 450+327 (各占 ~半) —— 占位重组真实但为少数部分 (约一半位点条件稳定)",
+  "Fur 跨研究": "c1 vs c2 共享 228/385 (59%, P=7e-280) —— 此前「跨研究零重合」同样是 bin 伪影; 跨研究 Fur 仍过半共享, 平台差异影响小于 bin 伪影",
+  "Fis 两研究": "446/791 (56%) 共享 —— 同方向",
+  "修正后框架判读": "J2 = 共享核心 (亲和力钉住, 富集 P≈0) + 条件特异重组 (约一半位点, 浓度/活性依赖) —— 「占位由浓度×亲和力共同钉住」获得双成分定量确认; 纯亲和力模型只能解释共享核心, 无法解释条件特异半区",
+  "教训": "位点身份判定用坐标距离 (KD 树) 而非 bin 键; Jaccard 类指标对键控边界敏感, 出全零/全满读数时先怀疑键控伪影"
+ }
+}

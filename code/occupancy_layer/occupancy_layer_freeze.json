@@ -1,0 +1,27 @@
+{
+ "probe": "占位层检验：动力学占位 θ 对 E. coli 结合证据的解释力 vs 纯 motif 亲和力",
+ "date": "2026-12-01",
+ "parent": "docs/KOS_生物大分子相互作用可计算化_思想站点_20261201.md §五",
+ "framework_claim": "被结合态=付费维持的准不变量：θ = k_on·[TF] / (k_on·[TF] + k_off)，等价热力学形式 θ = [TF]·exp(−βΔG_i) / (1 + [TF]·exp(−βΔG_i))；占位由浓度×亲和力共同钉住，序列单独不决定占位",
+ "data_sources": {
+  "sites": "RegulonDB 平面文件（TFBindingSites：结合位点序列+位置+TF；含 PWM）",
+  "concentrations": "Ishihama 一系 E. coli 转录因子绝对拷贝数表（指数生长条件）",
+  "occupancy": "≥2 个 TF 的条件分辨 ChIP-seq 峰集（候选 TF：CRP[cAMP 活性门控]/FNR[氧]/Lrp[亮氨酸]，motif 全基因组不变而占位随条件移动=『同 motif 异占位』试验台）",
+  "acquisition_rules": "国际站走 curl -x http://127.0.0.1:7890；每源按 AGENTS.md 取数三步分层（L1 无数据/L2 反爬/L3 登录墙/PSEUDO 误用），失败落账 gap_ledger 不伪造"
+ },
+ "models_to_compare": {
+  "M_affinity": "纯 motif 亲和力排序：PWM 分数≥阈值即为预测占据（浓度无关）",
+  "M_occupancy": "动力学占位：θ_i = [TF]·exp(−βΔG_i)/(1+[TF]·exp(−βΔG_i))，ΔG_i=PWM 分数线性映射（冻结斜率 RT=0.593 kcal/mol per unit、截距 0），θ≥θ_cut 预测占据（θ_cut=0.5 冻结）；CRP 类活性门控 TF 用活性分数作为有效浓度修正（预注册变体）"
+ },
+ "criteria_pre_registered": {
+  "J1_解释力": "逐 TF：M_occupancy 对占据证据的解释力显著优于 M_affinity——指标=占据/非占据位点 AUROC 差 ≥ +0.05 或 McNemar p<0.05；若 M_occupancy 不优于 M_affinity（差 ≤ 0 或 p≥0.05）→ 框架对『读取』层的解释失败（证伪条件）",
+  "J2_同motif异占位": "同 TF 内 PWM 分数相近（±5%）而占据状态相反的位点对数量随 TF 有效浓度跨条件变化的显著性（Fisher p<0.05）；无浓度变化数据的 TF 只计数不判显著",
+  "J3_浓度依赖曲线": "预测占据率 vs [TF] 的 S 曲线拐点应落在观测占据位点亲和力分布中位附近（定性核对）"
+ },
+ "falsifier": "J1 证伪条件触发（占位模型不优于亲和力模型）→ 支柱1『信息书写的物理实现=占位动力学』在读取层的解释失败，如实降级；阴性结果与通过同等入账",
+ "honesty": {
+  "循环性": "RegulonDB 部分位点源自 ChIP 实验——J1 是模型间比较（同一地面真值下谁解释得更好），非独立预测；条件分辨 ChIP 子集（晚于 RegulonDB 策展）可作独立子检验",
+  "基线公平": "两模型都不含类核相关蛋白（Fis/H-NS/IHF）与协同性——比较是 model-vs-model，绝对解释力受此限制，差异读数不受",
+  "ΔG映射": "PWM 分数→ΔG 的斜率为冻结名义值，无逐 TF 拟合"
+ }
+}
