@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_dendrobium",
+  "genus": "Dendrobium",
+  "family": "ORCHIDACEAE (兰科第二属——Bulbophyllum 检107 后兰科属间对照首例; capsule 属级默认同款; epiphyte 宪章化候选 dom 0.92)",
+  "date": "2026-11-30",
+  "note": "检112 真盲评——兰科第二属。**leaf\\s+ 正则 bug 发现**：leaf\\s+ 不匹配复数 Leaves（leaf 后跟 es 非空白）——修正为 leaves?\\s+ 后叶形可判 0→66 块（上树 60），**提取正则单复数匹配首次成为判定力瓶颈的方法论发现**。fruit 走属级默认（兰科同款检107）。epiphyte 宪章化候选（预检 dom=11/12=0.92）。攀援茎长口径行（检110 协议）备用——Dendrobium 茎描述 to 1 m 茎长口径。",
+  "precheck": {
+    "blocks": 78,
+    "capsule_explicit": "14/78 (18%——属级 autapomorphy 默认)",
+    "on_tree": "12/14 (86%)",
+    "habit": "epiphyte 66/78 主导（预检 dom=11/12=0.92 上树）",
+    "leaf_shape_leaves_fixed": "66 可判 5 态（lanceolate 30/oblong 24/linear 5/elliptic 5/oblanceolate 2）/ 上树 60"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（兰科蒴果共衍征属级默认——判定力弱如实声明）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中",
+      "calibrated": "epiphyte 单态宪章化（dom≥0.8——检67/检105 纯态先例；预检 dom=0.92）——预期命中",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中（修正后 5 态）",
+      "calibrated": "3-6 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（兰叶 cm 口径——修正后待抽样确认）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（Dendrobium 茎描述 to 1 m 茎长口径——检110 协议行适用但茎长描述稀疏）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48 口径）",
+  "risk_register": [
+    "**leaf\\s+ 单复数正则 bug**（方法论发现）：leaf\\s+ 不匹配复数 Leaves——修正为 leaves?\\s+ 后可判 0→66。检107 Bulbophyllum 同款脚本含同款 bug（当时 leaf 词碰巧出现在块内以单数形式命中少量）——检50/51 结构性悬置先例中可能有部分属实为同款正则 bug 而非结构性不可判——**回溯审计候选**",
+    "fruit 属级默认判定力弱（兰科同款检107）",
+    "logH 攀援茎长口径（检110 协议行）：Dendrobium 茎 to 1 m 茎长——悬置预期"
+  ]
+}
