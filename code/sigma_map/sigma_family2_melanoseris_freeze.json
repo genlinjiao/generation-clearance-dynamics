@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_melanoseris",
+  "genus": "Melanoseris",
+  "family": "ASTERACEAE（achene 系第 12 属——菊科多属链最长延伸：Saussurea 等 11 属后）",
+  "date": "2026-12-01",
+  "note": "检125 真盲评——菊科莴苣族属。三候选预检选型（Melanoseris achene 15/15 满格+leaf_seg 10 可判 logL 判定候选 vs Microula 真块 1 放弃/Cymbidium capsule 52% 兰科第 5 属留池）。achene 系第 12 属+菊科 achene 链最长延伸。上树池门控变体标准（检120 首例延续）。",
+  "precheck": {
+    "blocks": "25 真块",
+    "on_tree_pool": "15 种",
+    "fifth_check_upgraded": "上树池 15：fruit achene 15/15=100% 满格 | habit 5（herbs——10 缺省 n<8 悬置预期）| shape 3 态零星（ovate 2+elliptic 1）| leaf_seg 10（logL 判定候选——近期属检首个 logL 可判）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征——achene 系第 12 属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（5<8——草本缺省属级不写检6 先例链）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（3 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "可判候选（leaf_seg 10——四模型判定可跑，n=10 达下限）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124 口径）",
+  "risk_register": [
+    "achene 系第 12 属——菊科 achene 链最长延伸（11 属后）",
+    "logL 判定候选——近期属检（检104-124）首个叶段口径 logL 可判（n=10 边缘）",
+    "菊科属间对照：achene 链 12 属零例外（Saussurea/Artemisia/Ligularia/Anaphalis/Sinosenecio/Ainsliaea/Leontopodium/Taraxacum/Blumea/Aster/Melanoseris 等）"
+  ]
+}
