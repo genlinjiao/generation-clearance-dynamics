@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_eucalyptus",
+  "genus": "Eucalyptus",
+  "family": "MYRTACEAE 首属（第 53 科——新科首属跨科验证；capsule 系第 7 科候选）",
+  "date": "2026-12-01",
+  "note": "检129 真盲评——桉属。降低阈值扫描（≥12 块+上树≥10）选型：果型 100% 档+新科首属第 53 科。上树池门控变体标准（检120 首例延续）。预检：capsule 14/14=100% 满格+habit trees 14/14=100% 单态宪章化候选（乔木纯态检22 Populus 先例链）。",
+  "precheck": {
+    "blocks": "25 真块（25 匹配全真——无引言干扰）",
+    "on_tree_pool": "14 种",
+    "fifth_check_upgraded": "上树池 14：fruit capsule 14/14=100% 满格 | habit 14（trees 全部——mallees 词表外如实）| shape 1 可判 n<8 悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（桃金娘科蒴果共衍征——capsule 系第 7 科候选：十字花/姜/马兜铃/苏铁/杜鹃/大戟后）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 tree 主导（dom≥0.8 例外≤4——乔木纯态检22/58/67 先例链）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（1 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（桉树叶 cm 口径待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判边缘（乔木 m tall 口径候选）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128 口径）",
+  "risk_register": [
+    "新科首属第 53 科——MYRTACEAE 跨科验证+capsule 系第 7 科",
+    "habit 单态 tree 宪章化候选——分歧点校准胜第 10 例候选（生活型）",
+    "mallees 词（桉属特殊生长型）在词表外如实"
+  ]
+}
