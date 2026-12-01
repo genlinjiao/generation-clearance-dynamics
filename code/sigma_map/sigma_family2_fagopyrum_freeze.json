@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_fagopyrum",
+  "genus": "Fagopyrum",
+  "family": "POLYGONACEAE 第三属（Polygonum 检39/Atraphaxis 检135 后——蓼科三属对照完成候选）",
+  "date": "2026-12-01",
+  "note": "检145 真盲评——荞麦属。四档扫描选型（achene 100% 档+蓼科三属对照完成候选：Polygonum 两态失配轮/Atraphaxis 单态满格/Fagopyrum）。8 池恰达 Mk 门下限。上树池门控变体标准（检120 首例延续）。派生五条纪律。",
+  "precheck": {
+    "blocks": "10 真块",
+    "on_tree_pool": "8 种",
+    "fifth_check_upgraded": "上树池 8：fruit achenes 8/8=100% 满格 | habit herbs 6 可判（n<8 边缘悬置预期）| shape 1 可判 n<8 悬置 | height 2"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（荞麦属瘦果共衍征——蓼科 achene 科内第三属确认候选）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（6 可判 n<8 边缘）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（1 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（2<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144 口径）",
+  "risk_register": [
+    "蓼科三属对照完成候选——achene 系科内三属（Polygonum 两态失配轮/Atraphaxis 单态满格/Fagopyrum 单态满格）",
+    "8 池 n≥8 恰达下限——Mk 判定下限如实",
+    "单性状判定毕业第 14 例候选"
+  ]
+}
