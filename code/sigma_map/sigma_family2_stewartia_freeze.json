@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_stewartia",
+  "genus": "Stewartia",
+  "family": "THEACEAE 第二属（Camellia 检5 后——山茶科属间对照首例，蒴果系科内对照候选）",
+  "date": "2026-12-01",
+  "note": "检132 真盲评——紫茎属。三候选预检选型（Stewartia 双性状 capsule 13/13+habit 2 态边缘 vs Kobresia 单性状 10 池放弃）。上树池门控变体标准（检120 首例延续）。判定力弱档预期（fruit 满格+habit 7 可判 n<8 边缘——单性状判定毕业候选或双性状）。",
+  "precheck": {
+    "blocks": "15 真块",
+    "on_tree_pool": "13 种",
+    "fifth_check_upgraded": "上树池 13：fruit capsule 13/13=100% 满格 | habit 7（trees 4+shrubs 3——2 态 n<8 边缘，全块搜索待试）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（山茶科蒴果共衍征——Camellia 检5 后科内第二属确认）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（tree/shrub 2 态候选）",
+      "calibrated": "宪章化 tree 主导或 2 态剧目（dom≥0.8 或 dom≤0.7 分支）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（乔木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131 口径）",
+  "risk_register": [
+    "山茶科属间对照首例——Camellia 检5 蒴果后科内第二属（蒴果系科内对照）",
+    "habit 7 可判 n<8 边缘——全块搜索后或达 8（判定/悬置如实）",
+    "15 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}
