@@ -257,35 +257,6 @@ evaluation artifact in the calibration study was caught the same way. The
 calibration trail (independent M-loop calibration → dimensional matching →
 collapse ages read off as outcomes) is logged and reproducible.
 
-## Figure legends
-
-**Figure 1. Five-loop model structure.** Five mechanistic clock loops
-coupled by a single ROS backbone; each box summarizes state variables,
-governing equation, and emergent collapse age.
-
-![Figure 1](figures/fig1_structure.png)
-
-**Figure 1.** Five mechanistic clock loops coupled by a single ROS backbone;
-each box summarizes state variables, governing equation, and emergent
-collapse age.
-
-![Figure 2](figures/fig2_cascade_band.png)
-
-**Figure 2.** Emergent collapse ages (solid) versus cascade-table anchors
-(hatched). All five loops fall within their cascade bands in the correct
-order — a consistency demonstration (R3.1), not independent prediction;
-the removed in-figure annotation now lives here as the caption.
-
-![Figure 3](figures/fig3_dual_arm.png)
-
-**Figure 3.** (a) P-loop lipofuscin: linear control (gray), ROS-coupled
-(red), intervened (dashed). (b) M-loop QC score, natural vs intervened.
-
-![Figure 4](figures/fig4_dnam.png)
-
-**Figure 4.** (a) E-loop fidelity trajectories; natural arm crosses 0.55 at
-61 y. (b) Trajectory inversion E -> DNAm age: natural 80 y -> DNAm 80;
-intervened (E = 0.998) -> DNAm ~20.
 
 ## Results — DNam coupling and dual-arm intervention
 
@@ -462,3 +433,29 @@ from the deposited code with fixed seeds.
    (repository: ai-half/exploratory_dev_platform; provided for reproducibility,
    **not** as an external source for the cascade anchors — those rest on
    refs [1], [2], [5] as synthesized in R3).
+
+## Figure legends
+
+**Figure 1. Five-loop model structure.** Five mechanistic clock loops
+coupled by a single ROS backbone; each box summarizes state variables,
+governing equation, and emergent collapse age.
+
+![](figures/fig1_structure.png)
+
+![](figures/fig2_cascade_band.png)
+
+**Figure 2.** Emergent collapse ages (solid) versus cascade-table anchors
+(hatched). All five loops fall within their cascade bands in the correct
+order — a consistency demonstration (R3.1), not independent prediction;
+the removed in-figure annotation now lives here as the caption.
+
+![](figures/fig3_dual_arm.png)
+
+**Figure 3.** (a) P-loop lipofuscin: linear control (gray), ROS-coupled
+(red), intervened (dashed). (b) M-loop QC score, natural vs intervened.
+
+![](figures/fig4_dnam.png)
+
+**Figure 4.** (a) E-loop fidelity trajectories; natural arm crosses 0.55 at
+61 y. (b) Trajectory inversion E -> DNAm age: natural 80 y -> DNAm 80;
+intervened (E = 0.998) -> DNAm ~20.
