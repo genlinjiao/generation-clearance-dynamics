@@ -1,0 +1,57 @@
+{
+  "probe": "Phase2-v2 InfoNCE 嵌入升级 (对比学习 v1 pairwise contrastive partial 后的改进轮)",
+  "date": "2026-12-01",
+  "version": "v2 (另立冻结, 不改 v1 masif_pytorch_freeze.json)",
+  "parent": "masif_phase2_result.json (v1 partial: 0.5868/0.6430)",
+
+  "motivation": {
+    "v1_failure_diagnosis": "pairwise contrastive 每正对仅 1 显式负对参与更新, 负样本利用率低, 嵌入空间分离幅度小 (0.045-0.083 / cosine 量程 2.0)",
+    "v2_change": "InfoNCE 批内负采样: 每锚点对 batch 内全部其它样本对比 (batch=128 → 127 负对/锚), 负样本利用率 ×127"
+  },
+
+  "architecture": {
+    "encoder": "同 Phase1/Phase2 (PointNet 24维 → 64维嵌入, max pool)",
+    "normalization": "L2 归一化后 dot product = cosine 相似度",
+    "loss": "对称 InfoNCE: L = -1/2 Σ_i [ log(exp(s_ij/τ)/Σ_k≠i exp(s_ik/τ)) + log(exp(s_ji/τ)/Σ_k≠j exp(s_jk/τ)) ]",
+    "temperature_tau": {"primary": 0.1, "sensitivity_scan": [0.05, 0.2]}
+  },
+
+  "false_negative_risk": {
+    "issue": "批内负采样假定批内其余样本为负——同结构补丁可能构成假负 (真实界面但被推远)",
+    "mitigation": "文件级切分保证 train/test 无泄漏; batch 内样本按随机打乱, 假负比例受结构池稀释",
+    "honest_note": "moderate false negatives 下 InfoNCE 经验鲁棒 (Chuang et al. 2020 debiased 分析), 不额外去偏——按标准实现字面执行"
+  },
+
+  "training_protocol": {
+    "batch_size": 128, "optimizer": "Adam lr=0.001 wd=1e-4",
+    "epochs": 60, "early_stop": "patience=10 on zero-shot AUROC",
+    "augmentation": "50% 批次 SO(3) 旋转 (同消融 A4)",
+    "seed": 20261201, "device": "mps"
+  },
+
+  "data": {
+    "pdb_wide": "masif_ablation_cache.npz (24000 train / 6000 test, 错误伙伴难负)",
+    "bm55": "同 Phase2 提取管线 (111 有效复合物, 与 v1 严格同数据对照)"
+  },
+
+  "evaluation_criteria_pre_registered": {
+    "primary": "零样本 AUROC (L2 嵌入 dot product 为分数, 不经分类头) ≥ 0.70 → pass",
+    "partial": "0.55-0.70", "fail": "<0.55",
+    "three_gate": "≥0.90 触发三关检查",
+    "sensitivity": "τ 扫描在 PDB 广域上执行 (0.05/0.1/0.2), BM5.5 用主档确认",
+    "references": {"v1_pairwise": {"wide": 0.5868, "bm55": 0.6430}, "phase1_classifier": {"wide_aug": 0.7984, "bm55_aug": 0.8079}}
+  },
+
+  "predictions_pre_registered": {
+    "primary": "InfoNCE 零样本 AUROC 显著高于 v1 pairwise (预期 +0.10 以上, 进入 pass 区间)",
+    "fallback": "若仍 <0.70: 嵌入空间塑造非负采样效率单一因素, 记录差距并关闭该改进方向"
+  },
+
+  "honest_boundaries": [
+    "假负风险按标准实现接受, 不去偏 (预登记)",
+    "零样本判读不经分类头——与 Phase1 分类头数字不可直接比高低 (不同用途)",
+    "BM5.5 保持 111 复合物版以与 v1 严格对照 (不用全量 271)"
+  ],
+
+  "freezer_note": "冻结先于实现; v1 冻结不动; 阴性结果同等入账"
+}
