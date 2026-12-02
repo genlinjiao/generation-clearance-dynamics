@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_pogostemon",
+  "genus": "Pogostemon",
+  "family": "LAMIACEAE 第四属（Salvia 检40/Isodon 检108/Elsholtzia 检145 后——唇形科属间对照完成四属候选）",
+  "date": "2026-12-01",
+  "note": "检155 真盲评——广藿香属。三性状扫描选型（nutlet 系科内对照第四属候选：nutlet 满格四连）。上树池门控变体标准（检120 首例延续）。预检：nutlet 6/8=75% 显式（6 显式种 n≥5 达门）+habit herbs 6 可判（n<8 边缘悬置预期——herb 单态候选）。派生五条纪律（同科 Lamiaceae PDF 零改动+elsholtzia 派生链）。",
+  "precheck": {
+    "blocks": "16 真块",
+    "on_tree_pool": "8 种",
+    "fifth_check_upgraded": "上树池 8：fruit nutlet 6/8=75% 显式 | habit herbs 6 可判（n<8 边缘悬置预期）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（唇形科小坚果共衍征——nutlet 系科内第四属确认候选：Salvia/Isodon/Elsholtzia 后）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 herb 主导（dom≥0.8 例外≤4）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152/153/154 口径）",
+  "risk_register": [
+    "唇形科属间对照完成四属候选——nutlet 满格四连（Salvia/Isodon/Elsholtzia/Pogostemon）",
+    "单性状判定毕业第 18 例候选",
+    "8 池 n≥8 恰达下限——Mk 判定下限如实"
+  ]
+}
