@@ -33,9 +33,12 @@ black-box regressions over 353 CpG sites — they predict *that* an individual
 is aging, not *which* mechanism drives it. At the other extreme, whole-cell
 models such as the E. coli Whole-Cell model resolve every known gene and
 metabolite but are species-specific and computationally opaque. Between them
-sit phenomenological ODE clocks — coupled loops with per-loop rate constants
-(e.g., five_clocks: $\mathrm{d}M/\mathrm{d}t = k_m I P (1{-}M) - k_{m,\mathrm{dmg}} S M$) — whose *cascade
-order* (proteostasis ~55 → epigenetic ~60 → mitochondrial QC ~75 → ASR ~78 →
+sit phenomenological ODE clocks — coupled loops with per-loop rate constants,
+as in five_clocks:
+
+$$\mathrm{d}M/\mathrm{d}t = k_m I P (1{-}M) - k_{m,\mathrm{dmg}} S M,$$
+
+whose *cascade order* (proteostasis ~55 → epigenetic ~60 → mitochondrial QC ~75 → ASR ~78 →
 telomere ~90) is a robust empirical observation, but whose coefficients carry
 no mechanistic semantics: nothing in `k_m` says "mitophagy declines because
 miR-34a suppresses NAMPT".
