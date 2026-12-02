@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle
 import numpy as np
 import os
 
@@ -39,96 +39,81 @@ C_BAND = "#E8B84B"     # 级联带金黄
 
 # ---------------------------------------------------------------- Fig1
 def fig1():
-    fig, ax = plt.subplots(figsize=(7.2, 4.6))
-    ax.set_xlim(0, 10)
-    ax.set_ylim(0, 6.4)
+    # 局部色表(移植自美学版, 自包含)
+    C = {
+    "P": "#4C6EA8", "E": "#5B9B7B", "ASR": "#B08B4C", "M": "#7B5EA0",
+    "T": "#4C8F9B", "ROS": "#C2504B", "bg": "#F7F5F0", "ink": "#2B2B2B",
+    "muted": "#8A8A8A", "intv": "#EEF2F7",
+    }
+    fig, ax = plt.subplots(figsize=(7.2, 5.6))
+    ax.set_xlim(0, 10.6); ax.set_ylim(0, 7.4)
     ax.axis("off")
+    ax.add_patch(plt.Rectangle((0, 0), 10.6, 7.4, fc=C["bg"], ec="none", zorder=-2))
 
-    def box(x, y, w, h, title, lines, color):
-        ax.add_patch(FancyBboxPatch((x, y), w, h,
-                                    boxstyle="round,pad=0.08",
-                                    fc="white", ec=color, lw=1.2))
-        ax.text(x + w / 2, y + h - 0.28, title, ha="center", va="top",
-                fontsize=8.5, fontweight="bold", color=color)
-        for i, ln in enumerate(lines):
-            ax.text(x + 0.12, y + h - 0.62 - i * 0.30, ln, ha="left",
-                    va="top", fontsize=6.4, color="#333333")
+    # 标题
+    ax.text(5.3, 7.05, "One ROS backbone, five mechanistic clocks",
+            ha="center", fontsize=10.5, fontweight="bold", color=C["ink"])
+    ax.text(5.3, 6.72, "cascade order emerges from the backbone convexity"
+            "  (56 / 61 / 74 / 79 / 92 y)",
+            ha="center", fontsize=7.2, fontstyle="italic", color=C["muted"])
 
-    def arrow(x0, y0, x1, y1, color, label="", style="-|>"):
-        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle=style,
-                                     mutation_scale=10, color=color, lw=1.1))
-        if label:
-            ax.text((x0 + x1) / 2, (y0 + y1) / 2 + 0.12, label,
-                    ha="center", fontsize=6.2, color=color)
+    # ROS 中心 hub
+    cx, cy = 5.3, 3.85
+    ax.add_patch(Circle((cx, cy), 0.52, fc=C["ROS"], ec="white", lw=1.5, zorder=6))
+    ax.text(cx, cy + 0.07, "ROS", ha="center", va="center", fontsize=11,
+            fontweight="bold", color="white", zorder=7)
+    ax.text(cx, cy - 0.16, "backbone", ha="center", va="center", fontsize=6.0,
+            color="white", zorder=7)
 
-    # M 环 (中心上游)
-    box(3.9, 4.3, 2.4, 1.5, "M  mitochondrial QC", [
-        "miR-34a-> NAD+-> mitophagy->",
-        "dM = k_rep·N·(1−M) − k_dmg·ROS·M",
-        "collapse 79 y  (cascade ~75)",
-    ], C_LOOP["M"])
+    # 五环环绕 (椭圆分布, 顶部留给标题): 角度/位置/标题/机制行/年龄/色
+    loops = [
+        dict(ang=90,  name="M — mito QC",   mech="miR-34a -> NAD+ -> mitophagy",
+             age="collapse 79 y",  col=C["M"]),
+        dict(ang=162, name="E — epigenetic", mech="miR-29 -> DNMT3 down",
+             age="crossing @ 61 y", col=C["E"]),
+        dict(ang=234, name="P — proteostasis", mech="lipofuscin L vs autophagy",
+             age="coupled collapse 56 y", col=C["P"]),
+        dict(ang=306, name="T — telomere",  mech="erosion x (1 + a·ROS)",
+             age="crisis @ 91.8 y", col=C["T"]),
+        dict(ang=18,  name="ASR", mech="d_in(t) = base + k·ROS",
+             age="ratio<1 @ 74.2 y", col=C["ASR"]),
+    ]
+    rx, ry = 3.1, 2.05
+    bw, bh = 2.30, 1.10
+    for L in loops:
+        a = np.radians(L["ang"])
+        bx = cx + rx * np.cos(a) - bw / 2
+        by = cy + ry * np.sin(a) - bh / 2
+        bx = max(0.25, min(bx, 10.6 - bw - 0.25))
+        by = max(0.30, min(by, 6.35 - bh))
+        ax.add_patch(FancyBboxPatch((bx, by), bw, bh, boxstyle="round,pad=0.10",
+                                    fc="white", ec=L["col"], lw=1.4, zorder=5))
+        ax.text(bx + bw/2, by + bh - 0.22, L["name"], ha="center",
+                fontsize=7.8, fontweight="bold", color=L["col"], zorder=6)
+        ax.text(bx + bw/2, by + bh - 0.52, L["mech"], ha="center",
+                fontsize=6.2, color=C["ink"], zorder=6)
+        ax.text(bx + bw/2, by + 0.18, L["age"], ha="center",
+                fontsize=6.6, fontweight="bold", color=L["col"], zorder=6)
 
-    # ROS 主干节点
-    ax.add_patch(mpatches.Circle((2.2, 5.05), 0.34, fc=C_ROS, ec="none"))
-    ax.text(2.2, 5.05, "ROS", ha="center", va="center", fontsize=8,
-            fontweight="bold", color="white")
-    # M 环内 ROS 正反馈小环
-    arrow(4.0, 4.9, 3.0, 5.0, C_ROS, "", style="-|>")
-    arrow(3.0, 4.55, 3.9, 4.6, C_ROS, "")
+        # 放射箭头: ROS 圆周 -> 箱体近侧
+        dx, dy = (bx + bw/2) - cx, (by + bh/2) - cy
+        d = np.hypot(dx, dy)
+        ux, uy = dx / d, dy / d
+        p0 = (cx + ux * 0.55, cy + uy * 0.55)              # ROS 圆周起
+        p1 = (bx + bw/2 - ux * (bw/2 + 0.12), by + bh/2 - uy * (bh/2 + 0.12))
+        ax.add_patch(FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=10,
+                                     color=L["col"], lw=1.3, zorder=3))
 
-    # 三接口箭头 (M/ROS -> downstream)
-    arrow(2.2, 4.65, 2.2, 3.6, C_ROS, "k_dmg(t)")
-    arrow(4.7, 4.3, 4.7, 3.6, C_ROS, "miR-29")
-    arrow(6.4, 4.75, 7.3, 3.6, C_ROS, "d_in(t)")
-    arrow(7.2, 4.75, 8.6, 4.9, C_ROS, "(1+α·ROS)")
-
-    # P 环
-    box(0.2, 1.9, 2.6, 1.7, "P  proteostasis", [
-        "D: damage  L: lipofuscin",
-        "B_eff = k_alp·(1−L/C)",
-        "dL = φ·B_eff·D + φ_ox·D − k·L",
-        "coupled collapse 56 y (~55)",
-    ], C_LOOP["P"])
-
-    # E 环
-    box(3.5, 1.9, 2.5, 1.7, "E  epigenetic", [
-        "miR-29 -> DNMT3A/B ->",
-        "dE = k_m·D_eff·(1−E) − k_dr·ROS·mi·E",
-        "collapse 61 y  (cascade ~60)",
-    ], C_LOOP["E"])
-
-    # ASR 环
-    box(6.4, 1.9, 1.9, 1.7, "ASR", [
-        "A: autophagy  S: senescence",
-        "d_in(t) = base + k·ROS(t)",
-        "ratio<1.0 @ 74.2 y (~78)",
-    ], C_LOOP["ASR"])
-
-    # T 环
-    box(8.5, 1.9, 1.4, 1.7, "T  telomere", [
-        "dLD/dt = −k(1+α·ROS)·T",
-        "crisis 91.8 y (~90)",
-    ], C_LOOP["T"])
-
-    # 干预条 (底部)
-    ax.add_patch(FancyBboxPatch((2.2, 0.35), 5.6, 0.55,
-                                boxstyle="round,pad=0.06",
-                                fc="#EEF2F7", ec="#8AA0B8", lw=0.9))
-    ax.text(5.0, 0.63, "Interventions: NMN + exercise + rapamycin "
-                       "(dual-loop rescue, collapse 56 -> 92 y)",
-            ha="center", va="center", fontsize=7, color="#2C4A6E")
-
-    ax.text(5.0, 6.15, "One ROS backbone, five mechanistic clocks — "
-                       "cascade order emerges without inter-loop calibration",
-            ha="center", fontsize=8.6, fontstyle="italic", color="#555555")
+    # 底部干预条
+    ax.add_patch(FancyBboxPatch((2.55, 0.22), 5.5, 0.55, boxstyle="round,pad=0.06",
+                                fc=C["intv"], ec="#8AA0B8", lw=0.8, zorder=4))
+    ax.text(5.3, 0.50, "NMN + exercise + rapamycin  ->  five-clock rescue",
+            ha="center", va="center", fontsize=7.2, color="#2C4A6E", zorder=5)
 
     fig.savefig(os.path.join(OUT, "fig1_structure.png"),
-                bbox_inches="tight", dpi=300)
+                bbox_inches="tight", dpi=300, facecolor=C["bg"])
     plt.close(fig)
-    print("fig1 written")
-
-
-# ---------------------------------------------------------------- Fig2
+    print("fig1 v2 hub-and-spoke written")
 def fig2():
     loops = ["P\nproteostasis", "E\nepigenetic", "ASR", "M\nmito QC", "T\ntelomere"]
     emergent = [56, 61, 74.2, 79, 91.8]
