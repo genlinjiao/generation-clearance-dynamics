@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_paraprenanthes",
+  "genus": "Paraprenanthes",
+  "family": "ASTERACEAE（achene 系第 17 属——菊科 achene 链最长延续：Parasenecio 检142/Achillea 检146/Erigeron 检148 后）",
+  "date": "2026-12-01",
+  "note": "检150 真盲评——莴苣族属。四档扫描选型（achene 100% 档+9 池）。单性状判定毕业候选第 16 例。上树池门控变体标准（检120 首例延续）。派生五条纪律（同科同 PDF 零改动）。",
+  "precheck": {
+    "blocks": "12 真块",
+    "on_tree_pool": "9 种",
+    "fifth_check_upgraded": "上树池 9：fruit achene 9/9=100% 满格 | habit herbs 3 可判（n<8 悬置预期）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征——achene 系第 17 属候选）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（3<8）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149 口径）",
+  "risk_register": [
+    "achene 系第 17 属候选——菊科 achene 链最长延续（16 属后）",
+    "单性状判定毕业第 16 例候选（先例链第 15 例后）",
+    "9 池 n≥8 下限——Mk 判定达下限如实"
+  ]
+}
