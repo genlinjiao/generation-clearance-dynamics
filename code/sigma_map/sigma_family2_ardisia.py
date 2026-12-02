@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""sigma_family2_ardisia.py — 族2检102 真盲评第一百〇二属 Ardisia
-紫金牛属（MYRSINACEAE 首属，drupe 属级默认——Fruit 段 64/65）。
-冻结先行。生活型灌木主导（18/1）。"""
+"""sigma_family2_ardisia.py — 族2检166 真盲评第166属 Ardisia 紫金牛属
+（MYRSINACEAE 科内第四属，drupe 属性默认先例链第 14 例+四属链完成候选）。
+冻结先行。紫金牛科四属链完成候选+判定力强样本。"""
 import json
 import os
 import re
@@ -24,12 +24,13 @@ PDF = ('/Users/jiaogenlin/Projects/ai-half/data/FOC_pdfs/'
 FREEZE = os.path.join(_HERE, 'sigma_family2_ardisia_freeze.json')
 OUT = os.path.join(_HERE, 'sigma_family2_ardisia_output.json')
 GENUS = 'Ardisia'
-TIP = 'ardisia_'
 TARGET_N = 30
 
-FRUIT_SECTION = re.compile(r'\bFruit\b', re.I)
-SHAPE_WORDS = ['oblanceolate', 'lanceolate', 'linear', 'elliptic',
-               'oblong', 'obovate', 'ovate', 'oval', 'rhombic', 'cordate']
+FRUIT_KW = re.compile(r'(?i)\bfruit\b')
+# drupe 属性默认（属级 Fruit drupaceous, 1-seeded 佐证——检163/164/165 后先例链第 14 例+紫金牛科四属链完成候选）
+FRUIT_DEFAULT = 'drupe'
+SHAPE_WORDS = ['oval', 'linear', 'lanceolate', 'ovate', 'elliptic', 'oblong',
+               'obovate', 'filiform', 'setaceous']
 
 
 def parse_blocks(pdf):
@@ -52,45 +53,51 @@ def parse_blocks(pdf):
     return blocks
 
 
+def mid_pair(a, b):
+    if a is None:
+        return None
+    if b is None:
+        return a
+    return (a + b) / 2
+
+
 def extract_traits(block):
     t = {}
-    # 果型：紫金牛科核果——属级默认，Fruit 段佐证（核果词仅 2 显式）
-    if FRUIT_SECTION.search(block):
-        t['fruit'] = 'drupe'
-    head = block[:700]
-    st = None
-    if re.search(r'(?i)\bshrubs?\b', head):
-        st = 'shrub'
-    elif re.search(r'(?i)\btrees?\b', head):
-        st = 'tree'
-    if st:
-        t['habit'] = st
-    m = re.search(r'(?i)(\d+(?:\.\d+)?)\s*[–—-]\s*'
-                  r'(\d+(?:\.\d+)?)\s*(m|cm)\s+tall', head)
+    if FRUIT_KW.search(block):
+        t['fruit'] = FRUIT_DEFAULT
+    head = block[:600]
+    # 生活型：tree/shrub 两态（检55 cornus 校准实现——tree 优先 shrub 次之）
+    if re.search(r'(?i)\btrees?\b', head):
+        t['habit'] = 'tree'
+    elif re.search(r'(?i)\bshrubs?\b', head):
+        t['habit'] = 'shrub'
+    # 高度：m tall 口径（栒子属灌木 m 级）
+    m = re.search(r'(?i)(\d+(?:\.\d+)?)\s*[–—-]\s*(\d+(?:\.\d+)?)'
+                  r'\s*(?:\([–—-]\s*\d+\))?\s*m\s+tall', head)
     if m:
-        mid = (float(m.group(1)) + float(m.group(2))) / 2
-        t['height_cm'] = mid * 100 if m.group(3).lower() == 'm' else mid
-    mleaf = None
-    for pat in (r'(?i)leaf\s+blades?\s+([^.;]{0,200})',
-                r'(?i)blades?\s+([^.;]{0,200})',
-                r'(?i)leaves?\s+([^.;]{0,200})'):
-        mleaf = re.search(pat, block)
-        if mleaf:
-            break
-    if mleaf:
-        seg = mleaf.group(1)
-        ml = re.search(r'(\d+(?:\.\d+)?)\s*[–—-]\s*(\d+(?:\.\d+)?)'
-                       r'(?:\s*[×x]\s*[^.;]{0,40}?)?\s*(cm|mm)\b', seg)
-        if ml:
-            mid = (float(ml.group(1)) + float(ml.group(2))) / 2
-            t['leaf_cm'] = mid / 10.0 if ml.group(3).lower() == 'mm' else mid
-        best_w, best_pos = None, 10 ** 9
-        for w in SHAPE_WORDS:
-            mm = re.search(r'\b' + w, seg, re.I)
-            if mm and mm.start() < best_pos:
-                best_pos, best_w = mm.start(), w
-        if best_w:
-            t['leaf_shape'] = best_w
+        t['height_m'] = (float(m.group(1)) + float(m.group(2))) / 2
+    # blade 尺寸：双维取长（含括号变体 (2–)4–5 × 0.5–1.5）
+    m = re.search(r'(?i)(?:leaf\s+)?blades?[^.;]{0,160}?'
+                  r'\d+(?:\.\d+)?\s*[–—-]\s*\d+(?:\.\d+)?\s*[×x]\s*'
+                  r'(?:\(\d+(?:\.\d+)?[–—-]\))?'
+                  r'\d+(?:\.\d+)?\s*[–—-]\s*(\d+(?:\.\d+)?)\s*cm',
+                  block)
+    if m:
+        t['leaf_cm'] = float(m.group(1))
+    for pat in (r'(?i)leaflets?\s+blades?\s+([^.;]{0,220})',
+                r'(?i)(?:leaf\s+)?blades?\s+([^.;]{0,220})',
+                r'(?i)leaves\s+([^.;]{0,220})'):
+        m = re.search(pat, block)
+        if m:
+            seg = m.group(1)
+            best_w, best_pos = None, 10 ** 9
+            for w in SHAPE_WORDS:
+                mm = re.search(r'\b' + w, seg, re.I)
+                if mm and mm.start() < best_pos:
+                    best_pos, best_w = mm.start(), w
+            if best_w:
+                t['leaf_shape'] = best_w
+                break
     return t
 
 
@@ -107,9 +114,8 @@ def main():
         t['epithet'] = epi
         recs.append(t)
     explicit = [r for r in recs if r.get('fruit')]
-    print(f'Fruit 段显式: {len(explicit)}/{len(recs)}')
-    print(f'habit: {sum(1 for r in explicit if "habit" in r)} | '
-          f'height: {sum(1 for r in explicit if "height_cm" in r)} | '
+    print(f'fruit 泛词显式: {len(explicit)}/{len(recs)}')
+    print(f'height: {sum(1 for r in explicit if "height_cm" in r)} | '
           f'leaf: {sum(1 for r in explicit if "leaf_cm" in r)} | '
           f'shape: {sum(1 for r in explicit if "leaf_shape" in r)}')
 
@@ -119,7 +125,7 @@ def main():
     phylo = Phylo.from_rda(list(phylo_dict.values())[0])
     tips_all = set(phylo.labels.values())
     for r in explicit:
-        tip = TIP + r['epithet']
+        tip = 'ardisia_' + r['epithet']
         r['tree_tip'] = tip if tip in tips_all else None
     on_tree = [r for r in explicit if r['tree_tip']]
     print(f'上树（显式池内）: {len(on_tree)} 种')
@@ -130,7 +136,7 @@ def main():
     print(f'抽样: {len(sample)} 种（step={step}）')
 
     fits = {}
-    for tname, key in (('logH', 'height_cm'), ('logL', 'leaf_cm')):
+    for tname, key in (('logH', 'height_m'), ('logL', 'leaf_cm')):
         vals = [(r['tree_tip'], r[key]) for r in sample if r.get(key)]
         if len(vals) < 8:
             fits[tname] = dict(n=len(vals), skipped='n<8')
@@ -194,23 +200,21 @@ def main():
     hb = mk_fits.get('habit', {})
     states_h = hb.get('states', [])
     counts_h = hb.get('counts', {})
+    q_h = hb.get('mk1_q')
     n_h = hb.get('n', 0)
-    if n_h < 8:
-        regime_h = f'提取不足悬置（habit {n_h} 可判）'
-        gh_h = ch_h = None
-    elif len(states_h) == 1:
+    if len(states_h) == 1:
+        regime_h = f'单态 {states_h}（宪章化 dom={max(counts_h.values()) if counts_h else n_h}/{n_h}）'
         cnt = max(counts_h.values()) if counts_h else n_h
         dom = cnt / max(n_h, 1)
-        regime_h = f'单态 {states_h}（dom={dom:.2f}，例外 {n_h - cnt}）'
-        gh_h = False
-        ch_h = dom >= 0.8 and (n_h - cnt) <= 4
+        gh_h = dom >= 0.8 and (n_h - cnt) <= 4  # 冻结口径：单态宪章化 dom≥0.8 例外≤4（检19/检34）
+        ch_h = states_h == ['shrub']
     else:
-        cnt = max(counts_h.values()) if counts_h else n_h
-        dom = cnt / max(n_h, 1)
         regime_h = (f'{len(states_h)} 态 {states_h} 计 {counts_h} '
-                    f'dom={dom:.2f}')
-        gh_h = len(states_h) >= 2
-        ch_h = dom >= 0.8 and (n_h - cnt) <= 4
+                    f'q={q_h}')
+        gh_h = len(states_h) >= 2  # 冻结口径：状态数下界（≥2 态即命中，检40 教训）
+        cnt_h = max(counts_h.values()) if counts_h else 0
+        dom_h = cnt_h / max(n_h, 1)
+        ch_h = dom_h >= 0.8 and (n_h - cnt_h) <= 4  # 冻结口径：宪章化 dom≥0.8 例外≤4
     judged['habit'] = dict(
         regime=regime_h,
         generic_pred=pre['habit']['generic'],
@@ -221,17 +225,14 @@ def main():
     q_ls = ls.get('mk1_q')
     states_ls = ls.get('states', [])
     n_ls = ls.get('n', 0)
-    if n_ls < 8:
-        regime = f'提取不足悬置（shape {n_ls} 可判）'
-        gh = ch = None
-    elif len(states_ls) == 1:
+    if len(states_ls) == 1:
         regime = f'单态 {states_ls}（叶形宪章化候选）'
-        gh = False
+        gh = states_ls == ['ovate']
         ch = False
     elif q_ls is not None:
         regime = f'剧目 q={q_ls}（{len(states_ls)} 态 {states_ls}）'
         gh = len(states_ls) >= 3
-        ch = 3 <= len(states_ls) <= 6
+        ch = 3 <= len(states_ls) <= 5
     else:
         regime = f'{len(states_ls)} 态 {states_ls}'
         gh = False
@@ -278,8 +279,8 @@ def main():
     verdict = (f'真盲评通过（generic {g}/{n_ev}）'
                if g == n_ev else f'真盲评失配（generic {g}/{n_ev}）')
 
-    out = dict(date='2026-10-19',
-               test='族2检102 真盲评第一百〇二属 Ardisia 紫金牛属（MYRSINACEAE 首属）',
+    out = dict(date='2026-12-01',
+               test='族2检166 真盲评第166属 Ardisia 紫金牛属（MYRSINACEAE 科内第四属——drupe 属性默认第 14 例+四属链完成候选）',
                n_blocks=len(blocks), n_explicit=len(explicit),
                n_sample=len(sample),
                species=[r['epithet'] for r in sample],

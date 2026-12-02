@@ -1,45 +1,43 @@
 {
   "test": "sigma_family2_ardisia",
   "genus": "Ardisia",
-  "family": "MYRSINACEAE (首属, 第 57 科; 核果属级默认)",
-  "date": "2026-10-19",
-  "note": "检102 真盲评——紫金牛科首属；drupe 属级默认（核果词仅 2 显式，Fruit 段 64/65）+生活型灌木主导",
+  "family": "MYRSINACEAE 科内第四属——drupe 属性默认先例链第 14 例候选+紫金牛科四属链完成候选（检163 Embelia/检164 Maesa/检165 Myrsine/检166 Ardisia 四属四连候选）+判定力强样本候选",
+  "date": "2026-12-01",
+  "note": "检166 真盲评——紫金牛属。第五档扫描选型（64 块大属档+上树池 26 连续拟合可判候选）。**drupe 属性默认候选**（属级描述确认：'Fruit drupaceous, 1-seeded, punctate...'——种级果型词仅 1/64 显式〔fruit 泛词 63/64 满格〕，检163/164/165 后先例链第 14 例四属四连候选）。预检：64 真块、shape 54/64 可判、habit 33/64、height 15/64、**上树池 26（n≥8 达标——连续拟合可判候选、判定力强样本）**。派生五条纪律（myrsine 派生——同科同 PDF Myrsinaceae.published.pdf 零改动第五次）。",
   "precheck": {
-    "blocks": 65,
-    "fruit_section": "64/65 (98%)",
-    "drupe_word": "2/65",
-    "on_tree_all": "26/65 (40%)",
-    "habit": "shrub 18 / tree 1（上树池）",
-    "height": 7,
-    "leaf_cm": 19,
-    "shape": "elliptic 11 / obovate 4 / oblong 3 / oblanceolate 1 / ovate 1（5 态，n=20）"
+    "blocks": "64 真块",
+    "on_tree_pool": "26（n≥8 达标——连续拟合可判候选）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果型词 1/64 显式（属级 drupaceous 默认候选）③上树池 26 ✓ ④shape 54/64+habit 33/64 可判 ✓ ⑤height 15/64（连续拟合 n≥8 预期可判）"
   },
   "pre_registered": {
     "fruit_type": {
-      "generic": "单态 drupe（紫金牛科核果共衍征，属级默认——检8/10/24/42 先例）",
-      "calibrated": "单态 drupe",
+      "generic": "drupe 属性默认（属级 'Fruit drupaceous, 1-seeded' 佐证——先例链第 14 例+紫金牛科四属链完成候选；判定池零混型即命中）",
+      "calibrated": "同",
       "divergent": false
     },
     "habit": {
-      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
-      "calibrated": "宪章化+少数例外（灌木主导 dom≥0.8、例外≤4——检19/检36 口径）"
+      "generic": "状态数下界：≥2 态多态即命中（Ardisia 灌木/小乔木混合属候选；检163/164 shrub 纯态与检165 两态科内对照延续）",
+      "calibrated": "宪章化 shrub 主导候选（dom≥0.8 例外≤4；判定池数据裁决）",
+      "divergent": true
     },
     "leaf_shape": {
-      "generic": "≥3 态命中",
-      "calibrated": "3-6 态带内命中"
+      "generic": "3-6 态剧目候选（54/64 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
     },
     "logL": {
-      "generic": "可判预计 n≥8（预检 19）",
+      "generic": "可判候选（上树池 26 n≥8——连续拟合恢复可判；视判定池内叶长提取数）",
       "calibrated": "同"
     },
     "logH": {
-      "generic": "可判预计 n≥8（预检 7——可能悬置，如实入账）",
+      "generic": "可判候选（height 15/64——判定池 n≥8 预期；连续拟合恢复可判）",
       "calibrated": "同"
     }
   },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
   "risk_register": [
-    "核果词显式率极低（2/65）——按属级定义特征默认，Fruit 段 64/65 作佐证",
-    "高度判定池 7 低于门槛——预计悬置",
-    "生活型灌木 18/乔木 1——宪章化+少数例外与两态剧目两口径可能同时成立"
+    "drupe 属性默认先例链第 14 例+紫金牛科四属链完成候选（检163/164/165/166 同科四属 drupe 属性默认链）",
+    "上树池 26 n≥8——连续拟合恢复可判（判定力强样本候选）",
+    "habit 判定语义分歧预登记（shrub 主导 vs tree 份额——判定池数据裁决）"
   ]
 }
