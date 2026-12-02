@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_damnacanthus",
+  "genus": "Damnacanthus",
+  "family": "RUBIACEAE 第四属（Rubia 检43 berry/Galium 检118 mericarp 后——茜草科果型谱四分对照候选：berry/mericarp/drupe 三属三果型+核果目录行首例）",
+  "date": "2026-12-01",
+  "note": "检159 真盲评——虎刺属。四档扫描选型（drupes 100% 档+茜草科果型谱四分对照候选）。**核果目录行茜草科科内对照首例**（drupes 系——检33 Rubia berry/检118 Galium mericarp 后第三果型）。上树池门控变体标准（检120 首例延续）。预检：drupes 8/8=100% 满格+habit trees 1+shrubs 1（2 可判 n<8 悬置预期）——单性状判定毕业候选第 18 例。派生五条纪律（同科 Rubiaceae PDF 零改动+DRUPE_KW）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "8 种",
+    "fifth_check_upgraded": "上树池 8：fruit drupes 8/8=100% 满格 | habit trees 1+shrubs 1（2 可判 n<8 悬置预期）| shape 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（虎刺属核果共衍征——茜草科 drupe 系属间对照候选，核果目录行首例）",
+      "calibrated": "单态 drupe",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 shrub 主导（dom≥0.8 例外≤4）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（待检）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（灌木无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152/153/154/155/156/157/158 口径）",
+  "risk_register": [
+    "茜草科果型谱四分对照候选——berry（检33 Rubia）/mericarp（检118 Galium）/drupe（Damnacanthus）三属三果型+核果目录行茜草科科内对照首例",
+    "单性状判定毕业第 18 例候选",
+    "8 池 n≥8 恰达下限——Mk 判定下限如实"
+  ]
+}
