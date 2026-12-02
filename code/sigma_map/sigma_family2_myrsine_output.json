@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检165 真盲评第165属 Myrsine 密花树属（MYRSINACEAE 第三属——drupe 属性默认第 13 例+科内对照链第三属）",
+ "n_blocks": 11,
+ "n_explicit": 11,
+ "n_sample": 4,
+ "species": [
+  "africana",
+  "faberi",
+  "linearis",
+  "seguinii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 1,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 1,
+    "tree": 3
+   },
+   "mk1_q": 2.117,
+   "mk1_ll": -2.773,
+   "n": 4
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "obovate"
+   ],
+   "counts": {
+    "obovate": 2,
+    "elliptic": 2
+   },
+   "mk1_q": 2.117,
+   "mk1_ll": -2.773,
+   "n": 4
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "drupe 属性默认（属级 'Fruit a globose or subovoid drupe' 佐证——先例链第 13 例+紫金牛科三属链完成候选；判定池零混型即命中）",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 1, 'tree': 3} q=2.117",
+   "generic_pred": "状态数下界：≥2 态多态即命中（属级 'Shrubs or small trees'——灌木/小乔木混合属候选；检163/164 shrub 纯态科内对照）",
+   "calibrated_pred": "宪章化 shrub 主导候选（dom≥0.8 例外≤4；判定池数据裁决）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=2.117（2 态 ['elliptic', 'obovate']）",
+   "generic_pred": "3-6 态剧目候选（11/11 可判——放宽口径）",
+   "calibrated_pred": "3-6 带内",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/3",
+ "calibrated_score": "1/3",
+ "verdict": "真盲评失配（generic 2/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "drupe 属性默认（属级 'Fruit a globose or subovoid drupe' 佐证——先例链第 13 例+紫金牛科三属链完成候选；判定池零混型即命中）",
+   "calibrated": "同",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（属级 'Shrubs or small trees'——灌木/小乔木混合属候选；检163/164 shrub 纯态科内对照）",
+   "calibrated": "宪章化 shrub 主导候选（dom≥0.8 例外≤4；判定池数据裁决）",
+   "divergent": true
+  },
+  "leaf_shape": {
+   "generic": "3-6 态剧目候选（11/11 可判——放宽口径）",
+   "calibrated": "3-6 带内",
+   "divergent": false
+  },
+  "logL": {
+   "generic": "悬置预期（上树 4<8）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（上树 4<8）",
+   "calibrated": "同"
+  }
+ }
+}
