@@ -2547,7 +2547,7 @@ def microline_reply(text=None, person=None):
         from mtqc_clock import simulate as mtqc_sim, YEARS as MY
         from two_population_balance import proteostasis_model
         from telomere_clock import simulate as tel_sim, YEARS as TY
-        from epi_clock import simulate as _epi_unused  # noqa: F401 (链路校验)
+        from epi_clock import simulate as epi_sim, YEARS as EY, dnam_age
     except Exception as e:
         return {"ok": False, "reply": "", "error": str(e)}
     import numpy as np
@@ -2561,12 +2561,20 @@ def microline_reply(text=None, person=None):
     _ros_yr = {int(t): float(v) for t, v in zip(MY, _r2["ROS"])}
     tv = tel_sim(_ros_yr)
     T90 = float(tv["T"][np.searchsorted(TY, 90)])
+    # E 环 Horvath 对接: 自然/干预双臂 DNAm age
+    ros_yr_all = {int(t): float(v) for t, v in zip(MY, r["ROS"])}
+    E80 = float(epi_sim(ros_yr_all)["E"][80])   # 整数年数组, 索引即年龄
+    ros_yr_iv = {int(t): float(v) for t, v in zip(MY, mtqc_sim(nmn=True)["ROS"])}
+    E80_iv = float(epi_sim(ros_yr_iv, nmn=True)["E"][80])
+    dn_nat = dnam_age(E80, age_actual=80)["dnam_age"]
+    dn_iv = dnam_age(E80_iv, age_actual=80)["dnam_age"]
     reply = (f"从您的数字孪生模型看，到八十岁时："
              f"线粒体功能预计保持 {M80:.0%}，"
              f"NAD+ 水平约为年轻时的 {N80:.0%}，"
              f"脂褐素负荷约 {L80:.2f}（超过 0.60 为高负荷），"
-             f"端粒长度预计保留 {T90:.0%}。"
-             f"规律运动、适度热量限制和良好睡眠可以改善这些指标。"
+             f"端粒长度预计保留 {T90:.0%}，"
+             f"表观（DNA 甲基化）年龄预计约 {dn_nat:.0f} 岁；"
+             f"若坚持 NMN 与运动等干预，可回落至约 {dn_iv:.0f} 岁。"
              f"模型预测仅供参考，具体请遵医嘱。")
     # 问询历史化: person 非空时留痕 (findings 存档, report_type="microline")
     prev_note = ""
@@ -2599,6 +2607,8 @@ def microline_reply(text=None, person=None):
     return {"ok": True, "microline": True, "reply": reply,
             "readings": {"M_80": round(M80, 3), "NAD_80": round(N80, 3),
                          "L_80": round(L80, 3), "T_90": round(T90, 3),
+                         "E_80": round(E80, 3),
+                         "dnam_age": dn_nat, "dnam_age_intervened": dn_iv,
                          "ROS_80": round(float(r["ROS"][i80]), 3)}}
 
 
