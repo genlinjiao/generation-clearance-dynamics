@@ -253,7 +253,7 @@ def fig34():
     e_seg = Et_nat[Et_ts >= 20.0]; t_seg = Et_ts[Et_ts >= 20.0]
     imin = int(np.argmin(e_seg)); e_seg = e_seg[:imin+1]; t_seg = t_seg[:imin+1]
     e_inv = e_seg[::-1]; t_inv = t_seg[::-1]
-    axb.plot(e_inv, t_inv, color=C_LOOP["E"], lw=1.5, label="inversion map")
+    axb.plot(e_inv, t_inv, color=C_LOOP["E"], lw=1.5)
     # 三点: 60 自洽 / 干预 80 岁 E=0.998 / 自然 80 岁 E=0.434
     e_nat80 = float(Et_nat[Et_ts == 80][0])
     e_iv80 = float(Et_iv[Et_ts == 80][0])
@@ -264,9 +264,9 @@ def fig34():
                  textcoords="offset points", xytext=(8, 8), ha="left",
                  fontsize=6.5, color=C_ROS)
     axb.plot([e_iv80], [dn_iv80], "^", color=C_LOOP["M"], ms=6, zorder=5)
-    axb.annotate(f"intervened 80y -> DNAm {dn_iv80:.0f}", (e_iv80, dn_iv80),
-                 textcoords="offset points", xytext=(-8, 4), ha="right",
-                 fontsize=6.5, color=C_LOOP["M"])
+    axb.annotate(f"intervened 80y\n-> DNAm {dn_iv80:.0f}", (e_iv80, dn_iv80),
+                 textcoords="offset points", xytext=(-6, 10), ha="right",
+                 fontsize=6.5, color=C_LOOP["M"], zorder=6, linespacing=1.1)
     axb.set_xlabel("E (methylation fidelity)", fontsize=8)
     axb.set_ylabel("inverted DNAm age (years)", fontsize=8)
     axb.set_title("(b) DNAm age by trajectory inversion", fontsize=8)
