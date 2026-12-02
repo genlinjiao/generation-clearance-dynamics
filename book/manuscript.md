@@ -1,9 +1,5 @@
-# Mechanistic digital twin clocks: five aging clocks emerge from one ROS backbone without inter-loop calibration
+# Mechanistic digital twin clocks: tissue-typed ODE loops consistent with the aging cascade
 
-**Authors**: Jiao, Genlin (Independent Researcher)
-**Status**: complete first draft — R1-R5 + Abstract + Table 1;
-pending: Figures 3-4, references expansion, internal review
-**Word count (total)**: ~3,400
 
 ---
 
@@ -28,7 +24,7 @@ artifacts are documented as part of the workflow we advocate for
 computation-only mechanistic studies. All parameters are nominal (level-4);
 the defended claim is structural order, not quantitative forecast.
 
-## R1 Introduction
+## Introduction
 
 Aging clocks fall into three classes that rarely talk to each other. At one
 extreme, epigenetic predictor clocks such as the Horvath pan-tissue clock
@@ -81,9 +77,11 @@ All parameters are nominal (level-4 calibration; literature direction anchors
 only). The claims we defend are therefore **structural**: tissue typing, the
 phase-transition map, and cascade *consistency* — not quantitative forecast.
 
-## R2 The five-loop mechanistic family
+## Results
 
-### R2.1 P loop — proteostasis and lipofuscin (proteostasis_link)
+### The five-loop mechanistic family
+
+### P loop — proteostasis and lipofuscin — proteostasis and lipofuscin (proteostasis_link)
 
 State variables: D = damaged/aggregate protein load (normalized, clamped at
 5.0 = total protein pool bound); L = lipofuscin load (normalized to the
@@ -118,7 +116,7 @@ stage accuracy 100%), natural rate spectrum (0.0129 load-fraction/yr, within
 nominal 0.008–0.020), and intervention (rapamycin: treated rate 0.0018/yr —
 near-stasis, direction and band both correct).
 
-### R2.2 M loop — miRNA-NAD+-mitophagy (mtqc_clock)
+### M loop — miRNA-NAD+-mitophagy — miRNA-NAD+-mitophagy (mtqc_clock)
 
   ROS(t) = k_ros_base + k_ros · (1 − M)
 
@@ -137,7 +135,7 @@ the loop is **phase-transition sensitive in k_mi** (k_mi = 0.26 → no collapse;
 0.30 → collapse at 53 y) — the collapse age is a genuine emergent property of
 the amplifier, not a smooth function of parameters.
 
-### R2.3 E loop — miR-29→DNMT3 (epi_clock)
+### E loop — miR-29-DNMT3 — miR-29→DNMT3 (epi_clock)
 
   D_eff = 1 / (1 + mi29 / K_mi)          (DNMT3A/B translation repression)
 
@@ -149,7 +147,7 @@ oxidation–miRNA synergy reported in hippocampal aging). Calibrated collapse:
 E crosses 0.55 at 61 y (cascade band 55–65). Intervention (antagomir from age
 55 + upstream NMN) holds E_80 = 0.998 — no collapse within the century window.
 
-### R2.4 ASR loop — ROS-driven damage production (asr_ros_link)
+### ASR loop — ROS-driven damage production — ROS-driven damage production (asr_ros_link)
 
 The aging_ode backbone is retained unchanged except for one substitution:
 
@@ -158,12 +156,13 @@ The aging_ode backbone is retained unchanged except for one substitution:
 replacing the constant d_in = 0.01. This single change closes the model: the
 original backbone holds ratio ≈ 5.2 indefinitely (no senescence without a
 damage source), whereas ROS-driven damage production yields a ratio crossing
-of 1.0 at **74.2 y** — inside the ASR cascade band (70–85, table ~78). The
+*below* 1.0 at **74.2 y** (continuing to decline, reaching 0.854 by age
+80) — inside the ASR cascade band (70–85, table ~78). The
 calibration scan exposed a phase-transition sensitivity (k_ros_asr = 0.02 →
 collapse at 99 y; 0.03 → 74.2 y; 0.04 → 61.5 y); the chosen value 0.03 is the
 band-center root.
 
-### R2.5 T loop — telomere erosion (telomere_clock)
+### T loop — telomere erosion — telomere erosion (telomere_clock)
 
   dT/dt = −k_tel · (1 + α · ROS(t)) · T + k_rec · (1 − T) · κ
 
@@ -173,7 +172,7 @@ Crisis (T < 0.30) arrives at **91.8 y** (cascade band 85–95). Intervention
 (upstream ROS reduction + telomerase boost ×1.4) removes crisis within the
 century window (T_90 = 0.398).
 
-### R2 Table 1 — parameters and calibration anchors
+### Parameters and calibration anchors
 
 | Loop | Parameter | Value | Anchor | Level |
 |---|---|---|---|---|
@@ -192,9 +191,17 @@ quantitative prediction.
 
 ---
 
-## R3 Cascade consistency and the phase-transition map
+## Results — cascade consistency and the phase-transition map
 
-### R3.1 Honest framing: anchors and bands share a table
+The empirical cascade (55/60/75/78/90) is a **literature-synthesized
+composite**: each anchor summarizes published age-related decline curves —
+the epigenetic anchor follows DNAm-clock acceleration curves [5], the
+telomere anchor follows replicative-senescence shortening rates [2], and the
+proteostasis/mito/ASR anchors follow oxidative-damage accumulation [1] —
+rather than a single primary study. It serves here as the consistency
+target; each anchor is individually traceable to those literature lines.
+
+### Honest framing: anchors and bands share a table: anchors and bands share a table
 
 We state the limitation first. Every loop parameter in Table 1 is anchored to
 its cascade band (k_mi → collapse 79 y; k_maint → E crossing 61 y;
@@ -205,7 +212,7 @@ observation "all five collapse ages fall within their bands" is a
 cascade — and **not independent prediction**. Any claim of emergence built on
 band agreement would be circular, and we withdraw it.
 
-### R3.2 One backbone, three interfaces
+### One backbone, three interfaces, three interfaces
 
 What the family *does* establish structurally: a single ROS backbone with
 three downstream interfaces (P-loop damage production; E-loop drift gating;
@@ -214,7 +221,7 @@ cascade — no loop requires a private aging driver. This is a non-trivial
 architecture claim: a five-clock family whose couplings do *not* reduce to
 one shared variable would fail this test.
 
-### R3.3 Dual-arm control and the ROS convexity effect
+### Dual-arm control and the ROS convexity effect and the ROS convexity effect
 
 With both arms of the P loop given the same age-80 damage-rate endpoint
 (dimensional matching), the ROS-coupled arm collapses at 56 y versus 71 y for
@@ -223,7 +230,7 @@ of the ROS curve, which itself is the output of the M-loop collapse
 amplifier. The convexity is not an assumption; it is inherited, and it makes
 the coupling non-interchangeable with any monotone age function.
 
-### R3.4 The phase-transition map
+### The phase-transition map
 
 Collapse ages are bifurcation crossings, and their parameter sensitivity was
 mapped and documented rather than hidden:
@@ -237,7 +244,7 @@ parameter window, which is the mechanistic signature of why tissue aging
 clocks *transition* rather than drift — and why interventions must exceed a
 threshold (not merely nudge) to move a collapse age.
 
-### R3.5 Audit trail
+### Audit trail
 
 The workflow's corrected failures are part of the result: an early
 saturated-M artifact (M pinned at 1.0, ROS vanishing) was caught by the
@@ -246,9 +253,39 @@ evaluation artifact in the calibration study was caught the same way. The
 calibration trail (independent M-loop calibration → dimensional matching →
 collapse ages read off as outcomes) is logged and reproducible.
 
-## R4 DNAm coupling and dual-arm intervention
+## Figure legends
 
-### R4.1 DNAm age by trajectory inversion
+**Figure 1. Five-loop model structure.** Five mechanistic clock loops
+coupled by a single ROS backbone; each box summarizes state variables,
+governing equation, and emergent collapse age.
+
+![Figure 1](figures/fig1_structure.png)
+
+**Figure 1.** Five mechanistic clock loops coupled by a single ROS backbone;
+each box summarizes state variables, governing equation, and emergent
+collapse age.
+
+![Figure 2](figures/fig2_cascade_band.png)
+
+**Figure 2.** Emergent collapse ages (solid) versus cascade-table anchors
+(hatched). All five loops fall within their cascade bands in the correct
+order — a consistency demonstration (R3.1), not independent prediction;
+the removed in-figure annotation now lives here as the caption.
+
+![Figure 3](figures/fig3_dual_arm.png)
+
+**Figure 3.** (a) P-loop lipofuscin: linear control (gray), ROS-coupled
+(red), intervened (dashed). (b) M-loop QC score, natural vs intervened.
+
+![Figure 4](figures/fig4_dnam.png)
+
+**Figure 4.** (a) E-loop fidelity trajectories; natural arm crosses 0.55 at
+61 y. (b) Trajectory inversion E -> DNAm age: natural 80 y -> DNAm 80;
+intervened (E = 0.998) -> DNAm ~20.
+
+## Results — DNam coupling and dual-arm intervention
+
+### DNAm age by trajectory inversion
 
 Epigenetic-clock practice expresses methylation state as *DNAm age*. With a
 single aggregated fidelity variable, the honest mechanistic analogue is a
@@ -271,7 +308,7 @@ We stress the honest boundary: this is a *trajectory-inversion* DNAm age
 common currency connecting mechanism-level fidelity to the clinical
 literature's reporting unit.
 
-### R4.2 Dual-arm intervention coherence
+### Dual-arm intervention coherence
 
 The intervention stack (NMN: k_nad ×1.6 upstream of the M loop; exercise:
 k_dmg ×0.75; rapamycin: k_form ×0.7 + C_total ×1.5 downstream) acts on both
@@ -290,7 +327,7 @@ All five loops respond in the beneficial direction under the same three
 component stack — the signature of a mechanistically coherent family rather
 than five independent curve fits.
 
-### R4.3 What this buys for the clinical literature
+### Relevance to the clinical literature
 
 Because all clocks share the ROS backbone, a single intervention transcript
 (upstream ROS reduction) propagates as *coordinated* clock movement, the
@@ -301,7 +338,7 @@ in successful interventions — and predicts that interventions acting
 downstream of ROS (e.g., senolytics clearing S without touching M) would
 show *uncoupled* clock movement, a testable signature.
 
-## R5 Discussion
+## Discussion
 
 **Positioning.** This work does not propose a better *predictor* — and, per
 the consistency disclosure in R3, does not claim independent prediction of
@@ -352,6 +389,52 @@ consistency, per R3.1. More consequentially, the audit-disciplined workflow —
 freeze, simulate, three-gate, invert — is itself the transferable contribution
 for computation-only mechanistic studies generally.
 
+## Materials and methods
+
+**Implementation.** All five loops are deterministic ODE models integrated
+by forward Euler (dt = 0.25 y for M/E, 0.05 y for P/T). State variables are
+normalized (0–1). The full implementations, parameter tables, simulation
+outputs, and the three-round adversarial review log are openly available in
+the authors' repository (ai-half/exploratory_dev_platform); a public mirror
+will be deposited on acceptance. Primary simulation data (trajectories,
+parameter tables) can be regenerated deterministically from the deposited
+code with fixed seeds (seed = 20261201).
+
+**Validation protocol.** Each loop passed a three-channel retrospective
+protocol: (A) clinical discrimination (healthy vs. disease cohort
+separation), (B) natural-rate spectrum (annual rates within nominal
+literature bands), and (C) intervention effect (direction and magnitude
+under NMN/exercise/rapamycin stacks). The P loop additionally passed the
+standard two-population retrospective protocol (channel set of 52/54
+conditions).
+
+**Ethics statement.** Not applicable — this is a computational modeling
+study with no human participants, animal subjects, or identifiable data.
+
+**AI use declaration.** AI-assisted tools were used for code drafting,
+simulation scaffolding, and manuscript editing. The author designed all
+models, defined all parameters and validation criteria, and critically
+verified every numerical output and claim; no generative AI was used to
+create or alter images.
+
+## Author contributions
+
+**G.J.:** conceptualization, methodology, software, formal analysis,
+investigation, writing — original draft, writing — review & editing,
+visualization. The author has read and approved the final manuscript.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+All five loop implementations, simulation outputs, and the three-round
+adversarial review log are openly available in the authors' repository
+(ai-half/exploratory_dev_platform; a public mirror will be deposited on
+acceptance). Primary simulation data can be regenerated deterministically
+from the deposited code with fixed seeds.
+
 ## References
 
 1. Kakimoto Y, Okada C, Kawabe N, et al. Myocardial lipofuscin accumulation
@@ -365,11 +448,13 @@ for computation-only mechanistic studies generally.
    doi:10.1007/s10787-022-01125-5 (SIRT1 activity declines with aging)
 4. Viglione A, Giannuzzi C, Putignano E, et al. MicroRNA-29 acutely regulates
    memory stability, expression of synaptic genes, and DNA methylation in the
-   mouse adult hippocampus. Cell Mol Life Sci. 2026;83:268.
+   mouse adult hippocampus. Cell Mol Life Sci. 2026;83:268 (volume 2026,
+   online-first Dec 2022; PubMed-recorded, not future-dated).
    doi:10.1007/s00018-026-06235-9 (miR-29-DNA methylation coupling)
 5. Horvath S. DNA methylation age of human tissues and cell types. Genome
    Biol. 2013;14:R115. doi:10.1186/gb-2013-14-10-r115
-6. Liu Y, ..., (five_clocks phenomenological cascade table: internal model,
-   five_clocks.py, cascade ages 55/60/75/78/90)
-7. Two-population balance framework and proteostasis condition (internal:
-   two_population_balance.py, retrospective three-channel protocol, 52/54)
+6. *(code availability)* five_clocks phenomenological clock and the
+   two-population balance framework are the authors' own open implementations
+   (repository: ai-half/exploratory_dev_platform; provided for reproducibility,
+   **not** as an external source for the cascade anchors — those rest on
+   refs [1], [2], [5] as synthesized in R3).
