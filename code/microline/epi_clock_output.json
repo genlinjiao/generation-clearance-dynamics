@@ -12,6 +12,18 @@
  "collapse_age": 61,
  "collapse_age_intervened": null,
  "shift_yr": null,
+ "dnam_selfcheck_60": {
+  "E": 0.5501,
+  "dnam_age": 60.0,
+  "age_actual": 60,
+  "age_acceleration": 0.0
+ },
+ "dnam_intervened_60": {
+  "E": 0.9985,
+  "dnam_age": 20.0,
+  "age_actual": 60,
+  "age_acceleration": -40.0
+ },
  "validation": {
   "A_discrimination": {
    "E_30": 0.7149,

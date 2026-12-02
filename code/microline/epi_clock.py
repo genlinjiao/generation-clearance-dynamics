@@ -72,6 +72,35 @@ def collapse(E_s, idx, thresh=0.55):
     return None
 
 
+def dnam_age(E_value, age_actual=None, ros_by_year=None):
+    """E 值 → DNAm 年龄 (Horvath 型轨迹反查, five_clocks 生物学年龄语义同构)。
+
+    成人降段 (t>=20, E 单调降) 反查: 使 E_std(t')=E_value 的 t' 即 DNAm age。
+    age_actual 给定时返回 age_acceleration = DNAm − 实际 (加速衰老 >0 / 年轻化 <0)。
+    干预轨迹 E 更高 → 反查 t' 更小 → DNAm age 更低 (年轻化)。
+    """
+    if ros_by_year is None:
+        ros_by_year = {int(t): float(v) for t, v in zip(YEARS, mtqc_simulate()["ROS"])}
+    std = simulate(ros_by_year)
+    E_std = np.asarray(std["E"], dtype=float)
+    ts = np.asarray(std["ts"], dtype=float)
+    adult = ts >= 20.0
+    e_seg = E_std[adult]
+    t_seg = ts[adult]
+    imin = int(np.argmin(e_seg))
+    e_seg = e_seg[:imin + 1]
+    t_seg = t_seg[:imin + 1]
+    e_sorted = e_seg[::-1]
+    t_sorted = t_seg[::-1]
+    e_clamped = max(min(float(E_value), float(e_sorted[-1])), float(e_sorted[0]))
+    dnam = float(np.interp(e_clamped, e_sorted, t_sorted))
+    out = {"E": round(float(E_value), 4), "dnam_age": round(dnam, 1)}
+    if age_actual is not None:
+        out["age_actual"] = age_actual
+        out["age_acceleration"] = round(dnam - age_actual, 1)
+    return out
+
+
 def main():
     ros_nat = {int(t): float(v) for t, v in zip(YEARS, mtqc_simulate()["ROS"])}
     ros_iv = {int(t): float(v) for t, v in zip(YEARS, mtqc_simulate(nmn=True)["ROS"])}
@@ -97,6 +126,10 @@ def main():
                        else out["collapse_age_intervened"] - out["collapse_age"])
 
     disc = ((out["E_30"] or 0) - (out["E_60"] or 0)) / max(out["E_30"] or 1e-9, 1e-9)
+    def std_nat_at(y):
+        i = nat["idx"].get(y)
+        return nat["E"][i] if i is not None else None
+
     ch = dict(
         A_discrimination=dict(E_30=out["E_30"], E_60=out["E_60"],
                               separation=round(disc, 3),
@@ -110,6 +143,9 @@ def main():
                                        or (out["shift_yr"] is not None and
                                            out["shift_yr"] >= 3.0))),
     )
+    # Horvath 对接: E → DNAm age (自洽性: 标准轨迹 60 岁 → DNAm≈60)
+    out["dnam_selfcheck_60"] = dnam_age(std_nat_at(60), age_actual=60)
+    out["dnam_intervened_60"] = dnam_age(at(iv, 60), age_actual=60)
     out["validation"] = ch
     out["verdict"] = "PASS" if all(c["pass_"] for c in ch.values()) else (
         "PARTIAL" if any(c["pass_"] for c in ch.values()) else "FAIL")
