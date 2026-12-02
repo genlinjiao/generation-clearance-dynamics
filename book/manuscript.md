@@ -84,7 +84,7 @@ phase-transition map, and cascade *consistency* — not quantitative forecast.
 
 ### The five-loop mechanistic family
 
-### P loop — proteostasis and lipofuscin — proteostasis and lipofuscin (proteostasis_link)
+### P loop — proteostasis and lipofuscin (proteostasis_link)
 
 State variables: D = damaged/aggregate protein load (normalized, clamped at
 5.0 = total protein pool bound); L = lipofuscin load (normalized to the
@@ -120,7 +120,7 @@ stage accuracy 100%), natural rate spectrum (0.0129 load-fraction/yr, within
 nominal 0.008–0.020), and intervention (rapamycin: treated rate 0.0018/yr —
 near-stasis, direction and band both correct).
 
-### M loop — miRNA-NAD+-mitophagy — miRNA-NAD+-mitophagy (mtqc_clock)
+### M loop — miRNA-NAD+-mitophagy (mtqc_clock)
 
   $$\mathrm{ROS}(t) = k_{\mathrm{ros,base}} + k_{\mathrm{ros}}\,(1 - M)$$
 
@@ -139,7 +139,7 @@ the loop is **phase-transition sensitive in k_mi** (k_mi = 0.26 → no collapse;
 0.30 → collapse at 53 y) — the collapse age is a genuine emergent property of
 the amplifier, not a smooth function of parameters.
 
-### E loop — miR-29-DNMT3 — miR-29→DNMT3 (epi_clock)
+### E loop — miR-29-DNMT3 (epi_clock)
 
   $$D_{\mathrm{eff}} = \frac{1}{1 + \mathrm{mi29}/K_{\mathrm{mi}}} \quad \text{(DNMT3A/B translation repression)}$$
 
@@ -151,7 +151,7 @@ oxidation–miRNA synergy reported in hippocampal aging). Calibrated collapse:
 E crosses 0.55 at 61 y (cascade band 55–65). Intervention (antagomir from age
 55 + upstream NMN) holds E_80 = 0.998 — no collapse within the century window.
 
-### ASR loop — ROS-driven damage production — ROS-driven damage production (asr_ros_link)
+### ASR loop — ROS-driven damage production (asr_ros_link)
 
 The aging_ode backbone is retained unchanged except for one substitution:
 
@@ -166,7 +166,7 @@ calibration scan exposed a phase-transition sensitivity (k_ros_asr = 0.02 →
 collapse at 99 y; 0.03 → 74.2 y; 0.04 → 61.5 y); the chosen value 0.03 is the
 band-center root.
 
-### T loop — telomere erosion — telomere erosion (telomere_clock)
+### T loop — telomere erosion (telomere_clock)
 
   $$\frac{\mathrm{d}T}{\mathrm{d}t} = -k_{\mathrm{tel}}\,(1 + \alpha\,\mathrm{ROS}(t))\,T + k_{\mathrm{rec}}\,(1 - T)\,\kappa$$
 
@@ -205,7 +205,7 @@ proteostasis/mito/ASR anchors follow oxidative-damage accumulation [1] —
 rather than a single primary study. It serves here as the consistency
 target; each anchor is individually traceable to those literature lines.
 
-### Honest framing: anchors and bands share a table: anchors and bands share a table
+### Honest framing: anchors and bands share a table
 
 We state the limitation first. Every loop parameter in Table 1 is anchored to
 its cascade band (k_mi → collapse 79 y; k_maint → E crossing 61 y;
@@ -216,7 +216,7 @@ observation "all five collapse ages fall within their bands" is a
 cascade — and **not independent prediction**. Any claim of emergence built on
 band agreement would be circular, and we withdraw it.
 
-### One backbone, three interfaces, three interfaces
+### One backbone, three interfaces
 
 What the family *does* establish structurally: a single ROS backbone with
 three downstream interfaces (P-loop damage production; E-loop drift gating;
@@ -225,7 +225,7 @@ cascade — no loop requires a private aging driver. This is a non-trivial
 architecture claim: a five-clock family whose couplings do *not* reduce to
 one shared variable would fail this test.
 
-### Dual-arm control and the ROS convexity effect and the ROS convexity effect
+### Dual-arm control and the ROS convexity effect
 
 With both arms of the P loop given the same age-80 damage-rate endpoint
 (dimensional matching), the ROS-coupled arm collapses at 56 y versus 71 y for
