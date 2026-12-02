@@ -351,6 +351,21 @@ def obs_ft4(ft4_ng_dl):
     return {"S": round(ft4_ng_dl, 2), "stage": stage, "precision_pct": 5.0}
 
 
+def obs_lipofuscin(lipofuscin_load):
+    """lipofuscin 负荷分数 (0-1, 组织自荧光相对单位) → 蛋白稳态 ODE 状态 + 分期。
+
+    分期 (nominal): <0.30 低负荷 / 0.30-0.60 中负荷 / >0.60 高负荷。
+    文献锚: Kakimoto 2019 心肌 r=0.82 线性年龄积累 (自发荧光定量)。
+    """
+    if lipofuscin_load > 0.60:
+        stage = "高负荷"
+    elif lipofuscin_load >= 0.30:
+        stage = "中负荷"
+    else:
+        stage = "低负荷"
+    return {"S": round(lipofuscin_load, 3), "stage": stage}
+
+
 def obs_iop(iop_mmhg):
     """眼压计 IOP (mmHg) → 青光眼 ODE 状态 + 分期。
 
@@ -1046,6 +1061,7 @@ def closed_loop_demo():
 
 # 测量键 → (条件, 观察算子)
 _MEAS_TO_COND = {
+    "lipofuscin_load": ("proteostasis", obs_lipofuscin),
     "dxa_bmd": ("osteoporosis", obs_dxa_bmd),
     "xray_jsw": ("osteoarthritis", obs_xray_jsw),
     "muscle_csa": ("sarcopenia", obs_muscle_csa),
@@ -1281,6 +1297,14 @@ _CONDITION_META = {
         "cn": "胆结石",
         "text_kw": ["胆结石", "胆囊结石", "胆息肉"],
         "advice_plan": {"model_kwargs": {}, "intervention": {"k_A0_mult": 0.3}, "label": "熊去氧胆酸 UDCA(需医生处方, 适应证窄)", "advice": "规律早餐促胆囊排空, 低脂饮食; 无症状者可随访观察, 症状性结石建议外科会诊", "escalate": True, "horizon_yr": 1},
+    },
+    "proteostasis": {
+        "operator": "obs_lipofuscin",
+        "stage_thresholds": [{"min": 0.60, "label": "高负荷"}, {"min": 0.30, "label": "中负荷"}, {"min": 0.0, "label": "低负荷"}],
+        "unit": "负荷分数 (0-1)",
+        "cn": "蛋白稳态-脂褐素沉积",
+        "text_kw": ["脂褐素", "蛋白稳态", "自噬"],
+        "advice_plan": {"model_kwargs": {"age_factor": 2.0}, "intervention": "rapamycin", "label": "雷帕霉素/TFEB 溶酶体生物发生(研究级, 需医生评估)", "advice": "运动与热量限制支持自噬功能, 定期随访组织自荧光负荷", "escalate": False, "horizon_yr": 5},
     },
     "glaucoma": {
         "operator": "obs_iop",
@@ -2315,6 +2339,17 @@ def health_advice_service(measurements, person="", age=None, sex=None):
             get_ped_memory().bind_elder(person)   # 多人: 按姓名注册/复用档案
         except Exception:
             pass
+    # SceneUnit 封装(场景化交流协议 v1.0): offer 原字段不动(向后兼容),
+    # 结构化四段挂 offer["scene_unit"] —— 智能体→用户的场景化答案
+    try:
+        # 双路径导入(unified_api 包内=相对; 独立脚本/测试=顶层)
+        try:
+            from .scene_unit import from_health_offer
+        except ImportError:
+            from scene_unit import from_health_offer
+        offer["scene_unit"] = from_health_offer(offer, person=person)
+    except Exception:
+        pass  # 协议封装失败不影响原 offer 返回
     return offer
 
 
@@ -2608,8 +2643,29 @@ def health_findings_reply(person=None, condition=None):
         sub_rate = sub["any_progression_rate"]
     reply = ("跟您说说最近一次" + (rec.get("report_type") or "检查")
              + "的结果：" + "。".join(segs) + "。"
-             + (sub_seg + " " if sub_seg else "")
              + "以上是模型预测，仅供参考，请遵医嘱。")
+    # 分布语义透传(阶 5): cognitive_mci MMSE ≥2 次记录 → 个体斜率
+    # → ADNI 分带分布亚群归属(GMM 后验/正态分位)——"您属于哪类进展模式"
+    try:
+        _hist_mm = []
+        for _h in [rec] + (rec.get("history") or []):
+            _mm = ((_h.get("measurements") or {}).get("cognitive_mci"))
+            _ts = _h.get("ts")
+            if _mm is not None and _ts:
+                _hist_mm.append((_ts, float(_mm)))
+        if len(_hist_mm) >= 2:
+            from datetime import datetime as _dt
+            _t0 = _dt.fromisoformat(_hist_mm[0][0])
+            _t1 = _dt.fromisoformat(_hist_mm[-1][0])
+            _yr = (_t1 - _t0).total_seconds() / 86400.0 / 365.0
+            if _yr >= 0.5:
+                _slope = (_hist_mm[-1][1] - _hist_mm[0][1]) / _yr
+                from heterogeneity_model import classify_band_subgroup
+                _cls = classify_band_subgroup(_slope, "正常带")
+                reply += (" 另外，按人群分布模型，您的认知变化模式属于"
+                          + _cls["subgroup"] + "。")
+    except Exception:
+        pass
     return {"ok": True, "reply": reply, "findings_n": len(findings),
             "subgroup_rate": sub_rate,
             "condition": condition,

@@ -259,6 +259,20 @@ def main():
 # ═══════════════════════════════════════════════════════════════════
 
 _CONDITION_SPECS = {
+    "proteostasis": dict(
+        obs="obs_lipofuscin", unit="负荷分数",
+        healthy=(0.15, 0.03, 0.05, 0.25),
+        disease=(0.60, 0.10, 0.35, 0.90),
+        healthy_stage="低负荷", disease_stage_any=("中负荷", "高负荷"),
+        natural_s0=0.30, natural_kwargs=dict(age_factor=2.0),
+        natural_range_abs=(0.008, 0.020),
+        natural_range_pct=(2.7, 6.7),
+        c_treated_kwargs=dict(age_factor=1.8),
+        intervention="rapamycin",
+        intervention_range_abs=(-0.005, 0.005),
+        intervention_range_pct=(-1.7, 1.7),
+        intervention_label="雷帕霉素+生活方式(负荷增长近停滞)",
+    ),
     "osteoporosis": dict(
         obs="obs_dxa_bmd", unit="g/cm²",
         healthy=(1.02, 0.06, 0.90, 1.20),

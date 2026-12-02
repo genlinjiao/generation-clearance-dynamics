@@ -1,0 +1,45 @@
+{
+ "L_30_noncoupled": 0.2251,
+ "L_30_coupled": 0.4356,
+ "L_30_coupled_intervened": 0.2633,
+ "L_60_noncoupled": 0.7757,
+ "L_60_coupled": 1.0993,
+ "L_60_coupled_intervened": 0.4899,
+ "L_80_noncoupled": 1.1967,
+ "L_80_coupled": 1.4896,
+ "L_80_coupled_intervened": 0.7714,
+ "coupling_amplification_L80": 0.245,
+ "collapse_noncoupled": 71,
+ "collapse_coupled": 56,
+ "collapse_coupled_intervened": 92,
+ "M_80": 0.4931,
+ "M_80_intervened": 0.9385,
+ "ROS_80": 0.607,
+ "ROS_80_intervened": 0.162,
+ "validation": {
+  "A_series_amplification": {
+   "L80_noncoupled": 1.1967,
+   "L80_coupled": 1.4896,
+   "amplification": 0.245,
+   "pass_": true
+  },
+  "B_cascade_order": {
+   "M_collapse": 79,
+   "L_collapse_noncoupled": 71,
+   "L_collapse_coupled": 56,
+   "pass_": true
+  },
+  "C_dual_intervention": {
+   "M80": 0.4931,
+   "M80_intervened": 0.9385,
+   "ROS80": 0.607,
+   "ROS80_intervened": 0.162,
+   "L80_coupled": 1.4896,
+   "L80_coupled_intervened": 0.7714,
+   "L80_reduction_pct": 48.2,
+   "pass_": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "P-M 双环串联: M 环 ROS(t) → P 环 k_dmg(t) 机制接口; 双放大器串联 (mtqc 正反馈 + proteostasis 容量耦合); 干预双环同调 (NMN+运动+rapa): M 崩塌推迟 + L 降低"
+}

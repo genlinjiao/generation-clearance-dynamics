@@ -1,0 +1,44 @@
+{
+ "cardiac": {
+  "L_30": 0.1364,
+  "L_60": 0.2104,
+  "L_80": 0.24,
+  "L_90": 0.2506,
+  "linearity_r": 0.9751,
+  "annual_rate_early": 0.00329,
+  "annual_rate_late": 0.00121
+ },
+ "neural": {
+  "L_30": 0.1796,
+  "L_60": 0.7043,
+  "L_80": 1.1324,
+  "B_eff_30": 0.4941,
+  "B_eff_80": 0.05,
+  "D_80": 5.0,
+  "collapse_age": 73.75
+ },
+ "intervention_rapamycin": {
+  "neural_collapse_age": 77.75,
+  "neural_collapse_shift": 4.0,
+  "cardiac_L_80": 0.168,
+  "cardiac_L_80_reduction_pct": 30.01
+ },
+ "validation": {
+  "A_discrimination": {
+   "cardiac_80v30": 0.1036,
+   "neural_80v30": 0.9528,
+   "pass": true
+  },
+  "B_rate_spectrum": {
+   "cardiac_linear_r": 0.9751,
+   "ref": "Kakimoto 2019 r=0.82 (文献方向锚)",
+   "pass": true
+  },
+  "C_intervention": {
+   "rapamycin_direction": "both tissues benefit (delay collapse / reduce L)",
+   "pass": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "L4 示意定标 (参数 nominal, 文献定性方向锚: Kakimoto 2019 心肌 r=0.82 线性/LC3-p62 不变; De Meyer 2010 保护性自噬随龄下降). 心肌=纯时间积分器 (年龄钟), 神经=容量耦合正反馈. 对接 five_clocks P 时钟 (蛋白稳态崩塌 ~55) 与衰老书 ASR."
+}

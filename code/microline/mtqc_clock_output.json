@@ -1,0 +1,45 @@
+{
+ "M_30": 0.7161,
+ "M_50": 0.6369,
+ "M_80": 0.4931,
+ "NAD_30": 0.609,
+ "NAD_80": 0.367,
+ "miR_30": 0.409,
+ "miR_80": 0.653,
+ "collapse_age": 79.0,
+ "collapse_age_intervened": null,
+ "M_80_intervened": 0.9385,
+ "shift_yr": null,
+ "C_effect": "崩塌推迟>100yr 窗外 (干预 M80=0.9385)",
+ "validation": {
+  "A_discrimination": {
+   "M_30": 0.7161,
+   "M_80": 0.4931,
+   "separation": 0.311,
+   "pass_": true
+  },
+  "B_cascade": {
+   "collapse_age": 79.0,
+   "target_band": [
+    70.0,
+    80.0
+   ],
+   "pass_": true
+  },
+  "C_intervention": {
+   "collapse_shift": null,
+   "M_80_intervened": 0.9385,
+   "C_effect": "崩塌推迟>100yr 窗外 (干预 M80=0.9385)",
+   "NAD_30_to_80_drop": 0.397,
+   "pass_": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "机制链: ROS→miR-34a↑→NAMPT/SIRT1↓→NAD+↓→mitophagy/生物发生↓→M↓→ROS↑ (miR-34a 介导 QC 崩塌放大器); 文献锚: miR-34a-NAD-SIRT1 aging 链 (PMID 36580159/30930169/27767101), NAD+ 组织随龄降 ~50%, five_clocks M 崩塌 ~75 级联锚; ROS(t) 输出 = proteostasis_link k_dmg 接口",
+ "ros_profile_sample": {
+  "30": 0.384,
+  "50": 0.463,
+  "70": 0.55,
+  "85": 0.641
+ }
+}

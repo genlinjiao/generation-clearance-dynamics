@@ -150,6 +150,50 @@ class TwoPopulationBalance:
 #  骨质疏松实例化
 # ═══════════════════════════════════════════════════════════════════
 
+def proteostasis_model(intervention=None, age_factor=1.0, s0=None):
+    """蛋白稳态-脂褐素 (微观线容量耦合单变量版): 损伤蛋白生成 vs 自噬-溶酶体清除 → lipofuscin 负荷分数。
+
+    生物学 (Kakimoto 2019 PMID 30824797 心肌锚 + De Meyer 2010 自噬随龄下降):
+      损伤蛋白氧化/错误折叠生成 → 自噬-溶酶体清除 (ALP)
+      lipofuscin (脂褐素) = 清除流量中不可降解氧化交联部分, 占据溶酶体容量
+      容量耦合: 有效清除 = k_clear·S·max(0.05, 1-S/C_total)  [S→C_total 时清除衰减]
+      鞍节点分岔: k_form 高时无低负荷稳态 → S 穿越容量 → 失控加速 (神经退行型)
+    干预:
+      rapamycin → mTOR 抑制 (损伤生成×0.7) + TFEB 溶酶体生物发生 (容量×1.5)
+    定标: 首年速率 (age_factor=2, s0=0.30) ≈ 0.013 负荷分数/yr; 心肌近线性 (积分器形态)
+    """
+    af = age_factor
+    k_form_yr = 0.010 * af
+    k_clear_yr = 0.06
+    C_total = 0.5
+    if intervention == "rapamycin":
+        k_form_yr *= 0.7
+        C_total *= 1.5
+
+    k_form_d = k_form_yr / 365.0
+    k_clear_d = k_clear_yr / 365.0
+    S0 = s0 if s0 is not None else 0.30
+
+    class _Sim:
+        def __init__(self, kf, kc, ct, S0):
+            self.kf, self.kc, self.ct, self.S0 = kf, kc, ct, S0
+        def simulate(self, t_end=365.0, dt=1.0):
+            S = self.S0
+            traj = [(0.0, self.kf, 0.0, S)]
+            steps = int(t_end / dt)
+            for i in range(steps):
+                b_eff = self.kc * S * max(0.05, 1.0 - S / self.ct)
+                dS = self.kf - b_eff
+                S = max(0.0, S + dS * dt)
+                traj.append((round((i + 1) * dt, 1), self.kf, b_eff, S))
+            return traj
+
+    sim = _Sim(k_form_d, k_clear_d, C_total, S0)
+    if intervention and intervention != "rapamycin":
+        raise ValueError(f"proteostasis_model 不支持干预: {intervention}")
+    return sim
+
+
 def osteoporosis_model(intervention=None, age_factor=1.0, s0=None):
     """骨质疏松: 成骨细胞(OB) 与 破骨细胞(OC) → BMD (g/cm²)。
 
@@ -217,8 +261,21 @@ def sarcopenia_model(intervention=None, age_factor=1.0, activity="sedentary", s0
 
     age_factor: 年龄↑ → anabolic resistance → 合成效率↓
     activity: "sedentary"(久坐) / "moderate"(中度活动) / "athletic"(运动员)
+
+    activity 档位锚点（2026-11-07 NHANES 定标, nhanes_activity_prescription.json）:
+      sedentary 0.8 —— 校准基线不动(Mitchell 2012 自然速率 / Liao 2019 干预
+        均以久坐为基线标定)。
+      moderate 0.90 —— NHANES 2007-2018 (n=12039, 1309 死亡) 加权 Cox:
+        600-1499 MET-min/wk vs <600 全因 HR=0.621 → RRR=0.379, 取 1/3
+        保守乘数 (+12.6%) 映射为合成速率档差。原拍脑袋值 +25% 无文献锚,
+        由 NHANES 锚定替换。剂量效应在 ~1500 MET-min/wk 后平台化
+        (>=3000 HR=0.534), 即中等活动已获大部分健康收益。
+      athletic 1.3 —— 保持生理区间: 运动员股四头肌 CSA 比久坐高 40-60%
+        (直接影像文献); NHANES 死亡率平台化不约束肌肉训练适应(不同终点,
+        死亡率锚不映射肌肉量)。映射纪律: NHANES 锚的是死亡终点, 只约束
+        无直接文献锚的 moderate 档。
     """
-    act_mult = {"sedentary": 0.8, "moderate": 1.0, "athletic": 1.3}.get(activity, 1.0)
+    act_mult = {"sedentary": 0.8, "moderate": 0.90, "athletic": 1.3}.get(activity, 1.0)
     af = age_factor
     # 校准 [paper_calibration.py]: 自然 -0.7%/yr(久坐老年, Mitchell 2012),
     # 抗阻训练+蛋白 第一年 +5% (Liao 2019, MPS 放大语义 A×3.0/B×0.7),
@@ -270,6 +327,13 @@ def obesity_model(intervention=None, diet="high_carb", activity="sedentary", s0=
                   "moderate": {"k_prod_mult": 1.0, "k_res_mult": 1.0},
                   "active": {"k_prod_mult": 0.7, "k_res_mult": 1.4}}.get(activity,
                   {"k_prod_mult": 1.0, "k_res_mult": 1.0})
+    # NHANES 外部一致性检查(2026-11-07, nhanes_activity_prescription.json):
+    # 本模型 activity 三档各有直接文献锚(sedentary=Irwin 2003 SHINE /active=
+    # Volek 2009 /moderate=中性校准点), NHANES 死亡率锚(RRR 0.466 上限,
+    # 保守 1/3=0.155)是不同终点(全因死亡 vs VAT), 不替换本表——仅作方向
+    # 佐证: NHANES HbA1c 三档显著降低+死亡率梯度单调 与 本表 VAT 递减方向
+    # 一致; SBP 轴 NHANES 横截面 contradictory(体力劳动混杂), 运动-血压
+    # 锚定保留 RCT meta。直接效应锚 > 间接死亡率锚。
 
     # 校准 [paper_calibration.py]: 高碳久坐 +8.4cm²/yr [Irwin 2003 SHINE 对照
     # +8.6%/yr], 均衡+中等活动 维持(±0.1), 生酮+运动 -8.9cm²/yr [Volek 2009
@@ -1700,6 +1764,15 @@ def vitd_deficiency_model(intervention=None, s0=None):
 # ── 实例化注册表(可扩展) ──
 
 CONDITIONS = {
+    "proteostasis": {
+        "name": "蛋白稳态-脂褐素沉积",
+        "pop_A": "损伤蛋白生成 (氧化/错误折叠)",
+        "pop_B": "自噬-溶酶体清除 (ALP)",
+        "state": "lipofuscin 负荷分数 (0-1)",
+        "imaging": "组织自荧光 / 心肌组织化学",
+        "clinical_thresholds": "低负荷<0.30 / 中负荷 0.30-0.60 / 高负荷>0.60 (nominal)",
+        "model": proteostasis_model,
+    },
     "osteoporosis": {
         "name": "骨质疏松",
         "pop_A": "成骨细胞 OB",

@@ -1,0 +1,38 @@
+{
+ "E_30": 0.7149,
+ "E_30_intervened": 0.9222,
+ "E_60": 0.5501,
+ "E_60_intervened": 0.9985,
+ "E_80": 0.4336,
+ "E_80_intervened": 0.9984,
+ "miR29_30": 0.9312,
+ "miR29_80": 1.4314,
+ "DNMT_eff_30": 0.3713,
+ "DNMT_eff_80": 0.2776,
+ "collapse_age": 61,
+ "collapse_age_intervened": null,
+ "shift_yr": null,
+ "validation": {
+  "A_discrimination": {
+   "E_30": 0.7149,
+   "E_60": 0.5501,
+   "separation": 0.231,
+   "pass_": true
+  },
+  "B_cascade": {
+   "collapse_age": 61,
+   "target_band": [
+    55.0,
+    65.0
+   ],
+   "pass_": true
+  },
+  "C_intervention": {
+   "collapse_shift": null,
+   "E_80_intervened": 0.9984,
+   "pass_": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "E 环机制链: ROS(M 环接口)→miR-29↑→DNMT3A/B 翻译抑制→甲基化维护失衡→漂移累积 E↓; 文献锚: miR-29 靶向 DNMT3A/B (PMID 42120714 海马 miR-29-DNA 甲基化), miR-29 随龄升; 级联锚: five_clocks E 穿 0.55 ~60 岁; 干预: miR-29 antagomir(研究级)+NMN 上游传导"
+}

@@ -1,0 +1,32 @@
+{
+ "T_30": 0.6675,
+ "T_50": 0.5098,
+ "T_70": 0.3928,
+ "T_90": 0.3059,
+ "T_90_intervened": 0.398,
+ "crisis_age": 91.8,
+ "crisis_age_intervened": null,
+ "validation": {
+  "A_discrimination": {
+   "T_30": 0.6675,
+   "T_90": 0.3059,
+   "separation": 0.542,
+   "pass_": true
+  },
+  "B_cascade": {
+   "crisis_age": 91.8,
+   "target_band": [
+    85.0,
+    95.0
+   ],
+   "pass_": true
+  },
+  "C_intervention": {
+   "crisis_age_intervened": null,
+   "T_90_intervened": 0.398,
+   "pass_": true
+  }
+ },
+ "verdict": "PASS",
+ "note": "T 环机制: 复制性侵蚀 (ROS 加速, 文献: 氧化应激端粒缩短加速) + telomerase 低水平补偿; ROS(t) = M 环接口; 级联锚: T 穿 0.30 ~90 (five_clocks 级联表端粒危机); 干预: NMN/运动 (ROS↓) + telomerase 激活 (研究级)"
+}
