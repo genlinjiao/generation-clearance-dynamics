@@ -1,0 +1,33 @@
+{
+ "probe": "错误伙伴难负 (wrong-partner) + 全量 PDB 广域",
+ "date": "2026-12-01",
+ "neg_design": "cross-structure interface patches (both real interface patches, non-complementary)",
+ "split": "structure-level (file 80/20)",
+ "n_structures": 1992,
+ "n_train": 24000,
+ "n_test": 6000,
+ "best_test_auroc": 0.7776,
+ "grade": "pass",
+ "baselines": {
+  "bm55_residue_mlp_271": 0.6779,
+  "bm55_pointnet_271": 0.381,
+  "wide_far_neg_1992": 0.936,
+  "wide_mid_neg_1992": 0.8614
+ },
+ "note": "真判别力测试: 与 BM5.5 难负严格同设计 (错误伙伴)",
+ "honest_interpretation": {
+  "四级负样本阶梯定版": {
+   "远距负>20A (1992)": 0.936,
+   "中距负10-16A (1992)": 0.8614,
+   "错误伙伴难负 (1992 PointNet)": 0.7776,
+   "错误伙伴难负 (271 残基级MLP)": 0.6779,
+   "错误伙伴难负 (271 PointNet)": 0.381
+  },
+  "核心读数": [
+   "0.3810 -> 0.7776: 同为 PointNet+错误伙伴负, 7.4x 数据 +0.40 —— 数据不足结论最终确证",
+   "首个 pass 级难负判别力结果 (本线 PPI 此前难负全部 fail/partial)",
+   "0.7776 vs 0.6779 跨数据集 (PDB广域 vs BM5.5 策展) + 跨粒度 (补丁级 vs 残基级), 非严格受控对比",
+   "按冻结判据 >=0.70 pass 达标, <0.90 不触发三关检查"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "probe": "MaSIF 式几何深度学习: PointNet 补丁编码器 + 双补丁配对分类器",
+ "date": "2026-12-01",
+ "freeze": "masif_pytorch_freeze.json",
+ "device": "mps",
+ "n_complexes": 271,
+ "n_patches": 711,
+ "n_pairs_train": 271,
+ "n_pairs_test": 38,
+ "n_pos": 8,
+ "n_hard_neg": 301,
+ "model_params": 158017,
+ "best_val_auc": 0.4667,
+ "test_auroc": 0.381,
+ "grade": "fail",
+ "criteria": {
+  "primary_metric": "test AUROC (hard negatives only)",
+  "pass": "AUROC ≥ 0.70 → MaSIF 式方法可行, 进入 Phase2 嵌入学习",
+  "partial": "0.55 ≤ AUROC < 0.70 → 有信号但需改进 (更多数据/更强架构)",
+  "fail": "AUROC < 0.55 → 补丁点云表示不足, 需要原子级特征或序列信息",
+  "extraordinary_claim_check": "AUROC ≥ 0.90 → 触发三关检查 (过度乐观, 检查数据泄漏)"
+ },
+ "concentration_source": "N/A (纯几何互补, 无浓度输入)"
+}

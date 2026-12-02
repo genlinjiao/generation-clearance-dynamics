@@ -1,0 +1,30 @@
+{
+ "split": "structure-level (file-level 80/20)",
+ "probe": "PointNet 重训: PDB 广域扩样 (~1277 复合物)",
+ "date": "2026-12-01",
+ "n_structures": 1992,
+ "n_train": 24000,
+ "n_test": 13822,
+ "n_params": 34625,
+ "device": "mps",
+ "best_test_auroc": 0.936,
+ "grade": "pass",
+ "baseline_271": 0.381,
+ "improvement": "0.3810 -> 0.9360",
+ "note": "PointNet 补丁编码器 + 双补丁配对分类器, MPS 训练, 文件级切分无泄漏",
+ "honest_interpretation": {
+  "负样本难度阶梯": {
+   "远距负 >20A (本结果)": 0.936,
+   "中距负 10-16A (masif_full_midneg.py)": 0.8614,
+   "BM5.5 错误伙伴难负 (271, 残基级)": 0.6779,
+   "BM5.5 错误伙伴难负 (271, PointNet)": 0.381
+  },
+  "关键结论": [
+   "7.4x 数据把 PointNet 从无法学习(0.3810)拉到有效学习区间——0.3810 是数据不足非模型不行",
+   "AUROC 强依赖负样本设计: 0.936(远距,弱) -> 0.861(中距) -> 预计错误伙伴更低",
+   "0.9360 不可声明为界面识别 pass——远距负=暴露/埋藏分类",
+   "严格错误伙伴负 + 全量数据 = 下一步真判别力测试"
+  ],
+  "split": "structure-level (file-level 80/20), 无泄漏"
+ }
+}

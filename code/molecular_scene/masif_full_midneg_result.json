@@ -1,0 +1,16 @@
+{
+ "split": "structure-level (file-level 80/20)",
+ "probe": "PointNet 重训: PDB 广域扩样 (~1277 复合物)",
+ "date": "2026-12-01",
+ "n_structures": 1992,
+ "n_train": 24000,
+ "n_test": 18594,
+ "n_params": 34625,
+ "device": "mps",
+ "best_test_auroc": 0.8614,
+ "grade": "pass",
+ "baseline_271": 0.381,
+ "improvement": "0.3810 -> 0.8614",
+ "note": "PointNet 补丁编码器 + 双补丁配对分类器, MPS 训练, 文件级切分无泄漏",
+ "negative_design": "mid-range 10-16A (harder than far>20A)"
+}

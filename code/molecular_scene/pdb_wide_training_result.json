@@ -1,0 +1,18 @@
+{
+ "probe": "PDB 广域扩样训练 (MLP 84 维特征)",
+ "date": "2026-12-01",
+ "n_pdb_processed": 1277,
+ "n_train": 206426,
+ "n_test": 51606,
+ "auroc_train": 0.6194,
+ "auroc_test": 0.6053,
+ "grade": "partial",
+ "baseline": "interface_residue_result.json partial 0.6779 (138 structures)",
+ "expansion": "271→1277 complexes (7.4x)",
+ "interpretation": {
+  "关键发现": "扩样后 AUROC 从 0.6779 降至 0.6053——符合预期，扩样引入了更多异质复合物（晶体堆积伪影/瞬时相互作用/低质量界面）",
+  "基线不变": "BM5.5 271 复合物（策展 benchmark）仍是模型能力的最佳测量",
+  "扩样价值": "不在于提升 AUROC，而在于提供更大规模的训练数据以支撑更复杂的模型架构（PointNet/Transformer 等）",
+  "质量分层": "BM5.5=策展 benchmark（高质量），PDB 广域=全量扫描（包含晶体伪影）——两者角色不同"
+ }
+}

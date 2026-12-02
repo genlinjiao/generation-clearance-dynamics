@@ -1,0 +1,126 @@
+{
+  "probe": "MaSIF 式几何深度学习: 表面补丁点云 → 补丁嵌入 → 互补性判别 (PyTorch MPS)",
+  "date": "2026-12-01",
+  "parent": "docs/KOS_生物大分子相互作用可计算化_思想站点_20261201.md §六方案B",
+  "vision": "分子场景几何提供表面表征(补丁=点云), 深度学习从共晶数据学互补规则, 替代手工几何规则——Km 解决方案模式在蛋白-蛋白/蛋白-DNA 层面的推广",
+
+  "hardware": {
+    "device": "MPS (Apple M5 Max GPU)",
+    "pytorch": "2.8.0",
+    "memory": "128GB unified",
+    "note": "MaSIF 类模型 ~1M 参数, MPS 完全够用; 非硬件瓶颈"
+  },
+
+  "input_representation": {
+    "unit": "表面补丁 = 点云 (每个点=一个残基质心)",
+    "points_per_patch": {"min": 5, "max": 30, "pad_to": 30, "mask": "pad 位置填零+mask 标记"},
+    "per_point_features": {
+      "aa_onehot": 20,
+      "position_relative_to_patch_centroid": 3,
+      "n_atoms_normalized": 1,
+      "patch_type_onehot": 4,
+      "total_per_point": 28
+    },
+    "source": "parse_residues() 从 BM5.5 结合态 PDB 解析 (复用 interface_residue_mlp.py 管线)",
+    "augmentation": {
+      "rotation": "随机均匀旋转 (SO(3) 采样)",
+      "translation": "随机平移 ±2Å",
+      "point_dropout": "随机丢弃 10% 点",
+      "note": "训练时在线增强, 验证时固定"
+    }
+  },
+
+  "architecture": {
+    "phase1_direct_classifier": {
+      "purpose": "证明补丁点云特征可学习互补规则 (MVP 升级版)",
+      "patch_encoder": {
+        "type": "PointNet (共享 MLP + max pool)",
+        "layers": [
+          "Linear(28, 64) → BatchNorm1d(64) → ReLU",
+          "Linear(64, 128) → BatchNorm1d(128) → ReLU"
+        ],
+        "pooling": "max over points → patch embedding (128-dim)",
+        "output": "掩码化 max pool (pad 点不参与)"
+      },
+      "pair_classifier": {
+        "input": "[desc_A, desc_B, desc_A*desc_B, |desc_A-desc_B|] = 512-dim",
+        "layers": [
+          "Linear(512, 256) → ReLU → Dropout(0.3)",
+          "Linear(256, 64) → ReLU → Dropout(0.3)",
+          "Linear(64, 1) → no activation (BCEWithLogitsLoss)"
+        ]
+      }
+    },
+    "phase2_embedding": {
+      "purpose": "学互补嵌入空间 (Phase1 通过后启用)",
+      "design": "共享 patch encoder → 两个补丁嵌入的 dot product = 互补分数",
+      "training": "contrastive loss (正对距离小, 负对距离大, margin=1.0)",
+      "deferred_until": "Phase1 test AUROC ≥ 0.70"
+    }
+  },
+
+  "training_protocol": {
+    "optimizer": "Adam, lr=0.001, weight_decay=1e-4",
+    "scheduler": "ReduceLROnPlateau (patience=5, factor=0.5)",
+    "batch_size": 64,
+    "max_epochs": 100,
+    "early_stopping": {"patience": 10, "monitor": "val_loss"},
+    "loss": "BCEWithLogitsLoss (Phase1)",
+    "device": "mps",
+    "seed": 20261201,
+    "gradient_clip": 1.0
+  },
+
+  "data_split": {
+    "method": "按复合物分 (GroupShuffleSplit, 无泄漏)",
+    "train": 0.72,
+    "val": 0.08,
+    "test": 0.20,
+    "rule": "同一复合物的所有补丁对只出现在一个 split"
+  },
+
+  "evaluation_criteria_pre_registered": {
+    "primary_metric": "test AUROC (hard negatives only)",
+    "pass": "AUROC ≥ 0.70 → MaSIF 式方法可行, 进入 Phase2 嵌入学习",
+    "partial": "0.55 ≤ AUROC < 0.70 → 有信号但需改进 (更多数据/更强架构)",
+    "fail": "AUROC < 0.55 → 补丁点云表示不足, 需要原子级特征或序列信息",
+    "extraordinary_claim_check": "AUROC ≥ 0.90 → 触发三关检查 (过度乐观, 检查数据泄漏)"
+  },
+
+  "baselines": {
+    "chain_level_composition_hard_neg": {"auroc": 0.5431, "grade": "fail"},
+    "residue_level_onehot_hard_neg": {"auroc": 0.6779, "grade": "partial"},
+    "ppi_mvp_easy_neg_patch_level": {"auroc": 0.9878, "grade": "pass (易负样本)"},
+    "calibration_handcoded_partner_level": {"auroc": 0.50, "grade": "fail"},
+    "random": {"auroc": 0.50}
+  },
+
+  "predictions_pre_registered": {
+    "primary": "PointNet 补丁嵌入 + hard negatives AUROC ≥ 0.65 (优于残基级 MLP 的 0.68 仅微弱提升, 但表示更通用)",
+    "expected_improvement_over_baseline": "vs residue-level 0.6779: 持平或略优——表示优势在于嵌入可复用而非 AUROC 提升",
+    "expected_failure_mode": "如果训练数据 < 200 复合物, 过拟合风险高 (test AUROC > train AUROC 差距大)"
+  },
+
+  "honest_boundaries": [
+    "BM5.5 271 复合物是数据上限——蛋白-DNA 复合物另算 (299 个在 calib_data/tfdna/)",
+    "补丁点云表示丢失原子级细节 (侧链取向/水介导氢键/离子桥)",
+    "结合态坐标 vs 自由态 (MVP 只用结合态, 推理时需要 AlphaFold 预测的自由态——构象变化未建模)",
+    "ChIP 峰集作正样本受 ChIP 分辨率限制 (此前勘误: 跨研究重合率 49-62%)",
+    "MaSIF 原文用 TF (TensorFlow) 训练于 ~16k 表面补丁; 我们的 BM5.5 补丁量更少"
+  ],
+
+  "ablation_plan": [
+    "消融1: 去掉化学标签 (仅几何) → 量化化学特征贡献",
+    "消融2: 去掉位置特征 (仅类型+面积) → 量化空间信息贡献",
+    "消融3: PointNet → 简单 mean pool → 量化 max pool 贡献",
+    "消融4: 数据增强 on/off → 量化增强贡献"
+  ],
+
+  "deliverables": [
+    "masif_pytorch.py (模型定义+训练+评估)",
+    "masif_pytorch_result.json (判读+消融+基线对比)",
+    "回填思想站点 §六 方案B 状态"
+  ],
+
+  "freezer_note": "冻结先于实现; 修改冻结需另立版本号并说明原因; 阴性结果同等入账"
+}

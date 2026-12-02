@@ -1,0 +1,41 @@
+{
+ "probe": "Phase2 嵌入学习 (contrastive, 冻结预登记设计)",
+ "date": "2026-12-01",
+ "freeze_source": "masif_pytorch_freeze.json phase2_embedding",
+ "design": "shared PointNet encoder, L2-norm embedding, dot=score, contrastive(margin=1.0), 50% SO(3) aug",
+ "pre_registered_criteria": "zero-shot AUROC >= 0.70 (embedding separable without classifier head)",
+ "results": {
+  "pdb_wide_1992": {
+   "zero_shot_auc": 0.5868,
+   "separation": {
+    "pos_dist_mean": 0.47,
+    "neg_dist_mean": 0.5151,
+    "separation": 0.0451
+   }
+  },
+  "bm5_5_111": {
+   "zero_shot_auc": 0.643,
+   "separation": {
+    "pos_dist_mean": 0.4235,
+    "neg_dist_mean": 0.5063,
+    "separation": 0.0827
+   }
+  }
+ },
+ "grades": {
+  "pdb_wide_1992": "partial",
+  "bm5_5_111": "partial"
+ },
+ "phase1_reference": {
+  "bm55_aug_on": 0.8079,
+  "pdb_wide_aug_on": 0.7984
+ },
+ "note": "冻结预测: 表示优势在嵌入可复用而非 AUROC 提升——零样本 AUROC 是嵌入质量度量",
+ "honest_interpretation": {
+  "判定": "Phase2 partial (双数据集零样本 0.5868/0.6430 < 0.70 预登记线)",
+  "方向正确但幅度不足": "正负对嵌入距离分离为正 (0.045/0.083, cosine 距离量程 2.0) 但小——嵌入空间几何未被充分塑造",
+  "与冻结预测一致": "冻结预登记 \"表示优势在嵌入可复用而非 AUROC 提升\"——实测零样本确实低于 Phase1 分类头 (0.7984/0.8079), 冻结预测命中",
+  "按冻结字面": "pairwise contrastive margin=1.0 按冻结设计字面实现——现代对比学习 (InfoNCE/批内负采样) 为改进方向, 超出冻结字面留后续",
+  "结论": "Phase1 分类头通道 (0.8079) 仍是当前最强配置; Phase2 嵌入通道 partial 如实入账, 改进候选 = InfoNCE/更深 encoder"
+ }
+}

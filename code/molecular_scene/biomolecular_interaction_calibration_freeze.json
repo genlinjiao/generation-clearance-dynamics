@@ -1,0 +1,70 @@
+{
+ "probe": "分子场景几何仪器校准基准：生物大分子相互作用的三级可判域测定",
+ "date": "2026-12-01",
+ "parent": "docs/KOS_生物大分子相互作用可计算化_思想站点_20261201.md §4.3",
+ "discipline": "冻结先于采集与计算；四档仪器变体各一个冻结配置，禁止按基准调参；全部变体×全部层级结果无选择性入账；采集失败如实阻塞不伪造",
+ "instrument_modules": {
+  "V1_pure_shape": "surface_patch.SurfacePatchAnalyzer / surface_interaction.chain_patches(pdb_path, sasa_threshold=0.25, cutoff=8.0)",
+  "V2_labeled_patches": "surface_interaction.PatchInteractionPredictor._complementarity(type_a, type_b)（供体/受体/电荷/疏水标签现役）",
+  "V3_hbond_potential": "dssp_mini.hbond_matrix 几何判据扩展到跨界面（冻结判据：重原子距≤3.5Å 且 D-H…A 角≥120°；得分=每 Å² 界面面积匹配氢键计数）",
+  "V4_coarse_electrostatics": "逐残基形式电荷（K/R=+1, D/E=−1, His 中性冻结）Coulomb ε=4r 距离依赖介电，得分=补丁互补加权的界面静电乘积"
+ },
+ "posing_protocol": {
+  "定义": "跨复合物打分需要姿态协议——所有诱饵与功能级打分共用同一确定性姿态协议，禁止逐对调姿",
+  "规则": "种子固定（seed=20261201）随机刚体位姿 N=200/对；得分=位姿最大分；查询面=查询链最大 SASA 补丁；目标面=目标链全表面补丁；平移范围=目标包围球内；旋转=均匀随机四元数"
+ },
+ "benchmark_sets": {
+  "SET-A_partner_level_PPI": {
+   "decoys": "跨复合物随机配对（数量=正对数），姿态协议打分",
+   "measures": "复合物级（native pair vs random pair）",
+   "positives": "Docking Benchmark 5 (BM5, Vajda 实验室) 酶-抑制剂外受体-受体全类，目标 n≥180 复合物的结合构象链对",
+   "acquisition_fallback": "BM5 不可达则 RCSB 搜索 API（多聚合物实体蛋白+蛋白，分辨率≤3.0Å）抽 n≥150"
+  },
+  "SET-B_function_level_DNA": {
+   "positives": "SET-B TF-DNA 复合物（RCSB：聚合物实体=蛋白+DNA，分辨率≤3.0Å，目标 n≈150）中的蛋白链——已结合 DNA 的蛋白",
+   "negatives": "SET-A 复合物蛋白链中 GO 无 DNA 结合注释者 + PDBbind 蛋白靶（本地 data/refined-set 5318 条抽 n≥150）——非 DNA 结合蛋白",
+   "protocol": "每蛋白 vs 参数化生成 24bp 标准 B-DNA（每碱基对升 3.32Å、扭转 34.3°、半径 10Å），姿态协议打分",
+   "measures": "蛋白级（DNA 结合 vs 非 DNA 结合）"
+  },
+  "SET-C_motif_level": {
+   "pairs": "SET-B 每个复合物：认知 DNA（真实序列）vs 同组成洗牌序列 ≥30 条",
+   "implementation": "固定骨架坐标上碱基身份重标注（冻结简化：主沟化学标签按 A/T/G/C 模式替换，骨架几何不动；序列依赖沟形微差为二阶项不入第一轮，如实在注记声明）",
+   "measures": "复合物级（cognate vs shuffled，每复合物 AUROC 后聚合）"
+  }
+ },
+ "predictions_pre_registered": {
+  "功能级": "pass（AUROC≥0.70）——文献先例：静电补丁+阳离子富集检测 DNA 结合面已成立",
+  "伙伴级": "partial（AUROC 0.55-0.65，几何富集但不判别）",
+  "motif级": "fail（AUROC<0.55）——序列读法在化学细节，纯几何+粗标签预期够不着"
+ },
+ "criteria_pre_registered": {
+  "功能级": {
+   "pass": "AUROC≥0.70",
+   "partial": "0.60≤AUROC<0.70",
+   "fail": "AUROC<0.60"
+  },
+  "伙伴级": {
+   "pass": "AUROC≥0.65 且 EF(top5%)≥5×随机",
+   "partial": "AUROC≥0.55",
+   "fail": "AUROC<0.55"
+  },
+  "motif级": {
+   "pass": "AUROC≥0.65（异常主张→触发三关检查：拓扑诊断/支持语义/随机对照）",
+   "weak_partial": "0.55≤AUROC<0.65",
+   "fail": "AUROC<0.55"
+  }
+ },
+ "randomized_control": "标签置换对照：打乱补丁化学标签后各级 AUROC 应回落至≈0.5；若不回落=管线 bug 先于结论",
+ "falsifier": "功能级 fail（AUROC<0.60）→ 仪器连功能级注释器都不够格，可判域大幅收缩；预登记预测全部反转不是校准失败而是校准产出（可判域边界表照常入账）",
+ "metrics": [
+  "AUROC",
+  "EF(top1%)",
+  "EF(top5%)",
+  "每变体×每层级完整 12 格表（无选择性报告）"
+ ],
+ "deliverables": [
+  "biomolecular_interaction_calibration_result.json（12 格判定+可判域边界表）",
+  "边界表回填思想站点 §4.3（几何仪器在管线中的位置由此确定）"
+ ],
+ "acquisition_notes": "国际站下载走 curl -x http://127.0.0.1:7890（本机教训：urllib 直连 SSL 失败）；本地已有 10 PDB（含 1HDD 同源域-DNA 复合物）与 PDBbind 5318 条（蛋白-小分子校准先例 pdbbind_surface_validation v1-v3）"
+}

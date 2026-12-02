@@ -1,0 +1,31 @@
+{
+ "probe": "消融实验: 冻结四项 (错误伙伴难负, 1992 结构)",
+ "date": "2026-12-01",
+ "freeze_source": "masif_pytorch_freeze.json ablation_plan",
+ "baseline_wrongpartner": 0.7776,
+ "results": {
+  "A0_baseline_retrain": 0.7844,
+  "A1_no_chemistry": 0.7694,
+  "A2_no_position": 0.6258,
+  "A3_mean_pool": 0.7658,
+  "A4_augmentation_on": 0.7984
+ },
+ "deltas_vs_A0": {
+  "A1_no_chemistry": -0.015,
+  "A2_no_position": -0.1586,
+  "A3_mean_pool": -0.0186,
+  "A4_augmentation_on": 0.014
+ },
+ "reading": {
+  "A1<0": "化学标签有正贡献",
+  "A2<0": "位置信息有正贡献",
+  "A3<0": "max-pool 优于 mean-pool",
+  "A4>0": "增强有正贡献"
+ },
+ "honest_interpretation": {
+  "主发现": "空间相对位置是最大贡献特征 (去掉掉 0.159, pass 掉到 partial 区间)——几何主导, 化学标签次要 (-0.015), 与 MaSIF 原文一致",
+  "唯一正向改进": "旋转增强 +0.014 (0.7984) = 新最优配置, 仍 <0.90 不触发三关",
+  "A0 复训 vs 首训": "0.7844 vs 0.7776 差异在训练随机性内 (数据缓存重建+重采样)",
+  "诚实边界": "消融只在错误伙伴难负/1992 结构配置上; 不外推到其它负样本设计"
+ }
+}

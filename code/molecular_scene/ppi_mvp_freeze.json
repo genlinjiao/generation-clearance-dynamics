@@ -1,0 +1,26 @@
+{
+ "probe": "蛋白-蛋白相互作用 MVP: 分子场景几何特征 + MLP 从共晶数据学互补规则",
+ "date": "2026-12-01",
+ "parent": "docs/KOS_生物大分子相互作用可计算化_思想站点_20261201.md §六 方案A",
+ "training_data": {
+  "source": "BM5.5 Docking Benchmark 271 复合物 (结合态坐标)",
+  "positives": "受体-配体界面补丁对 (两链补丁质心距离 ≤ 10Å 的跨链补丁配对)",
+  "negatives": "跨复合物随机补丁配对 (数量 = 正样本 2 倍)"
+ },
+ "features": {
+  "type_onehot_a": 4, "type_onehot_b": 4,
+  "area_a_norm": 1, "area_b_norm": 1, "area_ratio": 1,
+  "n_res_a_norm": 1, "n_res_b_norm": 1,
+  "residue_composition_a": 4, "residue_composition_b": 4,
+  "total": 22
+ },
+ "model": "sklearn MLPClassifier(hidden=(64,32), max_iter=500, early_stopping=True)",
+ "split": "按复合物分 train/test (80/20), 避免同复合物泄漏",
+ "criteria_pre_registered": {
+  "pass": "test AUROC ≥ 0.70",
+  "partial": "0.55 ≤ test AUROC < 0.70",
+  "fail": "test AUROC < 0.55 (几何特征不足以从共晶数据学习互补规则)"
+ },
+ "falsifier": "test AUROC < 0.55 → 当前补丁特征表示不足以支撑学习，需升级特征或架构",
+ "comparison_baseline": "校准线四档手工规则仪器 partner-level AUROC ≈ 0.5 (几何无学习时的基线)"
+}
