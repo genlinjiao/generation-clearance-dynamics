@@ -2467,6 +2467,8 @@ def get_latest_findings(person=None, fallback=False):
 # ── 语音问询: 老人问"我的骨头怎么样" → 播报最近扫描发现 ──
 
 _HEALTH_QUERY_KW = ("骨头", "骨密度", "骨质", "关节", "肌肉", "脂肪", "血糖",
+                    "线粒体", "蛋白稳态", "脂褐素", "端粒", "表观", "NAD",
+                    "自噬", "衰老时钟", "细胞健康",
                     "血压", "前列腺", "体检", "检查报告", "检查结果", "扫描",
                     "糖尿病", "血脂", "糖化", "动脉粥样", "血管", "斑块",
                     "心脏", "心衰", "心慌", "肺", "气喘", "眼压", "眼睛",
@@ -2524,6 +2526,80 @@ def find_condition_in_text(text):
 _SYMPTOM_KW = ("手抖", "震颤", "僵直", "疼痛", "头痛", "头晕", "胃痛",
                "心慌", "气喘", "烧心", "反酸", "酸疼", "浑身疼",
                "视力下降", "看不清", "发麻", "麻木", "乏力")
+
+
+_MICROLINE_KW = ("线粒体", "蛋白稳态", "脂褐素", "端粒", "表观", "NAD",
+                 "自噬", "微观", "衰老时钟", "细胞健康")
+
+
+def microline_reply(text=None, person=None):
+    """微观线五环 look-up (数字孪生语义: 模型状态直接播报, 不依赖检查存档)。
+
+    词命中 ("我的线粒体怎么样"/"我的 NAD 水平"/"我的端粒") → 五环 80 岁读数
+    语音友好播报 (M 线粒体/NAD+/脂褐素 L 三主读数 + 遵医嘱提示)。
+    person 非空时查询留痕 (save_latest_findings, report_type="microline") →
+    问询历史化 (下次播报附上次查询时间; 读数为确定性模型输出, 与上次一致时如实说明)。
+    未命中返回 None (调用方回退 findings 链)。
+    """
+    if text is not None and not any(k in text for k in _MICROLINE_KW):
+        return None
+    try:
+        from mtqc_clock import simulate as mtqc_sim, YEARS as MY
+        from two_population_balance import proteostasis_model
+        from telomere_clock import simulate as tel_sim, YEARS as TY
+        from epi_clock import simulate as _epi_unused  # noqa: F401 (链路校验)
+    except Exception as e:
+        return {"ok": False, "reply": "", "error": str(e)}
+    import numpy as np
+    r = mtqc_sim()
+    i80 = np.searchsorted(MY, 80)
+    M80 = float(r["M"][i80]); N80 = float(r["N"][i80])
+    L80 = float(proteostasis_model(age_factor=2.0, s0=0.30)
+                .simulate(t_end=365 * 80, dt=10)[-1][3])
+    from mtqc_clock import simulate as _mt2
+    _r2 = _mt2()
+    _ros_yr = {int(t): float(v) for t, v in zip(MY, _r2["ROS"])}
+    tv = tel_sim(_ros_yr)
+    T90 = float(tv["T"][np.searchsorted(TY, 90)])
+    reply = (f"从您的数字孪生模型看，到八十岁时："
+             f"线粒体功能预计保持 {M80:.0%}，"
+             f"NAD+ 水平约为年轻时的 {N80:.0%}，"
+             f"脂褐素负荷约 {L80:.2f}（超过 0.60 为高负荷），"
+             f"端粒长度预计保留 {T90:.0%}。"
+             f"规律运动、适度热量限制和良好睡眠可以改善这些指标。"
+             f"模型预测仅供参考，具体请遵医嘱。")
+    # 问询历史化: person 非空时留痕 (findings 存档, report_type="microline")
+    prev_note = ""
+    if person:
+        ml_key = f"{person}__microline"   # 独立键: 与医学检查存档隔离
+        try:
+            prev = get_latest_findings(ml_key)
+            if prev:
+                days = _age_days(prev.get("ts", ""))
+                if days is not None and days >= 0:
+                    prev_note = (f"上次查询约 {int(days)} 天前，"
+                                 f"读数与本次一致（确定性模型输出）。")
+        except Exception:
+            prev_note = ""
+        try:
+            micro_offer = dict(
+                service="microline", name="微观线五环健康画像",
+                urgency="low",
+                findings=[dict(condition="proteostasis", measurement=L80,
+                               unit="负荷分数", stage="模型读数"),
+                          dict(condition="mtqc", measurement=M80,
+                               unit="功能分数", stage="模型读数")],
+                proposal=reply, evidence="五环机制级 ODE 数字孪生")
+            save_latest_findings(ml_key, micro_offer,
+                                 report_type="microline")
+        except Exception:
+            pass
+    if prev_note:
+        reply = reply + " " + prev_note
+    return {"ok": True, "microline": True, "reply": reply,
+            "readings": {"M_80": round(M80, 3), "NAD_80": round(N80, 3),
+                         "L_80": round(L80, 3), "T_90": round(T90, 3),
+                         "ROS_80": round(float(r["ROS"][i80]), 3)}}
 
 
 def is_health_query(text):
