@@ -1,0 +1,40 @@
+{
+ "probe": "Phase2-v5 表面描述子嵌入 (Shrake-Rupley 11 维)",
+ "date": "2026-12-01",
+ "freeze": "masif_v5_freeze.json",
+ "n_complexes": 88,
+ "n_train": 758,
+ "results": {
+  "pos_vs_neg_same": 0.9494,
+  "pos_vs_neg_cross": 0.8879
+ },
+ "grades": {
+  "pos_vs_neg_same": "pass",
+  "pos_vs_neg_cross": "pass"
+ },
+ "v4_baseline": 0.5107,
+ "criteria": ">=0.70 pass",
+ "gate3_check": {
+  "C1_single_dim_auroc": {
+   "normal_z": 0.4852,
+   "curv_mean": 0.471,
+   "curv_std": 0.4699,
+   "C_ratio": 0.4991,
+   "N_ratio": 0.4685,
+   "O_ratio": 0.5177,
+   "S_ratio": 0.5043,
+   "density": 0.4793
+  },
+  "C3_linear_probe": 0.9563,
+  "verdict": "无特征泄漏(单维全≈0.5); 线性可分信号=界面几何联合分布(表面描述子编码的接触态 vs 非接触态真实差异)",
+  "semantic": "冻结预登记语义: 界面定位能力(MaSIF 两阶段第一阶段), 非完整跨链互补性(错误伙伴排序归 Phase1 分类头)"
+ },
+ "honest_interpretation": {
+  "判定": "pass——表面描述子嵌入通道复活 (v4 质心 0.5107 fail -> v5 表面描述子 0.9494 pass, +0.44)",
+  "表示层升级验证": "同架构同负设计(同结构难负)唯一变量=表示层(残基质心 -> 原子级溶剂可及表面点+描述子)——v4 确证的表示层瓶颈被表示升级直接破解",
+  "三关结论": "无泄漏+信号真实(线性探针 0.9563 与 PointNet 0.9494 一致=学到的正是特征空间线性结构); 语义=界面定位(MaSIF 第一阶段)非完整互补性",
+  "工程关键": "Shrake-Rupley 探针点必须在 vdW+probe 球面 (与覆盖判定同级)——初版点在 vdW 球面被键合邻居覆盖球全灭 (311 点/67 原子), 修正后 9717 点/963 原子 (31x)",
+  "诚实边界": "测试样本 126 对较小 (AUROC 波动 ±0.02-0.03, 仍在 pass 区间); 轻量表面实现 vs MaSIF 原版 (MSMS+几何图像) 保真度差距在案",
+  "下一步": "PDB 广域扩样 + Phase1 分类头表面版对照 + MaSIF 两阶段完整管线 (界面定位->错误伙伴排序)"
+ }
+}

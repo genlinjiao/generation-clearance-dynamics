@@ -1,0 +1,61 @@
+{
+  "probe": "Phase2-v5 表面描述子特征管线 (嵌入通道重启前提, 表示层升级)",
+  "date": "2026-12-01",
+  "version": "v5 (另立冻结; v1-v4 均不动)",
+  "parent": "masif_v4_result.json (双 fail 0.5107/0.4003, 表示层瓶颈确证: 残基质心点云无表面形状信息)",
+
+  "motivation": {
+    "v4_final_verdict": "残基质心点云 (20点×27维) 不含法向/曲率/凹陷凸起——MaSIF 原文核心特征正是表面描述子",
+    "v5_change": "表示层从 '残基质心' 升级为 '原子级溶剂可及表面点 + 几何描述子 + 元素化学标签'",
+    "scope": "轻量实现 (纯 numpy Shrake-Rupley), 无 MSMS 网格/无精确 H-bond 分类——保真度诚实标注"
+  },
+
+  "representation": {
+    "surface_points": {
+      "method": "Shrake-Rupley: 每原子 92 球探针点, 半径=vdW+1.4Å 水探针, 被邻居覆盖的点剔除, 存活点=表面点",
+      "point_atom_binding": "表面点归属其原子, 法向 = normalize(点位置-原子中心)"
+    },
+    "per_point_features_11dim": {
+      "rel_xyz": 3, "local_normal_axis_z": 1,
+      "curvature_proxies": "近邻原子距离均值+std (凹凸代理, 2)",
+      "element_labels": "C/N/O/S 计数比例 (4)",
+      "shell_atom_density": "6Å 壳内原子数归一 (1)"
+    },
+    "patch": "界面表面点为中心 9Å 半径内表面点, 采样 <=40 点, 重复填充",
+    "honest_fidelity": "曲率=距离分布代理非解析曲率; 化学标签=元素级非 H-bond donor/acceptor 精确分类; 无网格平滑"
+  },
+
+  "task_design": {
+    "primary": "同结构难负 (v4 负设计延续): 正=接触补丁对, 负=同结构非接触补丁对——结构身份不可用",
+    "reference_arm": "错误伙伴负对照 (pos vs neg_cross) —— MaSIF 原文用途对照",
+    "architecture": "Enc64 PointNet (同 v2/v4), pairwise contrastive margin=1.0 (v4 主臂损失)",
+    "protocol": "batch=64, epochs=60, early_stop=10, seed=20261201, MPS"
+  },
+
+  "data": {
+    "primary": "BM5.5 (111 有效复合物优先——提取成本可控; 表面点提取比残基级慢 ~10x)",
+    "split": "文件级 80/20 (铁律)"
+  },
+
+  "evaluation_criteria_pre_registered": {
+    "primary": "零样本 AUROC (pos vs neg_same) >= 0.70 -> pass (真界面几何判别力)",
+    "partial": "0.55-0.70", "fail": "<0.55",
+    "cross_reference": "pos vs neg_cross AUROC 同时报告 (MaSIF 用途对照)",
+    "three_gate": ">=0.90 触发三关 (含 neg_same/neg_cross 双向检查防结构身份回归)",
+    "baselines": {"v4_centroid_same_neg": 0.5107, "gate3_untrained": 0.4255, "phase1_classifier": 0.8183}
+  },
+
+  "predictions_pre_registered": {
+    "primary": "表面描述子应显著高于质心版 v4 (0.5107 -> >=0.65), MaSIF 原文 baseline 0.83+ 为上限参照",
+    "if_fail": "若仍 <0.55: 表示层假设被推翻——瓶颈不在表面形状信息而在 PointNet 容量/训练协议, 转向更强架构或更多数据",
+    "if_pass": "嵌入通道复活, 下一步 MaSIF 两阶段 (界面定位->错误伙伴排序) 完整管线"
+  },
+
+  "honest_boundaries": [
+    "轻量表面实现 vs MaSIF 原版 (MSMS+几何图像+TF 训练 16k 补丁) 保真度差距如实标注",
+    "Shrake-Rupley 92 点分辨率限制曲率描述子精度",
+    "元素级化学标签丢失 H-bond 方向性信息"
+  ],
+
+  "freezer_note": "冻结先于实现; v1-v4 冻结与结论均不回改; 阴性结果同等入账"
+}
