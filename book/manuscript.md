@@ -97,8 +97,9 @@ functional threshold, 1.0). Effective autophagic flux is capacity-coupled:
   $$\frac{\mathrm{d}L}{\mathrm{d}t} = \phi\,B_{\mathrm{eff}}\,D + \phi_{\mathrm{ox}}\,D - k_{\mathrm{deg}}\,L$$
 
 The lipofuscin source has two channels: autophagy-mediated oxidative
-cross-linking ($\phi\,B_{\mathrm{eff}}\,D$) and direct cytosolic oxidation followed by
-deposition ($\phi_{\mathrm{ox}}\,D$) — the second channel ensures deposition continues even
+cross-linking and direct cytosolic oxidation followed by deposition (the two
+source terms in the deposition equation above) — the second channel ensures
+deposition continues even
 when lysosomal capacity saturates. Cardiac and neural tissues realize two
 regimes of the same equations:
 
