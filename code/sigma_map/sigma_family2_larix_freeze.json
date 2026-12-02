@@ -1,0 +1,44 @@
+{
+ "test": "sigma_family2_larix",
+ "genus": "Larix",
+ "family": "PINACEAE 第三属（Pinus 检20/Abies 检28 后——松科三属链候选：cone 宪章科内对照链第三属+裸子植物第四属候选）",
+ "date": "2026-12-01",
+ "note": "检160 真盲评——落叶松属。第五档扫描选型（11 块 60% cone 档+松科三属链样本价值）。**松科三属链候选**（Pinus 检20 6/6 全命中/Abies 检28 5/5 全命中后第三属——cone 宪章科内对照链）+**裸子植物第四属**候选（Pinus/Cycas/Ephedra/Larix）。预检：10 真块（griffithii/speciosa/kongboensis/mastersiana/himalaica/potaninii/sibirica/gmelinii/olgensis/decidua）、cone 显式 6/10=60%、leaf 9/10、shape 3/10（leaves linear/needlelike）、tree_start 5/10、上树池 9 tips。派生五条纪律（同科 PINACEAE.published.pdf 换装+abias/cone 系模板）。",
+ "precheck": {
+  "blocks": "10 真块",
+  "on_tree_pool": "9 tips（larix_decidua/gmelinii/kaempferi/laricina/lyallii/mastersiana/occidentalis/potaninii/sibirica）",
+  "fifth_check": "五检查通过：①块切割 ✓ ②cone 显式 60% ③上树池 9 ✓ ④tree_start 5 可判 ✓ ⑤height 待检（to 单值模式预期）"
+ },
+ "pre_registered": {
+  "fruit_type": {
+   "generic": "单态 cone（松科球果共衍征——松科三属链第三属，cone 宪章科内对照链）",
+   "calibrated": "单态 cone",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "单态 tree 宪章化（落叶乔木属级共衍征——检20 Pinus/检28 Abies 单态 tree 先例链；例外容差 dom≥0.8 例外≤4）",
+   "calibrated": "单态 tree（同）",
+   "divergent": false
+  },
+  "logL": {
+   "generic": "悬置预期（针叶属叶长口径——检20 Pinus α=316 white_noise 可判先例；视提取而定）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判候选（检20/检28 m tall 口径先例；tree_start 5 预检通过）",
+   "calibrated": "同"
+  },
+  "leaf_form": {
+   "generic": "单态 needle/needlelike 宪章化候选（检20/检28 needle 单型松科内属间对照先例链；描述词窄谱预期）",
+   "calibrated": "同",
+   "divergent": false
+  }
+ },
+ "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+ "risk_register": [
+  "松科三属链第三属候选——Pinus 检20 6/6 全命中/Abies 检28 5/5 全命中后 Larix（cone 宪章科内对照链）",
+  "裸子植物第四属候选",
+  "cone 显式 60% 判定池预期 5-6——Larix 球果描述词（seed cones/cones）显式率属间差异如实",
+  "height 口径待检（to 单值模式检45 教训）"
+ ]
+}
