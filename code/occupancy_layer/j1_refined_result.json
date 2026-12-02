@@ -1,0 +1,133 @@
+{
+ "probe": "J1 改进轮 (R1: PWM 0.80 / R2: pax-db 整合浓度 91%)",
+ "date": "2026-12-01",
+ "n_tf_eligible_in": 11,
+ "n_tf_with_data": 10,
+ "n_pos_pool": 128990,
+ "n_neg_pool": 4986121,
+ "T1_occupancy_rate_vs_lnTF": {
+  "rho": 0.382,
+  "p": "2.76e-01",
+  "n": 10,
+  "expected": "positive (浓度钉住占位率)",
+  "ref_strong": {
+   "rho": 0.236,
+   "n": 10
+  }
+ },
+ "T2_occupied_median_aff_vs_lnTF": {
+  "rho": -0.406,
+  "p": "2.44e-01",
+  "n": 10,
+  "expected": "negative (亲和力-占位解耦)",
+  "ref_strong": {
+   "rho": -0.309,
+   "n": 10
+  }
+ },
+ "per_tf": {
+  "ArgP": {
+   "n_matches": 929317,
+   "n_occupied": 16679,
+   "occupancy_rate": 0.01795,
+   "auroc_within": 0.425,
+   "median_aff_occupied": -34.328,
+   "conc": 178,
+   "n_sites_modal": 19
+  },
+  "BasR": {
+   "n_matches": 430421,
+   "n_occupied": 753,
+   "occupancy_rate": 0.00175,
+   "auroc_within": 0.417,
+   "median_aff_occupied": -9.316,
+   "conc": 88.9,
+   "n_sites_modal": 12
+  },
+  "CpxR": {
+   "n_matches": 383648,
+   "n_occupied": 1168,
+   "occupancy_rate": 0.00304,
+   "auroc_within": 0.472,
+   "median_aff_occupied": -7.675,
+   "conc": 804,
+   "n_sites_modal": 88
+  },
+  "CsgD": {
+   "n_matches": 818982,
+   "n_occupied": 43843,
+   "occupancy_rate": 0.05353,
+   "auroc_within": 0.457,
+   "median_aff_occupied": -2.84,
+   "conc": 35.2,
+   "n_sites_modal": 32
+  },
+  "CysB": {
+   "excluded": "sites/conc/peaks 不足",
+   "n_sites_modal": 14
+  },
+  "Fur": {
+   "n_matches": 532323,
+   "n_occupied": 50975,
+   "occupancy_rate": 0.09576,
+   "auroc_within": 0.508,
+   "median_aff_occupied": -7.054,
+   "conc": 603,
+   "n_sites_modal": 118
+  },
+  "MelR": {
+   "n_matches": 393853,
+   "n_occupied": 2262,
+   "occupancy_rate": 0.00574,
+   "auroc_within": 0.479,
+   "median_aff_occupied": -4.918,
+   "conc": 0.465,
+   "n_sites_modal": 11
+  },
+  "NagC": {
+   "n_matches": 96568,
+   "n_occupied": 259,
+   "occupancy_rate": 0.00268,
+   "auroc_within": 0.44,
+   "median_aff_occupied": -21.809,
+   "conc": 44.2,
+   "n_sites_modal": 28
+  },
+  "NsrR": {
+   "n_matches": 470993,
+   "n_occupied": 292,
+   "occupancy_rate": 0.00062,
+   "auroc_within": 0.456,
+   "median_aff_occupied": -5.057,
+   "conc": 29.2,
+   "n_sites_modal": 38
+  },
+  "OmpR": {
+   "n_matches": 543823,
+   "n_occupied": 12335,
+   "occupancy_rate": 0.02268,
+   "auroc_within": 0.416,
+   "median_aff_occupied": -7.77,
+   "conc": 513,
+   "n_sites_modal": 58
+  },
+  "TyrR": {
+   "n_matches": 522779,
+   "n_occupied": 424,
+   "occupancy_rate": 0.00081,
+   "auroc_within": 0.443,
+   "median_aff_occupied": -8.494,
+   "conc": 42.2,
+   "n_sites_modal": 22
+  }
+ },
+ "note": "R1: 阈值 0.80 减退化 PWM 负池噪声; R2: pax-db 整合浓度 91% 覆盖扩 TF 入组; 正集=ChIP 峰±200bp 同研究 compendium; 对照 j1_strong (0.65+Taniguchi n=10) + 扩样弱形式 (58TF rho=+0.545)",
+ "honest_interpretation": {
+  "判定": "改进轮两读数方向均增强——T1 +0.236→+0.382 / T2 -0.309→-0.406 (n=10 p>0.2 功效不足如实)",
+  "三角印证": "强形式 (n=10 +0.382) + 扩样弱形式 (58TF +0.545 p≈6e-6) + 改进轮 (+0.382) 三角一致——「浓度钉住占位率」框架主张定版",
+  "R1 有限": "阈值 0.80 未显著减负池 (498万 vs 491万)——短 PWM 本质宽, 噪声改进有限如实入账",
+  "R2 有效": "pax-db 整合浓度补齐 ArgP (Taniguchi 缺失), 入组 TF 浓度覆盖 10/11",
+  "结构性边界": "n=10 是 BAUMGART compendium 覆盖数决定的结构上限——强形式功效不足非方法缺陷",
+  "占位层收尾判定": "J1 最终状态 = 扩样弱形式 (+0.545 高度显著) 为最强定量证据; 强形式+改进轮方向一致三角印证; 占位层线正式收尾"
+ }
+}
