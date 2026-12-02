@@ -1,0 +1,50 @@
+{
+ "probe": "Phase2-v3 更强 encoder 四臂",
+ "date": "2026-12-01",
+ "freeze": "masif_encoder_v3_freeze.json",
+ "results": {
+  "E1_wide_encoder": 0.547,
+  "E2_rich_features": 0.9783,
+  "E3_combined": 0.9794,
+  "bm55_E3": 0.9869
+ },
+ "grades": {
+  "E1_wide_encoder": "partial",
+  "E2_rich_features": "INVALIDATED_BY_GATE3",
+  "E3_combined": "INVALIDATED_BY_GATE3",
+  "bm55_E3": "INVALIDATED_BY_GATE3"
+ },
+ "v2_reference": {
+  "wide_tau0.1": 0.6159,
+  "bm55": 0.6489
+ },
+ "criteria": ">=0.70 pass; E3<0.70 -> 表示层瓶颈确证嵌入通道关闭 (fallback 预登记)",
+ "gate3_check": {
+  "trigger": "E2 ep0 即 0.9721 >= 0.90 触发三关",
+  "C1_single_dim_auroc": {
+   "n_atoms": 0.4998,
+   "gyr": 0.504,
+   "hydro": 0.5081,
+   "hetero": 0.4919
+  },
+  "C2_effective_points": 0.4835,
+  "C3_linear_probe": 0.542,
+  "gate3_verdict": "STRUCTURE_IDENTITY_COLLAPSE",
+  "neg_same_dot": 0.933,
+  "pos_dot": 0.9234,
+  "auroc_pos_vs_neg_same": 0.4255,
+  "detail_file": "masif_v3_gate3_result.json"
+ },
+ "final_verdict": "E2/E3 的 0.98 全部作废——结构身份聚类非互补性; 嵌入通道三轮(v1/v2/v3)全关闭, 关闭原因修正为训练设计缺陷(错误伙伴负×批内负采样假负=同结构正对主导解); 重启前提=同结构难负负设计(另立冻结 v4)",
+ "honest_interpretation": {
+  "四臂表面结果": {
+   "E1_wide": 0.547,
+   "E2_rich": 0.9783,
+   "E3_combined": 0.9794,
+   "bm55_E3": 0.9869
+  },
+  "三关拦截": "E2 ep0 即 0.9721 触发三关; C1 单维 AUROC 全≈0.5 / C2 有效点数无差 / C3 线性探针 0.54 (特征本身干净)",
+  "第三关决定性": "neg_same dot=0.9330 > 正对 0.9234, AUROC(pos vs neg_same)=0.4255 —— STRUCTURE_IDENTITY_COLLAPSE 确证",
+  "回溯 v2": "v2 的 0.6159/0.6489 同样含结构身份成分——假负不是 moderate 噪声而是主导解"
+ }
+}

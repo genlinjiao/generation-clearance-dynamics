@@ -1,0 +1,45 @@
+{
+  "probe": "Phase2-v3 更强 encoder 嵌入通道重启 (受控四臂)",
+  "date": "2026-12-01",
+  "version": "v3 (另立冻结; v2 masif_infonce_freeze.json 不动)",
+  "parent": "masif_infonce_result.json (v2 partial: 0.5967-0.6489, fallback 关闭)",
+
+  "motivation": {
+    "v2_bottleneck_attribution": "负采样 ×127 仅换 +0.03 —— 瓶颈归因: 24 维残基特征 + 64 维 encoder 的嵌入表达能力上限",
+    "v3_test": "直接检验该归因: 加大 encoder 容量 (E1) + 扩展点特征到残基原子统计级 (E2) 后嵌入通道是否可达 0.70"
+  },
+
+  "controlled_arms": {
+    "baseline": "v2 复训对照 (InfoNCE tau=0.1, 24 维, Enc64) — 同 seed 同数据",
+    "E1_wide_encoder": "嵌入维度 64->128 (Enc: Linear(in,128)->ReLU->Linear(128,256)->ReLU->max pool), 特征不变 24 维 — 纯容量变量",
+    "E2_rich_features": "点特征 24->27 维: +gyration_radius(残基原子 RMS 距离/10Å) +hydrophobic_ratio(C 原子占比) +hetero_ratio(非 C 原子占比), encoder 不变 — 纯特征变量",
+    "E3_combined": "E1+E2 同时 — 容量×特征交互"
+  },
+
+  "protocol": {
+    "loss": "InfoNCE tau=0.1 (v2 最优档), batch=128, epochs=60, early_stop patience=10",
+    "augmentation": "50% 批次 SO(3) 旋转",
+    "seed": 20261201, "device": "mps",
+    "data": "PDB 广域缓存 (E1 可复用 24 维 npz; E2/E3 重提取 27 维) + BM5.5 (111, 与 v1/v2 严格同数据)"
+  },
+
+  "evaluation_criteria_pre_registered": {
+    "primary": "零样本 AUROC >= 0.70 (双数据集) -> pass, 嵌入通道复活",
+    "fallback_strict": "若 E3 (容量+特征双升) 仍 <0.70 -> 点云表示层瓶颈确证, 嵌入通道关闭不再重启, 除非表示本身升级 (原子级点云/MaSIF 原版表面特征)",
+    "three_gate": ">=0.90 触发三关",
+    "references": {"v2": {"wide_tau0.1": 0.6159, "bm55": 0.6489}, "phase1_classifier": {"bm55_full_aug": 0.8183}}
+  },
+
+  "predictions_pre_registered": {
+    "primary": "E3 >= E2 >= E1 > v2 — 若归因正确, E1/E2 各贡献 +0.05 左右, E3 进入 0.70 区间",
+    "fallback_expectation": "若四臂全部挤在 0.61-0.65 —— 容量与特征均非瓶颈, 表示层(残基质心点云 20 点)本身信息上限, 嵌入通道关闭"
+  },
+
+  "honest_boundaries": [
+    "E2 特征扩展是残基级原子统计, 非原子级点云 (20 点预算内原子点云不可行)",
+    "假负风险同 v2 (标准实现接受)",
+    "零样本判读不经分类头, 与 Phase1 数字不可直接比高低"
+  ],
+
+  "freezer_note": "冻结先于实现; 四臂同 seed 同数据同判据; fallback 判据字面执行, 阴性结果同等入账"
+}

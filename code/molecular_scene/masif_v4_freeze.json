@@ -1,0 +1,45 @@
+{
+  "probe": "Phase2-v4 同结构难负嵌入通道 (接触 vs 同结构非接触)",
+  "date": "2026-12-01",
+  "version": "v4 (另立冻结; v1/v2/v3 均不动)",
+  "parent": "masif_v3_gate3_result.json (STRUCTURE_IDENTITY_COLLAPSE 确证, AUROC pos_vs_neg_same=0.4255)",
+
+  "design_rationale": {
+    "v1-v3_failure_root": "负样本为跨结构对 -> 批内负采样/pairwise 的最优解均为结构身份聚类, 真互补性不可学",
+    "v4_key_change": "训练负 = 同结构非接触补丁对 (>20Å) —— 正负同结构, 结构身份不可用, 唯一可学信号 = 接触态几何 vs 非接触态几何",
+    "gate3_evidence": "现有 encoder 对该任务 AUROC=0.4255 (随机以下) —— 该负对是真实难负, 区分信号存在但未被学习"
+  },
+
+  "architecture": {
+    "encoder": "Enc64 (同 v2: Linear(in,64)->ReLU->Linear(64,64)->ReLU->max pool)",
+    "primary_loss": "pairwise contrastive margin=1.0 (v1 损失) —— 显式负对无批内假负问题; v1 的缺陷(分离小)归因于跨结构负设计, v4 换负设计后重验",
+    "contrast_arm": "InfoNCE tau=0.1 对照臂 —— 检验批内负采样在 v4 负设计下是否仍致塌缩",
+    "augmentation": "50% 批次 SO(3) 旋转"
+  },
+
+  "data": {
+    "primary": "BM5.5 (111 有效复合物, gate3 管线复用: pos=接触对 / neg_same=同复合物两链>20Å 补丁对)",
+    "train_neg_source": "train 复合物的同结构非接触对; test_neg_source": "test 复合物的同结构非接触对 (文件级切分无泄漏)",
+    "sample_limits": "每复合物 pos<=25 / neg_same<=15 (gate3 同参)"
+  },
+
+  "evaluation_criteria_pre_registered": {
+    "primary": "零样本 AUROC (pos vs neg_same, L2 dot) >= 0.70 -> pass",
+    "partial": "0.55-0.70", "fail": "<0.55 (gate3 基线 0.4255 为随机以下起点)",
+    "three_gate": ">=0.90 触发三关 (含结构身份复检: 若塌缩则 neg_cross 也会高分, 需跨结构对照复核)",
+    "honest_reading": "通过 = 界面几何判别力 (接触态 vs 非接触态嵌入可分); 不等于完整互补性 (错误伙伴判别仍以 Phase1 分类头 0.8183 为准) —— MaSIF 原文即界面定位+错误伙伴排序两阶段分工"
+  },
+
+  "predictions_pre_registered": {
+    "primary": "pairwise+v4负设计 >= 0.70 pass —— gate3 已证区分信号存在 (0.4255 是未学习状态)",
+    "contrast": "InfoNCE 对照臂若显著低于 pairwise -> 批内负采样在 v4 下仍有塌缩残留; 若相当 -> 负采样方式非关键, 负设计才是"
+  },
+
+  "honest_boundaries": [
+    "通过判别的是 '接触态几何 vs 非接触几何' (界面定位能力), 可能由埋藏/暴露过渡区几何驱动, 不必为跨链互补性",
+    "该嵌入若 pass, 下游用途 = 候选界面定位前端 (MaSIF 两阶段), 错误伙伴排序仍归 Phase1 分类头",
+    "20 点补丁预算内同结构难负的难度上限未标定"
+  ],
+
+  "freezer_note": "冻结先于实现; v1/v2/v3 冻结与结论均不回改; 阴性结果同等入账"
+}

@@ -1,0 +1,15 @@
+{
+ "probe": "三关第三关: E3 结构身份 vs 真互补性",
+ "date": "2026-12-01",
+ "dots": {
+  "pos": 0.9233945528311389,
+  "neg_cross": 0.6007372342116598,
+  "neg_same": 0.9330045877144351
+ },
+ "auroc": {
+  "pos_vs_neg_cross": 0.9728,
+  "pos_vs_neg_same": 0.4255
+ },
+ "verdict": "STRUCTURE_IDENTITY_COLLAPSE",
+ "interpretation": "E3 0.98 作废: encoder 塌缩到结构身份聚类, neg_same 与正对不可分——错误伙伴负+InfoNCE 批内负采样下最优解是记结构非学互补"
+}
