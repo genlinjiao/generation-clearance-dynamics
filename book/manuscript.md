@@ -34,7 +34,7 @@ is aging, not *which* mechanism drives it. At the other extreme, whole-cell
 models such as the E. coli Whole-Cell model resolve every known gene and
 metabolite but are species-specific and computationally opaque. Between them
 sit phenomenological ODE clocks — coupled loops with per-loop rate constants
-(e.g., five_clocks: dM/dt = k_m·I·P·(1−M) − k_m_dmg·S·M) — whose *cascade
+(e.g., five_clocks: $\mathrm{d}M/\mathrm{d}t = k_m I P (1{-}M) - k_{m,\mathrm{dmg}} S M$) — whose *cascade
 order* (proteostasis ~55 → epigenetic ~60 → mitochondrial QC ~75 → ASR ~78 →
 telomere ~90) is a robust empirical observation, but whose coefficients carry
 no mechanistic semantics: nothing in `k_m` says "mitophagy declines because
@@ -87,15 +87,15 @@ State variables: D = damaged/aggregate protein load (normalized, clamped at
 5.0 = total protein pool bound); L = lipofuscin load (normalized to the
 functional threshold, 1.0). Effective autophagic flux is capacity-coupled:
 
-  B_eff = k_alp · max(0.05, 1 − L / C_total)
+  $$B_{\mathrm{eff}} = k_{\mathrm{alp}} \cdot \max\left(0.05,\; 1 - L/C_{\mathrm{total}}\right)$$
 
-  dD/dt = k_dmg(t) − B_eff · D
+  $$\frac{\mathrm{d}D}{\mathrm{d}t} = k_{\mathrm{dmg}}(t) - B_{\mathrm{eff}}\,D$$
 
-  dL/dt = φ · B_eff · D + φ_ox · D − k_deg · L
+  $$\frac{\mathrm{d}L}{\mathrm{d}t} = \phi\,B_{\mathrm{eff}}\,D + \phi_{\mathrm{ox}}\,D - k_{\mathrm{deg}}\,L$$
 
 The lipofuscin source has two channels: autophagy-mediated oxidative
-cross-linking (φ·B_eff·D) and direct cytosolic oxidation followed by
-deposition (φ_ox·D) — the second channel ensures deposition continues even
+cross-linking ($\phi\,B_{\mathrm{eff}}\,D$) and direct cytosolic oxidation followed by
+deposition ($\phi_{\mathrm{ox}}\,D$) — the second channel ensures deposition continues even
 when lysosomal capacity saturates. Cardiac and neural tissues realize two
 regimes of the same equations:
 
@@ -118,13 +118,13 @@ near-stasis, direction and band both correct).
 
 ### M loop — miRNA-NAD+-mitophagy — miRNA-NAD+-mitophagy (mtqc_clock)
 
-  ROS(t) = k_ros_base + k_ros · (1 − M)
+  $$\mathrm{ROS}(t) = k_{\mathrm{ros,base}} + k_{\mathrm{ros}}\,(1 - M)$$
 
-  dmi/dt = k_mi · ROS − d_mi · mi        (miR-34a, ROS-induced)
+  $$\frac{\mathrm{d}\,\mathrm{mi}}{\mathrm{d}t} = k_{\mathrm{mi}}\,\mathrm{ROS} - d_{\mathrm{mi}}\,\mathrm{mi} \quad \text{(miR-34a, ROS-induced)}$$
 
-  dN/dt = k_nad · (1 − mi) − d_n · N     (NAMPT suppressed by miR-34a)
+  $$\frac{\mathrm{d}N}{\mathrm{d}t} = k_{\mathrm{nad}}\,(1 - \mathrm{mi}) - d_{\mathrm{n}}\,N \quad \text{(NAMPT suppressed by miR-34a)}$$
 
-  dM/dt = k_rep · N · (1 − M) − k_dmg · ROS · M
+  $$\frac{\mathrm{d}M}{\mathrm{d}t} = k_{\mathrm{rep}}\,N\,(1 - M) - k_{\mathrm{dmg}}\,\mathrm{ROS}\,M$$
 
 The loop is a **collapse amplifier**: M↓ → ROS↑ → mi↑ → N↓ → regeneration↓ →
 M↓. Calibrated to collapse at 79 y (five_clocks M band 70–80), the loop
@@ -137,9 +137,9 @@ the amplifier, not a smooth function of parameters.
 
 ### E loop — miR-29-DNMT3 — miR-29→DNMT3 (epi_clock)
 
-  D_eff = 1 / (1 + mi29 / K_mi)          (DNMT3A/B translation repression)
+  $$D_{\mathrm{eff}} = \frac{1}{1 + \mathrm{mi29}/K_{\mathrm{mi}}} \quad \text{(DNMT3A/B translation repression)}$$
 
-  dE/dt = k_maint · D_eff · (1 − E) − k_drift · ROS · mi29 · E
+  $$\frac{\mathrm{d}E}{\mathrm{d}t} = k_{\mathrm{maint}}\,D_{\mathrm{eff}}\,(1 - E) - k_{\mathrm{drift}}\,\mathrm{ROS}\,\mathrm{mi29}\,E$$
 
 The maintenance channel (DNMT3-dependent methylation upkeep) competes with a
 drift channel whose rate is jointly gated by ROS and miR-29 (mimicking the
@@ -151,7 +151,7 @@ E crosses 0.55 at 61 y (cascade band 55–65). Intervention (antagomir from age
 
 The aging_ode backbone is retained unchanged except for one substitution:
 
-  d_in(t) = d_in_base + k_ros_asr · ROS(t)
+  $$d_{\mathrm{in}}(t) = d_{\mathrm{in,base}} + k_{\mathrm{ros,asr}}\,\mathrm{ROS}(t)$$
 
 replacing the constant d_in = 0.01. This single change closes the model: the
 original backbone holds ratio ≈ 5.2 indefinitely (no senescence without a
@@ -164,7 +164,7 @@ band-center root.
 
 ### T loop — telomere erosion — telomere erosion (telomere_clock)
 
-  dT/dt = −k_tel · (1 + α · ROS(t)) · T + k_rec · (1 − T) · κ
+  $$\frac{\mathrm{d}T}{\mathrm{d}t} = -k_{\mathrm{tel}}\,(1 + \alpha\,\mathrm{ROS}(t))\,T + k_{\mathrm{rec}}\,(1 - T)\,\kappa$$
 
 Replicative erosion is accelerated by ROS (G-rich telomeric repeats are
 oxidation-sensitive), partially compensated by low-level telomerase.
