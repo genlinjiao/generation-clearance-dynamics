@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_fraxinus",
+  "genus": "Fraxinus",
+  "family": "OLEACEAE 首属（第 53 科候选）——samara 目录行第二属（检58 Ulmus samara 后跨科同词：榆科/木犀科翅果）",
+  "date": "2026-12-01",
+  "note": "检172 真盲评——白蜡树属。第五档扫描选型（22 块 samara 100% 满格+samara 目录行新属候选）。**samara 单态候选**（属级描述确认：'Fruit a samara with apically elongated wing'——木犀科白蜡树属翅果共衍征，检58 Ulmus 榆属后 samara 目录行第二属跨科同词）。预检：22 真块、samara 显式 22/22=100% 满格、habit 17/22 可判（tree 候选）、shape 22/22 可判、height 0/22 预检（to 单值模式待判定池验证——检45 教训）、**上树池 4（Mk 照判先例链——检48 Crataegus 4 池单性状毕业先例）**。派生五条纪律（cuscuta 派生——Oleaceae.published.pdf 换装+SAMARA_KW 换装）。",
+  "precheck": {
+    "blocks": "22 真块",
+    "on_tree_pool": "4（sieboldiana/chinensis/xanthoxyloides/platypoda——Mk 照判先例链）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②samara 显式 100% 满格 ③上树池 4 ✓ ④habit 17/22+shape 22/22 可判 ✓ ⑤height 预检 0（to 单值模式待判定池验证）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 samara（木犀科翅果共衍征——属级 'Fruit a samara with apically elongated wing' 佐证；检58 Ulmus 后 samara 目录行第二属跨科同词）",
+      "calibrated": "单态 samara",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化候选（白蜡树属乔木属级共衍征——纯态先例链候选；判定池视运行）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（22/22 可判——羽状复叶小叶形状；放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（to 单值模式检45 教训——预检 0 待判定池验证；上树池 4<8 悬置预期）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "samara 目录行第二属（检58 Ulmus 后跨科同词：榆科/木犀科）",
+    "木犀科首属跨科验证（第 53 科候选）",
+    "上树池 4 n<8——Mk 照判（检48 Crataegus 4 池先例）、连续拟合悬置"
+  ]
+}
