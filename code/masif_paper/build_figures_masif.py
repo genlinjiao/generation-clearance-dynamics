@@ -191,6 +191,24 @@ def fig4():
     ax.set_ylim(0, 4.6)
     ax.axis("off")
 
+    # --- 美学布局原则 (平面设计三件套 + 景观构图) ---
+    # 1. 中轴对称 (对称与均衡): 全部框中心对齐视觉中轴 x=5.0
+    # 2. 黄金比例垂直节奏: 左右框中心 y=2.175(上下 Stage 间隙中点),
+    #    上 Stage 底缘 2.45 : 全高 = 0.53 (接近 1/phi^2 稳定带)
+    # 3. 统一留白韵律: 列间距均为 0.60, 四框同圆角同线宽
+    # 4. 低饱和三色 (蓝灰 Stage1 / 绿灰 Stage2 / 米色中性), 文字实测后摆放
+
+    CX = 5.0                    # 视觉中轴
+    W_SIDE, W_STAGE = 2.6, 2.9  # 侧栏框与 Stage 框宽
+    H_SIDE, H_STAGE = 1.4, 1.55
+    GAP = 0.60                  # 统一列间距
+
+    x_side_l = CX - W_STAGE / 2 - GAP - W_SIDE          # 左框 x
+    x_side_r = CX + W_STAGE / 2 + GAP                   # 右框 x
+    x_stage = CX - W_STAGE / 2                          # Stage x
+    y_side = 2.175 - H_SIDE / 2                         # 左右框垂直居中
+    y_st1, y_st2 = 2.45, 0.35                           # 上/下 Stage
+
     def box(x, y, w, h, text, fc, fontsize=8.5):
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.08",
                                     fc=fc, ec=INK, lw=1.0))
@@ -201,19 +219,31 @@ def fig4():
                                      arrowstyle="-|>", mutation_scale=12,
                                      color=INK, lw=1.1))
 
-    # 输入层(与输出层同宽 2.6, 对称平衡)
-    box(0.35, 1.55, 2.6, 1.4, "Parsed structures\n(BM5.5 curated 111\n+ PDB-wide 1992)\nNumPy parser, 0.2 s/file", "#F0EDE6", 7.5)
-    # Stage 1
-    box(3.75, 2.55, 2.9, 1.55, "Stage 1: interface\nLOCALISATION\nsurface-descriptor embedding\nBM5.5 0.949 | PDB-wide 0.837", "#DCE7F5", 8)
-    # Stage 2
-    box(3.75, 0.45, 2.9, 1.55, "Stage 2: partner\nRANKING\ncentroid residual classifier\nBM5.5 0.818 (surface head 0.775)", "#E2EFDD", 8)
-    # 输出
-    box(7.35, 1.55, 2.6, 1.4, "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context", "#F0EDE6", 7.5)
+    # 左输入框 (对称: 中心 1.65)
+    box(x_side_l, y_side, W_SIDE, H_SIDE,
+        "Parsed structures\n(BM5.5 curated 111\n+ PDB-wide 1992)\nNumPy parser, 0.2 s/file",
+        "#F0EDE6", 7.5)
+    # Stage 1 (上, 中心 5.0)
+    box(x_stage, y_st1, W_STAGE, H_STAGE,
+        "Stage 1: interface\nLOCALISATION\nsurface-descriptor embedding\nBM5.5 0.949 | PDB-wide 0.837",
+        "#DCE7F5", 8)
+    # Stage 2 (下, 中心 5.0)
+    box(x_stage, y_st2, W_STAGE, H_STAGE,
+        "Stage 2: partner\nRANKING\ncentroid residual classifier\nBM5.5 0.818 (surface head 0.775)",
+        "#E2EFDD", 8)
+    # 右分工框 (对称: 中心 8.35)
+    box(x_side_r, y_side, W_SIDE, H_SIDE,
+        "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context",
+        "#F0EDE6", 7.5)
 
-    arrow(2.95, 2.45, 3.7, 3.15)
-    arrow(2.95, 2.05, 3.7, 1.4)
-    arrow(6.65, 3.15, 7.3, 2.6)
-    arrow(6.65, 1.4, 7.3, 1.95)
+    # 箭头: fork-join 对称形态 — 从框中心高度分叉/汇合, 四条两两镜像
+    y_mid = y_side + H_SIDE / 2              # 左右框中心 2.175
+    y_c1 = y_st1 + H_STAGE / 2               # Stage 1 中心 3.225
+    y_c2 = y_st2 + H_STAGE / 2               # Stage 2 中心 1.125
+    arrow(x_side_l + W_SIDE, y_mid, x_stage, y_c1)
+    arrow(x_side_l + W_SIDE, y_mid, x_stage, y_c2)
+    arrow(x_stage + W_STAGE, y_c1, x_side_r, y_mid)
+    arrow(x_stage + W_STAGE, y_c2, x_side_r, y_mid)
 
     fig.tight_layout()
     p = os.path.join(OUT, "fig4_two_stage.png")
