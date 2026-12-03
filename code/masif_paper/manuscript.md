@@ -6,7 +6,34 @@
 
 ---
 
-*(Abstract — M4)*
+## Abstract
+
+We present an auditable replication pipeline for protein-surface
+interface learning, built on a lightweight surface parser (pure-NumPy
+Shrake-Rupley sampling with 11-dimensional descriptors, ~0.2 s per
+structure) and a PointNet-style patch encoder evaluated on 1,992 PDB
+complexes and the curated Benchmark 5.5 set. Three findings. (1) A
+negative-design ladder in which the *same* encoder's test AUROC moves
+from 0.988 to 0.511 as the negative scheme hardens: AUROC numbers are
+meaningless without their sampling scheme, and claims of interface
+specificity require at least the wrong-partner rung. (2) Our own
+strongest results (test AUROC up to 0.987) collapsed under a
+pre-registered three-gate audit: an encoder trained with wrong-partner
+negatives scored below chance (0.426) on a same-structure control,
+with dot products of same-structure non-contacts exceeding those of
+true contacts (0.933 vs 0.923) — structure-identity collapse. The
+gates, including the decisive negative control, are released as
+reusable artefacts; a second artefact (AUROC 1.00 from an asymmetric
+evaluation) was caught by the same infrastructure. (3) A controlled
+comparison — same architecture, negative design, and split, one
+variable — shows surface descriptors outperform centroid residue
+features by +0.44 AUROC, with ablations isolating geometric position
+as the dominant channel. A two-stage pipeline (interface localisation
+0.949; partner ranking 0.818) mirrors the localise-then-rank division
+of heavyweight pipelines at a fraction of the engineering cost. All
+numbers regenerate deterministically from deposited JSON artifacts.
+All parameters are nominal; the defended claim is methodological, not
+state-of-the-art.
 
 ## Introduction
 
@@ -199,15 +226,165 @@ negatives — as reusable instruments for replication studies.
 
 ## Results: a controlled representation comparison
 
-*(R3 — M4)*
+### Controlled design
+
+Representation comparisons in this literature rarely hold the
+architecture, negative design, and data split fixed; the marginal
+value of a representation is therefore unidentifiable. We ran the
+controlled experiment: a PointNet-style encoder over 24-dimensional
+per-point features, wrong-partner negatives, file-level 80/20 split —
+and a single variable, the per-point representation. Two arms:
+
+- **Centroid arm** (v4): one point per surface-exposed residue
+  (position + 26 feature channels), embedded by a contrastive encoder.
+- **Surface arm** (v5): atomic-level solvent-accessible surface points
+  (Shrake-Rupley probe sampling) with 11-dimensional descriptors —
+  normal orientation, curvature-distance proxies, element labels,
+  shell density [4].
+
+### Result: +0.44 from the representation alone
+
+On the same same-structure hard-negative task where the centroid arm
+scores 0.511, the surface arm scores **0.949** — a +0.44 AUROC gain
+attributable to the representation alone. The contrast makes the
+failure mode of the centroid arm legible: centroid point clouds carry
+composition and coarse layout but none of the surface *shape*
+information (local normal variation, concavity gradients) that
+interface complementarity is written in.
+
+### Ablation: geometric position dominates
+
+Four ablations on the wrong-partner task (Benchmark 5.5, baseline
+0.784; Table 2) decompose the surface channel:
+
+**Table 2.** Ablations under the wrong-partner design (same encoder,
+data, and split; baseline A0 = 0.784).
+
+| Arm | Configuration | AUROC | Delta |
+|---|---|---|---|
+| A0 | baseline (augmentation on) | 0.784 | — |
+| A1 | chemistry labels removed | 0.769 | −0.015 |
+| A2 | position removed | 0.626 | **−0.159** |
+| A3 | max-pool → mean-pool | 0.766 | −0.019 |
+| A4 | rotation augmentation added | 0.798 | +0.014 |
+
+Geometric position is the dominant channel (−0.159 when removed);
+chemistry contributes marginally (−0.015), pooling style marginally
+(−0.019), and rotation augmentation is the only positive intervention
+(+0.014). The interface signal that this lightweight pipeline captures
+is, overwhelmingly, *where the surface points are*.
+
+### Data quality versus quantity
+
+The curated Benchmark 5.5 set (111 usable complexes) and the PDB-wide
+set (1,992 complexes) score nearly identically under the same
+architecture and negative design (0.808 vs 0.798): curation quality
+compensates for a 18× difference in data volume. Scaling further
+should therefore be justified by coverage goals, not by an expectation
+of accuracy gains.
 
 ## Results: the two-stage pipeline
 
-*(R4 — M4)*
+### Stage 1 — interface localisation
 
-## The lightweight pipeline and honest boundaries
+The surface-descriptor embedding localises interface patches against
+same-structure non-contact patches at **0.949** on Benchmark 5.5 and
+**0.837** on the PDB-wide set — a −0.11 heterogeneity drop, same
+direction as the residue-level baseline's curated-to-wide drop
+(0.678 → 0.605, −0.073), and reported without correction. Localisation is local-geometry-dominated: it asks
+*which patches look like interfaces*, which is precisely the question
+surface descriptors answer best.
 
-*(R5 — M4)*
+### Stage 2 — partner ranking
+
+Ranking the *correct partner* among wrong partners is a different
+question, and the two representations split. The centroid residual
+classifier reaches **0.818** on the full Benchmark 5.5 merge; the
+surface-descriptor head reaches 0.775 (−0.043). Residue composition
+and global context — which the centroid arm retains — carry partner
+identity information that a local surface patch discards. We report
+the inversion as a result: the best representation is task-dependent,
+and the surface descriptor that wins localisation does not win
+ranking.
+
+### Division of labour
+
+The two stages therefore divide as: *localise* with surface geometry,
+*rank* with residual composition — mirroring the localise-then-rank
+division of the original MaSIF design [1] while replacing its
+engineering substrate. Both stages run on the same parsed structures;
+no additional surface extraction is needed between stages.
+
+### The lightweight substrate
+
+The entire parsing layer is pure NumPy: Shrake-Rupley sampling with
+92 probe points per atom [4], 11-dimensional descriptors computed
+analytically (normals from neighbour covariance, curvature-distance
+proxies, element one-hot labels, shell density), ~0.2 s per structure
+on a laptop CPU. There is no MSMS surface reconstruction, no mesh
+parameterisation, no GPU requirement, and no dependency beyond
+NumPy/scipy. Against the original MaSIF substrate (MSMS + geometric
+images + tensor-factorisation networks over ~16k patches per structure
+[1]) this is a deliberately reduced-fidelity system: we do not claim
+descriptor parity, only that the qualitative conclusions of Sections
+R1-R3 reproduce on it — which is the claim an audit-grade replication
+needs.
+
+## Honest boundaries
+
+1. **Benchmark ceiling.** Benchmark 5.5 caps the curated evaluation at
+   111 usable complexes after chain-merge filtering; all curated-set
+   numbers carry that sample size.
+2. **Point-cloud resolution.** One point per sampled surface atom with
+   11 descriptors loses atomic detail (partial charges, protonation,
+   water) that heavyweight representations partially retain.
+3. **Bound-state coordinates.** All structures are bound conformations;
+   unbound (apo) generalisation is untested.
+4. **Data volume.** The wide set samples 2,000 of 49,368 candidate
+   complexes; scaling conclusions beyond this sample are not drawn.
+5. **Negative-design coverage.** The ladder covers five rungs; designs
+   between and beyond them (e.g. affinity-weighted or decoy-based
+   schemes) are out of scope.
+
+### Calibration before application
+
+The pipeline's components were calibrated before any downstream claim:
+the surface parser and scoring variants were assessed on three
+criteria tiers, passing at the interface-annotation level (AUROC
+0.831-0.865) while *failing* partner-identity and sequence-motif
+criteria. The instrument is therefore positioned as an interface
+annotation front-end, not a specificity predictor — a positioning the
+calibration data, not ambition, fixes.
+
+### The closed channels
+
+Research channels closed during this study, with reasons: embedding
+channel v1-v3 (training-design defect: structure-identity exploitability
+under wrong-partner + in-batch negatives), embedding channel v4
+(representation limit: centroid clouds lack surface shape),
+contrastive and InfoNCE embedding objectives after negative-design
+correction (0.511 / 0.400 — representation ceiling confirmed), and the
+motif-level calibration criterion (instrument ceiling). Each closure
+is a negative result with an identified cause; none is a silent drop.
+
+### Reproducibility
+
+Every number in this paper regenerates from two JSON artifact families
+(per-run results and pre-registered freeze files) plus the deposited
+pipeline. The freeze-before-run discipline — criteria written and
+committed before execution — is applied to every experiment above,
+including the ones that failed.
+
+### Concluding statement
+
+What this study contributes is not a new state of the art but a
+template: place every result on a negative-design ladder, gate large
+numbers before interpreting them, measure representations under
+control, and report closed channels with causes. Applied to a
+deliberately lightweight replication of protein-surface learning, the
+template surfaced two artefacts, one large controlled effect, and a
+two-stage pipeline whose division of labour matches heavyweight
+precedent — at a small fraction of its engineering cost.
 
 ## Materials and methods
 
