@@ -1,6 +1,6 @@
 # Auditable protein-surface learning: negative-design ladders, structure-identity collapse, and a lightweight replication pipeline
 
-**Authors**: Jiao, Genlin (Independent Researcher)
+**Authors**: Jiao, Genlin (Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired))
 
 **Keywords**: protein surface; geometric deep learning; negative-sample design; benchmark validity; PPI interface; replication
 

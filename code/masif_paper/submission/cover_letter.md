@@ -20,5 +20,5 @@ Thank you for your consideration.
 
 Sincerely,
 Genlin Jiao
-Independent Researcher
+Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired)
 jiaogenlin@szbg.ac.cn

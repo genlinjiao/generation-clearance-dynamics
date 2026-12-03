@@ -4,7 +4,7 @@
 
 **Authors**: Jiao, Genlin
 
-**Affiliation**: Independent Researcher
+**Affiliation**: Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired)
 
 **Correspondence**: jiaogenlin@szbg.ac.cn
 
