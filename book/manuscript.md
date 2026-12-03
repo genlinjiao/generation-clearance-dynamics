@@ -56,15 +56,23 @@ Our claims, in decreasing order of strength:
    simulation; the Kakimoto autopsy series gives r = 0.82, LC3/p62 unchanged)
    and a capacity-coupled collapse accelerator in neural tissue (collapse at
    73.75 y). This result rests on the Kakimoto anchor, which is independent
-   of any cascade table.
+   of any cascade table. The independence cuts both ways, as it must: the
+   Kakimoto series was **not** used to fit any parameter — k_deg is a
+   nominal magnitude-setting value, the near-perfect linearity is a
+   structural consequence of the constant-flux topology, and r = 0.975 is a
+   model output compared against (not tuned to) the reported r = 0.82.
+   Tissue differences therefore reflect equation structure plus
+   literature-direction anchors, not independently measured tissue rate
+   constants.
 2. **Cascade consistency**: with loop parameters anchored to their cascade
    bands, all five collapse ages fall within their bands in the correct
    order. We state plainly that this is a *consistency demonstration* — the
    anchors and the bands derive from the same cascade table, so band
    agreement shows the family *can express* the cascade, not that it
    *predicted* it.
-3. **Phase-transition map**: collapse ages are bifurcation crossings with
-   steep parameter sensitivity (M-loop k_mi: 0.26 no-collapse / 0.28 →
+3. **Phase-transition map**: collapse ages behave as threshold crossings
+   (numerically observed; no formal Jacobian stability analysis is
+   performed) with steep parameter sensitivity (M-loop k_mi: 0.26 no-collapse / 0.28 →
    79 y / 0.30 → 53 y; ASR k_ros_asr: 0.02 → 99 y / 0.03 → 74.2 y / 0.04 →
    61.5 y), documented as part of the model's behavior.
 4. **DNAm-age inversion**: the E trajectory inverts to a DNAm age
@@ -223,7 +231,11 @@ three downstream interfaces (P-loop damage production; E-loop drift gating;
 ASR-loop damage production; T-loop erosion factor) suffices to express the
 cascade — no loop requires a private aging driver. This is a non-trivial
 architecture claim: a five-clock family whose couplings do *not* reduce to
-one shared variable would fail this test.
+one shared variable would fail this test. We flag the epistemic status of
+the backbone itself: ROS-as-shared-upstream is an **architectural
+commitment** grounded in oxidative-damage literature directions, not a
+demonstrated biological hub — the family shows such a backbone *suffices*
+to express the cascade, not that biology necessarily *uses* it.
 
 ### Dual-arm control and the ROS convexity effect
 
@@ -236,13 +248,16 @@ the coupling non-interchangeable with any monotone age function.
 
 ### The phase-transition map
 
-Collapse ages are bifurcation crossings, and their parameter sensitivity was
-mapped and documented rather than hidden:
+Collapse ages behave as threshold crossings under slow parameter forcing,
+and their sensitivity was mapped and documented rather than hidden. We say
+"crossing" deliberately rather than "bifurcation": no formal Jacobian
+stability analysis is performed, so bifurcation in the strict
+dynamical-systems sense is not claimed.
 
 - M-loop k_mi: 0.26 → no collapse / 0.28 → 79 y / 0.30 → 53 y
 - ASR k_ros_asr: 0.02 → 99 y / 0.03 → 74.2 y / 0.04 → 61.5 y
 
-These are genuine bifurcation crossings of a positive-feedback system. The
+These are genuine threshold crossings of a positive-feedback system. The
 steepness is itself a finding: the cascade is expressed only within a narrow
 parameter window, which is the mechanistic signature of why tissue aging
 clocks *transition* rather than drift — and why interventions must exceed a
@@ -266,8 +281,12 @@ Epigenetic-clock practice expresses methylation state as *DNAm age*. With a
 single aggregated fidelity variable, the honest mechanistic analogue is a
 **trajectory inversion**: DNAm age(E) is the age t' at which the standard
 (population-typical) trajectory E_std assumes the same fidelity. The
-inversion table is restricted to the adult descending segment (t ≥ 20 y,
-E monotonically decreasing), avoiding the non-monotone developmental phase.
+inversion produces a model-consistent age scale, **not a measurement**: no
+methylation data are used, and the mapping is validated only for internal
+consistency and coherence with the intervention arm — external validation
+against measured DNAm ages is future work. The inversion table is
+restricted to the adult descending segment (t ≥ 20 y, E monotonically
+decreasing), avoiding the non-monotone developmental phase.
 
 Two checks establish validity for our purposes:
 
@@ -321,7 +340,7 @@ the cascade at all. Its contributions are: a **mechanistically named
 five-loop family** consistent with the documented cascade (consistency, not
 derivation); a **tissue-typing result** independently anchored (Kakimoto
 series); a **phase-transition map** documenting that cascade expression is a
-bifurcation phenomenon confined to a narrow parameter window; and a
+threshold phenomenon confined to a narrow parameter window; and a
 **fully audited calibration trail** (independent M-loop calibration;
 dimensional matching; collapse ages read off as outcomes and sensitivities
 documented).
@@ -352,6 +371,12 @@ individual acceleration. (4) No cross-species scaling. (5) The clinical
 endpoint (collapse-age bands) comes from the phenomenological cascade table
 itself; independent cohort validation of the bands remains future work,
 with retrospective protocols (UK Biobank/NHANES-style) already scoped.
+(6) **Parameter non-identifiability**: the loops are coupled, and multiple
+parameter combinations may produce the same collapse order — the nominal
+set in Table 1 is one representative, not an identified optimum. The
+reported collapse ages therefore carry unquantified parameter and output
+uncertainty; uncertainty propagation across the coupled family is the
+natural companion to the upgrade path below.
 
 **Outlook.** The family extends naturally: an immune-loop (thymic involution
 driven by the same ROS interface) and a metabolic loop are sketched in the
