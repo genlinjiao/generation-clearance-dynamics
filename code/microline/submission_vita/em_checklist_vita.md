@@ -31,3 +31,12 @@
 - [ ] ORCID 已注册并关联
 - [ ] docx 打开核查 4 图显示正常
 - [ ] 合作意向句保留（cover letter 最后一段—— Vita 编辑部引荐入口）
+
+## Submission confirmation (2026-12-03)
+
+- Submitted: 03-Dec-2026, ScholarOne (mc.manuscriptcentral.com/vita)
+- **Manuscript ID: Vita-2026-0502**
+- Title: Mechanistic digital twin clocks: tissue-typed ODE loops consistent with the aging cascade
+- Author: Jiao, Genlin
+- Status: Submission confirmation received (print copy saved)
+- Next: editorial triage → (possible outcomes: desk review / sent to reviewers / return for format)
