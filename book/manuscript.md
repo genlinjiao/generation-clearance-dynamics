@@ -420,21 +420,41 @@ for computation-only mechanistic studies generally.
 ## Materials and methods
 
 **Implementation.** All five loops are deterministic ODE models integrated
-by forward Euler (dt = 0.25 y for M/E, 0.05 y for P/T). State variables are
-normalized (0–1). The full implementations, parameter tables, simulation
+by forward Euler (production dt = 0.05 y for M/E/T; 0.25 y for the
+P loop and the ASR backbone). State variables are normalized (0–1). A
+timestep-convergence check (dt = 0.2 → 0.0125 y, a 16× refinement) moves
+the M-loop collapse age by 0.13 y (78.81 → 78.94) and the E-loop by 0.2 y
+(59.82 → 60.01): the production step sits in the converged regime, and no
+reported collapse age is a discretization artifact. The full implementations, parameter tables, simulation
 outputs, and the three-round adversarial review log are openly available in
 the authors' repository (ai-half/exploratory_dev_platform); a public mirror
 will be deposited on acceptance. Primary simulation data (trajectories,
-parameter tables) can be regenerated deterministically from the deposited
-code with fixed seeds (seed = 20261201).
+parameter tables) regenerate deterministically from the deposited code —
+the integrators contain no stochastic component, so no random seed is
+involved; initial conditions are the normalized baselines stated per loop
+(Section: Results). Environment: Python 3.9, NumPy (no GPU), macOS; each
+result JSON records its inputs and is byte-reproducible on re-run.
 
-**Validation protocol.** Each loop passed a three-channel retrospective
-protocol: (A) clinical discrimination (healthy vs. disease cohort
-separation), (B) natural-rate spectrum (annual rates within nominal
-literature bands), and (C) intervention effect (direction and magnitude
-under NMN/exercise/rapamycin stacks). The P loop additionally passed the
-standard two-population retrospective protocol (channel set of 52/54
-conditions).
+**Retrospective consistency protocol.** Each loop passed a three-channel
+retrospective consistency assessment — *not* an independent predictive
+validation, which remains future work (R3). The channels: (A) cohort
+discrimination (separation of published healthy vs. disease summary
+statistics by the model's staging), (B) natural-rate spectrum (annual
+rates within nominal literature bands), and (C) intervention effect
+(direction and magnitude under NMN/exercise/rapamycin stacks). The
+intervention multipliers (k_nad ×1.6, k_dmg ×0.75, k_form ×0.7 +
+C_total ×1.5) encode literature directions at nominal magnitudes — preset
+perturbation hypotheses, not fitted or clinically calibrated doses; channel
+C therefore tests the model's response to prescribed perturbations, not
+therapeutic efficacy. All three
+channels compare model outputs against already-published reference values;
+no new data are collected. The three labels are deliberately distinct:
+retrospective consistency ≠ independent predictive validation. The P loop additionally passed the
+standard two-population retrospective protocol (52 of 54 condition triplets
+pass; the two non-passing cases — fracture risk and HDL-cholesterol — are
+legacy backbone conditions whose channel-A separation predates and is
+unrelated to the five loops here, retained for transparency rather than
+excluded).
 
 **Ethics statement.** Not applicable — this is a computational modeling
 study with no human participants, animal subjects, or identifiable data.
