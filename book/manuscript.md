@@ -240,7 +240,10 @@ one shared variable would fail this test. We flag the epistemic status of
 the backbone itself: ROS-as-shared-upstream is an **architectural
 commitment** grounded in oxidative-damage literature directions, not a
 demonstrated biological hub — the family shows such a backbone *suffices*
-to express the cascade, not that biology necessarily *uses* it.
+to express the cascade, not that biology necessarily *uses* it. The test
+paths are specific: perturb ROS input, block individual loops, and measure
+downstream states — the family predicts loop-specific response signatures
+that a real network must reproduce to confirm the hub.
 
 ### Dual-arm control and the ROS convexity effect
 
@@ -363,7 +366,13 @@ linear chronological integrator when flux is constant (cardiac myocytes,
 LC3/p62 unchanged) and a collapse accelerator when capacity coupling binds
 (neurons, ALP declining). Tissue-level differences in *aging dynamics* may
 thus follow from tissue-level differences in *clearance architecture* — a
-testable mapping for post-mitotic tissues generally.
+testable mapping for post-mitotic tissues generally. The evidence is
+asymmetric, however: the cardiac arm is anchored to the Kakimoto autopsy
+series, whereas the neural causal chain (declining clearance capacity ->
+accelerating deposition) currently rests on equation structure alone —
+quantitative cross-tissue measurement of autophagy flux, lysosomal
+capacity, and lipofuscin accumulation is required before tissue typing can
+stand as an independently verified finding.
 
 **The negative results are load-bearing.** The ASR backbone is closed *only*
 by the ROS interface (constant d_in leaves ratio at 5.2 forever); the P-loop
@@ -383,12 +392,19 @@ individual acceleration. (4) No cross-species scaling. (5) The clinical
 endpoint (collapse-age bands) comes from the phenomenological cascade table
 itself; independent cohort validation of the bands remains future work,
 with retrospective protocols (UK Biobank/NHANES-style) already scoped.
+Execution will require an explicit data-partition and freeze protocol —
+which cohorts estimate parameters, which validate predictions, and the
+model frozen before any validation contact — so the same data never both
+fit and grade the model; this is the freeze-first discipline the audit
+trail already practises.
 (6) **Parameter non-identifiability**: the loops are coupled, and multiple
 parameter combinations may produce the same collapse order — the nominal
 set in Table 1 is one representative, not an identified optimum. The
 reported collapse ages therefore carry unquantified parameter and output
 uncertainty; uncertainty propagation across the coupled family is the
-natural companion to the upgrade path below.
+natural companion to the upgrade path below — and will require joint
+parameter sweeps, global sensitivity analysis, and formal identifiability
+checks rather than single-parameter scans.
 
 **Outlook.** The family extends naturally: an immune-loop (thymic involution
 driven by the same ROS interface) and a metabolic loop are sketched in the
