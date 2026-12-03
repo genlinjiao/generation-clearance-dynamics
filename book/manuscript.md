@@ -34,7 +34,7 @@ is aging, not *which* mechanism drives it. At the other extreme, whole-cell
 models such as the E. coli Whole-Cell model resolve every known gene and
 metabolite but are species-specific and computationally opaque. Between them
 sit phenomenological ODE clocks — coupled loops with per-loop rate constants,
-as in published phenomenological clocks:
+as in published phenomenological clocks [6]:
 
 $$\mathrm{d}M/\mathrm{d}t = k_m I P (1{-}M) - k_{m,\mathrm{dmg}} S M,$$
 
@@ -144,7 +144,7 @@ near-stasis, direction and band both correct).
 The loop is a **collapse amplifier**: M↓ → ROS↑ → mi↑ → N↓ → regeneration↓ →
 M↓. Calibrated to collapse at 79 y (cascade M band 70–80), the loop
 reproduces a 40% NAD+ decline by age 80 (N_80 = 0.367 vs. N_30 = 0.609;
-consistent with the widely reported ~50% tissue decline) and miR-34a rising
+consistent with the widely reported ~50% tissue decline [3]) and miR-34a rising
 from 0.409 to 0.653. A critical sensitivity was mapped during calibration:
 the loop is **phase-transition sensitive in k_mi** (k_mi = 0.26 → no collapse;
 0.28 → collapse at 79 y; 0.30 → collapse at 53 y) — the collapse age is a genuine emergent property of
@@ -158,7 +158,7 @@ the amplifier, not a smooth function of parameters.
 
 The maintenance channel (DNMT3-dependent methylation upkeep) competes with a
 drift channel whose rate is jointly gated by ROS and miR-29 (mimicking the
-oxidation–miRNA synergy reported in hippocampal aging). Calibrated collapse:
+oxidation–miRNA synergy reported in hippocampal aging [4]). Calibrated collapse:
 E crosses 0.55 at 61 y (cascade band 55–65). Intervention (antagomir from age
 55 + upstream NMN) holds E_80 = 0.998 — no collapse within the century window.
 
