@@ -344,7 +344,11 @@ and global context — which the centroid arm retains — carry partner
 identity information that a local surface patch discards. We report
 the inversion as a result: the best representation is task-dependent,
 and the surface descriptor that wins localisation does not win
-ranking.
+ranking. We also state what the two stages have *not* done: they were
+evaluated independently — the ranking arm never consumes the
+localisation arm's predicted interface as its input — so the
+end-to-end question (how much localisation error propagates into
+ranking) remains open and is part of the registered upgrade path.
 
 ### Division of labour
 
@@ -423,7 +427,11 @@ questions, and an AUROC answers only the first. The v3 encoder aced
 the first (0.978) and failed the second (0.426 on same-structure
 controls) — and our own initial reading, which cited only the first
 number, was itself an instance of the conflation this paper exists to
-catch.
+catch. The evidence for collapse is behavioural (task-level scores and
+mean dot products); directly quantifying how much structure-identity
+information the embedding carries — e.g. a structure-identity probe on
+frozen embeddings — and retraining with identity-stripped negatives
+are registered as the mechanism-level completion of this claim.
 
 ### Reproducibility
 
@@ -479,6 +487,16 @@ line (relative xyz 3 + 20-way amino-acid one-hot + shell density 1,
 used by the ladder and the centroid arm of the controlled comparison
 and by the ranking head). The 0.949 localisation result belongs to
 the former; the 0.511 centroid result belongs to the latter.
+
+**Label independence.** Every descriptor above is computed from the
+coordinates of a single chain alone: surface sampling (Shrake-Rupley
+probes over that chain's atoms), normals, curvature proxies, element
+labels, and shell density read no second-chain atom and no partner
+coordinate at any point. Interface labels (contact within 8 A across
+chains) are used *only* to decide which patches enter training and
+evaluation — never inside the feature computation, at training or at
+test time. The 0.949 therefore cannot be a re-encoding of labels
+through the features.
 
 ### Architecture and training
 
