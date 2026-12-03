@@ -245,8 +245,12 @@ controlled experiment: a PointNet-style encoder over 24-dimensional
 per-point features, wrong-partner negatives, file-level 80/20 split —
 and a single variable, the per-point representation. Two arms:
 
-- **Centroid arm** (v4): one point per surface-exposed residue
-  (position + 26 feature channels), embedded by a contrastive encoder.
+- **Centroid arm** (v4): one point per surface-exposed residue —
+  24-dimensional features (relative xyz 3, 20-way amino-acid one-hot,
+  shell-density 1), embedded by a contrastive encoder. This arm *is*
+  the same-structure ladder rung reported above: 0.511 appears twice
+  because it is one experiment read in two contexts (ladder rung and
+  controlled-comparison baseline).
 - **Surface arm** (v5): atomic-level solvent-accessible surface points
   (Shrake-Rupley probe sampling) with 11-dimensional descriptors —
   normal orientation, curvature-distance proxies, element labels,
@@ -455,8 +459,8 @@ n_structures = 1,992, 24,000 training and 6,000 test pairs). Where a
 number below depends on the pass, we name the pass. **No
 sequence-identity filtering** across train/test complexes was
 applied: file-level splitting prevents structure overlap but not
-close-homology leakage, and homology-filtered splits are part of the
-registered upgrade path. All structures are bound conformations from
+close-homology leakage or shared-chain reuse across complexes, and
+homology-filtered splits are part of the registered upgrade path. All structures are bound conformations from
 the PDB [5].
 
 ### Surface parsing
@@ -468,7 +472,13 @@ its atom with normal = normalise(point - atom centre). Descriptors
 per point (11 dimensions): relative xyz (3), local-normal-axis z (1),
 curvature proxies from neighbour-distance mean and std (2), element
 one-hot labels C/N/O/S (4), shell density (1). ~0.2 s per structure,
-CPU only.
+CPU only. Two representation lines coexist in this paper and must not
+be conflated: the **11-dimensional surface-descriptor** line (atomic
+surface points, v5 arms) and the **24-dimensional residue-centroid**
+line (relative xyz 3 + 20-way amino-acid one-hot + shell density 1,
+used by the ladder and the centroid arm of the controlled comparison
+and by the ranking head). The 0.949 localisation result belongs to
+the former; the 0.511 centroid result belongs to the latter.
 
 ### Architecture and training
 
