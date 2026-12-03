@@ -43,7 +43,7 @@ specificity. The seminal MaSIF pipeline parses molecular surfaces with
 MSMS, converts local patches to geometric images, and learns interface
 fingerprints with tensor-factorisation networks [1]. Surface-based
 representations matter beyond interface prediction: they are the natural
-contact point between structural data and any programme that treats
+contact point between structural data and any program that treats
 surface complementarity as a first-class parameter in molecular
 recognition.
 
@@ -191,14 +191,14 @@ perfect proxy for the training objective. The control asks: can the
 embedding distinguish contact pairs from non-contact pairs of the
 *same* structure? It cannot. Mean embedding dot products are 0.923 for
 true contact pairs and **0.933 for same-structure non-contact pairs**
-![](figures/fig2_collapse.png)
-
 — the non-contacts are *closer* than the contacts (Fig 2a). The
 corresponding gate AUROC is **0.426**, below chance (Fig 2b), while
 the same embedding distinguishes cross-structure negatives at 0.973.
 The encoder learned structure identity, not complementarity: the
 pre-registered failure risk had occurred, and it was the dominant
 solution.
+
+![](figures/fig2_collapse.png)
 
 ### Closure classification: two independent causes
 
@@ -267,7 +267,7 @@ the surface arm scores **0.949** — a +0.44 AUROC gain
 attributable to the representation channel — of which geometric
 position is the dominant component (ablation A2, −0.159). We state
 the interpretation precisely: surface sampling *inherently* encodes
-distance-to-interface (interface regions present denser,
+distance-to-interface (interface regions are denser and more outward-oriented,
 outward-oriented sampled points); this is a designed property of
 surface representations, not a confound, and its dominance is exactly
 what the ablation quantifies. The contrast makes the failure mode of
@@ -315,20 +315,21 @@ of accuracy gains.
 
 The surface-descriptor embedding localises interface patches against
 same-structure non-contact patches at **0.949** on Benchmark 5.5 —
-a number that triggers the pre-registered three-gate audit, which it
-passes the gate suite *as redesigned after the collapse incident* —
-including the same-structure control, the check the pre-collapse
-gates lacked: all eight single-dimension AUROCs near chance (C1,
-0.468-0.518), linear probe on frozen embeddings 0.956 comparable to
-the trained head (C3). The collapse evidence itself is
-absent by the task's own construction: 0.949 is scored *on* the
-same-structure hard-negative task, the exact task on which the
-collapsed encoders scored 0.426 (v3) and 0.511 (v4) — and
-**0.837** on the PDB-wide set — a −0.11 heterogeneity drop, same
-direction as the residue-level baseline's curated-to-wide drop
-(0.678 → 0.605, −0.073), and reported without correction. Localisation is local-geometry-dominated: it asks
-*which patches look like interfaces*, which is precisely the question
-surface descriptors answer best.
+a number that triggers the pre-registered three-gate audit. It
+passes the gate suite *as redesigned after the collapse incident*,
+including the decisive same-structure control that the pre-collapse
+gates lacked: all eight single-dimension AUROCs are near chance (C1,
+0.468-0.518), and a linear probe on frozen embeddings reaches 0.956,
+comparable to the trained head (C3). The pass is informative by the
+task's own construction: 0.949 is scored *on* the same-structure
+hard-negative task — the exact task on which the collapsed encoders
+scored 0.426 (v3) and 0.511 (v4). On the PDB-wide set the embedding
+scores **0.837**, a −0.11 heterogeneity drop in the same direction as
+the residue-level baseline's curated-to-wide drop (0.678 → 0.605,
+−0.073), reported without correction. Localisation is
+local-geometry-dominated: it asks *which patches look like
+interfaces*, which is precisely the question surface descriptors
+answer best.
 
 ### Stage 2 — partner ranking
 
@@ -476,7 +477,7 @@ the PDB [5].
 Pure-NumPy Shrake-Rupley sampling [4]: 92 sphere probe points per
 atom at radius vdW + 1.4 A (water probe); points covered by bonded
 neighbours are removed; survivors are surface points, each bound to
-its atom with normal = normalise(point - atom centre). Descriptors
+its atom with normal = normalize(point - atom centre). Descriptors
 per point (11 dimensions; exact constructions from the parser code):
 relative xyz (3) = surface point minus its patch-centre point, in the
 global frame; normal-z (1) = world-frame z-component of the point's
