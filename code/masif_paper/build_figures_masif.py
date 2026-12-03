@@ -65,8 +65,10 @@ def fig1():
         ax.text(v + 0.012, y, f"{v:.3f}", va="center", ha="left", fontsize=9, color=INK)
     # 残基级对照（不同架构, 虚线参考带）
     ax.axvline(resid, color=C_REF, ls="--", lw=1.2)
-    ax.text(resid - 0.015, ys[-1] - 0.62, f"residue-level MLP {resid:.3f}\n(different architecture)",
-            ha="right", va="top", fontsize=7.5, color=C_REF)
+    ax.set_ylim(-0.6, 5.2)
+    ax.text(0.740, 4.92, f"residue-level MLP {resid:.3f}\n(different architecture)",
+            ha="left", va="top", fontsize=7.5, color=C_REF)
+    ax.plot([resid, resid], [4.15, 4.55], color=C_REF, ls="--", lw=1.0)
     # 随机基线
     ax.axvline(random_line, color="k", lw=0.8)
     ax.text(random_line + 0.008, len(ladder) - 0.35, "random (0.500)", fontsize=7.5, color=INK)
