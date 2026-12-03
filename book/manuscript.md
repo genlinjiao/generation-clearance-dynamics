@@ -104,6 +104,11 @@ functional threshold, 1.0). Effective autophagic flux is capacity-coupled:
 
   $$\frac{\mathrm{d}L}{\mathrm{d}t} = \phi\,B_{\mathrm{eff}}\,D + \phi_{\mathrm{ox}}\,D - k_{\mathrm{deg}}\,L$$
 
+The 0.05 floor on B_eff prevents mathematical flux extinction (D would grow
+unbounded and L freeze if autophagy reached exactly zero) and carries a
+nominal biological reading — residual basal autophagy persists in depositing
+tissues — but the specific value is a level-4 convention, not a measurement.
+
 The lipofuscin source has two channels: autophagy-mediated oxidative
 cross-linking and direct cytosolic oxidation followed by deposition (the two
 source terms in the deposition equation above) — the second channel ensures
@@ -244,7 +249,9 @@ With both arms of the P loop given the same age-80 damage-rate endpoint
 the linear-age control — a 15-year advance caused solely by the *convexity*
 of the ROS curve, which itself is the output of the M-loop collapse
 amplifier. The convexity is not an assumption; it is inherited, and it makes
-the coupling non-interchangeable with any monotone age function.
+the coupling non-interchangeable with any monotone age function. The
+matching is a single-point dimensional constraint; a sweep over coupling
+strength is future work.
 
 ### The phase-transition map
 
@@ -278,7 +285,9 @@ collapse ages read off as outcomes) is logged and reproducible.
 ### DNAm age by trajectory inversion
 
 Epigenetic-clock practice expresses methylation state as *DNAm age*. With a
-single aggregated fidelity variable, the honest mechanistic analogue is a
+single aggregated fidelity variable — an *epigenetic-maintenance proxy*
+(DNMT3A/B-mediated upkeep fidelity), not measured genome-wide methylation
+integrity — the honest mechanistic analogue is a
 **trajectory inversion**: DNAm age(E) is the age t' at which the standard
 (population-typical) trajectory E_std assumes the same fidelity. The
 inversion produces a model-consistent age scale, **not a measurement**: no
@@ -294,7 +303,7 @@ Two checks establish validity for our purposes:
   DNAm age 60.0 (acceleration 0.0) — by construction, and verified.
 - **Intervention rejuvenation**: the dual-intervention arm (NMN + exercise +
   rapamycin) holds E_80 = 0.998, which inverts to **DNAm age 20.0**
-  (acceleration −40) — directionally consistent with the literature reporting
+  (acceleration −60) — directionally consistent with the literature reporting
   DNAm-age reduction under lifestyle and geroprotector interventions.
 
 We stress the honest boundary: this is a *trajectory-inversion* DNAm age
@@ -306,7 +315,10 @@ literature's reporting unit.
 
 The intervention stack (NMN: k_nad ×1.6 upstream of the M loop; exercise:
 k_dmg ×0.75; rapamycin: k_form ×0.7 + C_total ×1.5 downstream) acts on both
-loops coherently:
+loops coherently. Three P-loop collapse ages appear in this paper and refer
+to distinct configurations: 73.75 y (neural tissue, uncoupled calibration),
+56 y (ROS-coupled arm, the natural arm of the dimensional-matched comparison
+below), and 92 y (the dual-intervention arm here):
 
 | Outcome | Natural | Intervened | Change |
 |---|---|---|---|
