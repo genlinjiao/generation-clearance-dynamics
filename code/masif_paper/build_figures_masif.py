@@ -236,14 +236,19 @@ def fig4():
         "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context",
         "#F0EDE6", 7.5)
 
-    # 箭头: fork-join 对称形态 — 从框中心高度分叉/汇合, 四条两两镜像
-    y_mid = y_side + H_SIDE / 2              # 左右框中心 2.175
-    y_c1 = y_st1 + H_STAGE / 2               # Stage 1 中心 3.225
-    y_c2 = y_st2 + H_STAGE / 2               # Stage 2 中心 1.125
-    arrow(x_side_l + W_SIDE, y_mid, x_stage, y_c1)
-    arrow(x_side_l + W_SIDE, y_mid, x_stage, y_c2)
-    arrow(x_stage + W_STAGE, y_c1, x_side_r, y_mid)
-    arrow(x_stage + W_STAGE, y_c2, x_side_r, y_mid)
+    # 箭头: fork-join 对称形态 — 端点精确落在框缘外沿(计入 boxstyle pad 0.08)
+    PAD = 0.08
+    y_mid = y_side + H_SIDE / 2                          # 左右框中心 2.175
+    y_c1 = y_st1 + H_STAGE / 2                           # Stage 1 中心 3.225
+    y_c2 = y_st2 + H_STAGE / 2                           # Stage 2 中心 1.125
+    x_out_l = x_side_l + W_SIDE + PAD                    # 左框右缘外沿
+    x_in_s = x_stage - PAD                               # Stage 左缘外沿
+    x_out_s = x_stage + W_STAGE + PAD                    # Stage 右缘外沿
+    x_in_r = x_side_r - PAD                              # 右框左缘外沿
+    arrow(x_out_l, y_mid, x_in_s, y_c1)
+    arrow(x_out_l, y_mid, x_in_s, y_c2)
+    arrow(x_out_s, y_c1, x_in_r, y_mid)
+    arrow(x_out_s, y_c2, x_in_r, y_mid)
 
     fig.tight_layout()
     p = os.path.join(OUT, "fig4_two_stage.png")
