@@ -201,19 +201,19 @@ def fig4():
                                      arrowstyle="-|>", mutation_scale=12,
                                      color=INK, lw=1.1))
 
-    # 输入层
-    box(0.2, 1.55, 2.0, 1.4, "Parsed structures\n(BM5.5 curated 111\n+ PDB-wide 1992)\nNumPy parser, 0.2 s/file", "#F0EDE6", 7.5)
+    # 输入层(与输出层同宽 2.6, 对称平衡)
+    box(0.35, 1.55, 2.6, 1.4, "Parsed structures\n(BM5.5 curated 111\n+ PDB-wide 1992)\nNumPy parser, 0.2 s/file", "#F0EDE6", 7.5)
     # Stage 1
-    box(2.9, 2.55, 3.0, 1.55, "Stage 1: interface\nLOCALISATION\nsurface-descriptor embedding\nBM5.5 0.949 | PDB-wide 0.837", "#DCE7F5", 8)
+    box(3.75, 2.55, 2.9, 1.55, "Stage 1: interface\nLOCALISATION\nsurface-descriptor embedding\nBM5.5 0.949 | PDB-wide 0.837", "#DCE7F5", 8)
     # Stage 2
-    box(2.9, 0.45, 3.0, 1.55, "Stage 2: partner\nRANKING\ncentroid residual classifier\nBM5.5 0.818 (surface head 0.775)", "#E2EFDD", 8)
+    box(3.75, 0.45, 2.9, 1.55, "Stage 2: partner\nRANKING\ncentroid residual classifier\nBM5.5 0.818 (surface head 0.775)", "#E2EFDD", 8)
     # 输出
-    box(6.6, 1.55, 3.2, 1.4, "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context", "#F0EDE6", 7.5)
+    box(7.35, 1.55, 2.6, 1.4, "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context", "#F0EDE6", 7.5)
 
-    arrow(2.25, 2.4, 2.85, 3.1)
-    arrow(2.25, 2.1, 2.85, 1.35)
-    arrow(5.95, 3.1, 6.55, 2.6)
-    arrow(5.95, 1.35, 6.55, 1.9)
+    arrow(2.95, 2.45, 3.7, 3.15)
+    arrow(2.95, 2.05, 3.7, 1.4)
+    arrow(6.65, 3.15, 7.3, 2.6)
+    arrow(6.65, 1.4, 7.3, 1.95)
 
     fig.tight_layout()
     p = os.path.join(OUT, "fig4_two_stage.png")
