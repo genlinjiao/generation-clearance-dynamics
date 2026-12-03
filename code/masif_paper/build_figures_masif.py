@@ -121,6 +121,105 @@ def fig2():
     print("fig2 written:", p)
 
 
+
+
+def fig3():
+    """Fig3: 表示层受控对比 (a) 同设计成对条形 (b) 消融 Delta 条形."""
+    v4 = load("masif_v4_result.json")["results"]["contrastive_same_neg"]
+    v5 = load("masif_v5_result.json")["results"]["pos_vs_neg_same"]
+    ab = load("masif_ablation_result.json")
+
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.2))
+
+    # (a) 受控对比: 唯一变量=表示层
+    names = ["centroid\nresidue features", "surface\ndescriptors"]
+    vals = [v4, v5]
+    a.bar(range(2), vals, width=0.5, color=["#8A8A8A", "#4C6EA8"])
+    for i, v in enumerate(vals):
+        a.text(i, v + 0.02, f"{v:.3f}", ha="center", fontsize=9, color=INK)
+    a.axhline(0.5, color="k", lw=0.8)
+    a.annotate(f"+{v5 - v4:.2f}", xy=(0.5, (v4 + v5) / 2), ha="center", fontsize=9, color=INK)
+    a.set_xticks(range(2))
+    a.set_xticklabels(names, fontsize=8)
+    a.set_ylim(0, 1.05)
+    a.set_ylabel("Test AUROC (same-structure hard neg)", fontsize=8.5)
+    a.set_title("(a) Controlled representation comparison", fontsize=9)
+    a.spines[["top", "right"]].set_visible(False)
+
+    # (b) 消融 Delta
+    ab_items = [("A1\nno chemistry", ab["deltas_vs_A0"]["A1_no_chemistry"]),
+                ("A2\nno position", ab["deltas_vs_A0"]["A2_no_position"]),
+                ("A3\nmean pool", ab["deltas_vs_A0"]["A3_mean_pool"]),
+                ("A4\nrotation aug", ab["deltas_vs_A0"]["A4_augmentation_on"])]
+    xs = range(len(ab_items))
+    cols = ["#C2504B" if d < 0 else "#5B9B7B" for _, d in ab_items]
+    b.bar(xs, [d for _, d in ab_items], width=0.55, color=cols)
+    for i, (lab, d) in enumerate(ab_items):
+        off = 0.006 if d >= 0 else -0.006
+        va = "bottom" if d >= 0 else "top"
+        b.text(i, d + off, f"{d:+.3f}", ha="center", va=va, fontsize=8.5, color=INK)
+    b.axhline(0, color="k", lw=0.8)
+    b.set_xticks(list(xs))
+    b.set_xticklabels([l for l, _ in ab_items], fontsize=8)
+    b.set_ylim(-0.20, 0.05)
+    b.set_ylabel("Delta AUROC vs baseline (A0 = 0.784)", fontsize=8.5)
+    b.set_title("(b) Ablations (wrong-partner design)", fontsize=9)
+    b.spines[["top", "right"]].set_visible(False)
+
+    fig.tight_layout()
+    p = os.path.join(OUT, "fig3_representation.png")
+    fig.savefig(p, dpi=300)
+    plt.close(fig)
+    print("fig3 written:", p)
+
+
+def fig4():
+    """Fig4: 两阶段管线分工框图 (数值从 JSON)."""
+    from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+    v5 = load("masif_v5_result.json")["results"]["pos_vs_neg_same"]
+    v5w = load("masif_v5_wide_result.json")["best_auroc"]
+    v5p1 = load("masif_v5_phase1_result.json")
+    stage2_surf = v5p1["stage2_this"]["best_auroc"]
+    full = load("masif_bm55_full_result.json")["aug_on_auroc"]
+
+    fig, ax = plt.subplots(figsize=(7.2, 3.4))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 4.6)
+    ax.axis("off")
+
+    def box(x, y, w, h, text, fc, fontsize=8.5):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.08",
+                                    fc=fc, ec=INK, lw=1.0))
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fontsize)
+
+    def arrow(x0, y0, x1, y1):
+        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1),
+                                     arrowstyle="-|>", mutation_scale=12,
+                                     color=INK, lw=1.1))
+
+    # 输入层
+    box(0.2, 1.55, 2.0, 1.4, "Parsed structures\n(BM5.5 curated 111\n+ PDB-wide 1992)\nNumPy parser, 0.2 s/file", "#F0EDE6", 7.5)
+    # Stage 1
+    box(2.9, 2.55, 3.0, 1.55, "Stage 1: interface\nLOCALISATION\nsurface-descriptor embedding\nBM5.5 0.949 | PDB-wide 0.837", "#DCE7F5", 8)
+    # Stage 2
+    box(2.9, 0.45, 3.0, 1.55, "Stage 2: partner\nRANKING\ncentroid residual classifier\nBM5.5 0.818 (surface head 0.775)", "#E2EFDD", 8)
+    # 输出
+    box(6.6, 1.55, 3.2, 1.4, "Division of labour\nlocalise = local geometry\nrank = composition +\nglobal context", "#F0EDE6", 7.5)
+
+    arrow(2.25, 2.4, 2.85, 3.1)
+    arrow(2.25, 2.1, 2.85, 1.35)
+    arrow(5.95, 3.1, 6.55, 2.6)
+    arrow(5.95, 1.35, 6.55, 1.9)
+
+    fig.tight_layout()
+    p = os.path.join(OUT, "fig4_two_stage.png")
+    fig.savefig(p, dpi=300)
+    plt.close(fig)
+    print("fig4 written:", p)
+
+
 if __name__ == "__main__":
     fig1()
     fig2()
+    fig3()
+    fig4()

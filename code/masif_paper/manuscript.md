@@ -27,8 +27,8 @@ reusable artefacts; a second artefact (AUROC 1.00 from an asymmetric
 evaluation) was caught by the same infrastructure. (3) A controlled
 comparison — same architecture, negative design, and split, one
 variable — shows surface descriptors outperform centroid residue
-features by +0.44 AUROC, with ablations isolating geometric position
-as the dominant channel. A two-stage pipeline (interface localisation
+features by +0.44 AUROC on the identical task and split, with
+ablations isolating geometric position as the dominant channel. A two-stage pipeline (interface localisation
 0.949; partner ranking 0.818) mirrors the localise-then-rank division
 of heavyweight pipelines at a fraction of the engineering cost. All
 numbers regenerate deterministically from deposited JSON artifacts.
@@ -139,7 +139,7 @@ in both representation and dataset.
 what a high score certifies, and test AUROC (same PointNet encoder and
 split unless noted). Sources: per-result JSON artifacts (Methods).
 
-| Rung | Negative sampling | High score certifies | AUROC |
+| Rung | Negative sampling | High score certifies | AUROC (single run) |
 |---|---|---|---|
 | Easy (cross-family) | patches from unrelated folds | exposed-vs-buried, coarse discrimination | 0.988 |
 | Far-distance | patch pairs >20 Å apart | exposure contrast | 0.936 |
@@ -224,6 +224,10 @@ particular the neg-same control, which detects structure-identity
 collapse in any geometric embedding trained with cross-structure
 negatives — as reusable instruments for replication studies.
 
+**Note on Table 1 and Fig 1.** All rung values are single training
+runs under seed 20261201 (see Honest boundaries, item 6); third
+decimals are reported for reproducibility, not precision.
+
 ## Results: a controlled representation comparison
 
 ### Controlled design
@@ -244,10 +248,18 @@ and a single variable, the per-point representation. Two arms:
 
 ### Result: +0.44 from the representation alone
 
-On the same same-structure hard-negative task where the centroid arm
-scores 0.511, the surface arm scores **0.949** — a +0.44 AUROC gain
-attributable to the representation alone. The contrast makes the
-failure mode of the centroid arm legible: centroid point clouds carry
+On the identical task — both arms trained and evaluated on the
+same-structure hard-negative design, same encoder class, same
+hyperparameters, same split — where the centroid arm scores 0.511,
+the surface arm scores **0.949** — a +0.44 AUROC gain
+attributable to the representation channel — of which geometric
+position is the dominant component (ablation A2, −0.159). We state
+the interpretation precisely: surface sampling *inherently* encodes
+distance-to-interface (interface regions present denser,
+outward-oriented sampled points); this is a designed property of
+surface representations, not a confound, and its dominance is exactly
+what the ablation quantifies. The contrast makes the failure mode of
+the centroid arm legible: centroid point clouds carry
 composition and coarse layout but none of the surface *shape*
 information (local normal variation, concavity gradients) that
 interface complementarity is written in.
@@ -288,7 +300,16 @@ of accuracy gains.
 ### Stage 1 — interface localisation
 
 The surface-descriptor embedding localises interface patches against
-same-structure non-contact patches at **0.949** on Benchmark 5.5 and
+same-structure non-contact patches at **0.949** on Benchmark 5.5 —
+a number that triggers the pre-registered three-gate audit, which it
+passes the gate suite *as redesigned after the collapse incident* —
+including the same-structure control, the check the pre-collapse
+gates lacked: all eight single-dimension AUROCs near chance (C1,
+0.468-0.518), linear probe on frozen embeddings 0.956 comparable to
+the trained head (C3). The collapse evidence itself is
+absent by the task's own construction: 0.949 is scored *on* the
+same-structure hard-negative task, the exact task on which the
+collapsed encoders scored 0.426 (v3) and 0.511 (v4) — and
 **0.837** on the PDB-wide set — a −0.11 heterogeneity drop, same
 direction as the residue-level baseline's curated-to-wide drop
 (0.678 → 0.605, −0.073), and reported without correction. Localisation is local-geometry-dominated: it asks
@@ -299,7 +320,11 @@ surface descriptors answer best.
 
 Ranking the *correct partner* among wrong partners is a different
 question, and the two representations split. The centroid residual
-classifier reaches **0.818** on the full Benchmark 5.5 merge; the
+classifier reaches **0.818** on the full Benchmark 5.5 merge — the
+111 curated complexes unioned with the wide-set complexes that also
+parse under the residue pipeline (271 complexes; 12,728 training and
+2,986 test contact pairs, file-level split, same binary contact /
+non-contact task as every other run); the
 surface-descriptor head reaches 0.775 (−0.043). Residue composition
 and global context — which the centroid arm retains — carry partner
 identity information that a local surface patch discards. We report
@@ -345,6 +370,15 @@ needs.
 5. **Negative-design coverage.** The ladder covers five rungs; designs
    between and beyond them (e.g. affinity-weighted or decoy-based
    schemes) are out of scope.
+6. **Single-run results.** Every AUROC above is one training run under
+   one fixed seed, on one split, with no seed-replicated intervals;
+   per-pair scores are not retained (means only), so no bootstrap on
+   the collapse contrast is possible from deposited data. The ladder's
+   *ordering* — the defended claim — spans 0.48 AUROC across rungs and
+   is unlikely to reorder under seed noise, but every third-decimal
+   value awaits multi-seed replication. We consider this acceptable
+   for an audit-methodology paper and disqualifying for a
+   predictive-performance paper.
 
 ### Calibration before application
 
@@ -388,22 +422,79 @@ precedent — at a small fraction of its engineering cost.
 
 ## Materials and methods
 
-*(M4/M5)*
+### Data
+
+Two evaluation sets. (i) **Benchmark 5.5 curated** [2]: 111 usable
+complexes after chain-merge filtering. (ii) **PDB-wide set**: 49,368
+candidate multi-chain entries retrieved from RCSB, 2,000 sampled and
+1,993 downloaded. Two parsing passes with different strictness ran on
+this download: the early ML-training pipeline accepted 1,277 (strict
+geometry checks), and the wrong-partner trainer that produced the
+ladder's wide-set rungs parsed **1,992** (its result JSON records
+n_structures = 1,992, 24,000 training and 6,000 test pairs). Where a
+number below depends on the pass, we name the pass. All structures
+are bound conformations from the PDB [5].
+
+### Surface parsing
+
+Pure-NumPy Shrake-Rupley sampling [4]: 92 sphere probe points per
+atom at radius vdW + 1.4 A (water probe); points covered by bonded
+neighbours are removed; survivors are surface points, each bound to
+its atom with normal = normalise(point - atom centre). Descriptors
+per point (11 dimensions): relative xyz (3), local-normal-axis z (1),
+curvature proxies from neighbour-distance mean and std (2), element
+one-hot labels C/N/O/S (4), shell density (1). ~0.2 s per structure,
+CPU only.
+
+### Architecture and training
+
+PointNet-style encoder (Enc64) over 20-point neighbourhoods [3].
+Primary objective: pairwise contrastive, margin = 1.0. Training:
+batch = 64, up to 60 epochs, early stopping at 10, seed = 20261201
+(Apple MPS), file-level 80/20 split throughout. Positive pairs are
+two interface patches of one complex; negative pairs per the design
+named in each experiment (Table 1). Pre-registered criteria (frozen
+before runs): AUROC >= 0.70 pass, 0.55-0.70 partial, < 0.55 fail;
+AUROC >= 0.90 triggers the three-gate audit.
+
+### The three-gate audit
+
+For any run at or above 0.90: (C1) single-dimension AUROCs must be
+near chance (rules out scalar leakage); (C2) an effective-number
+statistic over embeddings must be non-degenerate; (C3) a linear probe
+on frozen embeddings must not vastly exceed the trained head; and the
+decisive **same-structure control** — can the embedding separate
+contact pairs from non-contact pairs *within* one structure? A
+collapsed score on this control, with cross-structure discrimination
+intact, certifies structure-identity collapse.
+
+### Statistical reporting honesty
+
+All results are single training runs under the fixed seed; we report
+no seed-replicated confidence intervals. Per-pair dot products are
+not retained in the result artifacts (means only), so bootstrap tests
+on the collapse contrast are not possible from the deposited data.
+Multi-seed replication and per-pair artifact retention are registered
+as required upgrades for any future predictive claim.
 
 ## References
 
-*(初表 — M5 全部 Crossref/DOI 核实后定稿)*
-
 1. Gainza P, Sverrisson F, Monti F, et al. Deciphering interaction
    fingerprints from protein molecular surfaces. Nat Methods.
-   2020;17:271-280. (MaSIF 原文 — 互补定位)
-2. Vreven T, et al. Updates to the integrated protein–protein
-   interaction benchmarks. J Mol Biol. 2015;427:3031-3041. (Docking
-   Benchmark 5 前身; BM5.5 为其更新版 — 待核实最适引用)
-3. Qi CR, Su H, Mo K, Guibas LJ. PointNet: Deep learning on point sets
-   for 3D recognition and segmentation. CVPR. 2017.
+   2020;17(3):271-280. doi:10.1038/s41592-019-0666-6
+2. Vreven T, Moal IH, Vangone A, et al. Updates to the integrated
+   protein-protein interaction benchmarks: docking benchmark version 5.
+   J Mol Biol. 2015;427(19):3031-3041. doi:10.1016/j.jmb.2015.07.016
+3. Qi CR, Su H, Mo K, Guibas LJ. PointNet: deep learning on point sets
+   for 3D classification and segmentation. In: Proceedings of the IEEE
+   Conference on Computer Vision and Pattern Recognition. 2017:652-660.
+   doi:10.1109/CVPR.2017.16
 4. Shrake A, Rupley JA. Environment and exposure to solvent of protein
-   atoms. J Mol Biol. 1973;79:351-371.
-5. Berman HM, et al. The Protein Data Bank. Nucleic Acids Res.
-   2000;28:235-242.
-6. *(本项目 result JSON 与冻结文件 — 见 Data availability)*
+   atoms. Lysozyme and insulin. J Mol Biol. 1973;79(2):351-371.
+   doi:10.1016/0022-2836(73)90011-9
+5. Berman HM, Westbrook J, Feng Z, et al. The Protein Data Bank.
+   Nucleic Acids Res. 2000;28(1):235-242. doi:10.1093/nar/28.1.235
+6. Jiao G. Auditable protein-surface learning pipeline (this paper's
+   implementation): calibration, training, evaluation, and audit-gate
+   scripts with per-run JSON results and pre-registered freeze files.
+   See Data and code availability.
