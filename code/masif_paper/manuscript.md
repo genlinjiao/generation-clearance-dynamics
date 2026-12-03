@@ -79,7 +79,11 @@ pipeline for protein-surface interface learning. Our contributions:
 1. **A negative-design ladder** — five negative schemes applied to one
    architecture (a PointNet-style patch encoder on 1,992 PDB complexes),
    quantifying how the *same* model's AUROC moves from 0.988 to 0.511 as
-   the negative design hardens (Fig 1, Table 1). The ladder makes the
+   the negative design hardens (Fig 1, Table 1).
+
+![](figures/fig1_negdesign_ladder.png)
+
+The ladder makes the
    sampling-dependence of interface AUROCs visible and enforceable.
 2. **A documented failure mode — structure-identity collapse** — in
    which an encoder trained with wrong-partner negatives and in-batch
@@ -187,6 +191,8 @@ perfect proxy for the training objective. The control asks: can the
 embedding distinguish contact pairs from non-contact pairs of the
 *same* structure? It cannot. Mean embedding dot products are 0.923 for
 true contact pairs and **0.933 for same-structure non-contact pairs**
+![](figures/fig2_collapse.png)
+
 — the non-contacts are *closer* than the contacts (Fig 2a). The
 corresponding gate AUROC is **0.426**, below chance (Fig 2b), while
 the same embedding distinguishes cross-structure negatives at 0.973.
@@ -248,6 +254,8 @@ and a single variable, the per-point representation. Two arms:
 
 ### Result: +0.44 from the representation alone
 
+![](figures/fig3_representation.png)
+
 On the identical task — both arms trained and evaluated on the
 same-structure hard-negative design, same encoder class, same
 hyperparameters, same split — where the centroid arm scores 0.511,
@@ -296,6 +304,8 @@ should therefore be justified by coverage goals, not by an expectation
 of accuracy gains.
 
 ## Results: the two-stage pipeline
+
+![](figures/fig4_two_stage.png)
 
 ### Stage 1 — interface localisation
 
@@ -476,6 +486,14 @@ not retained in the result artifacts (means only), so bootstrap tests
 on the collapse contrast are not possible from the deposited data.
 Multi-seed replication and per-pair artifact retention are registered
 as required upgrades for any future predictive claim.
+
+## Data and code availability
+
+All five pipeline implementations (surface parser, encoders, the
+negative-design ladder variants, and the three-gate audit), per-run
+JSON results, and the pre-registered freeze files are openly available
+[6] together with the three-round adversarial review log. A public
+mirror will be deposited on acceptance.
 
 ## References
 
