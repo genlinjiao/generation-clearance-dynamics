@@ -477,10 +477,17 @@ Pure-NumPy Shrake-Rupley sampling [4]: 92 sphere probe points per
 atom at radius vdW + 1.4 A (water probe); points covered by bonded
 neighbours are removed; survivors are surface points, each bound to
 its atom with normal = normalise(point - atom centre). Descriptors
-per point (11 dimensions): relative xyz (3), local-normal-axis z (1),
-curvature proxies from neighbour-distance mean and std (2), element
-one-hot labels C/N/O/S (4), shell density (1). ~0.2 s per structure,
-CPU only. Two representation lines coexist in this paper and must not
+per point (11 dimensions; exact constructions from the parser code):
+relative xyz (3) = surface point minus its patch-centre point, in the
+global frame; normal-z (1) = world-frame z-component of the point's
+surface normal; curvature proxies (2) = mean and std of distances
+from the owning atom to its 7 nearest atoms; element labels (4) =
+C/N/O/S fractions among all atoms within 6 A of the owning atom;
+shell density (1) = atom count in that 6 A shell divided by 100.
+~0.2 s per structure, CPU only. Note the representation is *not*
+rotation-invariant: coordinates are global-frame, and the rotation
+augmentation (ablation A4) is the mitigation; a probe into embedding
+structure-identity information (below) bounds the worst case. Two representation lines coexist in this paper and must not
 be conflated: the **11-dimensional surface-descriptor** line (atomic
 surface points, v5 arms) and the **24-dimensional residue-centroid**
 line (relative xyz 3 + 20-way amino-acid one-hot + shell density 1,
@@ -518,7 +525,19 @@ on frozen embeddings must not vastly exceed the trained head; and the
 decisive **same-structure control** — can the embedding separate
 contact pairs from non-contact pairs *within* one structure? A
 collapsed score on this control, with cross-structure discrimination
-intact, certifies structure-identity collapse. Concretely, a gate
+intact, certifies structure-identity collapse. The pre-registered
+threshold is exact for the decisive gate: collapse is declared when
+the same-structure AUROC falls below 0.60 with cross-structure
+discrimination intact (this is the check the v3 run failed at 0.426
+and the v5 run passed at 0.949). C1 and C3 are numeric inspections
+without pre-registered thresholds — C1 requires all single-dimension
+AUROCs near chance and C3 requires a linear probe on frozen
+embeddings comparable to the trained head — a gate-threshold
+asymmetry we state rather than smooth over. C2's effective-number
+statistic (0.484 for the collapsed v3 embeddings) was computed in the
+v3 session and recorded in its deposited artifact; the exact formula
+is no longer recoverable from the current code, which we disclose
+rather than reconstruct from memory. Concretely, a gate
 AUROC such as the reported 0.426 is computed by pooling, over test
 complexes, every true contact pair against every same-structure
 non-contact pair and ranking the pooled pairs in embedding
@@ -531,7 +550,11 @@ no seed-replicated confidence intervals. Per-pair dot products are
 not retained in the result artifacts (means only), so bootstrap tests
 on the collapse contrast are not possible from the deposited data.
 Multi-seed replication and per-pair artifact retention are registered
-as required upgrades for any future predictive claim.
+as required upgrades for any future predictive claim. Relatedly,
+pairs within one structure are correlated, so structure-level
+resampling (not pair-level) is the appropriate uncertainty unit; the
+single-run, structure-level framing above is the honest reading of
+the deposited numbers.
 
 ## Data and code availability
 
