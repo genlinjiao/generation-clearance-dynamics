@@ -18,7 +18,7 @@ order; the ROS backbone's convexity advances the proteostasis collapse by
 15 years over a linear-age control. The family reproduces tissue typing
 (cardiac lipofuscin as a chronological integrator, r = 0.975, versus neural
 capacity-coupled collapse), inverts its epigenetic trajectory to a DNAm age
-(self-consistent at 61 y), and shows coordinated five-clock rejuvenation
+(self-consistent at 60 y), and shows coordinated five-clock rejuvenation
 under a single intervention stack. Phase-transition sensitivities and audit
 artifacts are documented as part of the workflow we advocate for
 computation-only mechanistic studies. All parameters are nominal (level-4);
@@ -34,13 +34,13 @@ is aging, not *which* mechanism drives it. At the other extreme, whole-cell
 models such as the E. coli Whole-Cell model resolve every known gene and
 metabolite but are species-specific and computationally opaque. Between them
 sit phenomenological ODE clocks — coupled loops with per-loop rate constants,
-as in five_clocks:
+as in published phenomenological clocks:
 
 $$\mathrm{d}M/\mathrm{d}t = k_m I P (1{-}M) - k_{m,\mathrm{dmg}} S M,$$
 
 whose *cascade order* (proteostasis ~55 → epigenetic ~60 → mitochondrial QC ~75 → ASR ~78 →
 telomere ~90) is a robust empirical observation, but whose coefficients carry
-no mechanistic semantics: nothing in `k_m` says "mitophagy declines because
+no mechanistic semantics: nothing in k_m says "mitophagy declines because
 miR-34a suppresses NAMPT".
 
 Here we close that gap with a **mechanistic ODE family**: five clocks, each
@@ -82,15 +82,13 @@ Our claims, in decreasing order of strength:
 An upgrade path to genuine prediction — replacing cascade-band anchors with
 independently literature-quantified rates (autophagy flux measurements, NAD+
 decline slopes, telomere bp/yr) so that collapse ages become out-of-sample
-predictions — is registered as future work (§Upgrade path).
+predictions — is registered as future work (see Discussion).
 
 All parameters are nominal (level-4 calibration; literature direction anchors
 only). The claims we defend are therefore **structural**: tissue typing, the
 phase-transition map, and cascade *consistency* — not quantitative forecast.
 
 ## Results
-
-### The five-loop mechanistic family
 
 ### P loop — proteostasis and lipofuscin (proteostasis_link)
 
@@ -127,8 +125,8 @@ B_eff collapses, D escapes, and the φ_ox channel drives L through the
 functional threshold — collapse at 73.75 y in the uncoupled calibration.
 
 In the standard pipeline configuration (two-population balance framework,
-condition *proteostasis*), the same structure passes all three validation
-channels: discrimination (healthy 0.15 vs. disease 0.60, separation 2.99,
+condition *proteostasis*), the same structure passes the three-channel retrospective consistency
+protocol: discrimination (healthy 0.15 vs. disease 0.60, separation 2.99,
 stage accuracy 100%), natural rate spectrum (0.0129 load-fraction/yr, within
 nominal 0.008–0.020), and intervention (rapamycin: treated rate 0.0018/yr —
 near-stasis, direction and band both correct).
@@ -144,12 +142,12 @@ near-stasis, direction and band both correct).
   $$\frac{\mathrm{d}M}{\mathrm{d}t} = k_{\mathrm{rep}}\,N\,(1 - M) - k_{\mathrm{dmg}}\,\mathrm{ROS}\,M$$
 
 The loop is a **collapse amplifier**: M↓ → ROS↑ → mi↑ → N↓ → regeneration↓ →
-M↓. Calibrated to collapse at 79 y (five_clocks M band 70–80), the loop
+M↓. Calibrated to collapse at 79 y (cascade M band 70–80), the loop
 reproduces a 40% NAD+ decline by age 80 (N_80 = 0.367 vs. N_30 = 0.609;
 consistent with the widely reported ~50% tissue decline) and miR-34a rising
 from 0.409 to 0.653. A critical sensitivity was mapped during calibration:
 the loop is **phase-transition sensitive in k_mi** (k_mi = 0.26 → no collapse;
-0.30 → collapse at 53 y) — the collapse age is a genuine emergent property of
+0.28 → collapse at 79 y; 0.30 → collapse at 53 y) — the collapse age is a genuine emergent property of
 the amplifier, not a smooth function of parameters.
 
 ### E loop — miR-29-DNMT3 (epi_clock)
@@ -229,10 +227,10 @@ observation "all five collapse ages fall within their bands" is a
 cascade — and **not independent prediction**. Any claim of emergence built on
 band agreement would be circular, and we withdraw it.
 
-### One backbone, three interfaces
+### One backbone, four interfaces
 
 What the family *does* establish structurally: a single ROS backbone with
-three downstream interfaces (P-loop damage production; E-loop drift gating;
+four downstream interfaces (P-loop damage production; E-loop drift gating;
 ASR-loop damage production; T-loop erosion factor) suffices to express the
 cascade — no loop requires a private aging driver. This is a non-trivial
 architecture claim: a five-clock family whose couplings do *not* reduce to
@@ -413,7 +411,7 @@ replacing cascade-band anchors with independently literature-quantified rates
 (measured autophagy flux, NAD+ decline slopes, telomere bp/yr) so that
 collapse ages become out-of-sample — is the family's principal development
 direction; until that upgrade, all cascade agreement should be read as
-consistency, per R3.1. More consequentially, the audit-disciplined workflow —
+consistency, as disclosed above. More consequentially, the audit-disciplined workflow —
 freeze, simulate, three-gate, invert — is itself the transferable contribution
 for computation-only mechanistic studies generally.
 
@@ -425,10 +423,8 @@ P loop and the ASR backbone). State variables are normalized (0–1). A
 timestep-convergence check (dt = 0.2 → 0.0125 y, a 16× refinement) moves
 the M-loop collapse age by 0.13 y (78.81 → 78.94) and the E-loop by 0.2 y
 (59.82 → 60.01): the production step sits in the converged regime, and no
-reported collapse age is a discretization artifact. The full implementations, parameter tables, simulation
-outputs, and the three-round adversarial review log are openly available in
-the authors' repository (ai-half/exploratory_dev_platform); a public mirror
-will be deposited on acceptance. Primary simulation data (trajectories,
+reported collapse age is a discretization artifact. The full implementations and simulation outputs are openly available (see
+Data and code availability). Primary simulation data (trajectories,
 parameter tables) regenerate deterministically from the deposited code —
 the integrators contain no stochastic component, so no random seed is
 involved; initial conditions are the normalized baselines stated per loop
@@ -437,7 +433,7 @@ result JSON records its inputs and is byte-reproducible on re-run.
 
 **Retrospective consistency protocol.** Each loop passed a three-channel
 retrospective consistency assessment — *not* an independent predictive
-validation, which remains future work (R3). The channels: (A) cohort
+validation, which remains future work. The channels: (A) cohort
 discrimination (separation of published healthy vs. disease summary
 statistics by the model's staging), (B) natural-rate spectrum (annual
 rates within nominal literature bands), and (C) intervention effect
@@ -481,7 +477,8 @@ All five loop implementations, simulation outputs, and the three-round
 adversarial review log are openly available in the authors' repository
 (ai-half/exploratory_dev_platform; a public mirror will be deposited on
 acceptance). Primary simulation data can be regenerated deterministically
-from the deposited code with fixed seeds.
+from the deposited code (fully deterministic integrators; no stochastic
+component).
 
 ## References
 
@@ -505,7 +502,7 @@ from the deposited code with fixed seeds.
    two-population balance framework are the authors' own open implementations
    (repository: ai-half/exploratory_dev_platform; provided for reproducibility,
    **not** as an external source for the cascade anchors — those rest on
-   refs [1], [2], [5] as synthesized in R3).
+   refs [1], [2], [5] as synthesized in the consistency section).
 
 ## Figure legends
 
@@ -519,8 +516,7 @@ governing equation, and emergent collapse age.
 
 **Figure 2.** Emergent collapse ages (solid) versus cascade-table anchors
 (hatched). All five loops fall within their cascade bands in the correct
-order — a consistency demonstration (R3.1), not independent prediction;
-the removed in-figure annotation now lives here as the caption.
+order — a consistency demonstration, not independent prediction.
 
 ![](figures/fig3_dual_arm.png)
 
