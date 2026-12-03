@@ -411,6 +411,16 @@ correction (0.511 / 0.400 — representation ceiling confirmed), and the
 motif-level calibration criterion (instrument ceiling). Each closure
 is a negative result with an identified cause; none is a silent drop.
 
+The collapse incident also names the distinction this paper turns into
+a method: **predictive performance** (can the model score its current
+task?) and **construct validity** (did it learn the construct the task
+was designed to measure — interface specificity?) are different
+questions, and an AUROC answers only the first. The v3 encoder aced
+the first (0.978) and failed the second (0.426 on same-structure
+controls) — and our own initial reading, which cited only the first
+number, was itself an instance of the conflation this paper exists to
+catch.
+
 ### Reproducibility
 
 Every number in this paper regenerates from two JSON artifact families
@@ -442,8 +452,12 @@ this download: the early ML-training pipeline accepted 1,277 (strict
 geometry checks), and the wrong-partner trainer that produced the
 ladder's wide-set rungs parsed **1,992** (its result JSON records
 n_structures = 1,992, 24,000 training and 6,000 test pairs). Where a
-number below depends on the pass, we name the pass. All structures
-are bound conformations from the PDB [5].
+number below depends on the pass, we name the pass. **No
+sequence-identity filtering** across train/test complexes was
+applied: file-level splitting prevents structure overlap but not
+close-homology leakage, and homology-filtered splits are part of the
+registered upgrade path. All structures are bound conformations from
+the PDB [5].
 
 ### Surface parsing
 
@@ -476,7 +490,11 @@ on frozen embeddings must not vastly exceed the trained head; and the
 decisive **same-structure control** — can the embedding separate
 contact pairs from non-contact pairs *within* one structure? A
 collapsed score on this control, with cross-structure discrimination
-intact, certifies structure-identity collapse.
+intact, certifies structure-identity collapse. Concretely, a gate
+AUROC such as the reported 0.426 is computed by pooling, over test
+complexes, every true contact pair against every same-structure
+non-contact pair and ranking the pooled pairs in embedding
+dot-product space.
 
 ### Statistical reporting honesty
 
