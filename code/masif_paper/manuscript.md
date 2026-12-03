@@ -529,7 +529,12 @@ intact, certifies structure-identity collapse. The pre-registered
 threshold is exact for the decisive gate: collapse is declared when
 the same-structure AUROC falls below 0.60 with cross-structure
 discrimination intact (this is the check the v3 run failed at 0.426
-and the v5 run passed at 0.949). C1 and C3 are numeric inspections
+and the v5 run passed at 0.949). The redesigned gate is not fitted to
+a favourable outcome: its threshold classifies *every* historical
+encoder correctly — v3 (0.426, collapsed) fails it, v4 (0.511,
+representation-limited) fails it for a different diagnosed reason,
+and only v5 passes — three data points spanning both failure causes
+that predate any use of the gate as an acceptance test. C1 and C3 are numeric inspections
 without pre-registered thresholds — C1 requires all single-dimension
 AUROCs near chance and C3 requires a linear probe on frozen
 embeddings comparable to the trained head — a gate-threshold
@@ -537,7 +542,9 @@ asymmetry we state rather than smooth over. C2's effective-number
 statistic (0.484 for the collapsed v3 embeddings) was computed in the
 v3 session and recorded in its deposited artifact; the exact formula
 is no longer recoverable from the current code, which we disclose
-rather than reconstruct from memory. Concretely, a gate
+rather than reconstruct from memory. In practice the audit therefore
+proceeds on C1, C3, and the same-structure control; C2 is retained as
+a recorded diagnostic rather than an executable check. Concretely, a gate
 AUROC such as the reported 0.426 is computed by pooling, over test
 complexes, every true contact pair against every same-structure
 non-contact pair and ranking the pooled pairs in embedding
