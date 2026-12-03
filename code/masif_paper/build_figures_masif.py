@@ -99,6 +99,7 @@ def fig2():
     a.set_xticks(range(3))
     a.set_xticklabels(names, fontsize=8)
     a.set_ylim(0, 1.05)
+    a.set_title("(a) Embedding dot products (v3 encoder)", fontsize=9)
     a.set_ylabel("Mean embedding dot product", fontsize=9)
     a.spines[["top", "right"]].set_visible(False)
 
@@ -113,6 +114,7 @@ def fig2():
     b.set_xticks(range(2))
     b.set_xticklabels(gnames, fontsize=8)
     b.set_ylim(0, 1.08)
+    b.set_title("(b) Three-gate AUROC", fontsize=9)
     b.set_ylabel("Gate AUROC", fontsize=9)
     b.spines[["top", "right"]].set_visible(False)
 
