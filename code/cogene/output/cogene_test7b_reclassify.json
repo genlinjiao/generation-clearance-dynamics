@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "design": "Piya 2015 正文级策展重分类——14 互作(ARF6/8 activators×all Aux/IAA + BioGRID 原记录) vs 4 金标准阴性(ETT/ARF3 无 CTD 结构性不可能, Piya 正文明示 No interactions detected) vs 3 未测(ARF-ARF)",
+  "口径": "K 区 aa58-180（同 test7）",
+  "note": "重判只用 test7 已算 APC 值——无新计算"
+ },
+ "interacting": [
+  [
+   "SHY2×IAA1",
+   0.7105
+  ],
+  [
+   "SHY2×IAA28",
+   0.281
+  ],
+  [
+   "SHY2×AXR3",
+   0.3625
+  ],
+  [
+   "IAA1×IAA28",
+   0.2818
+  ],
+  [
+   "IAA1×AXR3",
+   0.3539
+  ],
+  [
+   "IAA28×AXR3",
+   0.329
+  ],
+  [
+   "ARF6×SHY2",
+   0.3869
+  ],
+  [
+   "ARF6×AXR3",
+   0.3683
+  ],
+  [
+   "ARF6×IAA1",
+   0.3862
+  ],
+  [
+   "ARF6×IAA28",
+   0.3014
+  ],
+  [
+   "ARF8×SHY2",
+   0.327
+  ],
+  [
+   "ARF8×AXR3",
+   0.3386
+  ],
+  [
+   "ARF8×IAA28",
+   0.2839
+  ],
+  [
+   "ARF8×IAA1",
+   0.319
+  ]
+ ],
+ "gold_negative": [
+  [
+   "ETT×SHY2",
+   0.3305
+  ],
+  [
+   "ETT×AXR3",
+   0.3306
+  ],
+  [
+   "ETT×IAA1",
+   0.3175
+  ],
+  [
+   "ETT×IAA28",
+   0.2929
+  ]
+ ],
+ "untested": [
+  [
+   "ARF6×ARF8",
+   0.3323
+  ],
+  [
+   "ARF6×ETT",
+   0.3052
+  ],
+  [
+   "ARF8×ETT",
+   0.2719
+  ]
+ ],
+ "stats": {
+  "inter_median": 0.3338,
+  "full_separation": false,
+  "mwu_neg_greater_p": 0.7791
+ },
+ "verdict": "PARTIAL-SEPARATION",
+ "verdict_note": "金标准阴性对（结构不可能互作）的 K 区 APC 并不低——ARF3 失 CTD 是近期特化，祖先 CTD 介导互作的共变历史仍留痕（祖先互作残留）。K 区差分不能区分现时互作与祖先互作残留——判据适用域边界确立：现时互作 vs 家族内其它对（MADS 语义）有效；现时互作 vs 结构不可能对（ARF3 语义）失效。"
+}
