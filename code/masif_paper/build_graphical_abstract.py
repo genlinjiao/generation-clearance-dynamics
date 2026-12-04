@@ -64,7 +64,7 @@ for i, ((lab, v), c) in enumerate(zip(ladder, cols)):
     ax1.text(v + 0.012, i, f"{v:.3f}", va="center", fontsize=7.5, color=INK)
 ax1.axvline(0.5, color="k", lw=0.8)
 ax1.set_yticks(range(len(ladder)))
-ax1.set_yticklabels([l[0] for l in ladder], fontsize=8)
+ax1.set_yticklabels(["easy", "far", "mid", "wrong\npartner", "same-\nstruct"], fontsize=8)
 ax1.set_xlim(0, 1.06)
 ax1.set_xlabel("Test AUROC", fontsize=8.5)
 ax1.set_title("(1) Negative-design ladder\nsame encoder, five schemes",
