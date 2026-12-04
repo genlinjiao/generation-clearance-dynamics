@@ -44,11 +44,29 @@ def jnum(path):
     return float(cur)
 
 
+def golden_layout(n_panels=3, x0=0.135, x1=0.985, y0=0.10, h=0.68,
+                  gap_ratio=0.18):
+    """Golden-ratio grid layout (plan-design + landscape aesthetics).
+
+    Panel width w and column gap g: g = gap_ratio * w;
+    n*w + (n-1)*g = x1 - x0  ->  w = (x1-x0) / (n + (n-1)*gap_ratio).
+    Returns [(x, y, w, h), ...] — equal-width, evenly-spaced panels.
+    """
+    total = x1 - x0
+    w = total / (n_panels + (n_panels - 1) * gap_ratio)
+    g = gap_ratio * w
+    panels = []
+    for i in range(n_panels):
+        x = x0 + i * (w + g)
+        panels.append((x, y0, w, h))
+    return panels
+
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.135, 0.12, 0.26, 0.66])  # ladder (left margin for y labels)
-ax2 = fig.add_axes([0.46, 0.12, 0.26, 0.66])   # collapse
-ax3 = fig.add_axes([0.785, 0.12, 0.20, 0.66]) # representation
+(p1, p2, p3) = golden_layout(3)
+ax1 = fig.add_axes(list(p1))
+ax2 = fig.add_axes(list(p2))
+ax3 = fig.add_axes(list(p3))
 
 # ---- Panel 1: negative-design ladder ----
 r_easy = jnum("ppi_mvp_result.json:auroc_test")
