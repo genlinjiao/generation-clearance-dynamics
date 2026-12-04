@@ -1,0 +1,9 @@
+试点对数: 19
+[1/19] AT3G54340×AT5G20240 [positive_physical] n=101 obs=0.2779 p=0.0010
+[2/19] AT1G24260×AT4G18960 [positive_physical] n=58 obs=0.2842 p=0.0010
+[3/19] AT5G53210×AT3G06120 [positive_cofunction] n=73 obs=0.3334 p=0.0010
+[4/19] AT1G73590×AT4G08150 [top_rep] n=111 obs=0.2657 p=0.0010
+[5/19] AT4G08150×AT5G53210 [top_rep] n=111 obs=0.2721 p=0.0010
+[6/19] AT1G73590×AT5G53210 [top_rep] n=109 obs=0.3014 p=0.0010
+[7/19] AT2G33860×AT4G08150 [top_rep] n=109 obs=0.2561 p=0.0010
+[8/19] AT4G08150×AT4G36920 [top_rep] n=109 obs=0.2597 p=0.0010

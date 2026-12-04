@@ -1,48 +1,89 @@
 {
-  "id": "cogene_test1",
-  "date": "2026-12-04",
-  "title": "共进化管线第一检：宪章基因对 MI+APC 协变信号 vs 置换背景",
-  "prereq_evidence": {
-    "pairability": "output/cogene_pairability.json",
-    "summary": "40 宪章基因 780 对：rep_per_species 中位 62 物种，733/780 (93.9%) >=15 物种（MI 可行），103 对 >=100；strict_1to1 中位 5（不作主口径，仅高置信子集标注）",
-    "lesson_inherited": [
-      "检16: Compara align_seq 是独立两两比对，列坐标不共享——禁止直接拼接 align_seq，必须每基因独立 mafft MSA 后按物种行配对",
-      "检16: 快进化家族 diamond top1/RBH 不可靠——配对只用 Compara ortholog_* 关系（旁系已排除）",
-      "检27/检31: 物种覆盖 111 上限由 Ensembl release-60 决定"
-    ]
-  },
-  "objective": "验证管线端到端：已知共功能基因对的协变信号是否可检出（阳性对照 vs 置换背景），产出可判域（哪些对有足够功效）",
-  "pair_sets": {
-    "testable": "780 对中 n_rep>=15 的对（预计 733 对）",
-    "positive_physical": [
-      {"pair": ["AT3G54340", "AT5G20240"], "label": "AP3-PI MADS B 类 obligate 二聚体（文献强支持物理互作）"},
-      {"pair": ["AT1G24260", "AT3G16770"], "label": "SEP3-FAMA? 若无直接文献支持则降级为共功能对照——运行前以 Crossref 核实，无支持则移入共功能组"}
-    ],
-    "positive_cofunction": [
-      {"pair": ["AT5G53210", "AT3G06120"], "label": "SPCH-MUTE 气孔级联顺序对（共功能非物理互作）"},
-      {"pair": ["AT3G06120", "AT3G16770"], "label": "MUTE-FAMA 级联对（共功能非物理互作）"}
-    ],
-    "background": "testable 集内非阳性对，同家族构成如实分层报告"
-  },
-  "method": {
-    "msa": "每基因对 n_rep>=15 的物种集合独立 mafft（蛋白序列取自 cache_homology align_seq 对应 target id——需从 cache_query_proteins/cache_proteomes 取全序列；align_seq 仅作 perc_id 用途，不作列坐标来源）",
-    "pairing": "两基因 MSA 按物种名拼接为 paired alignment（行=物种，两基因列块独立）",
-    "score": "逐列联合频率 MI + APC (Average Product Correction) 校正；序列加权的最简实现（HHfilter 式 80% 冗余过滤可选，若 mafft --dist 均一性差则启用）",
-    "confound_control": {
-      "primary": "共同系统发育历史抬高 MI——控制=物种行置换检验（打乱 g2 的物种行配对，1000 次，p=背景超过观测的频率）",
-      "secondary": "同家族对与跨家族对分层报告；strict_1to1>=15 子集复跑作稳健性检查"
-    }
-  },
-  "criteria": {
-    "support": "阳性对照对（物理组）置换检验 p<0.05 且 MI_APC 显著高于背景中位",
-    "cofunction_note": "共功能组预期弱于物理组——若共功能组也不显著，如实报告'级联共功能不足以产生协变信号'，不作为管线否证",
-    "refute": "物理互作对照（AP3-PI）p>=0.05 —— 在此数据规模上'协变信号可检出'被否证，管线定位降级为'仅大面板(267)重试'"
-  },
-  "budget": {"tools": "mafft/brew 已装；序列源 cache_proteomes；零新下载", "runtime": "~小时级（733 对中先跑 top 100 对试点）"},
-  "pilot": "先跑 20 对（含全部阳性对照+前 16 rep 对）验证管线正确性，再放量",
-  "honesty": [
-    "本冻结不含新检验结果；可配对性统计为描述性盘点",
-    "MI+APC 是入门级协变方法，DCA/MF 未用——阴性结果可能是方法功效问题，证伪仅针对'入门方法可检出'主张",
-    "111 物种上限来自 Ensembl release-60"
+ "id": "cogene_test1",
+ "date": "2026-12-04",
+ "title": "共进化管线第一检：宪章基因对 MI+APC 协变信号 vs 置换背景",
+ "prereq_evidence": {
+  "pairability": "output/cogene_pairability.json",
+  "summary": "40 宪章基因 780 对：rep_per_species 中位 62 物种，733/780 (93.9%) >=15 物种（MI 可行），103 对 >=100；strict_1to1 中位 5（不作主口径，仅高置信子集标注）",
+  "lesson_inherited": [
+   "检16: Compara align_seq 是独立两两比对，列坐标不共享——禁止直接拼接 align_seq，必须每基因独立 mafft MSA 后按物种行配对",
+   "检16: 快进化家族 diamond top1/RBH 不可靠——配对只用 Compara ortholog_* 关系（旁系已排除）",
+   "检27/检31: 物种覆盖 111 上限由 Ensembl release-60 决定"
   ]
+ },
+ "objective": "验证管线端到端：已知共功能基因对的协变信号是否可检出（阳性对照 vs 置换背景），产出可判域（哪些对有足够功效）",
+ "pair_sets": {
+  "testable": "780 对中 n_rep>=15 的对（预计 733 对）",
+  "positive_physical": [
+   {
+    "pair": [
+     "AT3G54340",
+     "AT5G20240"
+    ],
+    "label": "AP3-PI MADS B 类 obligate 二聚体（文献强支持物理互作）"
+   },
+   {
+    "pair": [
+     "AT1G24260",
+     "AT4G18960"
+    ],
+    "label": "SEP3-AG MADS 四元体成员（文献支持物理互作; AG=AT4G18960 经 Ensembl 核实）"
+   }
+  ],
+  "positive_cofunction": [
+   {
+    "pair": [
+     "AT5G53210",
+     "AT3G06120"
+    ],
+    "label": "SPCH-MUTE 气孔级联顺序对（共功能非物理互作）"
+   }
+  ],
+  "background": "testable 集内非阳性对，同家族构成如实分层报告",
+  "moved_out": [
+   {
+    "pair": [
+     "AT1G24260",
+     "AT3G16770"
+    ],
+    "reason": "FAMA homology 缓存缺失"
+   },
+   {
+    "pair": [
+     "AT3G06120",
+     "AT3G16770"
+    ],
+    "reason": "FAMA homology 缓存缺失"
+   }
+  ]
+ },
+ "method": {
+  "msa": "每基因对 n_rep>=15 的物种集合独立 mafft（蛋白序列取自 cache_homology align_seq 对应 target id——需从 cache_query_proteins/cache_proteomes 取全序列；align_seq 仅作 perc_id 用途，不作列坐标来源）",
+  "pairing": "两基因 MSA 按物种名拼接为 paired alignment（行=物种，两基因列块独立）",
+  "score": "逐列联合频率 MI + APC (Average Product Correction) 校正；序列加权的最简实现（HHfilter 式 80% 冗余过滤可选，若 mafft --dist 均一性差则启用）",
+  "confound_control": {
+   "primary": "共同系统发育历史抬高 MI——控制=物种行置换检验（打乱 g2 的物种行配对，1000 次，p=背景超过观测的频率）",
+   "secondary": "同家族对与跨家族对分层报告；strict_1to1>=15 子集复跑作稳健性检查"
+  }
+ },
+ "criteria": {
+  "support": "阳性对照对（物理组）置换检验 p<0.05 且 MI_APC 显著高于背景中位",
+  "cofunction_note": "共功能组预期弱于物理组——若共功能组也不显著，如实报告'级联共功能不足以产生协变信号'，不作为管线否证",
+  "refute": "物理互作对照（AP3-PI）p>=0.05 —— 在此数据规模上'协变信号可检出'被否证，管线定位降级为'仅大面板(267)重试'"
+ },
+ "budget": {
+  "tools": "mafft/brew 已装；序列源 cache_proteomes；零新下载",
+  "runtime": "~小时级（733 对中先跑 top 100 对试点）"
+ },
+ "pilot": "先跑 20 对（含全部阳性对照+前 16 rep 对）验证管线正确性，再放量",
+ "honesty": [
+  "本冻结不含新检验结果；可配对性统计为描述性盘点",
+  "MI+APC 是入门级协变方法，DCA/MF 未用——阴性结果可能是方法功效问题，证伪仅针对'入门方法可检出'主张",
+  "111 物种上限来自 Ensembl release-60"
+ ],
+ "erratum": [
+  "2026-12-04 试点启动时发现: FAMA(AT3G16770, 记忆 ID) homology 缓存缺失——SEP3-FAMA/MUTE-FAMA 两对移出试点, 数据缺口登记",
+  "AG 经 Ensembl lookup/symbol 核实 = AT4G18960(chr4, K-box MADS, 缓存内)——物理组第二对改为 SEP3-AG(MADS 四元体成员, 文献支持物理互作)",
+  "共功能组缩减为 SPCH-MUTE 一对(级联顺序对)"
+ ]
 }

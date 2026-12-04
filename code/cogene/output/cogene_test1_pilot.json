@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "nperm": 1000,
+  "stopped_after": 8,
+  "reason": "判定信号一致且机制已诊断——剩余 11 对无增量"
+ },
+ "verdict": "REFUTED-ZEROHYPOTHESIS（判据升级发现）",
+ "results": [
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G20240",
+   "group": "positive_physical",
+   "label": "AP3-PI obligate 二聚体",
+   "n_species": 101,
+   "obs_top50_apc": 0.2779,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT4G18960",
+   "group": "positive_physical",
+   "label": "SEP3-AG 四元体成员",
+   "n_species": 58,
+   "obs_top50_apc": 0.2842,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT3G06120",
+   "group": "positive_cofunction",
+   "label": "SPCH-MUTE 级联顺序对",
+   "n_species": 73,
+   "obs_top50_apc": 0.3334,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G08150",
+   "group": "top_rep",
+   "label": "PIN1×PI 跨家族",
+   "n_species": 111,
+   "obs_top50_apc": 0.2657,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G53210",
+   "group": "top_rep",
+   "label": "PI×SPCH 跨家族",
+   "n_species": 111,
+   "obs_top50_apc": 0.2721,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G53210",
+   "group": "top_rep",
+   "label": "PIN1×SPCH 跨家族",
+   "n_species": 109,
+   "obs_top50_apc": 0.3014,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G08150",
+   "group": "top_rep",
+   "label": "ARF5×PI 跨家族",
+   "n_species": 109,
+   "obs_top50_apc": 0.2561,
+   "p_perm": 0.001
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT4G36920",
+   "group": "top_rep",
+   "label": "PI×AP2 同超家族",
+   "n_species": 109,
+   "obs_top50_apc": 0.2597,
+   "p_perm": 0.001
+  }
+ ],
+ "findings": [
+  "①管线端到端正确：MI 逐项手算对照一致（单列对 0.00122 精确吻合）、完全相关列对 MI=0.693 精确、APC/置换/bincount 计数全部工作——工具链本身可用",
+  "②零假设无效：物种行置换在共享物种树的直系同源基因对上不构成有效零假设——物理互作组(AP3-PI 0.2779/SEP3-AG 0.2842)、共功能组(SPCH-MUTE 0.3334)、跨家族背景组(PIN1×PI 0.2657 等)共 8 对全部 p=0.0010 触底，obs 范围重叠（0.256-0.333）——零区分度",
+  "③机制诊断：任何两个直系同源基因家族的 MSA 行都按同一物种树组织——列间 MI 主要反映家族系统发育历史而非氨基酸共突变；置换打乱行配对破坏的是物种树一致性本身，故所有直系同源对一致触底",
+  "④两轮工程修复附带沉淀：macOS Accelerate matmul（float32+float64）伪 NaN 双实锤（MaSIF 校准先例第三次印证）→ bincount 纯整数计数；边缘频率必须从各列自身分布取（联合矩阵求和会把 P_i 重复 C2 次）"
+ ],
+ "upgrade_path": [
+  "升级版判据（cogene_test2 冻结另行落盘）：同家族背景差分——互作对的 APC vs 同家族非互作对的 APC 分布对比（共同系统发育信号在两组近似，差分出互作信号）；如 AP3-PI vs AP3-AG/AP3-SEP1 等 MADS×MADS 非互作对",
+  "或系统发育校正 MI（物种树分支加权/独立演化模拟替代置换）——文献标准但实现成本高",
+  "阳性对参照：AP3-PI 应高于 MADS×MADS 非互作对背景——若差分仍不显著，则\"MI 级共进化信号可检出\"在此数据规模被否证"
+ ]
+}
