@@ -1,0 +1,27 @@
+{
+  "id": "cogene_test7",
+  "date": "2026-12-04",
+  "title": "第二家族独立复证：Aux/IAA-ARF 网络全长差分（判据框架跨家族泛化性检验）",
+  "inherits": ["cogene_test5 判据框架（全长口径+BioGRID 目录差分+MWU）"],
+  "design_source": "BioGRID cache40 目录（output/biogrid_cache40_within_pairs.json）——IAA1×IAA28/SHY2×IAA1/AXR3×ARF6/ARF6×IAA28/IAA28×SHY2/IAA28×AXR3/ARF8×IAA1",
+  "design": {
+    "genes": "缓存内 4 Aux/IAA（SHY2/AXR3/IAA1/IAA28）+ 3 ARF（ARF6/ETT/ARF8）= 7 基因 C(7,2)=21 组合",
+    "interacting": "BioGRID 有记录 7 对（IAA-IAA 二聚化 4 + IAA-ARF 3）",
+    "control": "无记录 14 对（ARF×ARF 3 对全在其中——ARF 二聚化文献存在但 cache 内组合无记录，对照污染风险如实）",
+    "全长口径理由": "Aux/IAA 基因短（~200aa domain III/IV 富集）全长≈界面富集，无信息损失；跨家族复证目的是判据框架（差分+目录+MWU）泛化性而非裁剪位置"
+  },
+  "criteria": {
+    "J1": "互作对 obs APC > 对照中位（>=5/7）",
+    "J2": "单侧 MWU p<0.05",
+    "J3": "家族级读数：IAA-IAA 组与 IAA-ARF 组分别 vs ARF-ARF 组的方向一致性（如实分层）",
+    "support": "J1>=5/7 且 J2——差分判据泛化到第二家族（判据框架家族无关性确认）",
+    "mixed": "J1>=4/7 或 J2 边缘——部分泛化",
+    "refute": "J1<=2/7 且 J2 不显著——判据框架不泛化（MADS 特异或 n_species 结构差异）"
+  },
+  "budget": {"pairs": 21, "runtime": "~20 分钟"},
+  "honesty": [
+    "n_species 交集未知（Aux/IAA/ARF 跨物种直系同源覆盖待实测——IAA 家族拟南芥 29 基因家族直系同源可能碎）",
+    "对照污染风险：ARF-ARF 二聚化文献存在但 cache 内组合无 BioGRID 记录——无记录≠未互作",
+    "样本 7 vs 14——功效中等，本检=框架泛化性试点非最终检验"
+  ]
+}

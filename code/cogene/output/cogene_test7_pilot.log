@@ -1,0 +1,27 @@
+  IAA1×SHY2   [interacting] n= 61 APC=0.7105
+ IAA28×SHY2   [interacting] n= 58 APC=0.2810
+  IAA1×IAA28  [interacting] n= 61 APC=0.2818
+  AXR3×IAA28  [interacting] n= 67 APC=0.3290
+  ARF6×AXR3   [interacting] n= 69 APC=0.3683
+  ARF6×IAA28  [interacting] n= 98 APC=0.3014
+  ARF8×IAA1   [interacting] n= 58 APC=0.3190
+  ARF6×ARF8   [control    ] n= 95 APC=0.3323
+  ARF6×ETT    [control    ] n=100 APC=0.3052
+  ARF6×IAA1   [control    ] n= 57 APC=0.3862
+  ARF6×SHY2   [control    ] n= 55 APC=0.3869
+  ARF8×AXR3   [control    ] n= 65 APC=0.3386
+  ARF8×ETT    [control    ] n=104 APC=0.2719
+  ARF8×IAA28  [control    ] n= 99 APC=0.2839
+  ARF8×SHY2   [control    ] n= 56 APC=0.3270
+  AXR3×ETT    [control    ] n= 69 APC=0.3306
+  AXR3×IAA1   [control    ] n= 27 APC=0.3539
+  AXR3×SHY2   [control    ] n= 26 APC=0.3625
+   ETT×IAA1   [control    ] n= 62 APC=0.3175
+   ETT×IAA28  [control    ] n=103 APC=0.2929
+   ETT×SHY2   [control    ] n= 59 APC=0.3305
+家族分层均值: {'IAA-IAA': 0.3864, 'IAA-ARF': 0.3319, 'ARF-ARF': 0.3031}
+
+J1 逐对超中位: 3/7 (对照中位 0.3287, 对照 n对=12)
+J2 Mann-Whitney 单侧: p=0.6446
+判定: MIXED/PARTIAL
+产物: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/cogene_test7_pilot.json

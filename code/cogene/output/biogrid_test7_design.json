@@ -1,0 +1,100 @@
+{
+ "interacting": [
+  [
+   "IAA1",
+   "SHY2"
+  ],
+  [
+   "IAA28",
+   "SHY2"
+  ],
+  [
+   "IAA1",
+   "IAA28"
+  ],
+  [
+   "AXR3",
+   "IAA28"
+  ],
+  [
+   "ARF6",
+   "AXR3"
+  ],
+  [
+   "ARF6",
+   "IAA28"
+  ],
+  [
+   "ARF8",
+   "IAA1"
+  ]
+ ],
+ "control": [
+  [
+   "ARF6",
+   "ARF8"
+  ],
+  [
+   "ARF6",
+   "ETT"
+  ],
+  [
+   "ARF6",
+   "IAA1"
+  ],
+  [
+   "ARF6",
+   "SHY2"
+  ],
+  [
+   "ARF8",
+   "AXR3"
+  ],
+  [
+   "ARF8",
+   "ETT"
+  ],
+  [
+   "ARF8",
+   "IAA28"
+  ],
+  [
+   "ARF8",
+   "SHY2"
+  ],
+  [
+   "AXR3",
+   "ETT"
+  ],
+  [
+   "AXR3",
+   "IAA1"
+  ],
+  [
+   "AXR3",
+   "SHY2"
+  ],
+  [
+   "ETT",
+   "IAA1"
+  ],
+  [
+   "ETT",
+   "IAA28"
+  ],
+  [
+   "ETT",
+   "SHY2"
+  ]
+ ],
+ "genes": {
+  "SHY2": "AT1G04240",
+  "AXR3": "AT1G04250",
+  "IAA1": "AT4G14560",
+  "IAA28": "AT5G25890",
+  "ARF6": "AT1G30330",
+  "ETT": "AT2G33860",
+  "ARF8": "AT5G37020"
+ },
+ "note": "BioGRID cache40 目录 2026-12-04"
+}
