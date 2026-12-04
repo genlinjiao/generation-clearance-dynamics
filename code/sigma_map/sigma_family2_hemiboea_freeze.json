@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_hemiboea",
+  "genus": "Hemiboea",
+  "family": "GESNERIACEAE 第三属——capsule 链科内对照链第三属（检41 Oreocharis/检147 Paraboea 后苦苣苔科三属链完成候选）+判定力强样本（上树池 12 连续拟合可判）",
+  "date": "2026-12-01",
+  "note": "检179 真盲评——半蒴苣苔属。判定力强样本回扫选型（23 块 capsule 100% 满格+上树池 12 双达标——判定力强样本）。**capsule 单态候选**（苦苣苔科半蒴苣苔族蒴果共衍征——检41 Oreocharis capsule 宪章/检147 Paraboea capsule 后科内对照链第三属，苦苣苔科三属链完成候选）。预检：23 真块（integra/bicornuta/cavaleriei/gracilis/omeiensis/subcapitata 等）、capsule 显式 23/23=100% 满格、shape 20/23 可判、herb 0（属级 autapomorphy 悬置预期——草本属级共衍征检38/56/59/60/82/169/171 先例链）、**上树池 12（n≥8 连续拟合可判——判定力强样本）**。派生五条纪律（tulipa 派生——同科同 PDF GESNERIACEAE.published.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "23 真块",
+    "on_tree_pool": "12（n≥8 连续拟合可判——判定力强样本）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 100% 满格 ③上树池 12 ✓ ④shape 20/23 可判 ✓ ⑤herb 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——检41 Oreocharis/检147 Paraboea 后科内对照链第三属，苦苣苔科三属链完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级 'Herbs perennial' autapomorphy 不在种级重复——检38/56/59/60/82/169/171 先例链延续第十一例）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（20/23 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 12 n≥8——连续拟合恢复可判；视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本株高口径视提取——检166 Ardisia logH 守恒先例对照）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第三属（检41/检147/检179 苦苣苔科三属链完成候选）",
+    "判定力强样本——上树池 12 连续拟合恢复可判（检166 Ardisia 后第二例）",
+    "habit 属级 autapomorphy 悬置先例链第十一例"
+  ]
+}
