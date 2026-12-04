@@ -46,7 +46,7 @@ def jnum(path):
 
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.12, 0.12, 0.27, 0.66])  # ladder (left margin for y labels)
+ax1 = fig.add_axes([0.12, 0.12, 0.29, 0.66])  # ladder (left margin for y labels)
 ax2 = fig.add_axes([0.455, 0.12, 0.245, 0.66])   # collapse
 ax3 = fig.add_axes([0.755, 0.12, 0.235, 0.66]) # representation
 
@@ -65,7 +65,7 @@ for i, ((lab, v), c) in enumerate(zip(ladder, cols)):
 ax1.axvline(0.5, color="k", lw=0.8)
 ax1.set_yticks(range(len(ladder)))
 ax1.set_yticklabels(["easy", "far", "mid", "wrong\npartner", "same-\nstruct"], fontsize=8)
-ax1.set_xlim(0, 1.06)
+ax1.set_xlim(0, 1.14)
 ax1.set_xlabel("Test AUROC", fontsize=8.5)
 ax1.set_title("(1) Negative-design ladder\nsame encoder, five schemes",
               fontsize=8.5)
