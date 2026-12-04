@@ -1,0 +1,48 @@
+    PI×SEP1   [interacting] n= 62 APC=0.2879
+   AP1×SEP3   [interacting] n= 99 APC=0.2582
+  SEP4×SVP    [interacting] n= 87 APC=0.2766
+    AG×SEP1   [interacting] n= 62 APC=0.2992
+   FLC×SVP    [interacting] n= 47 APC=0.2600
+    PI×SEP3   [interacting] n= 97 APC=0.2620
+   AP1×SEP1   [interacting] n= 62 APC=0.3354
+  SEP3×SVP    [interacting] n= 99 APC=0.2520
+   AP1×SEP4   [interacting] n= 85 APC=0.2686
+    AG×AP3    [interacting] n= 63 APC=0.2679
+   AP1×SVP    [interacting] n=104 APC=0.2617
+  SEP1×SVP    [interacting] n= 65 APC=0.3018
+    AG×AP1    [interacting] n= 61 APC=0.3097
+ AGL12×SEP1   [interacting] n= 61 APC=0.3159
+    AG×SEP3   [interacting] n= 58 APC=0.2842
+   AP1×AP3    [interacting] n=102 APC=0.2657
+   AP3×SEP3   [interacting] n= 97 APC=0.2607
+    AG×PI     [interacting] n= 60 APC=0.2561
+   AP3×PI     [interacting] n=101 APC=0.2779
+   AP1×PI     [interacting] n=101 APC=0.2453
+    AG×AGL12  [control    ] n= 61 APC=0.2807
+    AG×FLC    [control    ] n= 18 APC=0.3804
+    AG×SEP4   [control    ] n= 44 APC=0.3373
+    AG×SVP    [control    ] n= 64 APC=0.2706
+ AGL12×AP1    [control    ] n=102 APC=0.2357
+ AGL12×AP3    [control    ] n=101 APC=0.2347
+ AGL12×FLC    [control    ] n= 48 APC=0.2718
+ AGL12×PI     [control    ] n= 99 APC=0.2250
+ AGL12×SEP4   [control    ] n= 86 APC=0.2572
+ AGL12×SVP    [control    ] n=102 APC=0.2340
+   AP1×FLC    [control    ] n= 48 APC=0.2705
+   AP3×FLC    [control    ] n= 48 APC=0.2686
+   AP3×SEP4   [control    ] n= 85 APC=0.2683
+   AP3×SVP    [control    ] n=103 APC=0.2591
+   FLC×PI     [control    ] n= 47 APC=0.2475
+   FLC×SEP4   [control    ] n= 44 APC=0.2435
+    PI×SEP4   [control    ] n= 85 APC=0.2842
+    PI×SVP    [control    ] n=102 APC=0.2613
+
+J1 逐对超中位: 14/20 (对照中位 0.2613, 对照 n对=17)
+J2 Mann-Whitney 单侧: p=0.0454
+J3 Δ(AP3) = +0.0140
+J3 Δ(PI) = +0.0235
+J3 Δ(AG) = -0.0608
+J3 Δ(SEP3) = N/A
+J3 族: 2/3 正向
+判定: SUPPORT
+产物: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/cogene_test5_pilot.json

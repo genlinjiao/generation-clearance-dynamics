@@ -1,0 +1,325 @@
+{
+ "meta": {
+  "n_inter": 20,
+  "n_ctrl_clean": 17,
+  "ctrl_median": 0.2613
+ },
+ "results": [
+  {
+   "g1": "AT5G20240",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "PI×SEP1",
+   "n_species": 62,
+   "obs_top50_apc": 0.2879
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP1×SEP3",
+   "n_species": 99,
+   "obs_top50_apc": 0.2582
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP4×SVP",
+   "n_species": 87,
+   "obs_top50_apc": 0.2766
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AG×SEP1",
+   "n_species": 62,
+   "obs_top50_apc": 0.2992
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "FLC×SVP",
+   "n_species": 47,
+   "obs_top50_apc": 0.26
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "PI×SEP3",
+   "n_species": 97,
+   "obs_top50_apc": 0.262
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AP1×SEP1",
+   "n_species": 62,
+   "obs_top50_apc": 0.3354
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP3×SVP",
+   "n_species": 99,
+   "obs_top50_apc": 0.252
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G03710",
+   "group": "interacting",
+   "sym": "AP1×SEP4",
+   "n_species": 85,
+   "obs_top50_apc": 0.2686
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AG×AP3",
+   "n_species": 63,
+   "obs_top50_apc": 0.2679
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "AP1×SVP",
+   "n_species": 104,
+   "obs_top50_apc": 0.2617
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP1×SVP",
+   "n_species": 65,
+   "obs_top50_apc": 0.3018
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G69120",
+   "group": "interacting",
+   "sym": "AG×AP1",
+   "n_species": 61,
+   "obs_top50_apc": 0.3097
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AGL12×SEP1",
+   "n_species": 61,
+   "obs_top50_apc": 0.3159
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AG×SEP3",
+   "n_species": 58,
+   "obs_top50_apc": 0.2842
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AP1×AP3",
+   "n_species": 102,
+   "obs_top50_apc": 0.2657
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP3×SEP3",
+   "n_species": 97,
+   "obs_top50_apc": 0.2607
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AG×PI",
+   "n_species": 60,
+   "obs_top50_apc": 0.2561
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP3×PI",
+   "n_species": 101,
+   "obs_top50_apc": 0.2779
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP1×PI",
+   "n_species": 101,
+   "obs_top50_apc": 0.2453
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AG×AGL12",
+   "n_species": 61,
+   "obs_top50_apc": 0.2807
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AG×FLC",
+   "n_species": 18,
+   "obs_top50_apc": 0.3804
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AG×SEP4",
+   "n_species": 44,
+   "obs_top50_apc": 0.3373
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AG×SVP",
+   "n_species": 64,
+   "obs_top50_apc": 0.2706
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "AGL12×AP1",
+   "n_species": 102,
+   "obs_top50_apc": 0.2357
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT3G54340",
+   "group": "control",
+   "sym": "AGL12×AP3",
+   "n_species": 101,
+   "obs_top50_apc": 0.2347
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AGL12×FLC",
+   "n_species": 48,
+   "obs_top50_apc": 0.2718
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "AGL12×PI",
+   "n_species": 99,
+   "obs_top50_apc": 0.225
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AGL12×SEP4",
+   "n_species": 86,
+   "obs_top50_apc": 0.2572
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AGL12×SVP",
+   "n_species": 102,
+   "obs_top50_apc": 0.234
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP1×FLC",
+   "n_species": 48,
+   "obs_top50_apc": 0.2705
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP3×FLC",
+   "n_species": 48,
+   "obs_top50_apc": 0.2686
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AP3×SEP4",
+   "n_species": 85,
+   "obs_top50_apc": 0.2683
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AP3×SVP",
+   "n_species": 103,
+   "obs_top50_apc": 0.2591
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "FLC×PI",
+   "n_species": 47,
+   "obs_top50_apc": 0.2475
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "FLC×SEP4",
+   "n_species": 44,
+   "obs_top50_apc": 0.2435
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "PI×SEP4",
+   "n_species": 85,
+   "obs_top50_apc": 0.2842
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "PI×SVP",
+   "n_species": 102,
+   "obs_top50_apc": 0.2613
+  }
+ ],
+ "criteria": {
+  "J1": "14/20",
+  "J2_p": 0.0454,
+  "J3": {
+   "AP3": 0.014,
+   "PI": 0.0235,
+   "AG": -0.0608,
+   "SEP3": null
+  },
+  "J3_pos": "2/3"
+ },
+ "verdict": "SUPPORT"
+}

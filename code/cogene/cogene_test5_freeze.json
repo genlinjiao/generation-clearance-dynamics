@@ -1,0 +1,26 @@
+{
+  "id": "cogene_test5",
+  "date": "2026-12-04",
+  "title": "全互作组目录差分：BioGRID 20 互作对 vs 18 零记录对照（同家族系统发育信号差分终点检）",
+  "inherits": ["cogene_test3 判据框架（J1/J2/J3 同结构）", "cogene_test4 教训（域裁剪废弃，全长口径）"],
+  "design_source": "output/biogrid_test5_design.json（BioGRID v5.0.262 REST 2026-12-04 抓取；10 缓存 MADS 基因 C(10,2)=45 组合）",
+  "design": {
+    "interacting": "BioGRID 有记录的 20 对（含 test3 误标对照 AP1-SVP——目录证据纠正）",
+    "control": "18 对：无 BioGRID 记录 + 排除含 SEP1/SEP3 组合（autoactivation 诱饵只能 prey——无记录=未测非阴性，7 对剔除）",
+    "note": "对照语义=『矩阵式 Y2H 全测无记录』（de Folter screen 双方可测组合）+文献无互作报告——比 test2/3 的『零文献』口径更硬"
+  },
+  "criteria": {
+    "J1": "互作对 obs APC > 对照组中位（>=14/20）",
+    "J2": "单侧 MWU p<0.05（对照剔 FLC-SVP 预登记 + n>=30 小样本守卫）",
+    "J3": "锚点差分族 >=3/4 正向（AP3/PI/AG/SEP3 锚，对照取各锚的无记录组合）",
+    "support": "J1 且 J2——MI 级差分互作信号在全目录功效下确认可检出",
+    "mixed": "J1>=12/20 或 J2 边缘 0.05-0.10——方向性维持，功效结论如实",
+    "refute": "J1<=8/20 且 J2 不显著且 J3<=1——差分判据终点否证：MI 级共进化互作信号在 MADS 家族不可检出（数据规模 111 物种上限），管线降级为样本扩充后重试或架构变更"
+  },
+  "budget": {"pairs": 38, "runtime": "~35 分钟"},
+  "honesty": [
+    "对照=『无记录』含未测可能（de Folter auto-bait 规则已剔 SEP1/SEP3，其它基因间组合为 screen 覆盖内的阴性推断）",
+    "n=111 物种上限（Ensembl release-60 缓存）；267 下载完成后可重跑大面板",
+    "FLC-AG n=18 小样本点按 n>=30 守卫剔除（test3 同款）"
+  ]
+}
