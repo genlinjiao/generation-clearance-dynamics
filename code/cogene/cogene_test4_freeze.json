@@ -1,0 +1,25 @@
+{
+  "id": "cogene_test4",
+  "date": "2026-12-04",
+  "title": "方法层升级试点：MADS domain 裁剪版差分（域内约束集中假设）",
+  "inherits": ["cogene_test3 对集合与判据框架（文献锚定 10 vs 8，FLC-SVP 剔除）"],
+  "method_delta": {
+    "rationale": "test3 全长 APC 组间差 +0.0086 幅度小——假设：共进化互作信号集中在 MADS domain（蛋白互作核心区，~57aa），非域列（K 区/无序区）是噪声；域内裁剪提升信噪比",
+    "implementation": "参照 AT 行（MSA 内 arabidopsis_thaliana）非 gap 累计索引映射：裁剪每基因 MSA 到 AT 参照 aa 1-57（MADS box domain）对应列；交叉 APC 仅在裁剪后列对上算",
+    "why_not_DCA": "DCA 要求有效序列数 N/L>5-10，L=200 全长时 N=60-111 严重欠采样——DCA 在此面板不可行；域裁剪后 L≈57 与 N 同量级，MI+APC 是该规模下正确方法层级",
+    "large_panel_note": "267 基因组下载并行启动（基建）——若域裁剪仍 MIXED，大面板（N≈300）在域列差分是下一级"
+  },
+  "criteria": {
+    "J1": "互作对域内 APC > 对照组域内中位（>=7/10）",
+    "J2": "单侧 MWU p<0.05（同 test3 对照口径：剔 FLC-SVP + n>=30）",
+    "J3": "锚点差分族 >=3/4 正向（同 test3 锚定义，域内口径）",
+    "support": "J1>=7/10 且 J2——域内裁剪提升成立，升级为主判据",
+    "mixed": "J1/J2 改善但未达 support——如实记录改善幅度，域裁剪作为辅助判据保留",
+    "refute": "域内口径比全长更差——域内约束集中假设否证，域裁剪废弃"
+  },
+  "budget": {"pairs": "同 test3 的 18 对（缓存复用，无新下载）", "runtime": "~15 分钟"},
+  "honesty": [
+    "MADS box 1-57 边界取自经典域定义（Pfam MADS_MEF2_like）——域边界裁剪按 AT 参照映射，个别基因域边界漂移如实记录",
+    "域内列数 ~57 → top-K APC 的 K 需相应缩小（K=min(10, L1*L2)），判据尺度不可跨口径直接比较——与全长比的是组间相对排序非绝对值"
+  ]
+}

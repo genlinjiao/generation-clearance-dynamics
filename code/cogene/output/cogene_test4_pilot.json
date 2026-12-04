@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "n_inter": 10,
+  "n_ctrl_clean": 4,
+  "ctrl_median": 0.2157,
+  "domain": "aa1-57",
+  "topk": 10
+ },
+ "results": [
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "label": "AP3-PI obligate 二聚体（Goto 1994 免疫沉淀全长）",
+   "n_species": 101,
+   "domain_L": 57,
+   "obs_domain_apc": 0.2663
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT4G18960",
+   "group": "interacting",
+   "label": "SEP3-AG（四元体+Sup4 interolog PLE-DEFH200→AG-SEP3）",
+   "n_species": 58,
+   "domain_L": 17,
+   "obs_domain_apc": 0.0657
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "label": "SEP3-AP3（四元体重建 PMID 19276203）",
+   "n_species": 97,
+   "domain_L": 57,
+   "obs_domain_apc": 0.0435
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "label": "SEP3-PI（同上）",
+   "n_species": 97,
+   "domain_L": 57,
+   "obs_domain_apc": 0.0471
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT4G18960",
+   "group": "interacting",
+   "label": "SEP1-AG（Fan 1997 + screen YES）",
+   "n_species": 62,
+   "domain_L": 17,
+   "obs_domain_apc": 0.0653
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT4G18960",
+   "group": "interacting",
+   "label": "SVP-AG（正文明确）",
+   "n_species": 64,
+   "domain_L": 17,
+   "obs_domain_apc": 0.1102
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "label": "SEP3-SVP（正文明确）",
+   "n_species": 99,
+   "domain_L": 57,
+   "obs_domain_apc": 0.0497
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "label": "SEP1-SVP（正文明确）",
+   "n_species": 65,
+   "domain_L": 57,
+   "obs_domain_apc": 0.0759
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT4G18960",
+   "group": "interacting",
+   "label": "SOC1-AG（正文明确）",
+   "n_species": 64,
+   "domain_L": 17,
+   "obs_domain_apc": 0.1207
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G45660",
+   "group": "interacting",
+   "label": "SEP3-SOC1（正文明确）",
+   "n_species": 64,
+   "domain_L": 57,
+   "obs_domain_apc": 0.0631
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT3G54340",
+   "group": "control",
+   "label": "SVP-AP3（SVP 文献互作仅 AG/SEP1-3/SOC1——B 类不在列）",
+   "n_species": 103,
+   "domain_L": 57,
+   "obs_domain_apc": 0.2514
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G20240",
+   "group": "control",
+   "label": "SVP-PI",
+   "n_species": 102,
+   "domain_L": 57,
+   "obs_domain_apc": 0.316
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G69120",
+   "group": "control",
+   "label": "SVP-AP1（AP1 未在 SVP 互作清单）",
+   "skipped": "domain cols<10"
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT3G54340",
+   "group": "control",
+   "label": "FLC-AP3",
+   "n_species": 48,
+   "domain_L": 57,
+   "obs_domain_apc": 0.1782
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G20240",
+   "group": "control",
+   "label": "FLC-PI",
+   "n_species": 47,
+   "domain_L": 57,
+   "obs_domain_apc": 0.18
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT4G18960",
+   "group": "control",
+   "label": "FLC-AG",
+   "n_species": 18,
+   "domain_L": 55,
+   "obs_domain_apc": 0.213
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT1G69120",
+   "group": "control",
+   "label": "FLC-AP1",
+   "skipped": "domain cols<10"
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G22540",
+   "group": "control",
+   "label": "FLC-SVP（同支二聚化——排除提示：此项互作，若不剔除应入互作组；预登记处理=判读时剔除）",
+   "n_species": 47,
+   "domain_L": 57,
+   "obs_domain_apc": 0.1449
+  }
+ ],
+ "criteria": {
+  "J1": "1/10",
+  "J2_p": 0.996,
+  "J3": {
+   "AP3": 0.0515,
+   "PI": 0.0183,
+   "AG": -0.1473,
+   "SEP3": null
+  },
+  "J3_pos": "2/3"
+ },
+ "verdict": "REFUTED",
+ "verdict_note": "按冻结文字判据：域内口径比全长明确更差（J1 1/10 vs 全长 7/10；J2 p=0.996 vs 0.0736）——域内约束集中假设否证，MADS box 域裁剪废弃。机制诊断：MADS box 是 DNA 结合域（高度保守、列变异少），二聚化界面在 I/K 区（文献已知 MADS 二聚化由 K box 介导）——若重启域裁剪应裁 K 区（新假设未预登记，登记为候选项）。口径噪音：部分对域列映射 L=17 vs 57（域边界漂移/AT 行对齐质量），进一步支持口径不可靠。J3 残余 2/3 正向记录在案但不改变域裁剪废弃判定。"
+}
