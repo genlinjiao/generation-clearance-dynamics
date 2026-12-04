@@ -46,7 +46,7 @@ def jnum(path):
 
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.10, 0.12, 0.25, 0.66])  # ladder (left margin for y labels)
+ax1 = fig.add_axes([0.14, 0.12, 0.205, 0.66])  # ladder (left margin for y labels)
 ax2 = fig.add_axes([0.425, 0.12, 0.245, 0.66])   # collapse
 ax3 = fig.add_axes([0.715, 0.12, 0.265, 0.66]) # representation
 
@@ -64,7 +64,7 @@ for i, ((lab, v), c) in enumerate(zip(ladder, cols)):
     ax1.text(v + 0.012, i, f"{v:.3f}", va="center", fontsize=7.5, color=INK)
 ax1.axvline(0.5, color="k", lw=0.8)
 ax1.set_yticks(range(len(ladder)))
-ax1.set_yticklabels(["easy", "far", "mid", "wrong\npartner", "same-\nstruct"], fontsize=8)
+ax1.set_yticklabels([l[0] for l in ladder], fontsize=8)
 ax1.set_xlim(0, 1.06)
 ax1.set_xlabel("Test AUROC", fontsize=8.5)
 ax1.set_title("(1) Negative-design ladder\nsame encoder, five schemes",
@@ -83,8 +83,7 @@ for i, (n, v, c) in enumerate(zip(names, vals, cols2)):
 ax2.set_xticks(range(3))
 ax2.set_xticklabels(names, fontsize=7)
 ax2.set_ylim(0, 1.05)
-ax2.set_ylabel("Mean embedding dot product", fontsize=8.5, labelpad=8)
-ax2.set_title("(b) Collapse caught by gates\nmean embedding dot product; gate AUROC 0.426", fontsize=8.5) Collapse caught by gates\nneg-same gate AUROC {gate_same:.3f}",
+ax2.set_title(f"(2) Collapse caught by gates\nmean dot product; neg-same gate AUROC {gate_same:.3f}",
               fontsize=8.5)
 
 # ---- Panel 3: controlled comparison ----
