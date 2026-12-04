@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "cache_genes": 40,
+  "pairs_total": 780,
+  "criteria": {
+   "MI_min_species": 15,
+   "DCA_min_species": 100
+  },
+  "note": "描述性可行性盘点（非检验）——正式管线冻结另行落盘；检16 教训：宽口径含深部旁系，strict1to1 与 rep_per_species 分层报告"
+ },
+ "per_gene_coverage": {
+  "AT1G04240": {
+   "total": 61,
+   "strict": 7
+  },
+  "AT1G04250": {
+   "total": 72,
+   "strict": 17
+  },
+  "AT1G24260": {
+   "total": 106,
+   "strict": 39
+  },
+  "AT1G30210": {
+   "total": 108,
+   "strict": 4
+  },
+  "AT1G30330": {
+   "total": 102,
+   "strict": 32
+  },
+  "AT1G30490": {
+   "total": 34,
+   "strict": 8
+  },
+  "AT1G32240": {
+   "total": 44,
+   "strict": 26
+  },
+  "AT1G53230": {
+   "total": 64,
+   "strict": 7
+  },
+  "AT1G67260": {
+   "total": 103,
+   "strict": 33
+  },
+  "AT1G69120": {
+   "total": 107,
+   "strict": 5
+  },
+  "AT1G69690": {
+   "total": 43,
+   "strict": 28
+  },
+  "AT1G71692": {
+   "total": 105,
+   "strict": 60
+  },
+  "AT1G71930": {
+   "total": 101,
+   "strict": 48
+  },
+  "AT1G73590": {
+   "total": 113,
+   "strict": 40
+  },
+  "AT2G03710": {
+   "total": 92,
+   "strict": 48
+  },
+  "AT2G17950": {
+   "total": 98,
+   "strict": 68
+  },
+  "AT2G22540": {
+   "total": 108,
+   "strict": 50
+  },
+  "AT2G33860": {
+   "total": 109,
+   "strict": 34
+  },
+  "AT2G34710": {
+   "total": 34,
+   "strict": 6
+  },
+  "AT2G45660": {
+   "total": 72,
+   "strict": 40
+  },
+  "AT3G06120": {
+   "total": 76,
+   "strict": 59
+  },
+  "AT3G15030": {
+   "total": 64,
+   "strict": 4
+  },
+  "AT3G24140": {
+   "total": 15,
+   "strict": 7
+  },
+  "AT3G54340": {
+   "total": 106,
+   "strict": 70
+  },
+  "AT4G08150": {
+   "total": 118,
+   "strict": 54
+  },
+  "AT4G14560": {
+   "total": 64,
+   "strict": 8
+  },
+  "AT4G18960": {
+   "total": 65,
+   "strict": 26
+  },
+  "AT4G32880": {
+   "total": 42,
+   "strict": 20
+  },
+  "AT4G36920": {
+   "total": 110,
+   "strict": 6
+  },
+  "AT5G03840": {
+   "total": 107,
+   "strict": 24
+  },
+  "AT5G08070": {
+   "total": 74,
+   "strict": 6
+  },
+  "AT5G10140": {
+   "total": 49,
+   "strict": 4
+  },
+  "AT5G15800": {
+   "total": 70,
+   "strict": 5
+  },
+  "AT5G16560": {
+   "total": 92,
+   "strict": 44
+  },
+  "AT5G20240": {
+   "total": 105,
+   "strict": 33
+  },
+  "AT5G25890": {
+   "total": 105,
+   "strict": 31
+  },
+  "AT5G37020": {
+   "total": 104,
+   "strict": 63
+  },
+  "AT5G53210": {
+   "total": 111,
+   "strict": 54
+  },
+  "AT5G60690": {
+   "total": 105,
+   "strict": 48
+  },
+  "AT5G61850": {
+   "total": 73,
+   "strict": 57
+  }
+ },
+ "buckets": {
+  "rep_per_species": {
+   "n_pairs": 780,
+   "ge15": 733,
+   "ge100": 103,
+   "median": 62,
+   "max": 111
+  },
+  "strict_1to1": {
+   "n_pairs": 780,
+   "ge15": 293,
+   "ge100": 0,
+   "median": 5,
+   "max": 49
+  }
+ },
+ "top20_rep": [
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G08150",
+   "n_rep": 111,
+   "n_strict": 31
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G53210",
+   "n_rep": 111,
+   "n_strict": 35
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G53210",
+   "n_rep": 109,
+   "n_strict": 32
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G08150",
+   "n_rep": 109,
+   "n_strict": 28
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT4G36920",
+   "n_rep": 109,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G73590",
+   "n_rep": 108,
+   "n_strict": 4
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G36920",
+   "n_rep": 108,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT4G08150",
+   "n_rep": 108,
+   "n_strict": 42
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G53210",
+   "n_rep": 108,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT4G08150",
+   "n_rep": 107,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G33860",
+   "n_rep": 107,
+   "n_strict": 24
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G53210",
+   "n_rep": 107,
+   "n_strict": 33
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G53210",
+   "n_rep": 107,
+   "n_strict": 32
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT4G08150",
+   "n_rep": 106,
+   "n_strict": 4
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G33860",
+   "n_rep": 106,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G22540",
+   "n_rep": 106,
+   "n_strict": 28
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT2G33860",
+   "n_rep": 106,
+   "n_strict": 28
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G36920",
+   "n_rep": 106,
+   "n_strict": 5
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT4G08150",
+   "n_rep": 106,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G03840",
+   "n_rep": 106,
+   "n_strict": 21
+  }
+ ],
+ "top20_strict": [
+  {
+   "g1": "AT2G17950",
+   "g2": "AT3G54340",
+   "n_rep": 95,
+   "n_strict": 49
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G61850",
+   "n_rep": 65,
+   "n_strict": 46
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT4G08150",
+   "n_rep": 105,
+   "n_strict": 43
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT5G37020",
+   "n_rep": 93,
+   "n_strict": 43
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT3G54340",
+   "n_rep": 68,
+   "n_strict": 43
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G61850",
+   "n_rep": 71,
+   "n_strict": 43
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT3G54340",
+   "n_rep": 101,
+   "n_strict": 42
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT3G54340",
+   "n_rep": 103,
+   "n_strict": 42
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT4G08150",
+   "n_rep": 108,
+   "n_strict": 42
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G61850",
+   "n_rep": 66,
+   "n_strict": 42
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G22540",
+   "n_rep": 102,
+   "n_strict": 41
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G17950",
+   "n_rep": 93,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT3G54340",
+   "n_rep": 85,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT3G06120",
+   "n_rep": 65,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT4G08150",
+   "n_rep": 106,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G61850",
+   "n_rep": 67,
+   "n_strict": 40
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G53210",
+   "n_rep": 103,
+   "n_strict": 39
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G60690",
+   "n_rep": 100,
+   "n_strict": 39
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT5G61850",
+   "n_rep": 66,
+   "n_strict": 39
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G53210",
+   "n_rep": 102,
+   "n_strict": 39
+  }
+ ]
+}
