@@ -46,9 +46,9 @@ def jnum(path):
 
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.14, 0.12, 0.205, 0.66])  # ladder (left margin for y labels)
-ax2 = fig.add_axes([0.425, 0.12, 0.245, 0.66])   # collapse
-ax3 = fig.add_axes([0.715, 0.12, 0.265, 0.66]) # representation
+ax1 = fig.add_axes([0.12, 0.12, 0.27, 0.66])  # ladder (left margin for y labels)
+ax2 = fig.add_axes([0.455, 0.12, 0.245, 0.66])   # collapse
+ax3 = fig.add_axes([0.755, 0.12, 0.235, 0.66]) # representation
 
 # ---- Panel 1: negative-design ladder ----
 r_easy = jnum("ppi_mvp_result.json:auroc_test")
