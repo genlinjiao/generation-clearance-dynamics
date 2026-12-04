@@ -564,6 +564,18 @@ resampling (not pair-level) is the appropriate uncertainty unit; the
 single-run, structure-level framing above is the honest reading of
 the deposited numbers.
 
+## Acknowledgements
+
+Generative AI tools were used in assisted roles under the author's
+direction and verification: GLM-5.3-Flash (Zhipu AI) for code-drafting
+assistance and automated figure review; GLM-5.3-Flash and DeepSeek-chat
+as simulated adversarial reviewers inside the author's audit pipeline
+(all criticisms triaged and addressed by the author); and ChatGPT
+(OpenAI) as an external criticism source on draft sections. The author
+designed all experiments, pre-registered all audit criteria, and
+verified every numerical output; no generative AI was used to create
+or alter figures, data, or the analysis code that produced results.
+
 ## Data and code availability
 
 All five pipeline implementations (surface parser, encoders, the
