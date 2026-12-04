@@ -46,9 +46,9 @@ def jnum(path):
 
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.12, 0.12, 0.29, 0.66])  # ladder (left margin for y labels)
-ax2 = fig.add_axes([0.455, 0.12, 0.245, 0.66])   # collapse
-ax3 = fig.add_axes([0.755, 0.12, 0.235, 0.66]) # representation
+ax1 = fig.add_axes([0.135, 0.12, 0.26, 0.66])  # ladder (left margin for y labels)
+ax2 = fig.add_axes([0.46, 0.12, 0.26, 0.66])   # collapse
+ax3 = fig.add_axes([0.785, 0.12, 0.20, 0.66]) # representation
 
 # ---- Panel 1: negative-design ladder ----
 r_easy = jnum("ppi_mvp_result.json:auroc_test")
@@ -83,7 +83,7 @@ for i, (n, v, c) in enumerate(zip(names, vals, cols2)):
 ax2.set_xticks(range(3))
 ax2.set_xticklabels(names, fontsize=7)
 ax2.set_ylim(0, 1.05)
-ax2.set_title(f"(2) Collapse caught by gates\nmean dot product; neg-same gate AUROC {gate_same:.3f}",
+ax2.set_title(f"(2) Collapse caught by gates\ngate AUROC {gate_same:.3f}",
               fontsize=8.5)
 
 # ---- Panel 3: controlled comparison ----
@@ -99,8 +99,7 @@ ax3.annotate(f"+{v5 - v4:.2f}", xy=(0.5, (v4 + v5) / 2), ha="center",
 ax3.set_xticks([0, 1])
 ax3.set_xticklabels(["centroid\nresidues", "surface\ndescriptors"], fontsize=8)
 ax3.set_ylim(0, 1.05)
-ax3.set_title(f"(3) Controlled comparison\n+ two-stage pipeline (rank {rank:.3f})",
-              fontsize=8.5)
+ax3.set_title("(3) Controlled comparison\n+ two-stage pipeline", fontsize=8.5)
 
 # ---- banner strip ----
 fig.text(0.5, 0.945, "Auditable protein-surface learning",
