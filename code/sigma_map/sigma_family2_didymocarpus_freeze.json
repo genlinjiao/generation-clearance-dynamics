@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_didymocarpus",
+  "genus": "Didymocarpus",
+  "family": "GESNERIACEAE 第五属——capsule 链科内对照链第五属（检41/147/179/180 四属链后苦苣苔科五属链完成候选）+判定力强样本（上树池 18）",
+  "date": "2026-12-01",
+  "note": "检181 真盲评——长蒴苣苔属。判定力强样本回扫选型（30 块 capsule 73%+上树池 18）。**capsule 单态候选**（苦苣苔科长蒴苣苔族蒴果共衍征——检41/147/179/180 四属链后科内对照链第五属，苦苣苔科五属链完成候选）。预检：30 真块（medogensis/glandulosus/margaritae/zhenkangensis/pseudomengtze/stenocarpus/mengtze/silvarum 等）、capsule 显式 22/30=73%、shape 25/30 可判、**上树池 18（判定力强样本第二梯队）**。派生五条纪律（petrocosmea 派生——同科同 PDF GESNERIACEAE.published.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "30 真块",
+    "on_tree_pool": "18（判定力强样本第二梯队——n≥8 连续拟合可判）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 73%（判定池视显式）③上树池 18 ✓ ④shape 25/30 可判 ✓ ⑤herb 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——检41/147/179/180 四属链后科内对照链第五属，苦苣苔科五属链完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级草本 autapomorphy 不在种级重复——检38/56/59/60/82/169/171/179 先例链延续）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（25/30 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 18 n≥8——连续拟合可判判定力强样本第二梯队；视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本株高口径视提取）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第五属（检41/147/179/180/181 苦苣苔科五属链完成候选）",
+    "判定力强样本第二梯队——上树池 18（检180 Petrocosmea 21 后）",
+    "habit 属级 autapomorphy 悬置先例链延续"
+  ]
+}
