@@ -1,0 +1,55 @@
+{
+  "id": "cogene_test3",
+  "date": "2026-12-04",
+  "title": "扩样本功效升级：文献锚定互作组(10对) vs 零互作文献对照组(8对) 的同家族差分",
+  "inherits": ["cogene_test2 判据框架；test2 对照污染实证（正文明确 SVP 与 AG/SEP1-3/SOC1 互作——SVP-AG/SVP-SEP3 从对照组移入互作组）"],
+  "provenance": {
+    "de_folter_matrix_status": "Sup1 全矩阵用编号系统（仅 AG 符号可读，编号映射经 Sup4/_1-3.pdf/OUP 多路侦察未闭合）——放弃矩阵重建，改用符号级文献目录直扩",
+    "sup3_literature_table": "fig2.pdf 已缓存（AP3-PI 三重文献 Goto 1994/Riechmann 1996/McGonigle 1996 + screen 确认；AG-SEP1/SEP2 Fan 1997 + screen YES）",
+    "body_text": "正文明确：SVP 与 AG/SEP1/SEP2/SEP3/SOC1 互作（floral identity + flowering regulator 陈述段）；AG-SOC1/SEP3-SOC1 同段"
+  },
+  "design": {
+    "interacting": [
+      {"pair": ["AT3G54340", "AT5G20240"], "label": "AP3-PI obligate 二聚体（Goto 1994 免疫沉淀全长）"},
+      {"pair": ["AT1G24260", "AT4G18960"], "label": "SEP3-AG（四元体+Sup4 interolog PLE-DEFH200→AG-SEP3）"},
+      {"pair": ["AT1G24260", "AT3G54340"], "label": "SEP3-AP3（四元体重建 PMID 19276203）"},
+      {"pair": ["AT1G24260", "AT5G20240"], "label": "SEP3-PI（同上）"},
+      {"pair": ["AT5G15800", "AT4G18960"], "label": "SEP1-AG（Fan 1997 + screen YES）"},
+      {"pair": ["AT2G22540", "AT4G18960"], "label": "SVP-AG（正文明确）"},
+      {"pair": ["AT1G24260", "AT2G22540"], "label": "SEP3-SVP（正文明确）"},
+      {"pair": ["AT5G15800", "AT2G22540"], "label": "SEP1-SVP（正文明确）"},
+      {"pair": ["AT2G45660", "AT4G18960"], "label": "SOC1-AG（正文明确）"},
+      {"pair": ["AT1G24260", "AT2G45660"], "label": "SEP3-SOC1（正文明确）"}
+    ],
+    "control": [
+      {"pair": ["AT2G22540", "AT3G54340"], "label": "SVP-AP3（SVP 文献互作仅 AG/SEP1-3/SOC1——B 类不在列）"},
+      {"pair": ["AT2G22540", "AT5G20240"], "label": "SVP-PI"},
+      {"pair": ["AT2G22540", "AT1G69120"], "label": "SVP-AP1（AP1 未在 SVP 互作清单）"},
+      {"pair": ["AT5G10140", "AT3G54340"], "label": "FLC-AP3"},
+      {"pair": ["AT5G10140", "AT5G20240"], "label": "FLC-PI"},
+      {"pair": ["AT5G10140", "AT4G18960"], "label": "FLC-AG"},
+      {"pair": ["AT5G10140", "AT1G69120"], "label": "FLC-AP1"},
+      {"pair": ["AT5G10140", "AT2G22540"], "label": "FLC-SVP（同支二聚化——排除提示：此项互作，若不剔除应入互作组；预登记处理=判读时剔除）"}
+    ],
+    "excluded": [
+      {"pair": ["AT2G22540", "AT1G24260"], "reason": "SVP-SEP3 互作（正文明确）——test2 误标对照已纠正移入互作组"},
+      {"pair": ["AT5G15800", "AT2G22540"], "reason": "SEP1-SVP 互作——已移互作组"},
+      {"pair": ["AT3G16770", "*"], "reason": "FAMA 缓存缺失"}
+    ]
+  },
+  "criteria": {
+    "J1_per_pair": "互作对 obs APC > 对照组中位（判 support 需 >=7/10）",
+    "J2_group": "单侧 Mann-Whitney U：互作组 vs 干净对照组 p<0.05；FLC-SVP 按预登记剔除",
+    "J3_anchor_family": "锚点差分族：Δ(AP3)/Δ(PI)/Δ(AG)/Δ(SEP3) 至少 3/4 正向",
+    "support": "J1>=7/10 且 J2",
+    "mixed": "J1>=6/10 或 (J2 边缘 0.05-0.10 且 J3 族 3/4)——方向性确认但功效仍不足，登记扩样本路线",
+    "refute": "J1<=4/10 且 J2 不显著且 J3 族 <3/4——'MI 级共进化互作信号在扩样本差分下不可检出'如实入账"
+  },
+  "budget": {"pairs": 18, "runtime": "~15 分钟"},
+  "honesty": [
+    "对照组零文献互作≠证明无互作——但比 test2（对照组 5/8 实为互作）改善",
+    "n_species 58-111 差异记录；FLC 组 n 偏小（18-48）标注",
+    "正文级依据（SVP 陈述段）为符号级二次文献转述，非逐一原始文献核实——诚实等级标注 L2",
+    "功效预估：10 vs 8 MWU 在中等效应下 p≈0.03-0.10 边缘——本检目标=方向确认非最终检验"
+  ]
+}
