@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_stauntonia",
+  "genus": "Stauntonia",
+  "family": "LARDIZABALACEAE 首属（第 55 科候选）——follicle 属性默认先例链第 15 例候选+follicle 目录行木通科首属",
+  "date": "2026-12-01",
+  "note": "检177 真盲评——野木瓜属。第六档扫描选型（20 块+木通科候选新科）。**follicle 属性默认候选**（属级描述确认：'Fruit...sometimes dehiscent along abaxial suture'——沿腹缝线开裂=蓇葖果定义语义，种级果型词零显式〔fruit 泛词 23 处+fleshy 4 处，berry/drupe/follicle/capsule 全零〕，检163/164/166 drupaceous 默认先例链同款模式第 15 例）+**follicle 目录行木通科首属候选**（景天/芸香/芍药后 follicle 跨科链）。预检：20 真块、fruit 泛词 23 处、**上树池 6（判定下限之下 Mk 照判先例链——检173/174 3 池先例之后 6 池较好档）**。派生五条纪律（tulipa 派生——Lardizabalaceae.pdf 换装+FOLLICLE 属性默认+vine 态提取）。",
+  "precheck": {
+    "blocks": "20 真块",
+    "on_tree_pool": "6（Mk 照判先例链——判定下限之下但为弱档系列较好档）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果型词零显式（属级 dehiscent 蓇葖果语义默认候选）③上树池 6 ✓ ④shape 视提取（三出/掌状复叶小叶 leaflets 口径候选）⑤vine 态候选"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "follicle 属性默认（属级 'dehiscent along abaxial suture' 蓇葖果语义佐证——先例链第 15 例；判定池零混型即命中）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "单态 vine 宪章化候选（木质藤本属级共衍征——检13 Dioscorea/检29 Ipomoea vine 宪章化先例链对照；判定池视运行）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（三出/掌状复叶小叶 leaflets 口径候选——判定池视提取）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（藤本株高口径待检——攀援茎长口径检110 协议预期）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "follicle 属性默认先例链第 15 例候选（属级 dehiscent 蓇葖果语义）",
+    "follicle 目录行木通科首属候选（第 55 科候选）",
+    "上树池 6 n<8——Mk 照判（检160/162/163/164/165 先例）、连续拟合悬置",
+    "leaflets 口径候选（三出/掌状复叶小叶——检50/51 结构性悬置先例对照：小叶 blade 词可判则判）"
+  ]
+}
