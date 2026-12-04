@@ -56,7 +56,7 @@ def golden_layout(n_panels=3, x0=0.03, x1=0.99, y0=0.10, h=0.68,
 
 fig = plt.figure(figsize=(7.2, 4.2))
 
-(p1, p2, p3) = golden_layout(3, x0=0.10, x1=0.99, y0=0.13, h=0.64,
+(p1, p2, p3) = golden_layout(3, x0=0.07, x1=0.96, y0=0.13, h=0.64,
                              gap_ratio=0.22)
 (ax1, ax2, ax3) = (fig.add_axes(list(p1)), fig.add_axes(list(p2)),
                    fig.add_axes(list(p3)))
