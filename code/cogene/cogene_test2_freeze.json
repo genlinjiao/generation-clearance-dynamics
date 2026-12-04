@@ -1,0 +1,46 @@
+{
+  "id": "cogene_test2",
+  "date": "2026-12-04",
+  "title": "同家族背景差分：MADS 互作对 vs 同家族非互作对的 APC 对比（test1 零假设缺陷的修正判据）",
+  "inherits": [
+    "cogene_test1 管线（bincount 精确计数/各列自身分布边缘/APC）——判据层替换：物种行置换弃用（test1 已证无效），改为组间差分",
+    "test1 教训：任何直系同源基因对的列间 MI 主要承载家族系统发育历史——修正思路=把该共同成分作为背景组差掉"
+  ],
+  "design": {
+    "principle": "固定家族系统发育信号：互作组与对照组同为 MADS×MADS（同支系跨度近似），共同系统发育成分在两组近似——组间差分=互作信号",
+    "interacting": [
+      {"pair": ["AT3G54340", "AT5G20240"], "label": "AP3-PI B 类 obligate 二聚体（文献强支持）"},
+      {"pair": ["AT1G24260", "AT4G18960"], "label": "SEP3-AG 四元体成员（文献支持）"},
+      {"pair": ["AT1G24260", "AT3G54340"], "label": "SEP3-AP3 四元体辅助结合（运行前 Crossref 核实，无支持则移对照组）"},
+      {"pair": ["AT1G24260", "AT5G20240"], "label": "SEP3-PI 同上（运行前核实）"}
+    ],
+    "noninteracting_control": [
+      {"pair": ["AT2G22540", "AT3G54340"], "label": "SVP-AP3（StMADS11 支×B 类，无互作文献）"},
+      {"pair": ["AT2G22540", "AT5G20240"], "label": "SVP-PI"},
+      {"pair": ["AT2G22540", "AT4G18960"], "label": "SVP-AG"},
+      {"pair": ["AT2G22540", "AT1G69120"], "label": "SVP-AP1"},
+      {"pair": ["AT2G22540", "AT1G24260"], "label": "SVP-SEP3"},
+      {"pair": ["AT5G10140", "AT3G54340"], "label": "FLC-AP3"},
+      {"pair": ["AT5G10140", "AT5G20240"], "label": "FLC-PI"},
+      {"pair": ["AT5G10140", "AT4G18960"], "label": "FLC-AG"}
+    ],
+    "excluded": [
+      {"pair": ["AT5G10140", "AT2G22540"], "reason": "FLC-SVP 同支二聚化（互作）——不入对照组"},
+      {"pair": ["AT3G16770", "*"], "reason": "FAMA homology 缓存缺失（test1 erratum 延续）"}
+    ]
+  },
+  "criteria": {
+    "J1_per_pair": "每个互作对 obs APC > 对照组 obs APC 中位（判 support 需 >=3/4）",
+    "J2_group": "单侧 Mann-Whitney U：互作组 vs 对照组 p<0.05",
+    "J3_anchor_diff": "固定成员差分 Δ(AP3)=APC(AP3,PI)-mean[APC(AP3,SVP),APC(AP3,FLC)]>0 且 Δ(PI) 同向>0——锚点差分双方向",
+    "support": "J1(>=3/4) 且 J2——差分后互作信号可检出",
+    "refute": "J1<=2/4 且 J2 不显著——'MI 级共进化互作信号在同家族差分判据下不可检出'如实入账；方法层级登记升级项（DCA/系统发育校正）为登记项不承诺"
+  },
+  "budget": {"pairs": 12, "no_permutation": "组间差分判据不需要置换——每对只算 obs APC", "runtime": "~10 分钟"},
+  "honesty": [
+    "样本极小（4 vs 8）——功效不足风险如实，本检为试点判定非最终检验",
+    "对照组'无互作文献'不等于'证明无互作'——MADS 互作网络密集，SVP/FLC×A/B/C/E 类互作可能存在未测——对照污染是本设计最大风险，判定时如实分级",
+    "n_species 差异（58-111）逐对记录；APC 对 n 的依赖性试点顺带观察",
+    "SEP3×AP3/PI 两组文献核实在运行前完成，无支持则按冻结内规则移组——移组留痕"
+  ]
+}
