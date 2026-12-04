@@ -46,9 +46,9 @@ def jnum(path):
 
 fig = plt.figure(figsize=(7.2, 4.6))
 # golden-ratio panel split: left 0.30-0.46, center 0.50-0.68, right 0.72-0.98
-ax1 = fig.add_axes([0.14, 0.10, 0.205, 0.60])  # ladder (left margin for y labels)
-ax2 = fig.add_axes([0.41, 0.10, 0.25, 0.60])   # collapse
-ax3 = fig.add_axes([0.715, 0.10, 0.265, 0.60]) # representation
+ax1 = fig.add_axes([0.14, 0.12, 0.205, 0.66])  # ladder (left margin for y labels)
+ax2 = fig.add_axes([0.425, 0.12, 0.245, 0.66])   # collapse
+ax3 = fig.add_axes([0.715, 0.12, 0.265, 0.66]) # representation
 
 # ---- Panel 1: negative-design ladder ----
 r_easy = jnum("ppi_mvp_result.json:auroc_test")
@@ -65,7 +65,7 @@ for i, ((lab, v), c) in enumerate(zip(ladder, cols)):
 ax1.axvline(0.5, color="k", lw=0.8)
 ax1.set_yticks(range(len(ladder)))
 ax1.set_yticklabels([l[0] for l in ladder], fontsize=8)
-ax1.set_xlim(0.4, 1.14)
+ax1.set_xlim(0, 1.06)
 ax1.set_xlabel("Test AUROC", fontsize=8.5)
 ax1.set_title("(1) Negative-design ladder\nsame encoder, five schemes",
               fontsize=8.5)
@@ -104,9 +104,9 @@ ax3.set_title(f"(3) Controlled comparison\n+ two-stage pipeline (rank {rank:.3f}
               fontsize=8.5)
 
 # ---- banner strip ----
-fig.text(0.5, 0.965, "Auditable protein-surface learning",
+fig.text(0.5, 0.945, "Auditable protein-surface learning",
          ha="center", fontsize=12, weight="bold", color=INK)
-fig.text(0.5, 0.922,
+fig.text(0.5, 0.905,
          "predictive performance  !=  construct validity   |   "
          "negative design is part of the task   |   "
          "every large number passes the gates first",
