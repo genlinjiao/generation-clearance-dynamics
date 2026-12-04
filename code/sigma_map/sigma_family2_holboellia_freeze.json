@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_holboellia",
+  "genus": "Holboellia",
+  "family": "LARDIZABALACEAE 第二属——follicle 属性默认先例链第 16 例候选+木通科科内对照链第二属（检177 Stauntonia 后同科双属链）",
+  "date": "2026-12-01",
+  "note": "检178 真盲评——八月瓜属。第六档扫描选型（7 块+木通科科内对照样本价值）。**follicle 属性默认候选**（属级 dehiscent 蓇葖果语义同检177 Stauntonia 模式——种级果型词零显式〔fruit 泛词 7/7 满格〕，先例链第 16 例同科双属链候选）。预检：7 真块（coriacea/parviflora/brachyandra/grandiflora/latifolia/medogensis/chapaensis）、fruit 泛词 7/7=100% 满格、leaflets 7/7 可判候选、vine 词 0（判定池视运行）、**上树池 4（Mk 照判先例链——检48 Crataegus 4 池先例）**。派生五条纪律（stauntonia 派生——同科同 PDF Lardizabalaceae.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "7 真块",
+    "on_tree_pool": "4（Mk 照判先例链）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果型词零显式（属级默认候选）③上树池 4 ✓ ④leaflets 7/7 可判候选（小叶 blade 词）⑤vine 词 0（判定池视运行）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "follicle 属性默认（属级 dehiscent 蓇葖果语义佐证——先例链第 16 例+木通科科内对照链第二属；判定池零混型即命中）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "单态 vine 宪章化候选（木质藤本属级共衍征——vine 词判定池视运行；检177 Stauntonia vine 悬置先例对照）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（leaflets 7/7 可判——小叶 blade 词口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（藤本 n<8——攀援茎长口径检110 协议预期）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "follicle 属性默认先例链第 16 例候选+木通科科内对照链第二属（检177/178 同科双属链）",
+    "follicle 目录行木通科双属复现候选",
+    "上树池 4 n<8——Mk 照判（检48 Crataegus 4 池先例）、连续拟合悬置"
+  ]
+}
