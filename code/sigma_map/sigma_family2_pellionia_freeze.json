@@ -1,0 +1,47 @@
+{
+  "test_no": 206,
+  "genus": "Pellionia",
+  "family": "URTICACEAE (achene chain 4th genus in family — intra-family counterpart to Pilea/Boehmeria/Urtica)",
+  "lineage": "族2检206 真盲评第206属 Pellionia 赤车属——荨麻科 achene 链第4属（检47 Pilea/检127 Boehmeria/检130 Urtica 后科内对照链第四属）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 20,
+    "achene_explicit": "19/20 (95%)",
+    "habit_precheck": "herb 18/20 单态（判定池 herb 5——草本主态宪章化候选，检202 口径）",
+    "shape_precheck_full": {"elliptic": 10, "oblong": 6, "rhombic": 2, "ovate": 1, "obovate": 1},
+    "shape_pool_precheck": {"elliptic": 2, "oblong": 2, "rhombic": 2},
+    "shape_pool_states": 3,
+    "height_judgeable": 0,
+    "leaf_judgeable": 16,
+    "tree_pool": 7,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 logL 4<8 悬置、logH 0<8 悬置——双悬置预期（荨麻科草本无高度惯例检47/127/130 同科先例链）"
+  },
+  "predictions_generic": {
+    "fruit_type": "achene 单态宪章（荨麻科瘦果共衍征——科内第4属）",
+    "habit": "草本单态宪章化（赤车属全草本 18/20）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 elliptic/oblong/rhombic 预期）",
+    "logL": "悬置预期（判定池 n=4<8）",
+    "logH": "悬置预期（判定池 n=0<8——荨麻科高度缺失先例链）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "achene 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 achene 词（re.I）纯态宪章（achene 优先 nutlet 次之）。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 rhombic——赤车属叶形预检词）；n=7 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=4<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（荨麻科高度缺失检47/127/130 先例链）。"
+  },
+  "risks_registered": [
+    "上树池 7 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "判定池 leaf_shape 3 态（elliptic/oblong/rhombic 各 2）——q 拟合弱样本风险预登记（若 q<5 则剧目失配）",
+    "logL 判定池 n=4<8 悬置预登记；logH n=0——荨麻科高度缺失先例链检47/127/130 第四次命中候选",
+    "TESTED v2 过滤（blind 映射修正后）确认 Pellionia 未测"
+  ]
+}
