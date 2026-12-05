@@ -1,0 +1,47 @@
+{
+  "test_no": 197,
+  "genus": "Senecio",
+  "family": "ASTERACEAE (achene chain 22nd genus, longest chain continuation)",
+  "lineage": "族2检197 真盲评第197属 Senecio 千里光属——菊科瘦果链第22属（链内最长续写）+achene 满格续写+叶形超带宽候选",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 64,
+    "achene_explicit": "64/64 = 满格（纪录级续写）",
+    "habit_precheck": "herb 63/64 单态（菊科草本主态宪章先例链检146/148/150/151/158/196）",
+    "shape_precheck_full": {"ovate": 21, "oblong": 15, "lanceolate": 6, "elliptic": 4, "obovate": 3, "pinnate": 4, "pinnatipartite": 1, "pinnatifid": 1, "cordate": 1},
+    "shape_states_full": 7,
+    "height_judgeable": 48,
+    "leaf_judgeable": 50,
+    "tree_pool": 7,
+    "tree_pool_note": "判定门 8 之下弱档 Mk 照判先例链（检190/184/195/196）",
+    "genus_scope_note": "FOC 千里光属为狭义 Senecio s.str.（广义已拆分多家属）——判定语义无碍"
+  },
+  "predictions_generic": {
+    "fruit_type": "achene 单态宪章（菊科瘦果共衍征——链内最长第22属）",
+    "habit": "草本单态宪章化（千里光属全草本——菊科草本主态宪章先例链）",
+    "leaf_shape": "3 态或以上剧目（预检全谱 7 态 ovate/oblong/lanceolate/elliptic/obovate/pinnate/分裂词）",
+    "logL": "剧目（BM 或 OU）",
+    "logH": "剧目（BM 或 OU）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "achene 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（检65 制度化口径）——全谱 7 态超带宽候选，判定池态数若 >6 则 calibrated 失配（检13 Dioscorea 7 态先例同款预期）",
+    "logL": "BM 或 OU 剧目",
+    "logH": "BM 或 OU 剧目"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 achene 词（re.I）纯态宪章。双集判宪章需 ≥80% 显式池纯态。",
+    "habit": "Mk1 离散：herb/subshrub/shrub/tree 词族提取（块头 600 窗口，herbs? 直接命中生命周期词不构成第二态）；单态 herb 宪章化双集命中（检13/116/196 口径）；多态剧目 q≥5。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 pinnatifid/pinnatisect/pinnatipartite/pinnate 分裂词——检196 词表）；单态宪章化 dom≥0.8；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "连续性状 BM/OU/λ 三模型 AIC（检15 口径）。上树池 7——预登记可能 n<8 悬置。",
+    "logH": "同 logL（cm tall 口径，m tall 优先）。"
+  },
+  "risks_registered": [
+    "上树池 7 判定门之下弱档——连续拟合大概率悬置（预登记如实）",
+    "叶形全谱 7 态超带宽：判定池态数 3-6 则双集命中，>6 则 calibrated 失配（检13 先例同款）——超带宽趋势第六+例候选",
+    "Senecio 部分种 GBOTB 上树可能混入 sensu lato 异属种（scandens 攀援——生活型词族 herb 优先提取影响低）",
+    "预检 fifth check：显式池∩上树 7 种的生活型/叶形分布与全谱可能不同（检45 抽样偏差教训）"
+  ]
+}
