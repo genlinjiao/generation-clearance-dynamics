@@ -1,0 +1,47 @@
+{
+  "test_no": 203,
+  "genus": "Celtis",
+  "family": "ULMACEAE (2nd genus — fruit-type inter-genus divergence: Ulmus samara vs Celtis drupe)",
+  "lineage": "族2检203 真盲评第203属 Celtis 朴属——Ulmaceae 科内果型属间分化对照（检58 Ulmus samara vs Celtis drupe——检172/173 木犀科 samara/drupe 对照同款模式）+drupe 目录行新属",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 11,
+    "drupe_explicit": "11/11 = 100% 满格",
+    "habit_precheck": "tree 10/11 单态（判定池 tree 5——乔木主态宪章化候选，检202 任意主态口径）",
+    "shape_precheck_full": {"ovate": 9, "lanceolate": 1, "elliptic": 1},
+    "shape_pool_precheck": {"ovate": 4, "elliptic": 1},
+    "shape_pool_states": 2,
+    "height_judgeable": 0,
+    "leaf_judgeable": 10,
+    "tree_pool": 6,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 h 0<8 logH 悬置、logL n=5<8 悬置——双悬置预期；高度格式风险预登记（Ulmaceae m tall 缺失检58 交 8 先例）"
+  },
+  "predictions_generic": {
+    "fruit_type": "drupe 单态宪章（朴属核果——Ulmaceae 科内与榆属翅果属间分化）",
+    "habit": "乔木单态宪章化（朴属全乔木——检58 Ulmus tree 宪章化同科先例，检202 任意主态口径）",
+    "leaf_shape": "3 态或以上剧目（预检全谱 3 态 ovate/lanceolate/elliptic）",
+    "logL": "悬置预期（判定池 n=5<8）",
+    "logH": "悬置预期（判定池 n=0——Ulmaceae 高度格式缺失）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "drupe 主导 ≥80%",
+    "habit": "乔木单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内——判定池两态收窄则双集失配（真实窄谱第七例候选，检179/181/186/191/195/198 先例）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 drupe 词（re.I）纯态宪章（drupe 优先 samara 次之）。",
+    "habit": "Mk1 离散：单态任意主态宪章化双集命中（检202 口径扩展）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法；n=6 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6；判定池两态收窄为失配预期（真实窄谱候选）。",
+    "logL": "判定池 n=5<8 悬置预登记。",
+    "logH": "判定池 n=0 悬置预登记（Ulmaceae 高度格式缺失检58 先例）。"
+  },
+  "risks_registered": [
+    "上树池 6 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "判定池 leaf_shape 两态收窄——真实窄谱第七例候选（预检全谱 3 态 vs 判定池预期 2 态）",
+    "判定池 logH n=0——Ulmaceae 高度描述格式缺失（检58 m tall 交 8 先例链）",
+    "Ulmaceae.pdf 内 Ulmus/Celtis/Zelkova 等属混排——切块按属名锚定风险低"
+  ]
+}
