@@ -1,0 +1,46 @@
+{
+  "test_no": 200,
+  "genus": "Eritrichium",
+  "family": "BORAGINACEAE (nutlet chain 5th genus in family — deepest intra-family chain)",
+  "lineage": "族2检200 真盲评第200属 Eritrichium 齿缘草属——两百检里程碑：nutlet 链紫草科第5属（科内最深链）+nutlet 100% 满格纪录级续写+herb 39/39 全满格",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "milestone_note": "第200项检验里程碑——族2 属级真盲评系列达两百属",
+  "precheck": {
+    "blocks_total": 39,
+    "nutlet_explicit": "39/39 = 100% 满格（纪录级续写）",
+    "habit_precheck": "herb 39/39 全满格单态（草本主态宪章化最强样本）",
+    "shape_precheck_full": {"oblong": 7, "linear": 6, "lanceolate": 5, "ovate": 5, "elliptic": 2, "obovate": 1},
+    "shape_pool_precheck": {"lanceolate": 2, "linear": 1, "oblong": 1},
+    "height_judgeable": 35,
+    "leaf_judgeable": 5,
+    "tree_pool": 6,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 h 6<8 连续拟合双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "nutlet 单态宪章（紫草科小坚果共衍征——科内第5属）",
+    "habit": "草本单态宪章化（齿缘草属全草本 39/39——草本主态宪章化最强样本）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 lanceolate/linear/oblong 预期）",
+    "logL": "悬置预期（判定池 n=1<8）",
+    "logH": "悬置预期（判定池 n=6<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "nutlet 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内候选——n=6 弱档 q 需 ≥5）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 nutlet 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检13/116/196/199 口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法；n=6 弱档照判（检190/198 先例）；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n<8 悬置预登记。",
+    "logH": "同 logL（n=6<8）。"
+  },
+  "risks_registered": [
+    "上树池 6 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "判定池 leaf_shape 3 态（lanceolate 2/linear 1/oblong 1）——q 拟合弱样本风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF Boraginaceae.published.pdf 派生零改动——仅属名换装（免替换保护策略检71 先例）"
+  ]
+}
