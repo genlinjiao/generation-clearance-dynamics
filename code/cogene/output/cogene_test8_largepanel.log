@@ -1,0 +1,215 @@
+每基因物种覆盖: {'AT1G24260': 61, 'AT1G69120': 61, 'AT1G71692': 108, 'AT2G03710': 55, 'AT2G22540': 76, 'AT2G45660': 59, 'AT3G54340': 99, 'AT4G18960': 78, 'AT5G10140': 52, 'AT5G15800': 59, 'AT5G20240': 118, 'AT5G53210': 104}
+需提取序列: 902
+提取到: 902
+diamond v2.2.8.188 (C) Max Planck Society for the Advancement of Science, Benjamin J. Buchfink, University of Tuebingen
+Documentation, support and updates available at http://www.diamondsearch.org
+Please cite: http://dx.doi.org/10.1038/s41592-021-01101-x Nature Methods (2021)
+
+#CPU threads: 18
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Database input file: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/proteome_cache_267/at_proteome.fa
+Opening the database file...  [0s]
+Loading sequences...  [0.006s]
+Masking sequences...  [0.035s]
+Writing sequences...  [0.005s]
+Hashing sequences...  [0.003s]
+Loading sequences...  [0s]
+Writing trailer...  [0.002s]
+Closing the input file...  [0s]
+Closing the database file...  [0s]
+
+Database sequences  48321
+  Database letters  20833192
+     Database hash  7745d46d39fdd344e9508ec6642f35db
+        Total time  0.053000s
+diamond v2.2.8.188 (C) Max Planck Society for the Advancement of Science, Benjamin J. Buchfink, University of Tuebingen
+Documentation, support and updates available at http://www.diamondsearch.org
+Please cite: http://dx.doi.org/10.1038/s41592-021-01101-x Nature Methods (2021)
+
+#CPU threads: 18
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Temporary directory: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/
+#Target sequences to report alignments for: 1
+Opening the database...  [0.002s]
+Database: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/proteome_cache_267/at_proteome.dmnd (type: Diamond database, sequences: 48'321, letters: 20'833'192, build version: 188)
+Block size = 400'000'000
+Opening the input file...  [0s]
+Opening the output file...  [0s]
+Loading query sequences...  [0s]
+Loaded 257'296 bytes from disk at 283.345 MB/s
+Masking queries...  [0.003s]
+Masked letters:   tantan: 3'686  seg: 0  motif: 0
+Algorithm: Double-indexed
+Building query histograms...  [0s]
+Seeking in database...  [0s]
+Loading reference sequences...  [0.015s]
+Masking reference...  [0.033s]
+Masked letters:   tantan: 788'574  seg: 0  motif: 0
+Initializing temporary storage...  [0.001s]
+Building reference histograms...  [0.059s]
+Allocating buffers...  [0s]
+Processing query block 1, reference block 1/1, shape 1/16.
+Building reference seed array...  [0.014s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.007s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 2/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 3/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.01s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 4/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 5/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 6/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 7/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 8/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 9/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 10/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.01s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 11/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.007s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 12/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 13/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.004s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 14/16.
+Building reference seed array...  [0.01s]
+Building query seed array...  [0s]
+Computing hash join...  [0.004s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 15/16.
+Building reference seed array...  [0.012s]
+Building query seed array...  [0s]
+Computing hash join...  [0.006s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.012s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 16/16.
+Building reference seed array...  [0.007s]
+Building query seed array...  [0s]
+Computing hash join...  [0.003s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.012s]
+Deallocating memory...  [0s]
+Deallocating buffers...  [0s]
+Clearing query masking...  [0s]
+Computing alignments...  [0.126s]
+Deallocating reference...  [0s]
+Loading reference sequences...  [0s]
+Deallocating buffers...  [0s]
+Deallocating queries...  [0s]
+Loading query sequences...  [0s]
+Closing the input file...  [0s]
+Closing the output file...  [0s]
+Closing the database...  [0s]
+Cleaning up...  [0s]
+Total time = 0.647s
+Reported 902 pairwise alignments, 902 HSPs.
+902 queries aligned.
+RBH 后覆盖: {'AT1G24260': 58, 'AT1G69120': 58, 'AT1G71692': 106, 'AT2G03710': 15, 'AT2G22540': 75, 'AT2G45660': 59, 'AT3G54340': 99, 'AT4G18960': 78, 'AT5G10140': 18, 'AT5G15800': 54, 'AT5G20240': 117, 'AT5G53210': 104}
+    PI×SEP1   [interacting] n= 50 APC=0.3186
+   AP1×SEP3   [interacting] n= 52 APC=0.3078
+  SEP4×SVP    [interacting] n= 15 APC=0.4120
+    AG×SEP1   [interacting] n= 48 APC=0.3304
+   FLC×SVP    [interacting] n= 18 APC=0.3825
+    PI×SEP3   [interacting] n= 53 APC=0.2963
+   AP1×SEP1   [interacting] n= 49 APC=0.3296
+  SEP3×SVP    [interacting] n= 55 APC=0.3042
+   AP1×SEP4   [interacting] n= 15 APC=0.3248
+    AG×AP3    [interacting] n= 68 APC=0.3273
+   AP1×SVP    [interacting] n= 52 APC=0.3215
+  SEP1×SVP    [interacting] n= 50 APC=0.3273
+    AG×AP1    [interacting] n= 51 APC=0.3337
+ AGL12×SEP1   [interacting] n= 48 APC=0.3328
+    AG×SEP3   [interacting] n= 51 APC=0.2949
+   AP1×AP3    [interacting] n= 56 APC=0.3343
+   AP3×SEP3   [interacting] n= 55 APC=0.2945
+    AG×PI     [interacting] n= 68 APC=0.3058
+   AP3×PI     [interacting] n= 84 APC=0.3023
+   AP1×PI     [interacting] n= 52 APC=0.3110
+    AG×AGL12  [control    ] n= 67 APC=0.3551
+    AG×FLC    [control    ] n= 17 APC=0.3546
+    AG×SVP    [control    ] n= 50 APC=0.2978
+ AGL12×AP1    [control    ] n= 52 APC=0.3548
+ AGL12×AP3    [control    ] n= 86 APC=0.3152
+ AGL12×FLC    [control    ] n= 18 APC=0.3448
+ AGL12×PI     [control    ] n= 91 APC=0.2901
+ AGL12×SVP    [control    ] n= 63 APC=0.3530
+   AP1×FLC    [control    ] n= 17 APC=0.3401
+   AP3×FLC    [control    ] n= 18 APC=0.3495
+   AP3×SEP4   [control    ] n= 15 APC=0.3278
+   AP3×SVP    [control    ] n= 61 APC=0.3129
+   FLC×PI     [control    ] n= 17 APC=0.3718
+    PI×SVP    [control    ] n= 68 APC=0.3281
+
+J1 2/20 | 对照中位 0.3425 | J2 p=0.9584
+产物: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/cogene_test8_largepanel.json

@@ -1,0 +1,310 @@
+{
+ "results": [
+  {
+   "g1": "AT5G20240",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "PI×SEP1",
+   "n_species": 50,
+   "obs_apc": 0.3186
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP1×SEP3",
+   "n_species": 52,
+   "obs_apc": 0.3078
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP4×SVP",
+   "n_species": 15,
+   "obs_apc": 0.412
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AG×SEP1",
+   "n_species": 48,
+   "obs_apc": 0.3304
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "FLC×SVP",
+   "n_species": 18,
+   "obs_apc": 0.3825
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "PI×SEP3",
+   "n_species": 53,
+   "obs_apc": 0.2963
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AP1×SEP1",
+   "n_species": 49,
+   "obs_apc": 0.3296
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP3×SVP",
+   "n_species": 55,
+   "obs_apc": 0.3042
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G03710",
+   "group": "interacting",
+   "sym": "AP1×SEP4",
+   "n_species": 15,
+   "obs_apc": 0.3248
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AG×AP3",
+   "n_species": 68,
+   "obs_apc": 0.3273
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "AP1×SVP",
+   "n_species": 52,
+   "obs_apc": 0.3215
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP1×SVP",
+   "n_species": 50,
+   "obs_apc": 0.3273
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G69120",
+   "group": "interacting",
+   "sym": "AG×AP1",
+   "n_species": 51,
+   "obs_apc": 0.3337
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AGL12×SEP1",
+   "n_species": 48,
+   "obs_apc": 0.3328
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AG×SEP3",
+   "n_species": 51,
+   "obs_apc": 0.2949
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AP1×AP3",
+   "n_species": 56,
+   "obs_apc": 0.3343
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP3×SEP3",
+   "n_species": 55,
+   "obs_apc": 0.2945
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AG×PI",
+   "n_species": 68,
+   "obs_apc": 0.3058
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP3×PI",
+   "n_species": 84,
+   "obs_apc": 0.3023
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP1×PI",
+   "n_species": 52,
+   "obs_apc": 0.311
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AG×AGL12",
+   "n_species": 67,
+   "obs_apc": 0.3551
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AG×FLC",
+   "n_species": 17,
+   "obs_apc": 0.3546
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G03710",
+   "group": "control",
+   "skipped": "n=12<15"
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AG×SVP",
+   "n_species": 50,
+   "obs_apc": 0.2978
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "AGL12×AP1",
+   "n_species": 52,
+   "obs_apc": 0.3548
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT3G54340",
+   "group": "control",
+   "sym": "AGL12×AP3",
+   "n_species": 86,
+   "obs_apc": 0.3152
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AGL12×FLC",
+   "n_species": 18,
+   "obs_apc": 0.3448
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "AGL12×PI",
+   "n_species": 91,
+   "obs_apc": 0.2901
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G03710",
+   "group": "control",
+   "skipped": "n=14<15"
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AGL12×SVP",
+   "n_species": 63,
+   "obs_apc": 0.353
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP1×FLC",
+   "n_species": 17,
+   "obs_apc": 0.3401
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP3×FLC",
+   "n_species": 18,
+   "obs_apc": 0.3495
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AP3×SEP4",
+   "n_species": 15,
+   "obs_apc": 0.3278
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AP3×SVP",
+   "n_species": 61,
+   "obs_apc": 0.3129
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "FLC×PI",
+   "n_species": 17,
+   "obs_apc": 0.3718
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G03710",
+   "group": "control",
+   "skipped": "n=11<15"
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "skipped": "n=14<15"
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "PI×SVP",
+   "n_species": 68,
+   "obs_apc": 0.3281
+  }
+ ],
+ "stats": {
+  "n_inter": 20,
+  "n_ctrl": 14,
+  "ctrl_median": 0.3425,
+  "J1": "2/20",
+  "J2_p": 0.9584
+ },
+ "note": "大面板 K 区重判（本版先用全 MSA 口径对照 test5——K 区口径在 test6 验证）",
+ "verdict": "NOT-REPRODUCED",
+ "verdict_note": "K 区差分信号在 diamond/RBH 大面板口径未复现（J1 2/20, J2 p=0.9584 vs test5 Compara p=0.0454 / test6 K 口径 p=0.0077）。口径差异分析：(1) Compara ortholog=系统发生树级判定（含 one2many 宽口径）vs diamond RBH=序列相似度 1:1 窄口径；(2) 149 蛋白组含全部 isoform——best hit 可能选到短 isoform 损害 mafft 质量；(3) 物种集不同（r60 Compara 111 vs r60 蛋白组 149 交集的物种分布差异）。诚实结论：K 区信号目前仅在 Compara r60 数据组合上支持——跨数据源稳健性未确立。真正的同通道扩样=Ensembl r116 Compara REST 逐基因查询（12 基因×1 调用），diamond 通道判定为口径不匹配而非方法失败。"
+}
