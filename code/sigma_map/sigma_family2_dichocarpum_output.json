@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检194 真盲评第194属 Dichocarpum 扁果草属（RANUNCULACEAE follicle 链第二属）",
+ "n_blocks": 11,
+ "n_explicit": 10,
+ "n_sample": 7,
+ "species": [
+  "arisanense",
+  "auriculatum",
+  "carinatum",
+  "dalzielii",
+  "franchetii",
+  "sutchuenense",
+  "trifoliolatum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 7,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "ovate"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "单态 follicle（毛茛科蓇葖果共衍征——检190 Trollius/检192 Aquilegia 后毛茛科 follicle 链第二属，follicle 目录行毛茛科双属复现候选）",
+   "calibrated_pred": "单态 follicle",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判——属级 autapomorphy 不在种级重复）",
+   "generic_pred": "判定池视运行（草本生活型 perennial 提取候选）",
+   "calibrated_pred": "同",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "单态 ['ovate']（叶形宪章化——检38 Carex linear 口径）",
+   "generic_pred": "3-6 态剧目候选（判定池视提取——放宽口径）",
+   "calibrated_pred": "3-6 带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 follicle（毛茛科蓇葖果共衍征——检190 Trollius/检192 Aquilegia 后毛茛科 follicle 链第二属，follicle 目录行毛茛科双属复现候选）",
+   "calibrated": "单态 follicle",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+   "calibrated": "同",
+   "divergent": true
+  },
+  "leaf_shape": {
+   "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+   "calibrated": "3-6 带内",
+   "divergent": false
+  },
+  "logL": {
+   "generic": "悬置预期（上树池 7<8）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（草本 n<8）",
+   "calibrated": "同"
+  }
+ }
+}
