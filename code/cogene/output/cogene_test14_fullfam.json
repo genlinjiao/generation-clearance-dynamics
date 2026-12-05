@@ -1,0 +1,5562 @@
+{
+ "meta": {
+  "n_inter": 58,
+  "n_ctrl": 484,
+  "ctrl_median": 0.2662,
+  "overall_J1": "37/58",
+  "overall_J2_p": 0.1072
+ },
+ "fam_stat": {
+  "ARF/Aux/IAA": {
+   "n_inter": 8,
+   "n_ctrl": 4,
+   "inter_med": 0.2751,
+   "ctrl_med": 0.2631,
+   "p_fam": 0.1838
+  },
+  "ARF/HD-ZIP3": {
+   "n_inter": 1,
+   "n_ctrl": 4,
+   "inter_med": 0.3292,
+   "ctrl_med": 0.3225,
+   "p_fam": 0.6
+  },
+  "ARF/TCP": {
+   "n_inter": 1,
+   "n_ctrl": 15,
+   "inter_med": 0.294,
+   "ctrl_med": 0.2675,
+   "p_fam": 0.375
+  },
+  "Aux/IAA/TCP": {
+   "n_inter": 5,
+   "n_ctrl": 8,
+   "inter_med": 0.2784,
+   "ctrl_med": 0.2648,
+   "p_fam": 0.0225
+  },
+  "HD-ZIP3/TCP": {
+   "n_inter": 1,
+   "n_ctrl": 12,
+   "inter_med": 0.3685,
+   "ctrl_med": 0.308,
+   "p_fam": 0.2308
+  },
+  "KANADI/TCP": {
+   "n_inter": 1,
+   "n_ctrl": 7,
+   "inter_med": 0.3481,
+   "ctrl_med": 0.3234,
+   "p_fam": 0.375
+  },
+  "MADS/MADS": {
+   "n_inter": 16,
+   "n_ctrl": 20,
+   "inter_med": 0.2492,
+   "ctrl_med": 0.2417,
+   "p_fam": 0.2779
+  },
+  "MADS/OTHER": {
+   "n_inter": 1,
+   "n_ctrl": 5,
+   "inter_med": 0.282,
+   "ctrl_med": 0.2623,
+   "p_fam": 0.5
+  },
+  "MADS/TCP": {
+   "n_inter": 2,
+   "n_ctrl": 11,
+   "inter_med": 0.3008,
+   "ctrl_med": 0.2678,
+   "p_fam": 0.1538
+  },
+  "OTHER/HD-ZIP3": {
+   "n_inter": 1,
+   "n_ctrl": 12,
+   "inter_med": 0.2503,
+   "ctrl_med": 0.2871,
+   "p_fam": 0.7692
+  },
+  "OTHER/MADS": {
+   "n_inter": 5,
+   "n_ctrl": 25,
+   "inter_med": 0.2606,
+   "ctrl_med": 0.2511,
+   "p_fam": 0.0847
+  },
+  "OTHER/TCP": {
+   "n_inter": 2,
+   "n_ctrl": 19,
+   "inter_med": 0.2687,
+   "ctrl_med": 0.2738,
+   "p_fam": 0.6952
+  },
+  "TCP/OTHER": {
+   "n_inter": 1,
+   "n_ctrl": 11,
+   "inter_med": 0.2815,
+   "ctrl_med": 0.3053,
+   "p_fam": 0.5833
+  },
+  "TCP/TCP": {
+   "n_inter": 6,
+   "n_ctrl": 9,
+   "inter_med": 0.2829,
+   "ctrl_med": 0.3304,
+   "p_fam": 0.8881
+  }
+ },
+ "results": [
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "FLC×SVP",
+   "fam": "MADS/MADS",
+   "n_species": 48,
+   "obs_kapc": 0.2129,
+   "label": "FLC×SVP"
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "PI×SEP1",
+   "fam": "MADS/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.267,
+   "label": "PI×SEP1"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP1×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.2394,
+   "label": "AP1×SEP3"
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AG×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 59,
+   "obs_kapc": 0.2777,
+   "label": "AG×SEP3"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP1×PI",
+   "fam": "MADS/MADS",
+   "n_species": 102,
+   "obs_kapc": 0.2535,
+   "label": "AP1×PI"
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G69120",
+   "group": "interacting",
+   "sym": "AG×AP1",
+   "fam": "MADS/MADS",
+   "n_species": 62,
+   "obs_kapc": 0.247,
+   "label": "AG×AP1"
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AG×PI",
+   "fam": "MADS/MADS",
+   "n_species": 61,
+   "obs_kapc": 0.2252,
+   "label": "AG×PI"
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G69120",
+   "group": "interacting",
+   "sym": "AGL20×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 68,
+   "obs_kapc": 0.2606,
+   "label": "AGL20×AP1"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "AP1×SVP",
+   "fam": "MADS/MADS",
+   "n_species": 105,
+   "obs_kapc": 0.243,
+   "label": "AP1×SVP"
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AG×SEP1",
+   "fam": "MADS/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.2362,
+   "label": "AG×SEP1"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AP1×SEP1",
+   "fam": "MADS/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.2738,
+   "label": "AP1×SEP1"
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AGL12×SEP1",
+   "fam": "MADS/MADS",
+   "n_species": 62,
+   "obs_kapc": 0.3004,
+   "label": "AGL12×SEP1"
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AGL20×SEP1",
+   "fam": "OTHER/MADS",
+   "n_species": 68,
+   "obs_kapc": 0.2593,
+   "label": "AGL20×SEP1"
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP1×SVP",
+   "fam": "MADS/MADS",
+   "n_species": 66,
+   "obs_kapc": 0.2737,
+   "label": "SEP1×SVP"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G03710",
+   "group": "interacting",
+   "sym": "AP1×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.24,
+   "label": "AP1×SEP4"
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AGL20×SEP3",
+   "fam": "OTHER/MADS",
+   "n_species": 65,
+   "obs_kapc": 0.2803,
+   "label": "AGL20×SEP3"
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP3×SVP",
+   "fam": "MADS/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.234,
+   "label": "SEP3×SVP"
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT2G03710",
+   "group": "interacting",
+   "sym": "AGL20×SEP4",
+   "fam": "OTHER/MADS",
+   "n_species": 51,
+   "obs_kapc": 0.288,
+   "label": "AGL20×SEP4"
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G45660",
+   "group": "interacting",
+   "sym": "AGL12×AGL20",
+   "fam": "MADS/OTHER",
+   "n_species": 66,
+   "obs_kapc": 0.282,
+   "label": "AGL12×AGL20"
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "AGL20×SVP",
+   "fam": "OTHER/MADS",
+   "n_species": 71,
+   "obs_kapc": 0.2474,
+   "label": "AGL20×SVP"
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G25890",
+   "group": "interacting",
+   "sym": "IAA1×IAA28",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 62,
+   "obs_kapc": 0.2736,
+   "label": "IAA1×IAA28"
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G04240",
+   "group": "interacting",
+   "sym": "IAA1×SHY2",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 62,
+   "obs_kapc": 0.3005,
+   "label": "IAA1×SHY2"
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "PI×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 98,
+   "obs_kapc": 0.2564,
+   "label": "PI×SEP3"
+  },
+  {
+   "g1": "AT1G53230",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "TCP3×TCP4",
+   "fam": "TCP/TCP",
+   "n_species": 64,
+   "obs_kapc": 0.8493,
+   "label": "TCP3×TCP4"
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G30210",
+   "group": "interacting",
+   "sym": "TCP17×TCP24",
+   "fam": "TCP/TCP",
+   "n_species": 71,
+   "obs_kapc": 0.2826,
+   "label": "TCP17×TCP24"
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "TCP24×TCP4",
+   "fam": "TCP/TCP",
+   "n_species": 63,
+   "obs_kapc": 0.2816,
+   "label": "TCP24×TCP4"
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G53230",
+   "group": "interacting",
+   "sym": "TCP24×TCP3",
+   "fam": "TCP/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2744,
+   "label": "TCP24×TCP3"
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "TCP17×TCP4",
+   "fam": "TCP/TCP",
+   "n_species": 65,
+   "obs_kapc": 0.2831,
+   "label": "TCP17×TCP4"
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G53230",
+   "group": "interacting",
+   "sym": "TCP17×TCP3",
+   "fam": "TCP/TCP",
+   "n_species": 64,
+   "obs_kapc": 0.3022,
+   "label": "TCP17×TCP3"
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G04250",
+   "group": "interacting",
+   "sym": "ARF6×AXR3",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 70,
+   "obs_kapc": 0.3115,
+   "label": "ARF6×AXR3"
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT5G25890",
+   "group": "interacting",
+   "sym": "ARF6×IAA28",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 99,
+   "obs_kapc": 0.2745,
+   "label": "ARF6×IAA28"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT4G14560",
+   "group": "interacting",
+   "sym": "AXR3×IAA1",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 28,
+   "obs_kapc": 0.319,
+   "label": "AXR3×IAA1"
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT1G04240",
+   "group": "interacting",
+   "sym": "IAA28×SHY2",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 59,
+   "obs_kapc": 0.2401,
+   "label": "IAA28×SHY2"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT1G04240",
+   "group": "interacting",
+   "sym": "AXR3×SHY2",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 27,
+   "obs_kapc": 0.3471,
+   "label": "AXR3×SHY2"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT5G25890",
+   "group": "interacting",
+   "sym": "AXR3×IAA28",
+   "fam": "Aux/IAA/Aux/IAA",
+   "n_species": 68,
+   "obs_kapc": 0.2779,
+   "label": "AXR3×IAA28"
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT4G14560",
+   "group": "interacting",
+   "sym": "ARF6×IAA1",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 58,
+   "obs_kapc": 0.2958,
+   "label": "ARF6×IAA1"
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G04240",
+   "group": "interacting",
+   "sym": "ARF6×SHY2",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 56,
+   "obs_kapc": 0.2837,
+   "label": "ARF6×SHY2"
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT4G14560",
+   "group": "interacting",
+   "sym": "ARF8×IAA1",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 59,
+   "obs_kapc": 0.2333,
+   "label": "ARF8×IAA1"
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G04240",
+   "group": "interacting",
+   "sym": "ARF8×SHY2",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 57,
+   "obs_kapc": 0.187,
+   "label": "ARF8×SHY2"
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G25890",
+   "group": "interacting",
+   "sym": "ARF8×IAA28",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 100,
+   "obs_kapc": 0.2313,
+   "label": "ARF8×IAA28"
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G04250",
+   "group": "interacting",
+   "sym": "ARF8×AXR3",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 66,
+   "obs_kapc": 0.2756,
+   "label": "ARF8×AXR3"
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G32240",
+   "group": "interacting",
+   "sym": "KAN×KAN2",
+   "fam": "KANADI/KANADI",
+   "n_species": 28,
+   "obs_kapc": 0.4217,
+   "label": "KAN×KAN2"
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "ETT×TCP4",
+   "fam": "ARF/TCP",
+   "n_species": 65,
+   "obs_kapc": 0.294,
+   "label": "ETT×TCP4"
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "KNAT1×TCP4",
+   "fam": "OTHER/TCP",
+   "n_species": 65,
+   "obs_kapc": 0.2661,
+   "label": "KNAT1×TCP4"
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT2G17950",
+   "group": "interacting",
+   "sym": "TCP4×WUS",
+   "fam": "TCP/OTHER",
+   "n_species": 62,
+   "obs_kapc": 0.2815,
+   "label": "TCP4×WUS"
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP4×SVP",
+   "fam": "MADS/MADS",
+   "n_species": 88,
+   "obs_kapc": 0.2514,
+   "label": "SEP4×SVP"
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G30490",
+   "group": "interacting",
+   "sym": "ETT×PHV",
+   "fam": "ARF/HD-ZIP3",
+   "n_species": 35,
+   "obs_kapc": 0.3292,
+   "label": "ETT×PHV"
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "PHV×TCP4",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 19,
+   "obs_kapc": 0.3685,
+   "label": "PHV×TCP4"
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "AP1×TCP4",
+   "fam": "MADS/TCP",
+   "n_species": 63,
+   "obs_kapc": 0.2738,
+   "label": "AP1×TCP4"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "AXR3×TCP4",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 29,
+   "obs_kapc": 0.374,
+   "label": "AXR3×TCP4"
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "SEP4×TCP4",
+   "fam": "MADS/TCP",
+   "n_species": 46,
+   "obs_kapc": 0.3278,
+   "label": "SEP4×TCP4"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT1G67260",
+   "group": "interacting",
+   "sym": "AXR3×TCP1",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 67,
+   "obs_kapc": 0.277,
+   "label": "AXR3×TCP1"
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G30490",
+   "group": "interacting",
+   "sym": "KNAT1×PHV",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 35,
+   "obs_kapc": 0.2503,
+   "label": "KNAT1×PHV"
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT3G15030",
+   "group": "interacting",
+   "sym": "KAN×TCP4",
+   "fam": "KANADI/TCP",
+   "n_species": 46,
+   "obs_kapc": 0.3481,
+   "label": "KAN×TCP4"
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G08070",
+   "group": "interacting",
+   "sym": "KNAT1×TCP17",
+   "fam": "OTHER/TCP",
+   "n_species": 75,
+   "obs_kapc": 0.2713,
+   "label": "KNAT1×TCP17"
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G53230",
+   "group": "interacting",
+   "sym": "SHY2×TCP3",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 58,
+   "obs_kapc": 0.2645,
+   "label": "SHY2×TCP3"
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT1G53230",
+   "group": "interacting",
+   "sym": "AXR3×TCP3",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 29,
+   "obs_kapc": 0.3586,
+   "label": "AXR3×TCP3"
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT1G53230",
+   "group": "interacting",
+   "sym": "IAA28×TCP3",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 60,
+   "obs_kapc": 0.2784,
+   "label": "IAA28×TCP3"
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "ETT×ARF6",
+   "fam": "ARF/ARF",
+   "n_species": 101,
+   "obs_kapc": 0.2544,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "ARF8×ARF6",
+   "fam": "ARF/ARF",
+   "n_species": 96,
+   "obs_kapc": 0.2459,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "ETT×ARF8",
+   "fam": "ARF/ARF",
+   "n_species": 105,
+   "obs_kapc": 0.2319,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "ETT×AXR3",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 70,
+   "obs_kapc": 0.2716,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "ETT×IAA28",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 104,
+   "obs_kapc": 0.2252,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G14560",
+   "group": "control",
+   "sym": "ETT×IAA1",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 63,
+   "obs_kapc": 0.2559,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "ETT×SHY2",
+   "fam": "ARF/Aux/IAA",
+   "n_species": 60,
+   "obs_kapc": 0.2704,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "ETT×PHB",
+   "fam": "ARF/HD-ZIP3",
+   "n_species": 35,
+   "obs_kapc": 0.3329,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "REV×ARF6",
+   "fam": "HD-ZIP3/ARF",
+   "n_species": 97,
+   "obs_kapc": 0.2829,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "ETT×REV",
+   "fam": "ARF/HD-ZIP3",
+   "n_species": 105,
+   "obs_kapc": 0.2174,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "ARF8×PHB",
+   "fam": "ARF/HD-ZIP3",
+   "n_species": 31,
+   "obs_kapc": 0.3121,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "ARF6×PHB",
+   "fam": "ARF/HD-ZIP3",
+   "n_species": 32,
+   "obs_kapc": 0.337,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "PHV×ARF6",
+   "fam": "HD-ZIP3/ARF",
+   "n_species": 32,
+   "obs_kapc": 0.3294,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "PHV×ARF8",
+   "fam": "HD-ZIP3/ARF",
+   "n_species": 31,
+   "obs_kapc": 0.269,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "REV×ARF8",
+   "fam": "HD-ZIP3/ARF",
+   "n_species": 101,
+   "obs_kapc": 0.2261,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "KAN×ARF6",
+   "fam": "KANADI/ARF",
+   "n_species": 87,
+   "obs_kapc": 0.2656,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "ETT×KAN",
+   "fam": "ARF/KANADI",
+   "n_species": 89,
+   "obs_kapc": 0.2521,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "ARF8×KAN2",
+   "fam": "ARF/KANADI",
+   "n_species": 38,
+   "obs_kapc": 0.315,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "ARF6×KAN2",
+   "fam": "ARF/KANADI",
+   "n_species": 36,
+   "obs_kapc": 0.3855,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "ARF8×KAN",
+   "fam": "ARF/KANADI",
+   "n_species": 84,
+   "obs_kapc": 0.2495,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "ETT×KAN2",
+   "fam": "ARF/KANADI",
+   "n_species": 40,
+   "obs_kapc": 0.2905,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "SEP1×ARF8",
+   "fam": "MADS/ARF",
+   "n_species": 62,
+   "obs_kapc": 0.2238,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "ARF8×SVP",
+   "fam": "ARF/MADS",
+   "n_species": 102,
+   "obs_kapc": 0.2702,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G15800",
+   "group": "control",
+   "sym": "ETT×SEP1",
+   "fam": "ARF/MADS",
+   "n_species": 66,
+   "obs_kapc": 0.2728,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "ARF8×AG",
+   "fam": "ARF/MADS",
+   "n_species": 62,
+   "obs_kapc": 0.2164,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "ARF6×SEP3",
+   "fam": "ARF/MADS",
+   "n_species": 94,
+   "obs_kapc": 0.2727,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "ETT×SVP",
+   "fam": "ARF/MADS",
+   "n_species": 107,
+   "obs_kapc": 0.2378,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "ETT×SEP4",
+   "fam": "ARF/MADS",
+   "n_species": 89,
+   "obs_kapc": 0.2432,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "ARF8×AP1",
+   "fam": "ARF/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2587,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "ETT×FLC",
+   "fam": "ARF/MADS",
+   "n_species": 49,
+   "obs_kapc": 0.2253,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "ARF8×AGL12",
+   "fam": "ARF/MADS",
+   "n_species": 101,
+   "obs_kapc": 0.264,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "ARF8×SEP3",
+   "fam": "ARF/MADS",
+   "n_species": 97,
+   "obs_kapc": 0.2831,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "ETT×AG",
+   "fam": "ARF/MADS",
+   "n_species": 65,
+   "obs_kapc": 0.284,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "ARF6×SVP",
+   "fam": "ARF/MADS",
+   "n_species": 101,
+   "obs_kapc": 0.2538,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "ARF6×SEP4",
+   "fam": "ARF/MADS",
+   "n_species": 83,
+   "obs_kapc": 0.2475,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "ARF8×PI",
+   "fam": "ARF/MADS",
+   "n_species": 99,
+   "obs_kapc": 0.2848,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "ARF6×FLC",
+   "fam": "ARF/MADS",
+   "n_species": 46,
+   "obs_kapc": 0.2181,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "ARF6×AP1",
+   "fam": "ARF/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.2666,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "ARF6×PI",
+   "fam": "ARF/MADS",
+   "n_species": 98,
+   "obs_kapc": 0.2815,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "SEP1×ARF6",
+   "fam": "MADS/ARF",
+   "n_species": 59,
+   "obs_kapc": 0.2979,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "ETT×AGL12",
+   "fam": "ARF/MADS",
+   "n_species": 106,
+   "obs_kapc": 0.2436,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "ETT×PI",
+   "fam": "ARF/MADS",
+   "n_species": 104,
+   "obs_kapc": 0.2337,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "ETT×SEP3",
+   "fam": "ARF/MADS",
+   "n_species": 102,
+   "obs_kapc": 0.241,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "ARF8×SEP4",
+   "fam": "ARF/MADS",
+   "n_species": 85,
+   "obs_kapc": 0.2412,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "ARF8×FLC",
+   "fam": "ARF/MADS",
+   "n_species": 47,
+   "obs_kapc": 0.2223,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "ARF6×AG",
+   "fam": "ARF/MADS",
+   "n_species": 59,
+   "obs_kapc": 0.2287,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "ARF6×AGL12",
+   "fam": "ARF/MADS",
+   "n_species": 97,
+   "obs_kapc": 0.2737,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "ETT×AP1",
+   "fam": "ARF/MADS",
+   "n_species": 107,
+   "obs_kapc": 0.2351,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "ARF8×WUS",
+   "fam": "ARF/OTHER",
+   "n_species": 94,
+   "obs_kapc": 0.2211,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "LFY×ARF8",
+   "fam": "OTHER/ARF",
+   "n_species": 65,
+   "obs_kapc": 0.242,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "ARF6×VND7",
+   "fam": "ARF/OTHER",
+   "n_species": 91,
+   "obs_kapc": 0.2633,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "ARF8×MUTE",
+   "fam": "ARF/OTHER",
+   "n_species": 67,
+   "obs_kapc": 0.3047,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G33860",
+   "group": "control",
+   "sym": "PIN1×ETT",
+   "fam": "OTHER/ARF",
+   "n_species": 108,
+   "obs_kapc": 0.2212,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G36920",
+   "group": "control",
+   "sym": "ETT×AP2",
+   "fam": "ARF/OTHER",
+   "n_species": 107,
+   "obs_kapc": 0.2236,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "KNAT1×ARF8",
+   "fam": "OTHER/ARF",
+   "n_species": 105,
+   "obs_kapc": 0.2377,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "ETT×SPCH",
+   "fam": "ARF/OTHER",
+   "n_species": 108,
+   "obs_kapc": 0.2266,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "ARF6×WUS",
+   "fam": "ARF/OTHER",
+   "n_species": 91,
+   "obs_kapc": 0.2685,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "ARF8×VND7",
+   "fam": "ARF/OTHER",
+   "n_species": 93,
+   "obs_kapc": 0.2579,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "ARF6×TFL1",
+   "fam": "ARF/OTHER",
+   "n_species": 98,
+   "obs_kapc": 0.2624,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "ARF8×TFL1",
+   "fam": "ARF/OTHER",
+   "n_species": 95,
+   "obs_kapc": 0.2713,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "ETT×AGL20",
+   "fam": "ARF/OTHER",
+   "n_species": 70,
+   "obs_kapc": 0.264,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "ARF8×AGL20",
+   "fam": "ARF/OTHER",
+   "n_species": 65,
+   "obs_kapc": 0.2251,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "ARF8×SPCH",
+   "fam": "ARF/OTHER",
+   "n_species": 103,
+   "obs_kapc": 0.2241,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "ARF6×AGL20",
+   "fam": "ARF/OTHER",
+   "n_species": 64,
+   "obs_kapc": 0.2766,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "ETT×LFY",
+   "fam": "ARF/OTHER",
+   "n_species": 69,
+   "obs_kapc": 0.2746,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "ETT×TFL1",
+   "fam": "ARF/OTHER",
+   "n_species": 100,
+   "obs_kapc": 0.2532,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "ETT×WUS",
+   "fam": "ARF/OTHER",
+   "n_species": 98,
+   "obs_kapc": 0.244,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "ETT×MUTE",
+   "fam": "ARF/OTHER",
+   "n_species": 70,
+   "obs_kapc": 0.3139,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "AP2×ARF8",
+   "fam": "OTHER/ARF",
+   "n_species": 102,
+   "obs_kapc": 0.2315,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "ARF6×MUTE",
+   "fam": "ARF/OTHER",
+   "n_species": 67,
+   "obs_kapc": 0.3192,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "PIN1×ARF6",
+   "fam": "OTHER/ARF",
+   "n_species": 101,
+   "obs_kapc": 0.2447,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT4G08150",
+   "group": "control",
+   "sym": "ETT×KNAT1",
+   "fam": "ARF/OTHER",
+   "n_species": 110,
+   "obs_kapc": 0.1954,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "ARF6×SPCH",
+   "fam": "ARF/OTHER",
+   "n_species": 102,
+   "obs_kapc": 0.2345,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "LFY×ARF6",
+   "fam": "OTHER/ARF",
+   "n_species": 63,
+   "obs_kapc": 0.2722,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G37020",
+   "group": "control",
+   "sym": "PIN1×ARF8",
+   "fam": "OTHER/ARF",
+   "n_species": 104,
+   "obs_kapc": 0.2752,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "ETT×VND7",
+   "fam": "ARF/OTHER",
+   "n_species": 97,
+   "obs_kapc": 0.2667,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "KNAT1×ARF6",
+   "fam": "OTHER/ARF",
+   "n_species": 103,
+   "obs_kapc": 0.2329,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "AP2×ARF6",
+   "fam": "OTHER/ARF",
+   "n_species": 100,
+   "obs_kapc": 0.2488,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "ETT×TCP24",
+   "fam": "ARF/TCP",
+   "n_species": 103,
+   "obs_kapc": 0.2143,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "ETT×TCP15",
+   "fam": "ARF/TCP",
+   "n_species": 40,
+   "obs_kapc": 0.3175,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "ARF6×TCP4",
+   "fam": "ARF/TCP",
+   "n_species": 58,
+   "obs_kapc": 0.3206,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "ARF8×TCP17",
+   "fam": "ARF/TCP",
+   "n_species": 70,
+   "obs_kapc": 0.2181,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "ARF8×TCP15",
+   "fam": "ARF/TCP",
+   "n_species": 38,
+   "obs_kapc": 0.2837,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "ETT×TCP17",
+   "fam": "ARF/TCP",
+   "n_species": 73,
+   "obs_kapc": 0.2675,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "ETT×TCP1",
+   "fam": "ARF/TCP",
+   "n_species": 103,
+   "obs_kapc": 0.2515,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "ARF8×TCP24",
+   "fam": "ARF/TCP",
+   "n_species": 100,
+   "obs_kapc": 0.2285,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "TCP17×ARF6",
+   "fam": "TCP/ARF",
+   "n_species": 66,
+   "obs_kapc": 0.2891,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "ARF6×TCP1",
+   "fam": "ARF/TCP",
+   "n_species": 97,
+   "obs_kapc": 0.262,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "ARF6×TCP3",
+   "fam": "ARF/TCP",
+   "n_species": 58,
+   "obs_kapc": 0.3083,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "ARF8×TCP1",
+   "fam": "ARF/TCP",
+   "n_species": 98,
+   "obs_kapc": 0.2969,
+   "label": ""
+  },
+  {
+   "g1": "AT2G33860",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "ETT×TCP3",
+   "fam": "ARF/TCP",
+   "n_species": 65,
+   "obs_kapc": 0.2894,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "ARF8×TCP4",
+   "fam": "ARF/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2493,
+   "label": ""
+  },
+  {
+   "g1": "AT5G37020",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "ARF8×TCP3",
+   "fam": "ARF/TCP",
+   "n_species": 61,
+   "obs_kapc": 0.2294,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G30330",
+   "group": "control",
+   "sym": "TCP24×ARF6",
+   "fam": "TCP/ARF",
+   "n_species": 96,
+   "obs_kapc": 0.2461,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30330",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "ARF6×TCP15",
+   "fam": "ARF/TCP",
+   "n_species": 34,
+   "obs_kapc": 0.3376,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "PHV×AXR3",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 28,
+   "obs_kapc": 0.2965,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "PHB×IAA28",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 34,
+   "obs_kapc": 0.3466,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "IAA1×REV",
+   "fam": "Aux/IAA/HD-ZIP3",
+   "n_species": 62,
+   "obs_kapc": 0.2101,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "IAA1×PHB",
+   "fam": "Aux/IAA/HD-ZIP3",
+   "n_species": 20,
+   "obs_kapc": 0.2997,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "REV×AXR3",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 67,
+   "obs_kapc": 0.2867,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "REV×IAA28",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 102,
+   "obs_kapc": 0.2415,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT4G14560",
+   "group": "control",
+   "sym": "PHV×IAA1",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 20,
+   "obs_kapc": 0.3204,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "PHB×AXR3",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 28,
+   "obs_kapc": 0.3174,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "PHV×IAA28",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 34,
+   "obs_kapc": 0.2987,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "REV×SHY2",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 59,
+   "obs_kapc": 0.2097,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "SHY2×PHB",
+   "fam": "Aux/IAA/HD-ZIP3",
+   "n_species": 19,
+   "obs_kapc": 0.2947,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "PHV×SHY2",
+   "fam": "HD-ZIP3/Aux/IAA",
+   "n_species": 19,
+   "obs_kapc": 0.311,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "KAN×IAA28",
+   "fam": "KANADI/Aux/IAA",
+   "n_species": 86,
+   "obs_kapc": 0.2473,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "KAN2×AXR3",
+   "fam": "KANADI/Aux/IAA",
+   "n_species": 18,
+   "obs_kapc": 0.3811,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "KAN×SHY2",
+   "fam": "KANADI/Aux/IAA",
+   "n_species": 43,
+   "obs_kapc": 0.2881,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "SHY2×KAN2",
+   "fam": "Aux/IAA/KANADI",
+   "n_species": 41,
+   "obs_kapc": 0.2861,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "KAN×AXR3",
+   "fam": "KANADI/Aux/IAA",
+   "n_species": 69,
+   "obs_kapc": 0.2849,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "IAA1×KAN2",
+   "fam": "Aux/IAA/KANADI",
+   "n_species": 42,
+   "obs_kapc": 0.2963,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "IAA1×KAN",
+   "fam": "Aux/IAA/KANADI",
+   "n_species": 46,
+   "obs_kapc": 0.2996,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "KAN2×IAA28",
+   "fam": "KANADI/Aux/IAA",
+   "n_species": 42,
+   "obs_kapc": 0.3025,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "SVP×IAA28",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 103,
+   "obs_kapc": 0.2381,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "SEP1×SHY2",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 58,
+   "obs_kapc": 0.2312,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AXR3×AGL12",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 69,
+   "obs_kapc": 0.278,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AXR3×SEP4",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 70,
+   "obs_kapc": 0.2593,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "IAA1×SEP3",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 59,
+   "obs_kapc": 0.2471,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "IAA1×AP1",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 61,
+   "obs_kapc": 0.2503,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "AP1×IAA28",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 102,
+   "obs_kapc": 0.2362,
+   "label": ""
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "FLC×IAA28",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 46,
+   "obs_kapc": 0.2304,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "SHY2×AGL12",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 56,
+   "obs_kapc": 0.2955,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AXR3×FLC",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 41,
+   "obs_kapc": 0.2186,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "IAA1×SVP",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.2444,
+   "label": ""
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "IAA28×PI",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.2616,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "IAA1×PI",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 60,
+   "obs_kapc": 0.2453,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "AP1×AXR3",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 69,
+   "obs_kapc": 0.2606,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "SHY2×SEP4",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 42,
+   "obs_kapc": 0.2904,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "SHY2×PI",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 57,
+   "obs_kapc": 0.2462,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "SVP×SHY2",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 60,
+   "obs_kapc": 0.2553,
+   "label": ""
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "IAA28×SEP4",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 88,
+   "obs_kapc": 0.2335,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "IAA1×FLC",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 15,
+   "obs_kapc": 0.3422,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "IAA1×AG",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 59,
+   "obs_kapc": 0.2385,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "IAA1×SEP4",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 45,
+   "obs_kapc": 0.3013,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "SHY2×AP1",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 60,
+   "obs_kapc": 0.2492,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "SHY2×AG",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 56,
+   "obs_kapc": 0.2241,
+   "label": ""
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "IAA28×SEP3",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 99,
+   "obs_kapc": 0.2285,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "SVP×AXR3",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 70,
+   "obs_kapc": 0.2589,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "SEP1×IAA28",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 61,
+   "obs_kapc": 0.2712,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "AG×AXR3",
+   "fam": "MADS/Aux/IAA",
+   "n_species": 30,
+   "obs_kapc": 0.3509,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "AXR3×PI",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 67,
+   "obs_kapc": 0.2766,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "IAA1×AGL12",
+   "fam": "Aux/IAA/MADS",
+   "n_species": 59,
+   "obs_kapc": 0.2804,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT5G10140",
+   "group": "control",
+   "skipped": "n=14"
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "IAA1×AGL20",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 64,
+   "obs_kapc": 0.2304,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "KNAT1×SHY2",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 62,
+   "obs_kapc": 0.2278,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "SPCH×AXR3",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 71,
+   "obs_kapc": 0.2969,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71930",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "VND7×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 94,
+   "obs_kapc": 0.2522,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "MUTE×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 69,
+   "obs_kapc": 0.2924,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "PIN1×SHY2",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 61,
+   "obs_kapc": 0.2074,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "IAA1×WUS",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 62,
+   "obs_kapc": 0.2472,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "PIN1×AXR3",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 71,
+   "obs_kapc": 0.262,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "AGL20×AXR3",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 32,
+   "obs_kapc": 0.3319,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "LFY×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 64,
+   "obs_kapc": 0.2645,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "SHY2×AGL20",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 61,
+   "obs_kapc": 0.2323,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "KNAT1×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 106,
+   "obs_kapc": 0.2289,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT4G14560",
+   "group": "control",
+   "sym": "KNAT1×IAA1",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 65,
+   "obs_kapc": 0.2467,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "IAA1×LFY",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 61,
+   "obs_kapc": 0.2492,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "TFL1×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 97,
+   "obs_kapc": 0.2388,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "TFL1×AXR3",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 70,
+   "obs_kapc": 0.2865,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "KNAT1×AXR3",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 72,
+   "obs_kapc": 0.2427,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "AGL20×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 66,
+   "obs_kapc": 0.2315,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "SPCH×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 104,
+   "obs_kapc": 0.2295,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "LFY×SHY2",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 58,
+   "obs_kapc": 0.252,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04250",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "AXR3×VND7",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 68,
+   "obs_kapc": 0.2818,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "IAA1×TFL1",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 58,
+   "obs_kapc": 0.2469,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G14560",
+   "group": "control",
+   "sym": "PIN1×IAA1",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 64,
+   "obs_kapc": 0.2353,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "AP2×SHY2",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 61,
+   "obs_kapc": 0.2312,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "AP2×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 103,
+   "obs_kapc": 0.2301,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "SHY2×WUS",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 59,
+   "obs_kapc": 0.2524,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "SHY2×VND7",
+   "fam": "Aux/IAA/OTHER",
+   "n_species": 53,
+   "obs_kapc": 0.2865,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "PIN1×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 104,
+   "obs_kapc": 0.2175,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "SPCH×SHY2",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 61,
+   "obs_kapc": 0.2329,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "WUS×IAA28",
+   "fam": "OTHER/Aux/IAA",
+   "n_species": 95,
+   "obs_kapc": 0.2466,
+   "label": ""
+  },
+  {
+   "g1": "AT5G25890",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "IAA28×TCP1",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 99,
+   "obs_kapc": 0.2604,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "TCP17×AXR3",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 33,
+   "obs_kapc": 0.3886,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G04250",
+   "group": "control",
+   "sym": "TCP24×AXR3",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 68,
+   "obs_kapc": 0.2835,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "IAA1×TCP4",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 60,
+   "obs_kapc": 0.2574,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "TCP24×IAA28",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 99,
+   "obs_kapc": 0.2523,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "IAA1×TCP1",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2711,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "IAA1×TCP24",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 61,
+   "obs_kapc": 0.2507,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "TCP4×IAA28",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 60,
+   "obs_kapc": 0.2743,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "TCP17×SHY2",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 61,
+   "obs_kapc": 0.2606,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "TCP17×IAA28",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 69,
+   "obs_kapc": 0.2608,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "IAA1×TCP15",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 39,
+   "obs_kapc": 0.3146,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "IAA1×TCP3",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 60,
+   "obs_kapc": 0.251,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "TCP4×SHY2",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 58,
+   "obs_kapc": 0.2696,
+   "label": ""
+  },
+  {
+   "g1": "AT1G04240",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "SHY2×TCP1",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 59,
+   "obs_kapc": 0.2707,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G04250",
+   "group": "control",
+   "skipped": "n=12"
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "TCP15×SHY2",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 36,
+   "obs_kapc": 0.3255,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G04240",
+   "group": "control",
+   "sym": "TCP24×SHY2",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 59,
+   "obs_kapc": 0.2341,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT5G25890",
+   "group": "control",
+   "sym": "TCP15×IAA28",
+   "fam": "TCP/Aux/IAA",
+   "n_species": 37,
+   "obs_kapc": 0.328,
+   "label": ""
+  },
+  {
+   "g1": "AT4G14560",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "IAA1×TCP17",
+   "fam": "Aux/IAA/TCP",
+   "n_species": 64,
+   "obs_kapc": 0.2691,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "PHV×PHB",
+   "fam": "HD-ZIP3/HD-ZIP3",
+   "n_species": 35,
+   "obs_kapc": 0.678,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "PHV×REV",
+   "fam": "HD-ZIP3/HD-ZIP3",
+   "n_species": 34,
+   "obs_kapc": 0.257,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "REV×PHB",
+   "fam": "HD-ZIP3/HD-ZIP3",
+   "n_species": 34,
+   "obs_kapc": 0.2601,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "REV×KAN2",
+   "fam": "HD-ZIP3/KANADI",
+   "n_species": 41,
+   "obs_kapc": 0.2981,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "PHV×KAN2",
+   "fam": "HD-ZIP3/KANADI",
+   "n_species": 16,
+   "obs_kapc": 0.3782,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "KAN×PHB",
+   "fam": "KANADI/HD-ZIP3",
+   "n_species": 29,
+   "obs_kapc": 0.3092,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "REV×KAN",
+   "fam": "HD-ZIP3/KANADI",
+   "n_species": 85,
+   "obs_kapc": 0.2462,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "PHB×KAN2",
+   "fam": "HD-ZIP3/KANADI",
+   "n_species": 16,
+   "obs_kapc": 0.315,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "PHV×KAN",
+   "fam": "HD-ZIP3/KANADI",
+   "n_species": 29,
+   "obs_kapc": 0.3149,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "REV×SVP",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2315,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G15800",
+   "group": "control",
+   "sym": "PHV×SEP1",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 18,
+   "obs_kapc": 0.3504,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "REV×AGL12",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 101,
+   "obs_kapc": 0.2203,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "PHV×SEP3",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.2478,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "REV×PI",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.2688,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "REV×AG",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 62,
+   "obs_kapc": 0.2573,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "PHV×PI",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.2908,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "AG×PHB",
+   "fam": "MADS/HD-ZIP3",
+   "n_species": 19,
+   "obs_kapc": 0.3092,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "PHB×AP1",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 35,
+   "obs_kapc": 0.2733,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "PHB×PI",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.3022,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "PHV×SEP4",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.2788,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "PHV×AGL12",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 35,
+   "obs_kapc": 0.2806,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "PHV×AP1",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 35,
+   "obs_kapc": 0.2634,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "SEP1×REV",
+   "fam": "MADS/HD-ZIP3",
+   "n_species": 64,
+   "obs_kapc": 0.2261,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "PHV×SVP",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.3065,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "PHB×SEP3",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.2627,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "REV×FLC",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 47,
+   "obs_kapc": 0.2129,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "PHB×FLC",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 24,
+   "obs_kapc": 0.2211,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "SVP×PHB",
+   "fam": "MADS/HD-ZIP3",
+   "n_species": 34,
+   "obs_kapc": 0.3463,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "PHV×FLC",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 24,
+   "obs_kapc": 0.2539,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "SEP1×PHB",
+   "fam": "MADS/HD-ZIP3",
+   "n_species": 18,
+   "obs_kapc": 0.393,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "PHB×SEP4",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 34,
+   "obs_kapc": 0.3004,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "REV×AP1",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2618,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "PHV×AG",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 19,
+   "obs_kapc": 0.2956,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "REV×SEP3",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 99,
+   "obs_kapc": 0.236,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "PHB×AGL12",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 35,
+   "obs_kapc": 0.343,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "REV×SEP4",
+   "fam": "HD-ZIP3/MADS",
+   "n_species": 85,
+   "obs_kapc": 0.2642,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "KNAT1×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 35,
+   "obs_kapc": 0.2695,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G73590",
+   "group": "control",
+   "sym": "PHV×PIN1",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 34,
+   "obs_kapc": 0.2598,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "SPCH×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 33,
+   "obs_kapc": 0.3546,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "REV×MUTE",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 67,
+   "obs_kapc": 0.2973,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "PHV×AGL20",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 20,
+   "obs_kapc": 0.2768,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "AP2×REV",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 103,
+   "obs_kapc": 0.2285,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "PHB×VND7",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 32,
+   "obs_kapc": 0.334,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "PHV×LFY",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 20,
+   "obs_kapc": 0.3585,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "REV×AGL20",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 68,
+   "obs_kapc": 0.2271,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "WUS×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 29,
+   "obs_kapc": 0.335,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "KNAT1×REV",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 106,
+   "obs_kapc": 0.225,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "AGL20×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 20,
+   "obs_kapc": 0.2555,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "REV×SPCH",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 104,
+   "obs_kapc": 0.2153,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "LFY×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 20,
+   "obs_kapc": 0.411,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "PIN1×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 34,
+   "obs_kapc": 0.2435,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "REV×VND7",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 93,
+   "obs_kapc": 0.2384,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT4G36920",
+   "group": "control",
+   "sym": "PHV×AP2",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 34,
+   "obs_kapc": 0.3118,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "MUTE×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 24,
+   "obs_kapc": 0.3921,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "AP2×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 34,
+   "obs_kapc": 0.3135,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "PHV×TFL1",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 33,
+   "obs_kapc": 0.2668,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "PHV×SPCH",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 33,
+   "obs_kapc": 0.3186,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "PHV×WUS",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 29,
+   "obs_kapc": 0.3226,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "PHV×VND7",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 32,
+   "obs_kapc": 0.3063,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "REV×LFY",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 66,
+   "obs_kapc": 0.2236,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "PHV×MUTE",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 24,
+   "obs_kapc": 0.3655,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "REV×TFL1",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 96,
+   "obs_kapc": 0.229,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "REV×WUS",
+   "fam": "HD-ZIP3/OTHER",
+   "n_species": 94,
+   "obs_kapc": 0.2477,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "TFL1×PHB",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 33,
+   "obs_kapc": 0.3047,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G60690",
+   "group": "control",
+   "sym": "PIN1×REV",
+   "fam": "OTHER/HD-ZIP3",
+   "n_species": 105,
+   "obs_kapc": 0.2508,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "TCP4×PHB",
+   "fam": "TCP/HD-ZIP3",
+   "n_species": 19,
+   "obs_kapc": 0.3938,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "REV×TCP15",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 37,
+   "obs_kapc": 0.2997,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT2G34710",
+   "group": "control",
+   "skipped": "n=13"
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "REV×TCP24",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 100,
+   "obs_kapc": 0.2175,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "TCP24×PHB",
+   "fam": "TCP/HD-ZIP3",
+   "n_species": 33,
+   "obs_kapc": 0.3287,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "REV×TCP17",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 70,
+   "obs_kapc": 0.2605,
+   "label": ""
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "PHB×TCP3",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 19,
+   "obs_kapc": 0.3163,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "REV×TCP3",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2379,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G69690",
+   "group": "control",
+   "skipped": "n=13"
+  },
+  {
+   "g1": "AT2G34710",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "PHB×TCP1",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 32,
+   "obs_kapc": 0.3319,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "PHV×TCP1",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 32,
+   "obs_kapc": 0.3311,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "PHV×TCP17",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 19,
+   "obs_kapc": 0.3756,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "REV×TCP4",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2482,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT2G34710",
+   "group": "control",
+   "sym": "TCP17×PHB",
+   "fam": "TCP/HD-ZIP3",
+   "n_species": 19,
+   "obs_kapc": 0.394,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "PHV×TCP24",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 33,
+   "obs_kapc": 0.3252,
+   "label": ""
+  },
+  {
+   "g1": "AT5G60690",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "REV×TCP1",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 98,
+   "obs_kapc": 0.2963,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30490",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "PHV×TCP3",
+   "fam": "HD-ZIP3/TCP",
+   "n_species": 19,
+   "obs_kapc": 0.372,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "KAN×SEP3",
+   "fam": "KANADI/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.2672,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "SEP1×KAN",
+   "fam": "MADS/KANADI",
+   "n_species": 52,
+   "obs_kapc": 0.2971,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "KAN×SEP4",
+   "fam": "KANADI/MADS",
+   "n_species": 81,
+   "obs_kapc": 0.2309,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT5G10140",
+   "group": "control",
+   "skipped": "n=14"
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "SVP×KAN2",
+   "fam": "MADS/KANADI",
+   "n_species": 40,
+   "obs_kapc": 0.3129,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "AP1×KAN2",
+   "fam": "MADS/KANADI",
+   "n_species": 41,
+   "obs_kapc": 0.3153,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "KAN×AP1",
+   "fam": "KANADI/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.259,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "KAN2×AGL12",
+   "fam": "KANADI/MADS",
+   "n_species": 39,
+   "obs_kapc": 0.332,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "KAN2×SEP4",
+   "fam": "KANADI/MADS",
+   "n_species": 29,
+   "obs_kapc": 0.3297,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "KAN2×SEP3",
+   "fam": "KANADI/MADS",
+   "n_species": 41,
+   "obs_kapc": 0.3204,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "KAN×SVP",
+   "fam": "KANADI/MADS",
+   "n_species": 89,
+   "obs_kapc": 0.2507,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "AG×KAN2",
+   "fam": "MADS/KANADI",
+   "n_species": 37,
+   "obs_kapc": 0.3037,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "KAN×AG",
+   "fam": "KANADI/MADS",
+   "n_species": 48,
+   "obs_kapc": 0.256,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "KAN×FLC",
+   "fam": "KANADI/MADS",
+   "n_species": 45,
+   "obs_kapc": 0.2514,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "KAN×AGL12",
+   "fam": "KANADI/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.2948,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "KAN2×PI",
+   "fam": "KANADI/MADS",
+   "n_species": 38,
+   "obs_kapc": 0.3335,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "SEP1×KAN2",
+   "fam": "MADS/KANADI",
+   "n_species": 42,
+   "obs_kapc": 0.3191,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "KAN×PI",
+   "fam": "KANADI/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.2542,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "KAN×VND7",
+   "fam": "KANADI/OTHER",
+   "n_species": 84,
+   "obs_kapc": 0.2831,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "LFY×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 42,
+   "obs_kapc": 0.3184,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "SPCH×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 43,
+   "obs_kapc": 0.3022,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "WUS×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 40,
+   "obs_kapc": 0.3318,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "KNAT1×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 44,
+   "obs_kapc": 0.2832,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "PIN1×KAN",
+   "fam": "OTHER/KANADI",
+   "n_species": 91,
+   "obs_kapc": 0.2325,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "KNAT1×KAN",
+   "fam": "OTHER/KANADI",
+   "n_species": 92,
+   "obs_kapc": 0.2498,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "MUTE×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 35,
+   "obs_kapc": 0.3284,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "KAN×MUTE",
+   "fam": "KANADI/OTHER",
+   "n_species": 60,
+   "obs_kapc": 0.3305,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "LFY×KAN",
+   "fam": "OTHER/KANADI",
+   "n_species": 54,
+   "obs_kapc": 0.3241,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "AGL20×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 41,
+   "obs_kapc": 0.2848,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "KAN×SPCH",
+   "fam": "KANADI/OTHER",
+   "n_species": 91,
+   "obs_kapc": 0.2709,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "PIN1×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 44,
+   "obs_kapc": 0.2875,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G16560",
+   "group": "control",
+   "sym": "AP2×KAN",
+   "fam": "OTHER/KANADI",
+   "n_species": 88,
+   "obs_kapc": 0.2556,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "KAN×WUS",
+   "fam": "KANADI/OTHER",
+   "n_species": 79,
+   "obs_kapc": 0.2873,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "KAN2×VND7",
+   "fam": "KANADI/OTHER",
+   "n_species": 41,
+   "obs_kapc": 0.3773,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "KAN×TFL1",
+   "fam": "KANADI/OTHER",
+   "n_species": 87,
+   "obs_kapc": 0.2474,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "TFL1×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 38,
+   "obs_kapc": 0.3241,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "KAN×AGL20",
+   "fam": "KANADI/OTHER",
+   "n_species": 52,
+   "obs_kapc": 0.2778,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "AP2×KAN2",
+   "fam": "OTHER/KANADI",
+   "n_species": 43,
+   "obs_kapc": 0.3118,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "KAN×TCP15",
+   "fam": "KANADI/TCP",
+   "n_species": 31,
+   "obs_kapc": 0.3779,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "KAN×TCP17",
+   "fam": "KANADI/TCP",
+   "n_species": 53,
+   "obs_kapc": 0.3025,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "KAN×TCP24",
+   "fam": "KANADI/TCP",
+   "n_species": 86,
+   "obs_kapc": 0.2563,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "KAN2×TCP1",
+   "fam": "KANADI/TCP",
+   "n_species": 39,
+   "obs_kapc": 0.3234,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "TCP4×KAN2",
+   "fam": "TCP/KANADI",
+   "n_species": 38,
+   "obs_kapc": 0.3784,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "KAN×TCP3",
+   "fam": "KANADI/TCP",
+   "n_species": 46,
+   "obs_kapc": 0.3322,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "TCP15×KAN2",
+   "fam": "TCP/KANADI",
+   "n_species": 32,
+   "obs_kapc": 0.3466,
+   "label": ""
+  },
+  {
+   "g1": "AT1G32240",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "KAN2×TCP3",
+   "fam": "KANADI/TCP",
+   "n_species": 38,
+   "obs_kapc": 0.3489,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "TCP17×KAN2",
+   "fam": "TCP/KANADI",
+   "n_species": 41,
+   "obs_kapc": 0.3202,
+   "label": ""
+  },
+  {
+   "g1": "AT5G16560",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "KAN×TCP1",
+   "fam": "KANADI/TCP",
+   "n_species": 85,
+   "obs_kapc": 0.29,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G32240",
+   "group": "control",
+   "sym": "TCP24×KAN2",
+   "fam": "TCP/KANADI",
+   "n_species": 42,
+   "obs_kapc": 0.2865,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "AGL12×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 98,
+   "obs_kapc": 0.2412,
+   "label": ""
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "SEP3×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 87,
+   "obs_kapc": 0.2387,
+   "label": ""
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "FLC×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 48,
+   "obs_kapc": 0.218,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "SEP1×SEP3",
+   "fam": "MADS/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.321,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AP1×AGL12",
+   "fam": "MADS/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2431,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP1×FLC",
+   "fam": "MADS/MADS",
+   "n_species": 49,
+   "obs_kapc": 0.2303,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AGL12×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 87,
+   "obs_kapc": 0.2482,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "SVP×AGL12",
+   "fam": "MADS/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2422,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AG×AGL12",
+   "fam": "MADS/MADS",
+   "n_species": 62,
+   "obs_kapc": 0.2343,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AGL12×FLC",
+   "fam": "MADS/MADS",
+   "n_species": 49,
+   "obs_kapc": 0.2354,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "AGL12×PI",
+   "fam": "MADS/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.236,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AG×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 45,
+   "obs_kapc": 0.2753,
+   "label": ""
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "FLC×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 45,
+   "obs_kapc": 0.2191,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "SEP1×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 50,
+   "obs_kapc": 0.3007,
+   "label": ""
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "PI×SEP4",
+   "fam": "MADS/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.2511,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "SVP×AG",
+   "fam": "MADS/MADS",
+   "n_species": 65,
+   "obs_kapc": 0.233,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "SVP×PI",
+   "fam": "MADS/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2507,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AG×FLC",
+   "fam": "MADS/MADS",
+   "n_species": 19,
+   "obs_kapc": 0.313,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "SEP1×FLC",
+   "fam": "MADS/MADS",
+   "n_species": 18,
+   "obs_kapc": 0.3559,
+   "label": ""
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "FLC×PI",
+   "fam": "MADS/MADS",
+   "n_species": 48,
+   "obs_kapc": 0.215,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "AP2×AG",
+   "fam": "OTHER/MADS",
+   "n_species": 65,
+   "obs_kapc": 0.2108,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G15800",
+   "group": "control",
+   "sym": "PIN1×SEP1",
+   "fam": "OTHER/MADS",
+   "n_species": 70,
+   "obs_kapc": 0.2404,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "WUS×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 95,
+   "obs_kapc": 0.2601,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "SVP×SPCH",
+   "fam": "MADS/OTHER",
+   "n_species": 108,
+   "obs_kapc": 0.2286,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "PIN1×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 106,
+   "obs_kapc": 0.2511,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AP2×AGL12",
+   "fam": "OTHER/MADS",
+   "n_species": 104,
+   "obs_kapc": 0.2139,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "MUTE×SEP3",
+   "fam": "OTHER/MADS",
+   "n_species": 71,
+   "obs_kapc": 0.2987,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "MUTE×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 69,
+   "obs_kapc": 0.3083,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AP2×SEP4",
+   "fam": "OTHER/MADS",
+   "n_species": 88,
+   "obs_kapc": 0.252,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "KNAT1×PI",
+   "fam": "OTHER/MADS",
+   "n_species": 106,
+   "obs_kapc": 0.2321,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "AP1×VND7",
+   "fam": "MADS/OTHER",
+   "n_species": 95,
+   "obs_kapc": 0.2623,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "WUS×FLC",
+   "fam": "OTHER/MADS",
+   "n_species": 41,
+   "obs_kapc": 0.2794,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "LFY×PI",
+   "fam": "OTHER/MADS",
+   "n_species": 65,
+   "obs_kapc": 0.2626,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "SEP1×MUTE",
+   "fam": "MADS/OTHER",
+   "n_species": 52,
+   "obs_kapc": 0.3366,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "PIN1×SVP",
+   "fam": "OTHER/MADS",
+   "n_species": 107,
+   "obs_kapc": 0.25,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "KNAT1×AGL12",
+   "fam": "OTHER/MADS",
+   "n_species": 106,
+   "obs_kapc": 0.2147,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "TFL1×FLC",
+   "fam": "OTHER/MADS",
+   "n_species": 46,
+   "obs_kapc": 0.2034,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "WUS×AG",
+   "fam": "OTHER/MADS",
+   "n_species": 63,
+   "obs_kapc": 0.2577,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "TFL1×AGL12",
+   "fam": "OTHER/MADS",
+   "n_species": 96,
+   "obs_kapc": 0.2541,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "LFY×FLC",
+   "fam": "OTHER/MADS",
+   "n_species": 18,
+   "obs_kapc": 0.3638,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "SPCH×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 106,
+   "obs_kapc": 0.2292,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "PIN1×AGL12",
+   "fam": "OTHER/MADS",
+   "n_species": 104,
+   "obs_kapc": 0.2468,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "KNAT1×SEP3",
+   "fam": "OTHER/MADS",
+   "n_species": 105,
+   "obs_kapc": 0.2078,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "AP2×SEP3",
+   "fam": "OTHER/MADS",
+   "n_species": 102,
+   "obs_kapc": 0.2266,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "LFY×SVP",
+   "fam": "OTHER/MADS",
+   "n_species": 67,
+   "obs_kapc": 0.2729,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "SEP1×TFL1",
+   "fam": "MADS/OTHER",
+   "n_species": 59,
+   "obs_kapc": 0.3115,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "SPCH×SEP3",
+   "fam": "OTHER/MADS",
+   "n_species": 103,
+   "obs_kapc": 0.2417,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "SEP1×SPCH",
+   "fam": "MADS/OTHER",
+   "n_species": 69,
+   "obs_kapc": 0.2463,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G15800",
+   "group": "control",
+   "sym": "AP2×SEP1",
+   "fam": "OTHER/MADS",
+   "n_species": 68,
+   "obs_kapc": 0.2616,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "LFY×AP1",
+   "fam": "OTHER/MADS",
+   "n_species": 66,
+   "obs_kapc": 0.262,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "SEP1×TCP4",
+   "fam": "MADS/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2791,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "SEP1×TCP15",
+   "fam": "MADS/TCP",
+   "n_species": 41,
+   "obs_kapc": 0.3263,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "TCP4×PI",
+   "fam": "TCP/MADS",
+   "n_species": 60,
+   "obs_kapc": 0.2587,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "TCP15×AGL12",
+   "fam": "TCP/MADS",
+   "n_species": 37,
+   "obs_kapc": 0.3177,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "TCP17×SEP4",
+   "fam": "TCP/MADS",
+   "n_species": 52,
+   "obs_kapc": 0.3014,
+   "label": ""
+  },
+  {
+   "g1": "AT1G53230",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "TCP3×SEP4",
+   "fam": "TCP/MADS",
+   "n_species": 46,
+   "obs_kapc": 0.296,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "TCP4×AGL12",
+   "fam": "TCP/MADS",
+   "n_species": 61,
+   "obs_kapc": 0.3213,
+   "label": ""
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "SEP3×TCP1",
+   "fam": "MADS/TCP",
+   "n_species": 96,
+   "obs_kapc": 0.2623,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "TCP15×SEP4",
+   "fam": "TCP/MADS",
+   "n_species": 27,
+   "obs_kapc": 0.3759,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "TCP17×SVP",
+   "fam": "TCP/MADS",
+   "n_species": 72,
+   "obs_kapc": 0.2524,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "SVP×TCP15",
+   "fam": "MADS/TCP",
+   "n_species": 38,
+   "obs_kapc": 0.3204,
+   "label": ""
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "PI×TCP1",
+   "fam": "MADS/TCP",
+   "n_species": 99,
+   "obs_kapc": 0.3181,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "TCP24×FLC",
+   "fam": "TCP/MADS",
+   "n_species": 48,
+   "obs_kapc": 0.2538,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "TCP17×FLC",
+   "fam": "TCP/MADS",
+   "n_species": 18,
+   "obs_kapc": 0.385,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "TCP24×SEP4",
+   "fam": "TCP/MADS",
+   "n_species": 86,
+   "obs_kapc": 0.2324,
+   "label": ""
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "AG×TCP1",
+   "fam": "MADS/TCP",
+   "n_species": 63,
+   "obs_kapc": 0.2337,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "SVP×TCP4",
+   "fam": "MADS/TCP",
+   "n_species": 63,
+   "obs_kapc": 0.2831,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT4G18960",
+   "group": "control",
+   "sym": "TCP15×AG",
+   "fam": "TCP/MADS",
+   "n_species": 36,
+   "obs_kapc": 0.3056,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "TCP24×SEP3",
+   "fam": "TCP/MADS",
+   "n_species": 100,
+   "obs_kapc": 0.2316,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "TCP4×FLC",
+   "fam": "TCP/MADS",
+   "n_species": 17,
+   "obs_kapc": 0.388,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "TCP15×PI",
+   "fam": "TCP/MADS",
+   "n_species": 38,
+   "obs_kapc": 0.3318,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "TCP15×SEP3",
+   "fam": "TCP/MADS",
+   "n_species": 39,
+   "obs_kapc": 0.3315,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "SEP1×TCP24",
+   "fam": "MADS/TCP",
+   "n_species": 68,
+   "obs_kapc": 0.252,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "SEP1×TCP17",
+   "fam": "MADS/TCP",
+   "n_species": 66,
+   "obs_kapc": 0.2626,
+   "label": ""
+  },
+  {
+   "g1": "AT1G67260",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "TCP1×SEP4",
+   "fam": "TCP/MADS",
+   "n_species": 84,
+   "obs_kapc": 0.2734,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "TCP17×SEP3",
+   "fam": "TCP/MADS",
+   "n_species": 66,
+   "obs_kapc": 0.239,
+   "label": ""
+  },
+  {
+   "g1": "AT1G53230",
+   "g2": "AT1G24260",
+   "group": "control",
+   "sym": "TCP3×SEP3",
+   "fam": "TCP/MADS",
+   "n_species": 58,
+   "obs_kapc": 0.2636,
+   "label": ""
+  },
+  {
+   "g1": "AT2G22540",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "SVP×TCP3",
+   "fam": "MADS/TCP",
+   "n_species": 63,
+   "obs_kapc": 0.2615,
+   "label": ""
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "SEP1×TCP3",
+   "fam": "MADS/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2678,
+   "label": ""
+  },
+  {
+   "g1": "AT1G53230",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "TCP3×PI",
+   "fam": "TCP/MADS",
+   "n_species": 60,
+   "obs_kapc": 0.2956,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "PIN1×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 101,
+   "obs_kapc": 0.2297,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "WUS×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 86,
+   "obs_kapc": 0.258,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "AGL20×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 62,
+   "obs_kapc": 0.2903,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "MUTE×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 69,
+   "obs_kapc": 0.3202,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "KNAT1×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 101,
+   "obs_kapc": 0.2252,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "AP2×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 97,
+   "obs_kapc": 0.2673,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "TFL1×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 93,
+   "obs_kapc": 0.2618,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "SPCH×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 99,
+   "obs_kapc": 0.2665,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "LFY×VND7",
+   "fam": "OTHER/OTHER",
+   "n_species": 62,
+   "obs_kapc": 0.3292,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "PIN1×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 97,
+   "obs_kapc": 0.2326,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "PIN1×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.2369,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "PIN1×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 73,
+   "obs_kapc": 0.2591,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G08150",
+   "group": "control",
+   "sym": "PIN1×KNAT1",
+   "fam": "OTHER/OTHER",
+   "n_species": 112,
+   "obs_kapc": 0.223,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT4G36920",
+   "group": "control",
+   "sym": "PIN1×AP2",
+   "fam": "OTHER/OTHER",
+   "n_species": 109,
+   "obs_kapc": 0.266,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "PIN1×TFL1",
+   "fam": "OTHER/OTHER",
+   "n_species": 102,
+   "obs_kapc": 0.2498,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "PIN1×SPCH",
+   "fam": "OTHER/OTHER",
+   "n_species": 110,
+   "obs_kapc": 0.2172,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "PIN1×LFY",
+   "fam": "OTHER/OTHER",
+   "n_species": 73,
+   "obs_kapc": 0.1999,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "WUS×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 68,
+   "obs_kapc": 0.2464,
+   "label": ""
+  },
+  {
+   "g1": "AT2G17950",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "WUS×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 66,
+   "obs_kapc": 0.2997,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "KNAT1×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 99,
+   "obs_kapc": 0.2459,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "AP2×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 98,
+   "obs_kapc": 0.2905,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "TFL1×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 89,
+   "obs_kapc": 0.2537,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "SPCH×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 98,
+   "obs_kapc": 0.2428,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "LFY×WUS",
+   "fam": "OTHER/OTHER",
+   "n_species": 67,
+   "obs_kapc": 0.2765,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "AGL20×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 53,
+   "obs_kapc": 0.2872,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "KNAT1×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.2413,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "AP2×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.2332,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "TFL1×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 62,
+   "obs_kapc": 0.2687,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "SPCH×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.2325,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "LFY×AGL20",
+   "fam": "OTHER/OTHER",
+   "n_species": 67,
+   "obs_kapc": 0.2531,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "KNAT1×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 76,
+   "obs_kapc": 0.2679,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "AP2×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.3015,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "TFL1×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 71,
+   "obs_kapc": 0.3199,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "SPCH×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 74,
+   "obs_kapc": 0.3018,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "LFY×MUTE",
+   "fam": "OTHER/OTHER",
+   "n_species": 54,
+   "obs_kapc": 0.3304,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT4G08150",
+   "group": "control",
+   "sym": "AP2×KNAT1",
+   "fam": "OTHER/OTHER",
+   "n_species": 110,
+   "obs_kapc": 0.2225,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "KNAT1×TFL1",
+   "fam": "OTHER/OTHER",
+   "n_species": 107,
+   "obs_kapc": 0.2339,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "KNAT1×SPCH",
+   "fam": "OTHER/OTHER",
+   "n_species": 112,
+   "obs_kapc": 0.2022,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "KNAT1×LFY",
+   "fam": "OTHER/OTHER",
+   "n_species": 72,
+   "obs_kapc": 0.2429,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "AP2×TFL1",
+   "fam": "OTHER/OTHER",
+   "n_species": 100,
+   "obs_kapc": 0.2607,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "AP2×SPCH",
+   "fam": "OTHER/OTHER",
+   "n_species": 109,
+   "obs_kapc": 0.2325,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G61850",
+   "group": "control",
+   "sym": "AP2×LFY",
+   "fam": "OTHER/OTHER",
+   "n_species": 71,
+   "obs_kapc": 0.2493,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "SPCH×TFL1",
+   "fam": "OTHER/OTHER",
+   "n_species": 101,
+   "obs_kapc": 0.2171,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "LFY×TFL1",
+   "fam": "OTHER/OTHER",
+   "n_species": 64,
+   "obs_kapc": 0.2751,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "LFY×SPCH",
+   "fam": "OTHER/OTHER",
+   "n_species": 71,
+   "obs_kapc": 0.2639,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "LFY×TCP3",
+   "fam": "OTHER/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2776,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "SPCH×TCP15",
+   "fam": "OTHER/TCP",
+   "n_species": 42,
+   "obs_kapc": 0.3396,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "AP2×TCP3",
+   "fam": "OTHER/TCP",
+   "n_species": 64,
+   "obs_kapc": 0.2738,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "TCP15×MUTE",
+   "fam": "TCP/OTHER",
+   "n_species": 32,
+   "obs_kapc": 0.3941,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "AP2×TCP15",
+   "fam": "OTHER/TCP",
+   "n_species": 42,
+   "obs_kapc": 0.3109,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "AP2×TCP1",
+   "fam": "OTHER/TCP",
+   "n_species": 102,
+   "obs_kapc": 0.2939,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT2G45660",
+   "group": "control",
+   "sym": "TCP17×AGL20",
+   "fam": "TCP/OTHER",
+   "n_species": 69,
+   "obs_kapc": 0.2728,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "TCP17×MUTE",
+   "fam": "TCP/OTHER",
+   "n_species": 53,
+   "obs_kapc": 0.3208,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "KNAT1×TCP15",
+   "fam": "OTHER/TCP",
+   "n_species": 43,
+   "obs_kapc": 0.2775,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT5G53210",
+   "group": "control",
+   "sym": "TCP24×SPCH",
+   "fam": "TCP/OTHER",
+   "n_species": 105,
+   "obs_kapc": 0.2241,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "PIN1×TCP17",
+   "fam": "OTHER/TCP",
+   "n_species": 74,
+   "obs_kapc": 0.2332,
+   "label": ""
+  },
+  {
+   "g1": "AT3G06120",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "MUTE×TCP3",
+   "fam": "OTHER/TCP",
+   "n_species": 47,
+   "obs_kapc": 0.3211,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "TCP15×WUS",
+   "fam": "TCP/OTHER",
+   "n_species": 40,
+   "obs_kapc": 0.3103,
+   "label": ""
+  },
+  {
+   "g1": "AT2G45660",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "AGL20×TCP3",
+   "fam": "OTHER/TCP",
+   "n_species": 64,
+   "obs_kapc": 0.2664,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "TFL1×TCP15",
+   "fam": "OTHER/TCP",
+   "n_species": 38,
+   "obs_kapc": 0.3138,
+   "label": ""
+  },
+  {
+   "g1": "AT1G71930",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "VND7×TCP1",
+   "fam": "OTHER/TCP",
+   "n_species": 92,
+   "obs_kapc": 0.2609,
+   "label": ""
+  },
+  {
+   "g1": "AT4G08150",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "KNAT1×TCP1",
+   "fam": "OTHER/TCP",
+   "n_species": 104,
+   "obs_kapc": 0.2695,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "TCP4×VND7",
+   "fam": "TCP/OTHER",
+   "n_species": 56,
+   "obs_kapc": 0.3543,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT1G30210",
+   "group": "control",
+   "sym": "AP2×TCP24",
+   "fam": "OTHER/TCP",
+   "n_species": 105,
+   "obs_kapc": 0.2378,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT5G03840",
+   "group": "control",
+   "sym": "TCP24×TFL1",
+   "fam": "TCP/OTHER",
+   "n_species": 97,
+   "obs_kapc": 0.2387,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G71930",
+   "group": "control",
+   "sym": "TCP17×VND7",
+   "fam": "TCP/OTHER",
+   "n_species": 63,
+   "obs_kapc": 0.3053,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "LFY×TCP1",
+   "fam": "OTHER/TCP",
+   "n_species": 65,
+   "obs_kapc": 0.2669,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "TCP24×WUS",
+   "fam": "TCP/OTHER",
+   "n_species": 94,
+   "obs_kapc": 0.2707,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT3G06120",
+   "group": "control",
+   "sym": "TCP4×MUTE",
+   "fam": "TCP/OTHER",
+   "n_species": 47,
+   "obs_kapc": 0.3381,
+   "label": ""
+  },
+  {
+   "g1": "AT4G36920",
+   "g2": "AT5G08070",
+   "group": "control",
+   "sym": "AP2×TCP17",
+   "fam": "OTHER/TCP",
+   "n_species": 74,
+   "obs_kapc": 0.2443,
+   "label": ""
+  },
+  {
+   "g1": "AT1G73590",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "PIN1×TCP15",
+   "fam": "OTHER/TCP",
+   "n_species": 44,
+   "obs_kapc": 0.2526,
+   "label": ""
+  },
+  {
+   "g1": "AT5G03840",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "TFL1×TCP3",
+   "fam": "OTHER/TCP",
+   "n_species": 57,
+   "obs_kapc": 0.2855,
+   "label": ""
+  },
+  {
+   "g1": "AT5G61850",
+   "g2": "AT3G15030",
+   "group": "control",
+   "sym": "LFY×TCP4",
+   "fam": "OTHER/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.3215,
+   "label": ""
+  },
+  {
+   "g1": "AT5G53210",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "SPCH×TCP1",
+   "fam": "OTHER/TCP",
+   "n_species": 104,
+   "obs_kapc": 0.2638,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT2G17950",
+   "group": "control",
+   "sym": "TCP17×WUS",
+   "fam": "TCP/OTHER",
+   "n_species": 71,
+   "obs_kapc": 0.2754,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "TCP24×TCP1",
+   "fam": "TCP/TCP",
+   "n_species": 98,
+   "obs_kapc": 0.2593,
+   "label": ""
+  },
+  {
+   "g1": "AT1G30210",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "TCP24×TCP15",
+   "fam": "TCP/TCP",
+   "n_species": 42,
+   "obs_kapc": 0.3435,
+   "label": ""
+  },
+  {
+   "g1": "AT1G53230",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "TCP3×TCP1",
+   "fam": "TCP/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2895,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G53230",
+   "group": "control",
+   "sym": "TCP15×TCP3",
+   "fam": "TCP/TCP",
+   "n_species": 36,
+   "obs_kapc": 0.337,
+   "label": ""
+  },
+  {
+   "g1": "AT1G69690",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "TCP15×TCP1",
+   "fam": "TCP/TCP",
+   "n_species": 39,
+   "obs_kapc": 0.3586,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "TCP4×TCP1",
+   "fam": "TCP/TCP",
+   "n_species": 62,
+   "obs_kapc": 0.2899,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G67260",
+   "group": "control",
+   "sym": "TCP17×TCP1",
+   "fam": "TCP/TCP",
+   "n_species": 69,
+   "obs_kapc": 0.296,
+   "label": ""
+  },
+  {
+   "g1": "AT3G15030",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "TCP4×TCP15",
+   "fam": "TCP/TCP",
+   "n_species": 37,
+   "obs_kapc": 0.3304,
+   "label": ""
+  },
+  {
+   "g1": "AT5G08070",
+   "g2": "AT1G69690",
+   "group": "control",
+   "sym": "TCP17×TCP15",
+   "fam": "TCP/TCP",
+   "n_species": 41,
+   "obs_kapc": 0.3715,
+   "label": ""
+  }
+ ],
+ "verdict_note": "家族分层=唯一正确判读形态"
+}

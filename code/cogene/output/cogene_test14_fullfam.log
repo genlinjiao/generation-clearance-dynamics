@@ -1,0 +1,561 @@
+互作 58 | 对照分层抽 489/608
+对照家族组合分布: {'ARF/ARF': 3, 'ARF/Aux/IAA': 4, 'ARF/HD-ZIP3': 8, 'ARF/KANADI': 6, 'ARF/MADS': 27, 'ARF/OTHER': 30, 'ARF/TCP': 17, 'Aux/IAA/HD-ZIP3': 12, 'Aux/IAA/KANADI': 8, 'Aux/IAA/MADS': 36, 'Aux/IAA/OTHER': 40, 'Aux/IAA/TCP': 19, 'HD-ZIP3/HD-ZIP3': 3, 'HD-ZIP3/KANADI': 6, 'HD-ZIP3/MADS': 27, 'HD-ZIP3/OTHER': 29, 'HD-ZIP3/TCP': 17, 'KANADI/MADS': 18, 'KANADI/OTHER': 20, 'KANADI/TCP': 11, 'MADS/MADS': 20, 'MADS/OTHER': 84, 'MADS/TCP': 52, 'OTHER/OTHER': 45, 'OTHER/TCP': 57, 'TCP/TCP': 9}
+[1/547]      FLC×SVP [MADS/MADS] [interacting] n= 48 K-APC=0.2129
+[2/547]      PI×SEP1 [MADS/MADS] [interacting] n= 63 K-APC=0.2670
+[3/547]     AP1×SEP3 [MADS/MADS] [interacting] n=100 K-APC=0.2394
+[4/547]      AG×SEP3 [MADS/MADS] [interacting] n= 59 K-APC=0.2777
+[5/547]       AP1×PI [MADS/MADS] [interacting] n=102 K-APC=0.2535
+[6/547]       AG×AP1 [MADS/MADS] [interacting] n= 62 K-APC=0.2470
+[7/547]        AG×PI [MADS/MADS] [interacting] n= 61 K-APC=0.2252
+[8/547]    AGL20×AP1 [OTHER/MADS] [interacting] n= 68 K-APC=0.2606
+[9/547]      AP1×SVP [MADS/MADS] [interacting] n=105 K-APC=0.2430
+[10/547]      AG×SEP1 [MADS/MADS] [interacting] n= 63 K-APC=0.2362
+[11/547]     AP1×SEP1 [MADS/MADS] [interacting] n= 63 K-APC=0.2738
+[12/547]   AGL12×SEP1 [MADS/MADS] [interacting] n= 62 K-APC=0.3004
+[13/547]   AGL20×SEP1 [OTHER/MADS] [interacting] n= 68 K-APC=0.2593
+[14/547]     SEP1×SVP [MADS/MADS] [interacting] n= 66 K-APC=0.2737
+[15/547]     AP1×SEP4 [MADS/MADS] [interacting] n= 86 K-APC=0.2400
+[16/547]   AGL20×SEP3 [OTHER/MADS] [interacting] n= 65 K-APC=0.2803
+[17/547]     SEP3×SVP [MADS/MADS] [interacting] n=100 K-APC=0.2340
+[18/547]   AGL20×SEP4 [OTHER/MADS] [interacting] n= 51 K-APC=0.2880
+[19/547]  AGL12×AGL20 [MADS/OTHER] [interacting] n= 66 K-APC=0.2820
+[20/547]    AGL20×SVP [OTHER/MADS] [interacting] n= 71 K-APC=0.2474
+[21/547]   IAA1×IAA28 [Aux/IAA/Aux/IAA] [interacting] n= 62 K-APC=0.2736
+[22/547]    IAA1×SHY2 [Aux/IAA/Aux/IAA] [interacting] n= 62 K-APC=0.3005
+[23/547]      PI×SEP3 [MADS/MADS] [interacting] n= 98 K-APC=0.2564
+[24/547]    TCP3×TCP4 [TCP/TCP] [interacting] n= 64 K-APC=0.8493
+[25/547]  TCP17×TCP24 [TCP/TCP] [interacting] n= 71 K-APC=0.2826
+[26/547]   TCP24×TCP4 [TCP/TCP] [interacting] n= 63 K-APC=0.2816
+[27/547]   TCP24×TCP3 [TCP/TCP] [interacting] n= 62 K-APC=0.2744
+[28/547]   TCP17×TCP4 [TCP/TCP] [interacting] n= 65 K-APC=0.2831
+[29/547]   TCP17×TCP3 [TCP/TCP] [interacting] n= 64 K-APC=0.3022
+[30/547]    ARF6×AXR3 [ARF/Aux/IAA] [interacting] n= 70 K-APC=0.3115
+[31/547]   ARF6×IAA28 [ARF/Aux/IAA] [interacting] n= 99 K-APC=0.2745
+[32/547]    AXR3×IAA1 [Aux/IAA/Aux/IAA] [interacting] n= 28 K-APC=0.3190
+[33/547]   IAA28×SHY2 [Aux/IAA/Aux/IAA] [interacting] n= 59 K-APC=0.2401
+[34/547]    AXR3×SHY2 [Aux/IAA/Aux/IAA] [interacting] n= 27 K-APC=0.3471
+[35/547]   AXR3×IAA28 [Aux/IAA/Aux/IAA] [interacting] n= 68 K-APC=0.2779
+[36/547]    ARF6×IAA1 [ARF/Aux/IAA] [interacting] n= 58 K-APC=0.2958
+[37/547]    ARF6×SHY2 [ARF/Aux/IAA] [interacting] n= 56 K-APC=0.2837
+[38/547]    ARF8×IAA1 [ARF/Aux/IAA] [interacting] n= 59 K-APC=0.2333
+[39/547]    ARF8×SHY2 [ARF/Aux/IAA] [interacting] n= 57 K-APC=0.1870
+[40/547]   ARF8×IAA28 [ARF/Aux/IAA] [interacting] n=100 K-APC=0.2313
+[41/547]    ARF8×AXR3 [ARF/Aux/IAA] [interacting] n= 66 K-APC=0.2756
+[42/547]     KAN×KAN2 [KANADI/KANADI] [interacting] n= 28 K-APC=0.4217
+[43/547]     ETT×TCP4 [ARF/TCP] [interacting] n= 65 K-APC=0.2940
+[44/547]   KNAT1×TCP4 [OTHER/TCP] [interacting] n= 65 K-APC=0.2661
+[45/547]     TCP4×WUS [TCP/OTHER] [interacting] n= 62 K-APC=0.2815
+[46/547]     SEP4×SVP [MADS/MADS] [interacting] n= 88 K-APC=0.2514
+[47/547]      ETT×PHV [ARF/HD-ZIP3] [interacting] n= 35 K-APC=0.3292
+[48/547]     PHV×TCP4 [HD-ZIP3/TCP] [interacting] n= 19 K-APC=0.3685
+[49/547]     AP1×TCP4 [MADS/TCP] [interacting] n= 63 K-APC=0.2738
+[50/547]    AXR3×TCP4 [Aux/IAA/TCP] [interacting] n= 29 K-APC=0.3740
+[51/547]    SEP4×TCP4 [MADS/TCP] [interacting] n= 46 K-APC=0.3278
+[52/547]    AXR3×TCP1 [Aux/IAA/TCP] [interacting] n= 67 K-APC=0.2770
+[53/547]    KNAT1×PHV [OTHER/HD-ZIP3] [interacting] n= 35 K-APC=0.2503
+[54/547]     KAN×TCP4 [KANADI/TCP] [interacting] n= 46 K-APC=0.3481
+[55/547]  KNAT1×TCP17 [OTHER/TCP] [interacting] n= 75 K-APC=0.2713
+[56/547]    SHY2×TCP3 [Aux/IAA/TCP] [interacting] n= 58 K-APC=0.2645
+[57/547]    AXR3×TCP3 [Aux/IAA/TCP] [interacting] n= 29 K-APC=0.3586
+[58/547]   IAA28×TCP3 [Aux/IAA/TCP] [interacting] n= 60 K-APC=0.2784
+[59/547]     ETT×ARF6 [ARF/ARF] [control    ] n=101 K-APC=0.2544
+[60/547]    ARF8×ARF6 [ARF/ARF] [control    ] n= 96 K-APC=0.2459
+[61/547]     ETT×ARF8 [ARF/ARF] [control    ] n=105 K-APC=0.2319
+[62/547]     ETT×AXR3 [ARF/Aux/IAA] [control    ] n= 70 K-APC=0.2716
+[63/547]    ETT×IAA28 [ARF/Aux/IAA] [control    ] n=104 K-APC=0.2252
+[64/547]     ETT×IAA1 [ARF/Aux/IAA] [control    ] n= 63 K-APC=0.2559
+[65/547]     ETT×SHY2 [ARF/Aux/IAA] [control    ] n= 60 K-APC=0.2704
+[66/547]      ETT×PHB [ARF/HD-ZIP3] [control    ] n= 35 K-APC=0.3329
+[67/547]     REV×ARF6 [HD-ZIP3/ARF] [control    ] n= 97 K-APC=0.2829
+[68/547]      ETT×REV [ARF/HD-ZIP3] [control    ] n=105 K-APC=0.2174
+[69/547]     ARF8×PHB [ARF/HD-ZIP3] [control    ] n= 31 K-APC=0.3121
+[70/547]     ARF6×PHB [ARF/HD-ZIP3] [control    ] n= 32 K-APC=0.3370
+[71/547]     PHV×ARF6 [HD-ZIP3/ARF] [control    ] n= 32 K-APC=0.3294
+[72/547]     PHV×ARF8 [HD-ZIP3/ARF] [control    ] n= 31 K-APC=0.2690
+[73/547]     REV×ARF8 [HD-ZIP3/ARF] [control    ] n=101 K-APC=0.2261
+[74/547]     KAN×ARF6 [KANADI/ARF] [control    ] n= 87 K-APC=0.2656
+[75/547]      ETT×KAN [ARF/KANADI] [control    ] n= 89 K-APC=0.2521
+[76/547]    ARF8×KAN2 [ARF/KANADI] [control    ] n= 38 K-APC=0.3150
+[77/547]    ARF6×KAN2 [ARF/KANADI] [control    ] n= 36 K-APC=0.3855
+[78/547]     ARF8×KAN [ARF/KANADI] [control    ] n= 84 K-APC=0.2495
+[79/547]     ETT×KAN2 [ARF/KANADI] [control    ] n= 40 K-APC=0.2905
+[80/547]    SEP1×ARF8 [MADS/ARF] [control    ] n= 62 K-APC=0.2238
+[81/547]     ARF8×SVP [ARF/MADS] [control    ] n=102 K-APC=0.2702
+[82/547]     ETT×SEP1 [ARF/MADS] [control    ] n= 66 K-APC=0.2728
+[83/547]      ARF8×AG [ARF/MADS] [control    ] n= 62 K-APC=0.2164
+[84/547]    ARF6×SEP3 [ARF/MADS] [control    ] n= 94 K-APC=0.2727
+[85/547]      ETT×SVP [ARF/MADS] [control    ] n=107 K-APC=0.2378
+[86/547]     ETT×SEP4 [ARF/MADS] [control    ] n= 89 K-APC=0.2432
+[87/547]     ARF8×AP1 [ARF/MADS] [control    ] n=103 K-APC=0.2587
+[88/547]      ETT×FLC [ARF/MADS] [control    ] n= 49 K-APC=0.2253
+[89/547]   ARF8×AGL12 [ARF/MADS] [control    ] n=101 K-APC=0.2640
+[90/547]    ARF8×SEP3 [ARF/MADS] [control    ] n= 97 K-APC=0.2831
+[91/547]       ETT×AG [ARF/MADS] [control    ] n= 65 K-APC=0.2840
+[92/547]     ARF6×SVP [ARF/MADS] [control    ] n=101 K-APC=0.2538
+[93/547]    ARF6×SEP4 [ARF/MADS] [control    ] n= 83 K-APC=0.2475
+[94/547]      ARF8×PI [ARF/MADS] [control    ] n= 99 K-APC=0.2848
+[95/547]     ARF6×FLC [ARF/MADS] [control    ] n= 46 K-APC=0.2181
+[96/547]     ARF6×AP1 [ARF/MADS] [control    ] n=100 K-APC=0.2666
+[97/547]      ARF6×PI [ARF/MADS] [control    ] n= 98 K-APC=0.2815
+[98/547]    SEP1×ARF6 [MADS/ARF] [control    ] n= 59 K-APC=0.2979
+[99/547]    ETT×AGL12 [ARF/MADS] [control    ] n=106 K-APC=0.2436
+[100/547]       ETT×PI [ARF/MADS] [control    ] n=104 K-APC=0.2337
+[101/547]     ETT×SEP3 [ARF/MADS] [control    ] n=102 K-APC=0.2410
+[102/547]    ARF8×SEP4 [ARF/MADS] [control    ] n= 85 K-APC=0.2412
+[103/547]     ARF8×FLC [ARF/MADS] [control    ] n= 47 K-APC=0.2223
+[104/547]      ARF6×AG [ARF/MADS] [control    ] n= 59 K-APC=0.2287
+[105/547]   ARF6×AGL12 [ARF/MADS] [control    ] n= 97 K-APC=0.2737
+[106/547]      ETT×AP1 [ARF/MADS] [control    ] n=107 K-APC=0.2351
+[107/547]     ARF8×WUS [ARF/OTHER] [control    ] n= 94 K-APC=0.2211
+[108/547]     LFY×ARF8 [OTHER/ARF] [control    ] n= 65 K-APC=0.2420
+[109/547]    ARF6×VND7 [ARF/OTHER] [control    ] n= 91 K-APC=0.2633
+[110/547]    ARF8×MUTE [ARF/OTHER] [control    ] n= 67 K-APC=0.3047
+[111/547]     PIN1×ETT [OTHER/ARF] [control    ] n=108 K-APC=0.2212
+[112/547]      ETT×AP2 [ARF/OTHER] [control    ] n=107 K-APC=0.2236
+[113/547]   KNAT1×ARF8 [OTHER/ARF] [control    ] n=105 K-APC=0.2377
+[114/547]     ETT×SPCH [ARF/OTHER] [control    ] n=108 K-APC=0.2266
+[115/547]     ARF6×WUS [ARF/OTHER] [control    ] n= 91 K-APC=0.2685
+[116/547]    ARF8×VND7 [ARF/OTHER] [control    ] n= 93 K-APC=0.2579
+[117/547]    ARF6×TFL1 [ARF/OTHER] [control    ] n= 98 K-APC=0.2624
+[118/547]    ARF8×TFL1 [ARF/OTHER] [control    ] n= 95 K-APC=0.2713
+[119/547]    ETT×AGL20 [ARF/OTHER] [control    ] n= 70 K-APC=0.2640
+[120/547]   ARF8×AGL20 [ARF/OTHER] [control    ] n= 65 K-APC=0.2251
+[121/547]    ARF8×SPCH [ARF/OTHER] [control    ] n=103 K-APC=0.2241
+[122/547]   ARF6×AGL20 [ARF/OTHER] [control    ] n= 64 K-APC=0.2766
+[123/547]      ETT×LFY [ARF/OTHER] [control    ] n= 69 K-APC=0.2746
+[124/547]     ETT×TFL1 [ARF/OTHER] [control    ] n=100 K-APC=0.2532
+[125/547]      ETT×WUS [ARF/OTHER] [control    ] n= 98 K-APC=0.2440
+[126/547]     ETT×MUTE [ARF/OTHER] [control    ] n= 70 K-APC=0.3139
+[127/547]     AP2×ARF8 [OTHER/ARF] [control    ] n=102 K-APC=0.2315
+[128/547]    ARF6×MUTE [ARF/OTHER] [control    ] n= 67 K-APC=0.3192
+[129/547]    PIN1×ARF6 [OTHER/ARF] [control    ] n=101 K-APC=0.2447
+[130/547]    ETT×KNAT1 [ARF/OTHER] [control    ] n=110 K-APC=0.1954
+[131/547]    ARF6×SPCH [ARF/OTHER] [control    ] n=102 K-APC=0.2345
+[132/547]     LFY×ARF6 [OTHER/ARF] [control    ] n= 63 K-APC=0.2722
+[133/547]    PIN1×ARF8 [OTHER/ARF] [control    ] n=104 K-APC=0.2752
+[134/547]     ETT×VND7 [ARF/OTHER] [control    ] n= 97 K-APC=0.2667
+[135/547]   KNAT1×ARF6 [OTHER/ARF] [control    ] n=103 K-APC=0.2329
+[136/547]     AP2×ARF6 [OTHER/ARF] [control    ] n=100 K-APC=0.2488
+[137/547]    ETT×TCP24 [ARF/TCP] [control    ] n=103 K-APC=0.2143
+[138/547]    ETT×TCP15 [ARF/TCP] [control    ] n= 40 K-APC=0.3175
+[139/547]    ARF6×TCP4 [ARF/TCP] [control    ] n= 58 K-APC=0.3206
+[140/547]   ARF8×TCP17 [ARF/TCP] [control    ] n= 70 K-APC=0.2181
+[141/547]   ARF8×TCP15 [ARF/TCP] [control    ] n= 38 K-APC=0.2837
+[142/547]    ETT×TCP17 [ARF/TCP] [control    ] n= 73 K-APC=0.2675
+[143/547]     ETT×TCP1 [ARF/TCP] [control    ] n=103 K-APC=0.2515
+[144/547]   ARF8×TCP24 [ARF/TCP] [control    ] n=100 K-APC=0.2285
+[145/547]   TCP17×ARF6 [TCP/ARF] [control    ] n= 66 K-APC=0.2891
+[146/547]    ARF6×TCP1 [ARF/TCP] [control    ] n= 97 K-APC=0.2620
+[147/547]    ARF6×TCP3 [ARF/TCP] [control    ] n= 58 K-APC=0.3083
+[148/547]    ARF8×TCP1 [ARF/TCP] [control    ] n= 98 K-APC=0.2969
+[149/547]     ETT×TCP3 [ARF/TCP] [control    ] n= 65 K-APC=0.2894
+[150/547]    ARF8×TCP4 [ARF/TCP] [control    ] n= 62 K-APC=0.2493
+[151/547]    ARF8×TCP3 [ARF/TCP] [control    ] n= 61 K-APC=0.2294
+[152/547]   TCP24×ARF6 [TCP/ARF] [control    ] n= 96 K-APC=0.2461
+[153/547]   ARF6×TCP15 [ARF/TCP] [control    ] n= 34 K-APC=0.3376
+[154/547]     PHV×AXR3 [HD-ZIP3/Aux/IAA] [control    ] n= 28 K-APC=0.2965
+[155/547]    PHB×IAA28 [HD-ZIP3/Aux/IAA] [control    ] n= 34 K-APC=0.3466
+[156/547]     IAA1×REV [Aux/IAA/HD-ZIP3] [control    ] n= 62 K-APC=0.2101
+[157/547]     IAA1×PHB [Aux/IAA/HD-ZIP3] [control    ] n= 20 K-APC=0.2997
+[158/547]     REV×AXR3 [HD-ZIP3/Aux/IAA] [control    ] n= 67 K-APC=0.2867
+[159/547]    REV×IAA28 [HD-ZIP3/Aux/IAA] [control    ] n=102 K-APC=0.2415
+[160/547]     PHV×IAA1 [HD-ZIP3/Aux/IAA] [control    ] n= 20 K-APC=0.3204
+[161/547]     PHB×AXR3 [HD-ZIP3/Aux/IAA] [control    ] n= 28 K-APC=0.3174
+[162/547]    PHV×IAA28 [HD-ZIP3/Aux/IAA] [control    ] n= 34 K-APC=0.2987
+[163/547]     REV×SHY2 [HD-ZIP3/Aux/IAA] [control    ] n= 59 K-APC=0.2097
+[164/547]     SHY2×PHB [Aux/IAA/HD-ZIP3] [control    ] n= 19 K-APC=0.2947
+[165/547]     PHV×SHY2 [HD-ZIP3/Aux/IAA] [control    ] n= 19 K-APC=0.3110
+[166/547]    KAN×IAA28 [KANADI/Aux/IAA] [control    ] n= 86 K-APC=0.2473
+[167/547]    KAN2×AXR3 [KANADI/Aux/IAA] [control    ] n= 18 K-APC=0.3811
+[168/547]     KAN×SHY2 [KANADI/Aux/IAA] [control    ] n= 43 K-APC=0.2881
+[169/547]    SHY2×KAN2 [Aux/IAA/KANADI] [control    ] n= 41 K-APC=0.2861
+[170/547]     KAN×AXR3 [KANADI/Aux/IAA] [control    ] n= 69 K-APC=0.2849
+[171/547]    IAA1×KAN2 [Aux/IAA/KANADI] [control    ] n= 42 K-APC=0.2963
+[172/547]     IAA1×KAN [Aux/IAA/KANADI] [control    ] n= 46 K-APC=0.2996
+[173/547]   KAN2×IAA28 [KANADI/Aux/IAA] [control    ] n= 42 K-APC=0.3025
+[174/547]    SVP×IAA28 [MADS/Aux/IAA] [control    ] n=103 K-APC=0.2381
+[175/547]    SEP1×SHY2 [MADS/Aux/IAA] [control    ] n= 58 K-APC=0.2312
+[176/547]   AXR3×AGL12 [Aux/IAA/MADS] [control    ] n= 69 K-APC=0.2780
+[177/547]    AXR3×SEP4 [Aux/IAA/MADS] [control    ] n= 70 K-APC=0.2593
+[178/547]    IAA1×SEP3 [Aux/IAA/MADS] [control    ] n= 59 K-APC=0.2471
+[179/547]     IAA1×AP1 [Aux/IAA/MADS] [control    ] n= 61 K-APC=0.2503
+[180/547]    AP1×IAA28 [MADS/Aux/IAA] [control    ] n=102 K-APC=0.2362
+[181/547]    FLC×IAA28 [MADS/Aux/IAA] [control    ] n= 46 K-APC=0.2304
+[182/547]   SHY2×AGL12 [Aux/IAA/MADS] [control    ] n= 56 K-APC=0.2955
+[183/547]     AXR3×FLC [Aux/IAA/MADS] [control    ] n= 41 K-APC=0.2186
+[184/547]     IAA1×SVP [Aux/IAA/MADS] [control    ] n= 63 K-APC=0.2444
+[185/547]     IAA28×PI [Aux/IAA/MADS] [control    ] n=100 K-APC=0.2616
+[186/547]      IAA1×PI [Aux/IAA/MADS] [control    ] n= 60 K-APC=0.2453
+[187/547]     AP1×AXR3 [MADS/Aux/IAA] [control    ] n= 69 K-APC=0.2606
+[188/547]    SHY2×SEP4 [Aux/IAA/MADS] [control    ] n= 42 K-APC=0.2904
+[189/547]      SHY2×PI [Aux/IAA/MADS] [control    ] n= 57 K-APC=0.2462
+[190/547]     SVP×SHY2 [MADS/Aux/IAA] [control    ] n= 60 K-APC=0.2553
+[191/547]   IAA28×SEP4 [Aux/IAA/MADS] [control    ] n= 88 K-APC=0.2335
+[192/547]     IAA1×FLC [Aux/IAA/MADS] [control    ] n= 15 K-APC=0.3422
+[193/547]      IAA1×AG [Aux/IAA/MADS] [control    ] n= 59 K-APC=0.2385
+[194/547]    IAA1×SEP4 [Aux/IAA/MADS] [control    ] n= 45 K-APC=0.3013
+[195/547]     SHY2×AP1 [Aux/IAA/MADS] [control    ] n= 60 K-APC=0.2492
+[196/547]      SHY2×AG [Aux/IAA/MADS] [control    ] n= 56 K-APC=0.2241
+[197/547]   IAA28×SEP3 [Aux/IAA/MADS] [control    ] n= 99 K-APC=0.2285
+[198/547]     SVP×AXR3 [MADS/Aux/IAA] [control    ] n= 70 K-APC=0.2589
+[199/547]   SEP1×IAA28 [MADS/Aux/IAA] [control    ] n= 61 K-APC=0.2712
+[200/547]      AG×AXR3 [MADS/Aux/IAA] [control    ] n= 30 K-APC=0.3509
+[201/547]      AXR3×PI [Aux/IAA/MADS] [control    ] n= 67 K-APC=0.2766
+[202/547]   IAA1×AGL12 [Aux/IAA/MADS] [control    ] n= 59 K-APC=0.2804
+[204/547]   IAA1×AGL20 [Aux/IAA/OTHER] [control    ] n= 64 K-APC=0.2304
+[205/547]   KNAT1×SHY2 [OTHER/Aux/IAA] [control    ] n= 62 K-APC=0.2278
+[206/547]    SPCH×AXR3 [OTHER/Aux/IAA] [control    ] n= 71 K-APC=0.2969
+[207/547]   VND7×IAA28 [OTHER/Aux/IAA] [control    ] n= 94 K-APC=0.2522
+[208/547]   MUTE×IAA28 [OTHER/Aux/IAA] [control    ] n= 69 K-APC=0.2924
+[209/547]    PIN1×SHY2 [OTHER/Aux/IAA] [control    ] n= 61 K-APC=0.2074
+[210/547]     IAA1×WUS [Aux/IAA/OTHER] [control    ] n= 62 K-APC=0.2472
+[211/547]    PIN1×AXR3 [OTHER/Aux/IAA] [control    ] n= 71 K-APC=0.2620
+[212/547]   AGL20×AXR3 [OTHER/Aux/IAA] [control    ] n= 32 K-APC=0.3319
+[213/547]    LFY×IAA28 [OTHER/Aux/IAA] [control    ] n= 64 K-APC=0.2645
+[214/547]   SHY2×AGL20 [Aux/IAA/OTHER] [control    ] n= 61 K-APC=0.2323
+[215/547]  KNAT1×IAA28 [OTHER/Aux/IAA] [control    ] n=106 K-APC=0.2289
+[216/547]   KNAT1×IAA1 [OTHER/Aux/IAA] [control    ] n= 65 K-APC=0.2467
+[217/547]     IAA1×LFY [Aux/IAA/OTHER] [control    ] n= 61 K-APC=0.2492
+[218/547]   TFL1×IAA28 [OTHER/Aux/IAA] [control    ] n= 97 K-APC=0.2388
+[219/547]    TFL1×AXR3 [OTHER/Aux/IAA] [control    ] n= 70 K-APC=0.2865
+[220/547]   KNAT1×AXR3 [OTHER/Aux/IAA] [control    ] n= 72 K-APC=0.2427
+[221/547]  AGL20×IAA28 [OTHER/Aux/IAA] [control    ] n= 66 K-APC=0.2315
+[222/547]   SPCH×IAA28 [OTHER/Aux/IAA] [control    ] n=104 K-APC=0.2295
+[223/547]     LFY×SHY2 [OTHER/Aux/IAA] [control    ] n= 58 K-APC=0.2520
+[224/547]    AXR3×VND7 [Aux/IAA/OTHER] [control    ] n= 68 K-APC=0.2818
+[225/547]    IAA1×TFL1 [Aux/IAA/OTHER] [control    ] n= 58 K-APC=0.2469
+[226/547]    PIN1×IAA1 [OTHER/Aux/IAA] [control    ] n= 64 K-APC=0.2353
+[227/547]     AP2×SHY2 [OTHER/Aux/IAA] [control    ] n= 61 K-APC=0.2312
+[228/547]    AP2×IAA28 [OTHER/Aux/IAA] [control    ] n=103 K-APC=0.2301
+[229/547]     SHY2×WUS [Aux/IAA/OTHER] [control    ] n= 59 K-APC=0.2524
+[230/547]    SHY2×VND7 [Aux/IAA/OTHER] [control    ] n= 53 K-APC=0.2865
+[231/547]   PIN1×IAA28 [OTHER/Aux/IAA] [control    ] n=104 K-APC=0.2175
+[232/547]    SPCH×SHY2 [OTHER/Aux/IAA] [control    ] n= 61 K-APC=0.2329
+[233/547]    WUS×IAA28 [OTHER/Aux/IAA] [control    ] n= 95 K-APC=0.2466
+[234/547]   IAA28×TCP1 [Aux/IAA/TCP] [control    ] n= 99 K-APC=0.2604
+[235/547]   TCP17×AXR3 [TCP/Aux/IAA] [control    ] n= 33 K-APC=0.3886
+[236/547]   TCP24×AXR3 [TCP/Aux/IAA] [control    ] n= 68 K-APC=0.2835
+[237/547]    IAA1×TCP4 [Aux/IAA/TCP] [control    ] n= 60 K-APC=0.2574
+[238/547]  TCP24×IAA28 [TCP/Aux/IAA] [control    ] n= 99 K-APC=0.2523
+[239/547]    IAA1×TCP1 [Aux/IAA/TCP] [control    ] n= 62 K-APC=0.2711
+[240/547]   IAA1×TCP24 [Aux/IAA/TCP] [control    ] n= 61 K-APC=0.2507
+[241/547]   TCP4×IAA28 [TCP/Aux/IAA] [control    ] n= 60 K-APC=0.2743
+[242/547]   TCP17×SHY2 [TCP/Aux/IAA] [control    ] n= 61 K-APC=0.2606
+[243/547]  TCP17×IAA28 [TCP/Aux/IAA] [control    ] n= 69 K-APC=0.2608
+[244/547]   IAA1×TCP15 [Aux/IAA/TCP] [control    ] n= 39 K-APC=0.3146
+[245/547]    IAA1×TCP3 [Aux/IAA/TCP] [control    ] n= 60 K-APC=0.2510
+[246/547]    TCP4×SHY2 [TCP/Aux/IAA] [control    ] n= 58 K-APC=0.2696
+[247/547]    SHY2×TCP1 [Aux/IAA/TCP] [control    ] n= 59 K-APC=0.2707
+[249/547]   TCP15×SHY2 [TCP/Aux/IAA] [control    ] n= 36 K-APC=0.3255
+[250/547]   TCP24×SHY2 [TCP/Aux/IAA] [control    ] n= 59 K-APC=0.2341
+[251/547]  TCP15×IAA28 [TCP/Aux/IAA] [control    ] n= 37 K-APC=0.3280
+[252/547]   IAA1×TCP17 [Aux/IAA/TCP] [control    ] n= 64 K-APC=0.2691
+[253/547]      PHV×PHB [HD-ZIP3/HD-ZIP3] [control    ] n= 35 K-APC=0.6780
+[254/547]      PHV×REV [HD-ZIP3/HD-ZIP3] [control    ] n= 34 K-APC=0.2570
+[255/547]      REV×PHB [HD-ZIP3/HD-ZIP3] [control    ] n= 34 K-APC=0.2601
+[256/547]     REV×KAN2 [HD-ZIP3/KANADI] [control    ] n= 41 K-APC=0.2981
+[257/547]     PHV×KAN2 [HD-ZIP3/KANADI] [control    ] n= 16 K-APC=0.3782
+[258/547]      KAN×PHB [KANADI/HD-ZIP3] [control    ] n= 29 K-APC=0.3092
+[259/547]      REV×KAN [HD-ZIP3/KANADI] [control    ] n= 85 K-APC=0.2462
+[260/547]     PHB×KAN2 [HD-ZIP3/KANADI] [control    ] n= 16 K-APC=0.3150
+[261/547]      PHV×KAN [HD-ZIP3/KANADI] [control    ] n= 29 K-APC=0.3149
+[262/547]      REV×SVP [HD-ZIP3/MADS] [control    ] n=103 K-APC=0.2315
+[263/547]     PHV×SEP1 [HD-ZIP3/MADS] [control    ] n= 18 K-APC=0.3504
+[264/547]    REV×AGL12 [HD-ZIP3/MADS] [control    ] n=101 K-APC=0.2203
+[265/547]     PHV×SEP3 [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.2478
+[266/547]       REV×PI [HD-ZIP3/MADS] [control    ] n=100 K-APC=0.2688
+[267/547]       REV×AG [HD-ZIP3/MADS] [control    ] n= 62 K-APC=0.2573
+[268/547]       PHV×PI [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.2908
+[269/547]       AG×PHB [MADS/HD-ZIP3] [control    ] n= 19 K-APC=0.3092
+[270/547]      PHB×AP1 [HD-ZIP3/MADS] [control    ] n= 35 K-APC=0.2733
+[271/547]       PHB×PI [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.3022
+[272/547]     PHV×SEP4 [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.2788
+[273/547]    PHV×AGL12 [HD-ZIP3/MADS] [control    ] n= 35 K-APC=0.2806
+[274/547]      PHV×AP1 [HD-ZIP3/MADS] [control    ] n= 35 K-APC=0.2634
+[275/547]     SEP1×REV [MADS/HD-ZIP3] [control    ] n= 64 K-APC=0.2261
+[276/547]      PHV×SVP [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.3065
+[277/547]     PHB×SEP3 [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.2627
+[278/547]      REV×FLC [HD-ZIP3/MADS] [control    ] n= 47 K-APC=0.2129
+[279/547]      PHB×FLC [HD-ZIP3/MADS] [control    ] n= 24 K-APC=0.2211
+[280/547]      SVP×PHB [MADS/HD-ZIP3] [control    ] n= 34 K-APC=0.3463
+[281/547]      PHV×FLC [HD-ZIP3/MADS] [control    ] n= 24 K-APC=0.2539
+[282/547]     SEP1×PHB [MADS/HD-ZIP3] [control    ] n= 18 K-APC=0.3930
+[283/547]     PHB×SEP4 [HD-ZIP3/MADS] [control    ] n= 34 K-APC=0.3004
+[284/547]      REV×AP1 [HD-ZIP3/MADS] [control    ] n=103 K-APC=0.2618
+[285/547]       PHV×AG [HD-ZIP3/MADS] [control    ] n= 19 K-APC=0.2956
+[286/547]     REV×SEP3 [HD-ZIP3/MADS] [control    ] n= 99 K-APC=0.2360
+[287/547]    PHB×AGL12 [HD-ZIP3/MADS] [control    ] n= 35 K-APC=0.3430
+[288/547]     REV×SEP4 [HD-ZIP3/MADS] [control    ] n= 85 K-APC=0.2642
+[289/547]    KNAT1×PHB [OTHER/HD-ZIP3] [control    ] n= 35 K-APC=0.2695
+[290/547]     PHV×PIN1 [HD-ZIP3/OTHER] [control    ] n= 34 K-APC=0.2598
+[291/547]     SPCH×PHB [OTHER/HD-ZIP3] [control    ] n= 33 K-APC=0.3546
+[292/547]     REV×MUTE [HD-ZIP3/OTHER] [control    ] n= 67 K-APC=0.2973
+[293/547]    PHV×AGL20 [HD-ZIP3/OTHER] [control    ] n= 20 K-APC=0.2768
+[294/547]      AP2×REV [OTHER/HD-ZIP3] [control    ] n=103 K-APC=0.2285
+[295/547]     PHB×VND7 [HD-ZIP3/OTHER] [control    ] n= 32 K-APC=0.3340
+[296/547]      PHV×LFY [HD-ZIP3/OTHER] [control    ] n= 20 K-APC=0.3585
+[297/547]    REV×AGL20 [HD-ZIP3/OTHER] [control    ] n= 68 K-APC=0.2271
+[298/547]      WUS×PHB [OTHER/HD-ZIP3] [control    ] n= 29 K-APC=0.3350
+[299/547]    KNAT1×REV [OTHER/HD-ZIP3] [control    ] n=106 K-APC=0.2250
+[300/547]    AGL20×PHB [OTHER/HD-ZIP3] [control    ] n= 20 K-APC=0.2555
+[301/547]     REV×SPCH [HD-ZIP3/OTHER] [control    ] n=104 K-APC=0.2153
+[302/547]      LFY×PHB [OTHER/HD-ZIP3] [control    ] n= 20 K-APC=0.4110
+[303/547]     PIN1×PHB [OTHER/HD-ZIP3] [control    ] n= 34 K-APC=0.2435
+[304/547]     REV×VND7 [HD-ZIP3/OTHER] [control    ] n= 93 K-APC=0.2384
+[305/547]      PHV×AP2 [HD-ZIP3/OTHER] [control    ] n= 34 K-APC=0.3118
+[306/547]     MUTE×PHB [OTHER/HD-ZIP3] [control    ] n= 24 K-APC=0.3921
+[307/547]      AP2×PHB [OTHER/HD-ZIP3] [control    ] n= 34 K-APC=0.3135
+[308/547]     PHV×TFL1 [HD-ZIP3/OTHER] [control    ] n= 33 K-APC=0.2668
+[309/547]     PHV×SPCH [HD-ZIP3/OTHER] [control    ] n= 33 K-APC=0.3186
+[310/547]      PHV×WUS [HD-ZIP3/OTHER] [control    ] n= 29 K-APC=0.3226
+[311/547]     PHV×VND7 [HD-ZIP3/OTHER] [control    ] n= 32 K-APC=0.3063
+[312/547]      REV×LFY [HD-ZIP3/OTHER] [control    ] n= 66 K-APC=0.2236
+[313/547]     PHV×MUTE [HD-ZIP3/OTHER] [control    ] n= 24 K-APC=0.3655
+[314/547]     REV×TFL1 [HD-ZIP3/OTHER] [control    ] n= 96 K-APC=0.2290
+[315/547]      REV×WUS [HD-ZIP3/OTHER] [control    ] n= 94 K-APC=0.2477
+[316/547]     TFL1×PHB [OTHER/HD-ZIP3] [control    ] n= 33 K-APC=0.3047
+[317/547]     PIN1×REV [OTHER/HD-ZIP3] [control    ] n=105 K-APC=0.2508
+[318/547]     TCP4×PHB [TCP/HD-ZIP3] [control    ] n= 19 K-APC=0.3938
+[319/547]    REV×TCP15 [HD-ZIP3/TCP] [control    ] n= 37 K-APC=0.2997
+[321/547]    REV×TCP24 [HD-ZIP3/TCP] [control    ] n=100 K-APC=0.2175
+[322/547]    TCP24×PHB [TCP/HD-ZIP3] [control    ] n= 33 K-APC=0.3287
+[323/547]    REV×TCP17 [HD-ZIP3/TCP] [control    ] n= 70 K-APC=0.2605
+[324/547]     PHB×TCP3 [HD-ZIP3/TCP] [control    ] n= 19 K-APC=0.3163
+[325/547]     REV×TCP3 [HD-ZIP3/TCP] [control    ] n= 62 K-APC=0.2379
+[327/547]     PHB×TCP1 [HD-ZIP3/TCP] [control    ] n= 32 K-APC=0.3319
+[328/547]     PHV×TCP1 [HD-ZIP3/TCP] [control    ] n= 32 K-APC=0.3311
+[329/547]    PHV×TCP17 [HD-ZIP3/TCP] [control    ] n= 19 K-APC=0.3756
+[330/547]     REV×TCP4 [HD-ZIP3/TCP] [control    ] n= 62 K-APC=0.2482
+[331/547]    TCP17×PHB [TCP/HD-ZIP3] [control    ] n= 19 K-APC=0.3940
+[332/547]    PHV×TCP24 [HD-ZIP3/TCP] [control    ] n= 33 K-APC=0.3252
+[333/547]     REV×TCP1 [HD-ZIP3/TCP] [control    ] n= 98 K-APC=0.2963
+[334/547]     PHV×TCP3 [HD-ZIP3/TCP] [control    ] n= 19 K-APC=0.3720
+[335/547]     KAN×SEP3 [KANADI/MADS] [control    ] n= 86 K-APC=0.2672
+[336/547]     SEP1×KAN [MADS/KANADI] [control    ] n= 52 K-APC=0.2971
+[337/547]     KAN×SEP4 [KANADI/MADS] [control    ] n= 81 K-APC=0.2309
+[339/547]     SVP×KAN2 [MADS/KANADI] [control    ] n= 40 K-APC=0.3129
+[340/547]     AP1×KAN2 [MADS/KANADI] [control    ] n= 41 K-APC=0.3153
+[341/547]      KAN×AP1 [KANADI/MADS] [control    ] n= 86 K-APC=0.2590
+[342/547]   KAN2×AGL12 [KANADI/MADS] [control    ] n= 39 K-APC=0.3320
+[343/547]    KAN2×SEP4 [KANADI/MADS] [control    ] n= 29 K-APC=0.3297
+[344/547]    KAN2×SEP3 [KANADI/MADS] [control    ] n= 41 K-APC=0.3204
+[345/547]      KAN×SVP [KANADI/MADS] [control    ] n= 89 K-APC=0.2507
+[346/547]      AG×KAN2 [MADS/KANADI] [control    ] n= 37 K-APC=0.3037
+[347/547]       KAN×AG [KANADI/MADS] [control    ] n= 48 K-APC=0.2560
+[348/547]      KAN×FLC [KANADI/MADS] [control    ] n= 45 K-APC=0.2514
+[349/547]    KAN×AGL12 [KANADI/MADS] [control    ] n= 86 K-APC=0.2948
+[350/547]      KAN2×PI [KANADI/MADS] [control    ] n= 38 K-APC=0.3335
+[351/547]    SEP1×KAN2 [MADS/KANADI] [control    ] n= 42 K-APC=0.3191
+[352/547]       KAN×PI [KANADI/MADS] [control    ] n= 86 K-APC=0.2542
+[353/547]     KAN×VND7 [KANADI/OTHER] [control    ] n= 84 K-APC=0.2831
+[354/547]     LFY×KAN2 [OTHER/KANADI] [control    ] n= 42 K-APC=0.3184
+[355/547]    SPCH×KAN2 [OTHER/KANADI] [control    ] n= 43 K-APC=0.3022
+[356/547]     WUS×KAN2 [OTHER/KANADI] [control    ] n= 40 K-APC=0.3318
+[357/547]   KNAT1×KAN2 [OTHER/KANADI] [control    ] n= 44 K-APC=0.2832
+[358/547]     PIN1×KAN [OTHER/KANADI] [control    ] n= 91 K-APC=0.2325
+[359/547]    KNAT1×KAN [OTHER/KANADI] [control    ] n= 92 K-APC=0.2498
+[360/547]    MUTE×KAN2 [OTHER/KANADI] [control    ] n= 35 K-APC=0.3284
+[361/547]     KAN×MUTE [KANADI/OTHER] [control    ] n= 60 K-APC=0.3305
+[362/547]      LFY×KAN [OTHER/KANADI] [control    ] n= 54 K-APC=0.3241
+[363/547]   AGL20×KAN2 [OTHER/KANADI] [control    ] n= 41 K-APC=0.2848
+[364/547]     KAN×SPCH [KANADI/OTHER] [control    ] n= 91 K-APC=0.2709
+[365/547]    PIN1×KAN2 [OTHER/KANADI] [control    ] n= 44 K-APC=0.2875
+[366/547]      AP2×KAN [OTHER/KANADI] [control    ] n= 88 K-APC=0.2556
+[367/547]      KAN×WUS [KANADI/OTHER] [control    ] n= 79 K-APC=0.2873
+[368/547]    KAN2×VND7 [KANADI/OTHER] [control    ] n= 41 K-APC=0.3773
+[369/547]     KAN×TFL1 [KANADI/OTHER] [control    ] n= 87 K-APC=0.2474
+[370/547]    TFL1×KAN2 [OTHER/KANADI] [control    ] n= 38 K-APC=0.3241
+[371/547]    KAN×AGL20 [KANADI/OTHER] [control    ] n= 52 K-APC=0.2778
+[372/547]     AP2×KAN2 [OTHER/KANADI] [control    ] n= 43 K-APC=0.3118
+[373/547]    KAN×TCP15 [KANADI/TCP] [control    ] n= 31 K-APC=0.3779
+[374/547]    KAN×TCP17 [KANADI/TCP] [control    ] n= 53 K-APC=0.3025
+[375/547]    KAN×TCP24 [KANADI/TCP] [control    ] n= 86 K-APC=0.2563
+[376/547]    KAN2×TCP1 [KANADI/TCP] [control    ] n= 39 K-APC=0.3234
+[377/547]    TCP4×KAN2 [TCP/KANADI] [control    ] n= 38 K-APC=0.3784
+[378/547]     KAN×TCP3 [KANADI/TCP] [control    ] n= 46 K-APC=0.3322
+[379/547]   TCP15×KAN2 [TCP/KANADI] [control    ] n= 32 K-APC=0.3466
+[380/547]    KAN2×TCP3 [KANADI/TCP] [control    ] n= 38 K-APC=0.3489
+[381/547]   TCP17×KAN2 [TCP/KANADI] [control    ] n= 41 K-APC=0.3202
+[382/547]     KAN×TCP1 [KANADI/TCP] [control    ] n= 85 K-APC=0.2900
+[383/547]   TCP24×KAN2 [TCP/KANADI] [control    ] n= 42 K-APC=0.2865
+[384/547]   AGL12×SEP3 [MADS/MADS] [control    ] n= 98 K-APC=0.2412
+[385/547]    SEP3×SEP4 [MADS/MADS] [control    ] n= 87 K-APC=0.2387
+[386/547]     FLC×SEP3 [MADS/MADS] [control    ] n= 48 K-APC=0.2180
+[387/547]    SEP1×SEP3 [MADS/MADS] [control    ] n= 63 K-APC=0.3210
+[388/547]    AP1×AGL12 [MADS/MADS] [control    ] n=103 K-APC=0.2431
+[389/547]      AP1×FLC [MADS/MADS] [control    ] n= 49 K-APC=0.2303
+[390/547]   AGL12×SEP4 [MADS/MADS] [control    ] n= 87 K-APC=0.2482
+[391/547]    SVP×AGL12 [MADS/MADS] [control    ] n=103 K-APC=0.2422
+[392/547]     AG×AGL12 [MADS/MADS] [control    ] n= 62 K-APC=0.2343
+[393/547]    AGL12×FLC [MADS/MADS] [control    ] n= 49 K-APC=0.2354
+[394/547]     AGL12×PI [MADS/MADS] [control    ] n=100 K-APC=0.2360
+[395/547]      AG×SEP4 [MADS/MADS] [control    ] n= 45 K-APC=0.2753
+[396/547]     FLC×SEP4 [MADS/MADS] [control    ] n= 45 K-APC=0.2191
+[397/547]    SEP1×SEP4 [MADS/MADS] [control    ] n= 50 K-APC=0.3007
+[398/547]      PI×SEP4 [MADS/MADS] [control    ] n= 86 K-APC=0.2511
+[399/547]       SVP×AG [MADS/MADS] [control    ] n= 65 K-APC=0.2330
+[400/547]       SVP×PI [MADS/MADS] [control    ] n=103 K-APC=0.2507
+[401/547]       AG×FLC [MADS/MADS] [control    ] n= 19 K-APC=0.3130
+[402/547]     SEP1×FLC [MADS/MADS] [control    ] n= 18 K-APC=0.3559
+[403/547]       FLC×PI [MADS/MADS] [control    ] n= 48 K-APC=0.2150
+[404/547]       AP2×AG [OTHER/MADS] [control    ] n= 65 K-APC=0.2108
+[405/547]    PIN1×SEP1 [OTHER/MADS] [control    ] n= 70 K-APC=0.2404
+[406/547]      WUS×AP1 [OTHER/MADS] [control    ] n= 95 K-APC=0.2601
+[407/547]     SVP×SPCH [MADS/OTHER] [control    ] n=108 K-APC=0.2286
+[408/547]     PIN1×AP1 [OTHER/MADS] [control    ] n=106 K-APC=0.2511
+[409/547]    AP2×AGL12 [OTHER/MADS] [control    ] n=104 K-APC=0.2139
+[410/547]    MUTE×SEP3 [OTHER/MADS] [control    ] n= 71 K-APC=0.2987
+[411/547]     MUTE×AP1 [OTHER/MADS] [control    ] n= 69 K-APC=0.3083
+[412/547]     AP2×SEP4 [OTHER/MADS] [control    ] n= 88 K-APC=0.2520
+[413/547]     KNAT1×PI [OTHER/MADS] [control    ] n=106 K-APC=0.2321
+[414/547]     AP1×VND7 [MADS/OTHER] [control    ] n= 95 K-APC=0.2623
+[415/547]      WUS×FLC [OTHER/MADS] [control    ] n= 41 K-APC=0.2794
+[416/547]       LFY×PI [OTHER/MADS] [control    ] n= 65 K-APC=0.2626
+[417/547]    SEP1×MUTE [MADS/OTHER] [control    ] n= 52 K-APC=0.3366
+[418/547]     PIN1×SVP [OTHER/MADS] [control    ] n=107 K-APC=0.2500
+[419/547]  KNAT1×AGL12 [OTHER/MADS] [control    ] n=106 K-APC=0.2147
+[420/547]     TFL1×FLC [OTHER/MADS] [control    ] n= 46 K-APC=0.2034
+[421/547]       WUS×AG [OTHER/MADS] [control    ] n= 63 K-APC=0.2577
+[422/547]   TFL1×AGL12 [OTHER/MADS] [control    ] n= 96 K-APC=0.2541
+[423/547]      LFY×FLC [OTHER/MADS] [control    ] n= 18 K-APC=0.3638
+[424/547]     SPCH×AP1 [OTHER/MADS] [control    ] n=106 K-APC=0.2292
+[425/547]   PIN1×AGL12 [OTHER/MADS] [control    ] n=104 K-APC=0.2468
+[426/547]   KNAT1×SEP3 [OTHER/MADS] [control    ] n=105 K-APC=0.2078
+[427/547]     AP2×SEP3 [OTHER/MADS] [control    ] n=102 K-APC=0.2266
+[428/547]      LFY×SVP [OTHER/MADS] [control    ] n= 67 K-APC=0.2729
+[429/547]    SEP1×TFL1 [MADS/OTHER] [control    ] n= 59 K-APC=0.3115
+[430/547]    SPCH×SEP3 [OTHER/MADS] [control    ] n=103 K-APC=0.2417
+[431/547]    SEP1×SPCH [MADS/OTHER] [control    ] n= 69 K-APC=0.2463
+[432/547]     AP2×SEP1 [OTHER/MADS] [control    ] n= 68 K-APC=0.2616
+[433/547]      LFY×AP1 [OTHER/MADS] [control    ] n= 66 K-APC=0.2620
+[434/547]    SEP1×TCP4 [MADS/TCP] [control    ] n= 62 K-APC=0.2791
+[435/547]   SEP1×TCP15 [MADS/TCP] [control    ] n= 41 K-APC=0.3263
+[436/547]      TCP4×PI [TCP/MADS] [control    ] n= 60 K-APC=0.2587
+[437/547]  TCP15×AGL12 [TCP/MADS] [control    ] n= 37 K-APC=0.3177
+[438/547]   TCP17×SEP4 [TCP/MADS] [control    ] n= 52 K-APC=0.3014
+[439/547]    TCP3×SEP4 [TCP/MADS] [control    ] n= 46 K-APC=0.2960
+[440/547]   TCP4×AGL12 [TCP/MADS] [control    ] n= 61 K-APC=0.3213
+[441/547]    SEP3×TCP1 [MADS/TCP] [control    ] n= 96 K-APC=0.2623
+[442/547]   TCP15×SEP4 [TCP/MADS] [control    ] n= 27 K-APC=0.3759
+[443/547]    TCP17×SVP [TCP/MADS] [control    ] n= 72 K-APC=0.2524
+[444/547]    SVP×TCP15 [MADS/TCP] [control    ] n= 38 K-APC=0.3204
+[445/547]      PI×TCP1 [MADS/TCP] [control    ] n= 99 K-APC=0.3181
+[446/547]    TCP24×FLC [TCP/MADS] [control    ] n= 48 K-APC=0.2538
+[447/547]    TCP17×FLC [TCP/MADS] [control    ] n= 18 K-APC=0.3850
+[448/547]   TCP24×SEP4 [TCP/MADS] [control    ] n= 86 K-APC=0.2324
+[449/547]      AG×TCP1 [MADS/TCP] [control    ] n= 63 K-APC=0.2337
+[450/547]     SVP×TCP4 [MADS/TCP] [control    ] n= 63 K-APC=0.2831
+[451/547]     TCP15×AG [TCP/MADS] [control    ] n= 36 K-APC=0.3056
+[452/547]   TCP24×SEP3 [TCP/MADS] [control    ] n=100 K-APC=0.2316
+[453/547]     TCP4×FLC [TCP/MADS] [control    ] n= 17 K-APC=0.3880
+[454/547]     TCP15×PI [TCP/MADS] [control    ] n= 38 K-APC=0.3318
+[455/547]   TCP15×SEP3 [TCP/MADS] [control    ] n= 39 K-APC=0.3315
+[456/547]   SEP1×TCP24 [MADS/TCP] [control    ] n= 68 K-APC=0.2520
+[457/547]   SEP1×TCP17 [MADS/TCP] [control    ] n= 66 K-APC=0.2626
+[458/547]    TCP1×SEP4 [TCP/MADS] [control    ] n= 84 K-APC=0.2734
+[459/547]   TCP17×SEP3 [TCP/MADS] [control    ] n= 66 K-APC=0.2390
+[460/547]    TCP3×SEP3 [TCP/MADS] [control    ] n= 58 K-APC=0.2636
+[461/547]     SVP×TCP3 [MADS/TCP] [control    ] n= 63 K-APC=0.2615
+[462/547]    SEP1×TCP3 [MADS/TCP] [control    ] n= 62 K-APC=0.2678
+[463/547]      TCP3×PI [TCP/MADS] [control    ] n= 60 K-APC=0.2956
+[464/547]    PIN1×VND7 [OTHER/OTHER] [control    ] n=101 K-APC=0.2297
+[465/547]     WUS×VND7 [OTHER/OTHER] [control    ] n= 86 K-APC=0.2580
+[466/547]   AGL20×VND7 [OTHER/OTHER] [control    ] n= 62 K-APC=0.2903
+[467/547]    MUTE×VND7 [OTHER/OTHER] [control    ] n= 69 K-APC=0.3202
+[468/547]   KNAT1×VND7 [OTHER/OTHER] [control    ] n=101 K-APC=0.2252
+[469/547]     AP2×VND7 [OTHER/OTHER] [control    ] n= 97 K-APC=0.2673
+[470/547]    TFL1×VND7 [OTHER/OTHER] [control    ] n= 93 K-APC=0.2618
+[471/547]    SPCH×VND7 [OTHER/OTHER] [control    ] n= 99 K-APC=0.2665
+[472/547]     LFY×VND7 [OTHER/OTHER] [control    ] n= 62 K-APC=0.3292
+[473/547]     PIN1×WUS [OTHER/OTHER] [control    ] n= 97 K-APC=0.2326
+[474/547]   PIN1×AGL20 [OTHER/OTHER] [control    ] n= 72 K-APC=0.2369
+[475/547]    PIN1×MUTE [OTHER/OTHER] [control    ] n= 73 K-APC=0.2591
+[476/547]   PIN1×KNAT1 [OTHER/OTHER] [control    ] n=112 K-APC=0.2230
+[477/547]     PIN1×AP2 [OTHER/OTHER] [control    ] n=109 K-APC=0.2660
+[478/547]    PIN1×TFL1 [OTHER/OTHER] [control    ] n=102 K-APC=0.2498
+[479/547]    PIN1×SPCH [OTHER/OTHER] [control    ] n=110 K-APC=0.2172
+[480/547]     PIN1×LFY [OTHER/OTHER] [control    ] n= 73 K-APC=0.1999
+[481/547]    WUS×AGL20 [OTHER/OTHER] [control    ] n= 68 K-APC=0.2464
+[482/547]     WUS×MUTE [OTHER/OTHER] [control    ] n= 66 K-APC=0.2997
+[483/547]    KNAT1×WUS [OTHER/OTHER] [control    ] n= 99 K-APC=0.2459
+[484/547]      AP2×WUS [OTHER/OTHER] [control    ] n= 98 K-APC=0.2905
+[485/547]     TFL1×WUS [OTHER/OTHER] [control    ] n= 89 K-APC=0.2537
+[486/547]     SPCH×WUS [OTHER/OTHER] [control    ] n= 98 K-APC=0.2428
+[487/547]      LFY×WUS [OTHER/OTHER] [control    ] n= 67 K-APC=0.2765
+[488/547]   AGL20×MUTE [OTHER/OTHER] [control    ] n= 53 K-APC=0.2872
+[489/547]  KNAT1×AGL20 [OTHER/OTHER] [control    ] n= 72 K-APC=0.2413
+[490/547]    AP2×AGL20 [OTHER/OTHER] [control    ] n= 72 K-APC=0.2332
+[491/547]   TFL1×AGL20 [OTHER/OTHER] [control    ] n= 62 K-APC=0.2687
+[492/547]   SPCH×AGL20 [OTHER/OTHER] [control    ] n= 72 K-APC=0.2325
+[493/547]    LFY×AGL20 [OTHER/OTHER] [control    ] n= 67 K-APC=0.2531
+[494/547]   KNAT1×MUTE [OTHER/OTHER] [control    ] n= 76 K-APC=0.2679
+[495/547]     AP2×MUTE [OTHER/OTHER] [control    ] n= 72 K-APC=0.3015
+[496/547]    TFL1×MUTE [OTHER/OTHER] [control    ] n= 71 K-APC=0.3199
+[497/547]    SPCH×MUTE [OTHER/OTHER] [control    ] n= 74 K-APC=0.3018
+[498/547]     LFY×MUTE [OTHER/OTHER] [control    ] n= 54 K-APC=0.3304
+[499/547]    AP2×KNAT1 [OTHER/OTHER] [control    ] n=110 K-APC=0.2225
+[500/547]   KNAT1×TFL1 [OTHER/OTHER] [control    ] n=107 K-APC=0.2339
+[501/547]   KNAT1×SPCH [OTHER/OTHER] [control    ] n=112 K-APC=0.2022
+[502/547]    KNAT1×LFY [OTHER/OTHER] [control    ] n= 72 K-APC=0.2429
+[503/547]     AP2×TFL1 [OTHER/OTHER] [control    ] n=100 K-APC=0.2607
+[504/547]     AP2×SPCH [OTHER/OTHER] [control    ] n=109 K-APC=0.2325
+[505/547]      AP2×LFY [OTHER/OTHER] [control    ] n= 71 K-APC=0.2493
+[506/547]    SPCH×TFL1 [OTHER/OTHER] [control    ] n=101 K-APC=0.2171
+[507/547]     LFY×TFL1 [OTHER/OTHER] [control    ] n= 64 K-APC=0.2751
+[508/547]     LFY×SPCH [OTHER/OTHER] [control    ] n= 71 K-APC=0.2639
+[509/547]     LFY×TCP3 [OTHER/TCP] [control    ] n= 62 K-APC=0.2776
+[510/547]   SPCH×TCP15 [OTHER/TCP] [control    ] n= 42 K-APC=0.3396
+[511/547]     AP2×TCP3 [OTHER/TCP] [control    ] n= 64 K-APC=0.2738
+[512/547]   TCP15×MUTE [TCP/OTHER] [control    ] n= 32 K-APC=0.3941
+[513/547]    AP2×TCP15 [OTHER/TCP] [control    ] n= 42 K-APC=0.3109
+[514/547]     AP2×TCP1 [OTHER/TCP] [control    ] n=102 K-APC=0.2939
+[515/547]  TCP17×AGL20 [TCP/OTHER] [control    ] n= 69 K-APC=0.2728
+[516/547]   TCP17×MUTE [TCP/OTHER] [control    ] n= 53 K-APC=0.3208
+[517/547]  KNAT1×TCP15 [OTHER/TCP] [control    ] n= 43 K-APC=0.2775
+[518/547]   TCP24×SPCH [TCP/OTHER] [control    ] n=105 K-APC=0.2241
+[519/547]   PIN1×TCP17 [OTHER/TCP] [control    ] n= 74 K-APC=0.2332
+[520/547]    MUTE×TCP3 [OTHER/TCP] [control    ] n= 47 K-APC=0.3211
+[521/547]    TCP15×WUS [TCP/OTHER] [control    ] n= 40 K-APC=0.3103
+[522/547]   AGL20×TCP3 [OTHER/TCP] [control    ] n= 64 K-APC=0.2664
+[523/547]   TFL1×TCP15 [OTHER/TCP] [control    ] n= 38 K-APC=0.3138
+[524/547]    VND7×TCP1 [OTHER/TCP] [control    ] n= 92 K-APC=0.2609
+[525/547]   KNAT1×TCP1 [OTHER/TCP] [control    ] n=104 K-APC=0.2695
+[526/547]    TCP4×VND7 [TCP/OTHER] [control    ] n= 56 K-APC=0.3543
+[527/547]    AP2×TCP24 [OTHER/TCP] [control    ] n=105 K-APC=0.2378
+[528/547]   TCP24×TFL1 [TCP/OTHER] [control    ] n= 97 K-APC=0.2387
+[529/547]   TCP17×VND7 [TCP/OTHER] [control    ] n= 63 K-APC=0.3053
+[530/547]     LFY×TCP1 [OTHER/TCP] [control    ] n= 65 K-APC=0.2669
+[531/547]    TCP24×WUS [TCP/OTHER] [control    ] n= 94 K-APC=0.2707
+[532/547]    TCP4×MUTE [TCP/OTHER] [control    ] n= 47 K-APC=0.3381
+[533/547]    AP2×TCP17 [OTHER/TCP] [control    ] n= 74 K-APC=0.2443
+[534/547]   PIN1×TCP15 [OTHER/TCP] [control    ] n= 44 K-APC=0.2526
+[535/547]    TFL1×TCP3 [OTHER/TCP] [control    ] n= 57 K-APC=0.2855
+[536/547]     LFY×TCP4 [OTHER/TCP] [control    ] n= 62 K-APC=0.3215
+[537/547]    SPCH×TCP1 [OTHER/TCP] [control    ] n=104 K-APC=0.2638
+[538/547]    TCP17×WUS [TCP/OTHER] [control    ] n= 71 K-APC=0.2754
+[539/547]   TCP24×TCP1 [TCP/TCP] [control    ] n= 98 K-APC=0.2593
+[540/547]  TCP24×TCP15 [TCP/TCP] [control    ] n= 42 K-APC=0.3435
+[541/547]    TCP3×TCP1 [TCP/TCP] [control    ] n= 62 K-APC=0.2895
+[542/547]   TCP15×TCP3 [TCP/TCP] [control    ] n= 36 K-APC=0.3370
+[543/547]   TCP15×TCP1 [TCP/TCP] [control    ] n= 39 K-APC=0.3586
+[544/547]    TCP4×TCP1 [TCP/TCP] [control    ] n= 62 K-APC=0.2899
+[545/547]   TCP17×TCP1 [TCP/TCP] [control    ] n= 69 K-APC=0.2960
+[546/547]   TCP4×TCP15 [TCP/TCP] [control    ] n= 37 K-APC=0.3304
+[547/547]  TCP17×TCP15 [TCP/TCP] [control    ] n= 41 K-APC=0.3715
+
+整体: J1 37/58 | 对照中位 0.2662 | J2 p=0.1072
+  ARF/Aux/IAA: {'n_inter': 8, 'n_ctrl': 4, 'inter_med': 0.2751, 'ctrl_med': 0.2631, 'p_fam': 0.1838}
+  ARF/HD-ZIP3: {'n_inter': 1, 'n_ctrl': 4, 'inter_med': 0.3292, 'ctrl_med': 0.3225, 'p_fam': 0.6}
+  ARF/TCP: {'n_inter': 1, 'n_ctrl': 15, 'inter_med': 0.294, 'ctrl_med': 0.2675, 'p_fam': 0.375}
+  Aux/IAA/TCP: {'n_inter': 5, 'n_ctrl': 8, 'inter_med': 0.2784, 'ctrl_med': 0.2648, 'p_fam': 0.0225}
+  HD-ZIP3/TCP: {'n_inter': 1, 'n_ctrl': 12, 'inter_med': 0.3685, 'ctrl_med': 0.308, 'p_fam': 0.2308}
+  KANADI/TCP: {'n_inter': 1, 'n_ctrl': 7, 'inter_med': 0.3481, 'ctrl_med': 0.3234, 'p_fam': 0.375}
+  MADS/MADS: {'n_inter': 16, 'n_ctrl': 20, 'inter_med': 0.2492, 'ctrl_med': 0.2417, 'p_fam': 0.2779}
+  MADS/OTHER: {'n_inter': 1, 'n_ctrl': 5, 'inter_med': 0.282, 'ctrl_med': 0.2623, 'p_fam': 0.5}
+  MADS/TCP: {'n_inter': 2, 'n_ctrl': 11, 'inter_med': 0.3008, 'ctrl_med': 0.2678, 'p_fam': 0.1538}
+  OTHER/HD-ZIP3: {'n_inter': 1, 'n_ctrl': 12, 'inter_med': 0.2503, 'ctrl_med': 0.2871, 'p_fam': 0.7692}
+  OTHER/MADS: {'n_inter': 5, 'n_ctrl': 25, 'inter_med': 0.2606, 'ctrl_med': 0.2511, 'p_fam': 0.0847}
+  OTHER/TCP: {'n_inter': 2, 'n_ctrl': 19, 'inter_med': 0.2687, 'ctrl_med': 0.2738, 'p_fam': 0.6952}
+  TCP/OTHER: {'n_inter': 1, 'n_ctrl': 11, 'inter_med': 0.2815, 'ctrl_med': 0.3053, 'p_fam': 0.5833}
+  TCP/TCP: {'n_inter': 6, 'n_ctrl': 9, 'inter_med': 0.2829, 'ctrl_med': 0.3304, 'p_fam': 0.8881}
+产物: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/cogene_test14_fullfam.json
