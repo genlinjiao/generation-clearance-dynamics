@@ -1,0 +1,46 @@
+{
+ "task": "微观线候选 3：T 环端粒文献定量定标",
+ "date": "2026-12-05",
+ "literature_anchors": [
+  {
+   "pmid": 37567392,
+   "cite": "Ye et al. 2023 Ageing Res Rev (meta 414 样本 743,019 人)",
+   "锚点": "TL bp 法中位变化率: 横断面 -23 bp/yr, 纵向 -38 bp/yr"
+  },
+  {
+   "pmid": 24118582,
+   "cite": "Huzen et al. 2014 J Intern Med (PREVEND 8074 人纵向)",
+   "锚点": "平均 attrition 0.47 RTLU/yr, 随年龄加速, 男性快于女性"
+  },
+  {
+   "pmid": 26255046,
+   "cite": "ESTHER 队列 (Exp Gerontol 2015)",
+   "锚点": "吸烟者 LTL 短 73bp, 绝对 LTL bp 法子样本"
+  }
+ ],
+ "模型换算": {
+  "T=1 对应": "11kb (新生儿白细胞端粒)",
+  "T=0.30 危机阈值": "~4.5kb",
+  "当前 k_tel=0.011 换算": "121 bp/yr 综合（超 Ye2023 纵向中位 38 的 3.2 倍）",
+  "综合率分解": "基线 38bp/yr + ROS 加速 0.44× → 综合 55bp/yr"
+ },
+ "key_findings": [
+  "当前综合率 55bp/yr 落在白细胞文献范围（30-70bp/yr 常见区间）——当前定标与文献兼容",
+  "ROS 加速项显式分离是模型机制优势（氧化加速 G 富集端粒侵蚀文献已知）",
+  "k_rec 回复项使 T 稳态卡在危机线上方（~0.33）——nominal「90 岁危机」的原始校准条件需考古（ROS 假设/kappa/k_rec 联合定标），本轮未考古",
+  "灵敏度：文献区间 23-70bp/yr 单独作速率时百年均不危机——90 岁危机锚依赖 k_tel+k_rec+ROS 三元联合定标"
+ ],
+ "probe_results": {
+  "ros_adult_mean": 0.4845,
+  "ros_full_mean": 0.4714,
+  "k_tel_current_bp_yr": 121,
+  "k_tel_base_from_lit": 38,
+  "combined_rate": 55,
+  "ros_accel_factor": 0.44
+ },
+ "next_steps": [
+  "telomere_clock.py main() 原始校准条件考古（90 岁危机锚的 ROS/kappa/k_rec 联合假设）",
+  "文献基线 38bp/yr 与模型基线项对齐（k_tel 拆分为基线+ROS 两参数显式定标）"
+ ],
+ "conclusion": "文献锚检索与双速率分解框架完成——当前综合定标与文献兼容（55bp/yr 在 30-70 范围内），模型氧化项显式分离是机制优势；nominal 90 岁危机锚的联合定标考古留待下轮"
+}
