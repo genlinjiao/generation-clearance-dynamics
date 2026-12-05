@@ -1,0 +1,9 @@
+{
+ "test9_ctrl_med": 0.2391,
+ "test10c_ctrl_med": 0.2656,
+ "same_inter_p_vs_t9ctrl": 0.0242,
+ "same_inter_p_vs_t10cctrl": 0.9674,
+ "verdict_flip": true,
+ "conclusion": "K 区差分判定的判定方向完全由对照集构成驱动（对照集敏感性实证）",
+ "credible_condition": "家族内配对 + 测过阴性对照（Piya 2015 类系统测定）"
+}
