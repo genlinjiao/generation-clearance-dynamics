@@ -1,0 +1,89 @@
+{
+ "curated_interactions": [
+  [
+   "IAA1",
+   "ARF6"
+  ],
+  [
+   "IAA28",
+   "ARF6"
+  ],
+  [
+   "SHY2",
+   "ARF6"
+  ],
+  [
+   "AXR3",
+   "ARF6"
+  ],
+  [
+   "IAA1",
+   "ARF8"
+  ],
+  [
+   "IAA28",
+   "ARF8"
+  ],
+  [
+   "SHY2",
+   "ARF8"
+  ],
+  [
+   "AXR3",
+   "ARF8"
+  ],
+  [
+   "SHY2",
+   "IAA1"
+  ],
+  [
+   "SHY2",
+   "IAA28"
+  ],
+  [
+   "IAA1",
+   "IAA28"
+  ],
+  [
+   "AXR3",
+   "IAA28"
+  ]
+ ],
+ "tested_negative": [
+  [
+   "IAA1",
+   "ETT"
+  ],
+  [
+   "IAA28",
+   "ETT"
+  ],
+  [
+   "SHY2",
+   "ETT"
+  ],
+  [
+   "AXR3",
+   "ETT"
+  ]
+ ],
+ "untested": [
+  [
+   "IAA1",
+   "AXR3"
+  ]
+ ],
+ "provenance": {
+  "primary": "Piya, Shrestha, Binder, Stewart & Hewezi 2014 Front Plant Sci 5:744 (PMC4274898)",
+  "正文锚点": [
+   "(a) ARF5-8/19 interacted with almost all Aux/IAA proteins",
+   "(b) No interactions were detected for ARF3, ARF11, ARF12 and ARF13",
+   "(c) ARF3/13 do not contain the C-terminal domain (CTD) which mediates the interaction with Aux/IAAs"
+  ],
+  "supporting": [
+   "Goto 1994 (AP3-PI 免疫沉淀——MADS 线佐证同族方法)",
+   "Sup3 文献互作表（fig2.pdf 已缓存）"
+  ]
+ },
+ "语义说明": "tested_negative=金标准阴性对照（测过+结构不可能双重支持）；untested=无记录但未系统测定（不可作对照）"
+}
