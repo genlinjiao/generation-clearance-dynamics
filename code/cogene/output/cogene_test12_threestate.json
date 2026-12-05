@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "design": "Piya 2015 正文级策展三态重判——12 策展互作 vs 4 金标准阴性（ETT 缺 CTD 测过+结构不可能双重支持）",
+  "apc_source": "test7 r60 Compara K-APC（零重算复用）",
+  "baseline": "test7b PARTIAL-SEPARATION"
+ },
+ "results": [
+  {
+   "sym": "IAA1×ARF6",
+   "state": "curated_interaction",
+   "obs_kapc": 0.3862,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA28×ARF6",
+   "state": "curated_interaction",
+   "obs_kapc": 0.3014,
+   "in_test7": true
+  },
+  {
+   "sym": "SHY2×ARF6",
+   "state": "curated_interaction",
+   "obs_kapc": 0.3869,
+   "in_test7": true
+  },
+  {
+   "sym": "AXR3×ARF6",
+   "state": "curated_interaction",
+   "obs_kapc": 0.3683,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA1×ARF8",
+   "state": "curated_interaction",
+   "obs_kapc": 0.319,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA28×ARF8",
+   "state": "curated_interaction",
+   "obs_kapc": 0.2839,
+   "in_test7": true
+  },
+  {
+   "sym": "SHY2×ARF8",
+   "state": "curated_interaction",
+   "obs_kapc": 0.327,
+   "in_test7": true
+  },
+  {
+   "sym": "AXR3×ARF8",
+   "state": "curated_interaction",
+   "obs_kapc": 0.3386,
+   "in_test7": true
+  },
+  {
+   "sym": "SHY2×IAA1",
+   "state": "curated_interaction",
+   "obs_kapc": 0.7105,
+   "in_test7": true
+  },
+  {
+   "sym": "SHY2×IAA28",
+   "state": "curated_interaction",
+   "obs_kapc": 0.281,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA1×IAA28",
+   "state": "curated_interaction",
+   "obs_kapc": 0.2818,
+   "in_test7": true
+  },
+  {
+   "sym": "AXR3×IAA28",
+   "state": "curated_interaction",
+   "obs_kapc": 0.329,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA1×ETT",
+   "state": "tested_negative_gold",
+   "obs_kapc": 0.3175,
+   "in_test7": true
+  },
+  {
+   "sym": "IAA28×ETT",
+   "state": "tested_negative_gold",
+   "obs_kapc": 0.2929,
+   "in_test7": true
+  },
+  {
+   "sym": "SHY2×ETT",
+   "state": "tested_negative_gold",
+   "obs_kapc": 0.3305,
+   "in_test7": true
+  },
+  {
+   "sym": "AXR3×ETT",
+   "state": "tested_negative_gold",
+   "obs_kapc": 0.3306,
+   "in_test7": true
+  }
+ ],
+ "stats": {
+  "inter_vals": [
+   0.281,
+   0.2818,
+   0.2839,
+   0.3014,
+   0.319,
+   0.327,
+   0.329,
+   0.3386,
+   0.3683,
+   0.3862,
+   0.3869,
+   0.7105
+  ],
+  "gold_neg_vals": [
+   0.2929,
+   0.3175,
+   0.3305,
+   0.3306
+  ],
+  "full_separation": false,
+  "mwu_neg_greater_p": 0.6582
+ },
+ "verdict": "PARTIAL-SEPARATION-CONFIRMED (重叠但无显著差异——祖先残留边界维持)",
+ "verdict_note": "三态策展目录下金标准阴性（ETT 缺 CTD×4 Aux/IAA）与策展互作组的K 区 APC 分布对比——祖先互作残留假说的决定性检验：若阴性对 APC 仍与互作组重叠，则序列共变信号确实携带祖先残留（非当前互作特异），判据适用域边界最终确立。",
+ "curated_catalog": "/Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/aux_iaa_arf_curated_catalog.json"
+}
