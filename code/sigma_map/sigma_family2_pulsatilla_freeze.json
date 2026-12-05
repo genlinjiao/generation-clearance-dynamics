@@ -1,0 +1,46 @@
+{
+  "test_no": 198,
+  "genus": "Pulsatilla",
+  "family": "RANUNCULACEAE (achene chain deepening, 5th genus in family)",
+  "lineage": "族2检198 真盲评第198属 Pulsatilla 白头翁属——毛茛科 achene 链纵深第5属（检23 Ranunculus/检25 Anemone/检27 Thalictrum/检190 Trollius 后）+叶形真实窄谱候选",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck_correction": "用户候选预期为 follicle 毛茛科第三属——预检修正：Pulsatilla 果实为 achene（瘦果）非 follicle（蓇葖果），achene 词显式 10/11——归入 achene 链毛茛科纵深而非 follicle 链",
+  "precheck": {
+    "blocks_total": 11,
+    "achene_explicit": "10/11 (91%)",
+    "habit_precheck": "0 可判（种级不写生活型——属级 autapomorphy 悬置先例链检6/38/56/59/60/82 延续）",
+    "shape_precheck_full": {"ovate": 8, "elliptic": 1, "oblong": 1},
+    "shape_pool_note": "判定池 5 种预期 ovate 4/elliptic 1 两态——真实窄谱候选（检179/181/186/191/195 先例第六例候选）",
+    "height_judgeable": 9,
+    "leaf_judgeable": 9,
+    "tree_pool": 5,
+    "tree_pool_note": "判定门之下弱档 Mk 照判先例链；连续拟合 n=5<8 双悬置预登记"
+  },
+  "predictions_generic": {
+    "fruit_type": "achene 单态宪章（毛茛科瘦果——achene 链毛茛科纵深第5属）",
+    "habit": "悬置预期（种级不写生活型）",
+    "leaf_shape": "3 态或以上剧目（预检全谱 3 态 ovate/elliptic/oblong）",
+    "logL": "悬置预期（上树 5<8）",
+    "logH": "悬置预期（上树 5<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "achene 主导 ≥80%",
+    "habit": "悬置预期",
+    "leaf_shape": "3-6 态带内——判定池两态收窄则双集失配（真实窄谱第六例候选，检179/181/186/191/195 先例）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 achene 词（re.I）纯态宪章。",
+    "habit": "判定池可判 0→悬置（属级 autapomorphy 不在种级重复——先例链口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（检196/197 词表含分裂词）；n<8 弱档照判（检190 Trollius 先例）；单态宪章化 dom≥0.8；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "n=5<8 双悬置预登记。",
+    "logH": "同 logL。"
+  },
+  "risks_registered": [
+    "上树池 5 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "判定池叶形两态收窄——真实窄谱第六例候选（预检全谱 3 态 vs 判定池预期 2 态）",
+    "毛茛科叶描述格式与词表不适配先例（检9/23/26 分裂复叶格式）——白头翁属三出复叶描述格式风险预登记"
+  ]
+}
