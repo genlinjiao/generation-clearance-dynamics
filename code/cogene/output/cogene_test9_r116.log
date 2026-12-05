@@ -1,0 +1,41 @@
+    PI×SEP1   [interacting] n= 63 K-APC=0.2670
+   AP1×SEP3   [interacting] n=100 K-APC=0.2394
+  SEP4×SVP    [interacting] n= 88 K-APC=0.2514
+    AG×SEP1   [interacting] n= 63 K-APC=0.2362
+   FLC×SVP    [interacting] n= 48 K-APC=0.2129
+    PI×SEP3   [interacting] n= 98 K-APC=0.2564
+   AP1×SEP1   [interacting] n= 63 K-APC=0.2738
+  SEP3×SVP    [interacting] n=100 K-APC=0.2340
+   AP1×SEP4   [interacting] n= 86 K-APC=0.2400
+    AG×AP3    [interacting] n= 64 K-APC=0.2549
+   AP1×SVP    [interacting] n=105 K-APC=0.2430
+  SEP1×SVP    [interacting] n= 66 K-APC=0.2737
+    AG×AP1    [interacting] n= 62 K-APC=0.2470
+ AGL12×SEP1   [interacting] n= 62 K-APC=0.3004
+    AG×SEP3   [interacting] n= 59 K-APC=0.2777
+   AP1×AP3    [interacting] n=103 K-APC=0.2733
+   AP3×SEP3   [interacting] n= 98 K-APC=0.2491
+    AG×PI     [interacting] n= 61 K-APC=0.2252
+   AP3×PI     [interacting] n=102 K-APC=0.2700
+   AP1×PI     [interacting] n=102 K-APC=0.2535
+    AG×AGL12  [control    ] n= 62 K-APC=0.2343
+    AG×FLC    [control    ] n= 19 K-APC=0.3130
+    AG×SEP4   [control    ] n= 45 K-APC=0.2753
+    AG×SVP    [control    ] n= 65 K-APC=0.2330
+ AGL12×AP1    [control    ] n=103 K-APC=0.2431
+ AGL12×AP3    [control    ] n=102 K-APC=0.2304
+ AGL12×FLC    [control    ] n= 49 K-APC=0.2354
+ AGL12×PI     [control    ] n=100 K-APC=0.2360
+ AGL12×SEP4   [control    ] n= 87 K-APC=0.2482
+ AGL12×SVP    [control    ] n=103 K-APC=0.2422
+   AP1×FLC    [control    ] n= 49 K-APC=0.2303
+   AP3×FLC    [control    ] n= 49 K-APC=0.2259
+   AP3×SEP4   [control    ] n= 86 K-APC=0.2453
+   AP3×SVP    [control    ] n=104 K-APC=0.2511
+   FLC×PI     [control    ] n= 48 K-APC=0.2150
+   FLC×SEP4   [control    ] n= 45 K-APC=0.2191
+    PI×SEP4   [control    ] n= 86 K-APC=0.2511
+    PI×SVP    [control    ] n=103 K-APC=0.2507
+
+J1 16/20 | 对照中位 0.2391 | J2 p=0.0242 | 判定: SUPPORTED
+产物: /Users/jiaogenlin/Projects/ai-half/scene_mathematics/extended/computational_botany/output/cogene_test9_r116.json

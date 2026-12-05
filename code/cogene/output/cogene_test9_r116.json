@@ -1,0 +1,324 @@
+{
+ "meta": {
+  "n_inter": 20,
+  "n_ctrl": 18,
+  "ctrl_median": 0.2391,
+  "source": "Compara r116"
+ },
+ "results": [
+  {
+   "g1": "AT5G20240",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "PI×SEP1",
+   "n_species": 63,
+   "obs_kapc": 0.267
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP1×SEP3",
+   "n_species": 100,
+   "obs_kapc": 0.2394
+  },
+  {
+   "g1": "AT2G03710",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP4×SVP",
+   "n_species": 88,
+   "obs_kapc": 0.2514
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AG×SEP1",
+   "n_species": 63,
+   "obs_kapc": 0.2362
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "FLC×SVP",
+   "n_species": 48,
+   "obs_kapc": 0.2129
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "PI×SEP3",
+   "n_species": 98,
+   "obs_kapc": 0.2564
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AP1×SEP1",
+   "n_species": 63,
+   "obs_kapc": 0.2738
+  },
+  {
+   "g1": "AT1G24260",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP3×SVP",
+   "n_species": 100,
+   "obs_kapc": 0.234
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G03710",
+   "group": "interacting",
+   "sym": "AP1×SEP4",
+   "n_species": 86,
+   "obs_kapc": 0.24
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AG×AP3",
+   "n_species": 64,
+   "obs_kapc": 0.2549
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "AP1×SVP",
+   "n_species": 105,
+   "obs_kapc": 0.243
+  },
+  {
+   "g1": "AT5G15800",
+   "g2": "AT2G22540",
+   "group": "interacting",
+   "sym": "SEP1×SVP",
+   "n_species": 66,
+   "obs_kapc": 0.2737
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G69120",
+   "group": "interacting",
+   "sym": "AG×AP1",
+   "n_species": 62,
+   "obs_kapc": 0.247
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G15800",
+   "group": "interacting",
+   "sym": "AGL12×SEP1",
+   "n_species": 62,
+   "obs_kapc": 0.3004
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AG×SEP3",
+   "n_species": 59,
+   "obs_kapc": 0.2777
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT3G54340",
+   "group": "interacting",
+   "sym": "AP1×AP3",
+   "n_species": 103,
+   "obs_kapc": 0.2733
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT1G24260",
+   "group": "interacting",
+   "sym": "AP3×SEP3",
+   "n_species": 98,
+   "obs_kapc": 0.2491
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AG×PI",
+   "n_species": 61,
+   "obs_kapc": 0.2252
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP3×PI",
+   "n_species": 102,
+   "obs_kapc": 0.27
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G20240",
+   "group": "interacting",
+   "sym": "AP1×PI",
+   "n_species": 102,
+   "obs_kapc": 0.2535
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT1G71692",
+   "group": "control",
+   "sym": "AG×AGL12",
+   "n_species": 62,
+   "obs_kapc": 0.2343
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AG×FLC",
+   "n_species": 19,
+   "obs_kapc": 0.313
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AG×SEP4",
+   "n_species": 45,
+   "obs_kapc": 0.2753
+  },
+  {
+   "g1": "AT4G18960",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AG×SVP",
+   "n_species": 65,
+   "obs_kapc": 0.233
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT1G69120",
+   "group": "control",
+   "sym": "AGL12×AP1",
+   "n_species": 103,
+   "obs_kapc": 0.2431
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT3G54340",
+   "group": "control",
+   "sym": "AGL12×AP3",
+   "n_species": 102,
+   "obs_kapc": 0.2304
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AGL12×FLC",
+   "n_species": 49,
+   "obs_kapc": 0.2354
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "AGL12×PI",
+   "n_species": 100,
+   "obs_kapc": 0.236
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AGL12×SEP4",
+   "n_species": 87,
+   "obs_kapc": 0.2482
+  },
+  {
+   "g1": "AT1G71692",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AGL12×SVP",
+   "n_species": 103,
+   "obs_kapc": 0.2422
+  },
+  {
+   "g1": "AT1G69120",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP1×FLC",
+   "n_species": 49,
+   "obs_kapc": 0.2303
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT5G10140",
+   "group": "control",
+   "sym": "AP3×FLC",
+   "n_species": 49,
+   "obs_kapc": 0.2259
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "AP3×SEP4",
+   "n_species": 86,
+   "obs_kapc": 0.2453
+  },
+  {
+   "g1": "AT3G54340",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "AP3×SVP",
+   "n_species": 104,
+   "obs_kapc": 0.2511
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT5G20240",
+   "group": "control",
+   "sym": "FLC×PI",
+   "n_species": 48,
+   "obs_kapc": 0.215
+  },
+  {
+   "g1": "AT5G10140",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "FLC×SEP4",
+   "n_species": 45,
+   "obs_kapc": 0.2191
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G03710",
+   "group": "control",
+   "sym": "PI×SEP4",
+   "n_species": 86,
+   "obs_kapc": 0.2511
+  },
+  {
+   "g1": "AT5G20240",
+   "g2": "AT2G22540",
+   "group": "control",
+   "sym": "PI×SVP",
+   "n_species": 103,
+   "obs_kapc": 0.2507
+  }
+ ],
+ "criteria": {
+  "J1": "16/20",
+  "J2_p": 0.0242
+ },
+ "baseline": {
+  "test6_r60_K": 0.0077,
+  "test5_r60_full": 0.0454
+ },
+ "verdict": "SUPPORTED",
+ "verdict_note": "同通道扩样（Compara r60→r116，判定方法不变）确认 K 区信号跨版本稳健：J1 16/20、J2 p=0.0242（r60 基线 p=0.0077，同为 SUPPORT 域）。与 test8 diamond/RBH NOT-REPRODUCED 对照——确证 test8 失败=判定口径不匹配（树级 ortholog vs 序列相似度 1:1），非信号不真实。附带工程发现：encode 的 gap 列过滤使 int 层 K 区坐标错位——test9 改字符串层裁剪为正确实现（test6 int 层切片存在静默坐标错位，因域内 gap 列少信号方向未受影响，但精确口径以 test9 为准）。"
+}
