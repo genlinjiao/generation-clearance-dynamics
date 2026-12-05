@@ -1,0 +1,26 @@
+{
+  "id": "cogene_test11",
+  "date": "2026-12-05",
+  "title": "家族分层版差分：TCP 家族内差分 + HD-ZIP3 漏录量化（判据框架第三/第四家族）",
+  "inherits": ["test9 K 区口径（字符串层裁剪正确实现，Compara r116）", "test10 教训（整体 MWU 被家族异质稀释——家族分层是正确形态）"],
+  "design_source": "cache40_within_pairs 家族分布侦察（MADS 16v20 test9 已做/Aux-IAA 全互作无对照/ARF 全阴性（ETT 结构性）/TCP 6v9 可检/HD-ZIP3 全零记录但文献已知二聚化=漏录量化样本）",
+  "design": {
+    "tcp_within": "TCP 6 基因（TCP24/TCP3/TCP1/TCP15/TCP4/TCP17）C(6,2)=15 组合：互作 6（BioGRID 记录）vs 零记录 9",
+    "hdzip_leak": "HD-ZIP3 4 基因（PHB/PHV/REV/HB-8）C(4,2)=6 组合全零记录——但文献已知 HD-ZIP III 形成同源/异源二聚化（PHB-PHV/REV 经典）——**若这些对的 K 区 APC 与 MADS 互作组相当，则直接量化『BioGRID 漏录真互作的 APC 与已录互作无异』（test7 污染机制的可控复现）**",
+    "note": "TCP 家族二聚化文献已知（TCP 蛋白形成同源/异源二聚体）——TCP 互作 6 对之外 9 零记录也可能是漏录——对照污染风险如实；TCP 对照是『可测阴性』的最佳候选（家族内互作密度中等）"
+  },
+  "criteria": {
+    "tcp_J1": "TCP 互作 6 对超 TCP 零记录 9 对中位（>=4/6）",
+    "tcp_J2": "单侧 MWU p<0.05",
+    "hdzip_quant": "HD-ZIP3 6 组合（文献已知二聚化但 BioGRID 无记录）APC 分布 vs MADS 互作组——量化漏录对 APC 是否与已录互作无异",
+    "support": "TCP J1>=4/6 且 p<0.05——差分判据泛化到第三家族",
+    "mixed": "TCP 方向正但 p 边缘——部分泛化，对照污染主导解释",
+    "refute": "TCP 互作对 APC 不高于其零记录对——判据框架在 TCP 家族失效"
+  },
+  "budget": {"pairs": "15 TCP + 6 HD-ZIP3 = 21 对新计算", "runtime": "~25 分钟"},
+  "honesty": [
+    "TCP 互作 6 对的 BioGRID 记录来源未逐一核实（可能含 MIM 大筛）",
+    "HD-ZIP3 零记录=对照污染量化样本（非确证阴性）——预登记双解释",
+    "TCP 家族 6 基因覆盖 r116 缓存内全部（AT1G53230=TCP3/AT1G67260=TCP1/AT1G30210=TCP24/AT1G69690=TCP15/AT3G15030=TCP4/AT5G08070=TCP17）"
+  ]
+}

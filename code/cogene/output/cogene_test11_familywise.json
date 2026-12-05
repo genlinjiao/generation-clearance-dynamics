@@ -1,0 +1,130 @@
+{
+ "tcp_within": [
+  {
+   "pair": "AT1G30210×AT1G53230",
+   "group": "interacting",
+   "n": 62,
+   "obs_kapc": 0.2744
+  },
+  {
+   "pair": "AT1G30210×AT1G67260",
+   "group": "control",
+   "n": 98,
+   "obs_kapc": 0.2593
+  },
+  {
+   "pair": "AT1G30210×AT1G69690",
+   "group": "control",
+   "n": 42,
+   "obs_kapc": 0.3435
+  },
+  {
+   "pair": "AT1G30210×AT3G15030",
+   "group": "interacting",
+   "n": 63,
+   "obs_kapc": 0.2816
+  },
+  {
+   "pair": "AT1G30210×AT5G08070",
+   "group": "interacting",
+   "n": 71,
+   "obs_kapc": 0.2826
+  },
+  {
+   "pair": "AT1G53230×AT1G67260",
+   "group": "control",
+   "n": 62,
+   "obs_kapc": 0.2895
+  },
+  {
+   "pair": "AT1G53230×AT1G69690",
+   "group": "control",
+   "n": 36,
+   "obs_kapc": 0.337
+  },
+  {
+   "pair": "AT1G53230×AT3G15030",
+   "group": "interacting",
+   "n": 64,
+   "obs_kapc": 0.8493
+  },
+  {
+   "pair": "AT1G53230×AT5G08070",
+   "group": "interacting",
+   "n": 64,
+   "obs_kapc": 0.3022
+  },
+  {
+   "pair": "AT1G67260×AT1G69690",
+   "group": "control",
+   "n": 39,
+   "obs_kapc": 0.3586
+  },
+  {
+   "pair": "AT1G67260×AT3G15030",
+   "group": "control",
+   "n": 62,
+   "obs_kapc": 0.2899
+  },
+  {
+   "pair": "AT1G67260×AT5G08070",
+   "group": "control",
+   "n": 69,
+   "obs_kapc": 0.296
+  },
+  {
+   "pair": "AT1G69690×AT3G15030",
+   "group": "control",
+   "n": 37,
+   "obs_kapc": 0.3304
+  },
+  {
+   "pair": "AT1G69690×AT5G08070",
+   "group": "control",
+   "n": 41,
+   "obs_kapc": 0.3715
+  },
+  {
+   "pair": "AT3G15030×AT5G08070",
+   "group": "interacting",
+   "n": 65,
+   "obs_kapc": 0.2831
+  }
+ ],
+ "hdzip3": [
+  {
+   "pair": "AT1G30490×AT2G34710",
+   "n": 0,
+   "obs_kapc": null
+  },
+  {
+   "pair": "AT1G30490×AT4G32880",
+   "n": 0,
+   "obs_kapc": null
+  },
+  {
+   "pair": "AT1G30490×AT5G60690",
+   "n": 0,
+   "obs_kapc": null
+  },
+  {
+   "pair": "AT2G34710×AT4G32880",
+   "n": 26,
+   "obs_kapc": 0.5214
+  },
+  {
+   "pair": "AT2G34710×AT5G60690",
+   "n": 34,
+   "obs_kapc": 0.2601
+  },
+  {
+   "pair": "AT4G32880×AT5G60690",
+   "n": 41,
+   "obs_kapc": 0.2482
+  }
+ ],
+ "tcp_J1": "1/6",
+ "tcp_J2_p": 0.8881,
+ "verdict": "TCP-REFUTED + HDZIP3-LEAK-QUANTIFIED",
+ "verdict_note": "TCP 家族内：互作对 K-APC（如 TCP4×TCP17 0.2831）不高于零记录对（对照中位 0.3304，J2 p=0.8881）——判据框架在 TCP 家族失效。HD-ZIP3 漏录量化：PHB×REV n=26 APC=0.5214 全场最高（文献已知 HD-ZIP III 二聚化但 BioGRID 无记录）——漏录真互作对的 APC 可超过已录互作。综合 test7b ETT 反例：K 区 APC 与「BioGRID 是否记录」无必然对应——APC 测的是序列共变（现时+祖先残留），互作目录只是人类知识的采样。判据适用域终态：MADS SUPPORT（r60+r116 双版本）、TCP REFUTE、Aux/IAA-ARF 对照污染、HD-ZIP3 漏录量化——家族分层是唯一正确的判读形态。"
+}
