@@ -1,0 +1,47 @@
+{
+  "test_no": 202,
+  "genus": "Sauropus",
+  "family": "EUPHORBIACEAE (capsule chain 6th genus in family — intra-family chain continuation)",
+  "lineage": "族2检202 真盲评第202属 Sauropus 守宫木属——大戟科 capsule 链第6属（科内链续写：检37/80/138/156/201 后）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 15,
+    "capsule_explicit": "11/15 (73% 中档显式率——低于链内先例满格档如实标注)",
+    "habit_precheck": "shrub 11/15 单态（判定池 shrub 3 可判——灌木主态宪章化候选）",
+    "shape_precheck_full": {"ovate": 8, "oblong": 4, "obovate": 1, "orbicular": 1, "rhombic": 1},
+    "shape_pool_precheck": {"ovate": 3, "oblong": 1, "rhombic": 1},
+    "shape_pool_states": 3,
+    "height_judgeable": 2,
+    "leaf_judgeable": 13,
+    "tree_pool": 7,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 h 1<8 连续拟合双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（大戟科蒴果共衍征——科内第6属）",
+    "habit": "灌木单态宪章化（守宫木属灌木属——shrub 主态宪章先例检138/156 同科）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 ovate/oblong/rhombic 预期）",
+    "logL": "悬置预期（判定池 n<8）",
+    "logH": "悬置预期（判定池 n<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%——73% 中档显式率如实标注（低于先例满格档，判定池内纯态即可判宪章）",
+    "habit": "灌木单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章（capsule 优先 drupe 次之）。",
+    "habit": "Mk1 离散：判定池 shrub 可判宪章化双集命中（检138/156 同科先例）；判定池可判数如实标注。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 rhombic/orbicular）；n=7 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n<8 悬置预登记。",
+    "logH": "同 logL。"
+  },
+  "risks_registered": [
+    "上树池 7 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "capsule 73% 显式率中档（4 缺省）——判定池内纯态即可判宪章（缺省容差）",
+    "判定池 leaf_shape 3 态含 rhombic（菱形词检60 词表命中）——q 弱样本风险预登记",
+    "同科同 PDF EUPHORBIACEAE.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}
