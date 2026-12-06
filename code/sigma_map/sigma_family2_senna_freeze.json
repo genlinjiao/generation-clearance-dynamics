@@ -1,0 +1,47 @@
+{
+  "test_no": 214,
+  "genus": "Senna",
+  "family": "FABACEAE (legume chain 9th genus — intra-family chain continuation)",
+  "lineage": "族2检214 真盲评第214属 Senna 决明属——豆科 legume 链第9属（科内对照链第九属）+判定力强样本（上树12）+legume 100% 满格+判定池logH n=9连续拟合恢复",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 15,
+    "legume_explicit": "15/15 = 100% 满格（纪录级）",
+    "habit_precheck": "3 态 shrub 10/tree 2/herb 3（判定池 shrub 7/herb 3/tree 2 dom=0.58——3 态剧目候选检209 口径）",
+    "shape_precheck_full": {"oblong": 1},
+    "shape_pool_precheck": {},
+    "shape_pool_states": 0,
+    "height_judgeable": 11,
+    "leaf_judgeable": 0,
+    "tree_pool": 12,
+    "pool_note": "判定力强样本上树12；判定池 logH n=9≥8 连续拟合恢复可判、logL n=0<8 悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第9属）",
+    "habit": "3 态或以上剧目（判定池 shrub/herb/tree 3 态——状态数下界）",
+    "leaf_shape": "悬置预期（判定池 0 可判——决明属叶描述格式差异如实）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "剧目（BM 或 OU——判定池 n=9）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.58 均匀候选检209 口径）",
+    "leaf_shape": "悬置预期",
+    "logL": "悬置预期",
+    "logH": "BM 或 OU 剧目（n=9）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 2-3 态剧目带内（dom≤0.7）双分支判定（检209 口径）。",
+    "leaf_shape": "判定池 0 可判→悬置（决明属叶描述格式差异如实——数据格式真相非提取缺陷）。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "连续性状 BM/OU/λ 三模型 AIC（检15 口径），n=9。"
+  },
+  "risks_registered": [
+    "判定池 logH n=9 连续拟合为本次判定力核心读数；logL n=0<8 悬置预登记兑现",
+    "判定池 habit 3 态 dom=0.58——均匀三态剧目候选（检127/209 先例链第三低）",
+    "leaf_shape 判定池 0 可判——种级描述格式差异如实（非提取缺陷）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

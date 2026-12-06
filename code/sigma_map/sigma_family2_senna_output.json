@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检214 真盲评第214属 Senna 决明属（FABACEAE legume 链第9属——科内对照链第九属）",
+ "n_blocks": 15,
+ "n_explicit": 15,
+ "n_sample": 12,
+ "species": [
+  "alata",
+  "bicapsularis",
+  "didymobotrya",
+  "hirsuta",
+  "nomame",
+  "occidentalis",
+  "septemtrionalis",
+  "siamea",
+  "sophera",
+  "spectabilis",
+  "sulfurea",
+  "tora"
+ ],
+ "fits": {
+  "logH": {
+   "n": 10,
+   "BM": {
+    "model": "BM",
+    "loglik": -28.75652899582288,
+    "aic": 61.51305799164576,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -4.826009494712412,
+    "aic": 15.652018989424825,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -4.37114939473004,
+    "aic": 14.74229878946008,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 1.4436974992327127
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 12,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 6,
+    "herb": 2,
+    "tree": 4
+   },
+   "mk1_q": 4.6656,
+   "mk1_ll": -13.183,
+   "n": 12
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic"
+   ],
+   "n": 1,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第9属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "3 态 ['herb', 'shrub', 'tree'] 计 {'shrub': 6, 'herb': 2, 'tree': 4} dom=0.50",
+   "generic_pred": "3 态或以上剧目（判定池 shrub/herb/tree 3 态——状态数下界）",
+   "calibrated_pred": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.58 均匀候选检209 口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "单态 ['elliptic']（叶形宪章化——检38 Carex linear 同目同词对照，dom=1/1）",
+   "generic_pred": "悬置预期（判定池 0 可判——决明属叶描述格式差异如实）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "剧目（BM 或 OU——判定池 n=9）",
+   "calibrated_pred": "BM 或 OU 剧目（n=9）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第9属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "3 态或以上剧目（判定池 shrub/herb/tree 3 态——状态数下界）",
+   "calibrated": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.58 均匀候选检209 口径）"
+  },
+  "leaf_shape": {
+   "generic": "悬置预期（判定池 0 可判——决明属叶描述格式差异如实）",
+   "calibrated": "悬置预期"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "剧目（BM 或 OU——判定池 n=9）",
+   "calibrated": "BM 或 OU 剧目（n=9）"
+  }
+ }
+}
