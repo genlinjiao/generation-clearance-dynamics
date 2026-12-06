@@ -1,0 +1,47 @@
+{
+  "test_no": 212,
+  "genus": "Dalbergia",
+  "family": "FABACEAE (legume chain 7th genus — intra-family chain continuation)",
+  "lineage": "族2检212 真盲评第212属 Dalbergia 黄檀属——豆科 legume 链第7属（科内对照链第七属）+判定力强样本（上树16）+legume 100% 满格",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 29,
+    "legume_explicit": "29/29 = 100% 满格（纪录级）",
+    "habit_precheck": "两态 tree 14/shrub 6（判定池 tree 9/shrub 3 dom=0.75——generic 状态数下界命中+calibrated 双分支（宪章化 0.8 门槛与剧目 0.7 带内）都不过——分歧点 generic 胜候选检210 同款）",
+    "shape_precheck_full": {"ovate": 7, "oblong": 4, "elliptic": 2, "obovate": 2, "linear": 1, "rhombic": 1},
+    "shape_pool_precheck": {"ovate": 3, "oblong": 2, "obovate": 2, "rhombic": 1},
+    "shape_pool_states": 4,
+    "height_judgeable": 12,
+    "leaf_judgeable": 6,
+    "tree_pool": 16,
+    "pool_note": "判定力强样本上树16；判定池 logL n=3<8 悬置、logH n=7<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第7属）",
+    "habit": "两态或以上剧目（黄檀属乔木灌木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 4 态 ovate/oblong/obovate/rhombic 预期）",
+    "logL": "悬置预期（判定池 n=3<8）",
+    "logH": "悬置预期（判定池 n=7<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "tree 主导宪章化（dom≥0.8）或 2-3 态剧目带内（dom≤0.7）——dom=0.75 双分支都不过预期 calibrated 失配（分歧点 generic 胜检210 同款）",
+    "leaf_shape": "3-6 态带内（判定池 4 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8）与剧目带内（dom≤0.7）双分支判定（检209 口径）——dom=0.75 落入双分支之间的灰区为 calibrated 失配预期。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 rhombic——黄檀属叶形预检词）；n=16 池判定力强；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=3<8 悬置预登记。",
+    "logH": "判定池 n=7<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=3/logH n=7 双悬置预登记兑现",
+    "判定池 habit dom=0.75 双分支灰区——generic 胜分歧点候选（预检兑现预期检210 同款）",
+    "判定池 leaf_shape 4 态含 rhombic——q 拟合风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}
