@@ -1,0 +1,47 @@
+{
+  "test_no": 208,
+  "genus": "Caragana",
+  "family": "FABACEAE (legume chain 3rd genus — intra-family chain continuation)",
+  "lineage": "族2检208 真盲评第208属 Caragana 锦鸡儿属——豆科 legume 链第3属（检104 Astragalus/检207 Oxytropis 后科内对照链第三属）+判定力强样本（上树22）+legume 100% 满格+shrub 66/66 全满格（灌木主态宪章化最强样本检49 同格）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 66,
+    "legume_explicit": "66/66 = 100% 满格（纪录级）",
+    "habit_precheck": "shrub 66/66 全满格单态（灌木主态宪章化最强样本——检49 Cotoneaster 59/59 纯态同格）",
+    "shape_precheck_full": {"obovate": 30, "oblong": 11, "linear": 9, "elliptic": 8, "lanceolate": 4, "ovate": 1},
+    "shape_pool_precheck": {"obovate": 9, "oblong": 4, "linear": 4, "elliptic": 3, "lanceolate": 1},
+    "shape_pool_states": 5,
+    "height_judgeable": 4,
+    "leaf_judgeable": 5,
+    "tree_pool": 22,
+    "pool_note": "判定力强样本上树22；判定池 logH n=4<8 悬置、logL n=2<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第3属）",
+    "habit": "灌木单态宪章化（锦鸡儿属全灌木 66/66）",
+    "leaf_shape": "3 态或以上剧目（判定池 5 态 obovate/oblong/linear/elliptic/lanceolate 预期）",
+    "logL": "悬置预期（判定池 n=2<8）",
+    "logH": "悬置预期（判定池 n=4<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "灌木单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 5 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：shrub 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=22 池判定力强；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=2<8 悬置预登记。",
+    "logH": "判定池 n=4<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=2/logH n=4 双悬置预登记兑现",
+    "判定池 leaf_shape 5 态带内——若 Mk q<5 则剧目失配（预检 states 5 但 q 未算）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）",
+    "66 块中属切块——subg/sect 标题混排风险（切块纪律已有过滤）"
+  ]
+}
