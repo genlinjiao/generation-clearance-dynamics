@@ -1,0 +1,47 @@
+{
+  "test_no": 207,
+  "genus": "Oxytropis",
+  "family": "FABACEAE (legume chain 2nd genus — intra-family counterpart to Astragalus)",
+  "lineage": "族2检207 真盲评第207属 Oxytropis 棘豆属——豆科荚果链第2属（检104 Astragalus 后科内对照链第二属）+判定力最强样本（上树23+判定池logH n=22连续拟合恢复）+legume 100% 满格",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 135,
+    "legume_explicit": "135/135 = 100% 满格（纪录级）",
+    "habit_precheck": "herb 131/135 单态（判定池 herb 21/21 全满格——草本主态宪章化最强样本）",
+    "shape_precheck_full": {"ovate": 40, "oblong": 34, "lanceolate": 24, "linear": 19, "elliptic": 15},
+    "shape_pool_precheck": {"linear": 8, "lanceolate": 5, "oblong": 5, "ovate": 3, "elliptic": 2},
+    "shape_pool_states": 5,
+    "height_judgeable": 121,
+    "leaf_judgeable": 12,
+    "tree_pool": 23,
+    "pool_note": "上树 23 判定力最强样本；判定池 logH n=22≥8 连续拟合恢复可判、logL n=5<8 悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第2属）",
+    "habit": "草本单态宪章化（棘豆属全草本 131/135）",
+    "leaf_shape": "3 态或以上剧目（判定池 5 态 linear/lanceolate/oblong/ovate/elliptic 预期）",
+    "logL": "悬置预期（判定池 n=5<8）",
+    "logH": "剧目（BM 或 OU——判定池 n=22）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 5 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "BM 或 OU 剧目（n=22）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径——羽状复叶 leaflets blade 优先）；n=23 池判定力强；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=5<8 悬置预登记。",
+    "logH": "连续性状 BM/OU/λ 三模型 AIC（检15 口径），n=22。"
+  },
+  "risks_registered": [
+    "判定池 logL n=5<8 悬置预登记；logH n=22 为本次判定力核心读数",
+    "判定池 leaf_shape 5 态带内——若 Mk q<5 则剧目失配（预检 states 5 但 q 未算）",
+    "Oxytropis 与 Astragalus 近缘属（同族黄芪族——属边界形态清晰：龙骨瓣顶端具喙）风险低",
+    "135 块大属切块——subg/sect 标题混排风险（切块纪律已有 basionym/synonym 过滤）"
+  ]
+}
