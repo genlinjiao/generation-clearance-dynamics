@@ -1,0 +1,45 @@
+{
+  "test_no": 209,
+  "genus": "Lespedeza",
+  "family": "FABACEAE (legume chain 4th genus — intra-family chain continuation)",
+  "lineage": "族2检209 真盲评第209属 Lespedeza 胡枝子属——豆科 legume 链第4属（科内对照链第四属）+生活型三态均匀剧目候选（herb 11/subshrub 4/shrub 7 主导份额 0.5 系列低位检127 苎麻属同款）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 25,
+    "legume_explicit": "24/25 (96%)",
+    "habit_precheck": "3 态 herb 13/subshrub 5/shrub 7（判定池 herb 11/subshrub 4/shrub 7 主导份额 0.5——均匀三态剧目候选，检127 苎麻属主导份额 0.35 系列最低后第二低）",
+    "shape_precheck": "0 可判（FOC 胡枝子属种级描述高度简略——叶形细节在属级不在种级，数据格式真相非提取缺陷：样例块仅 'Shrubs or perennial herbs. Lateral calyx lobes...'）",
+    "height_judgeable": 5,
+    "leaf_judgeable": 0,
+    "tree_pool": 22,
+    "pool_note": "判定力强样本上树22；判定池 logL 0<8 悬置、logH 5<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第4属）",
+    "habit": "3 态或以上剧目（判定池 3 态 herb/subshrub/shrub 均匀分布预期）",
+    "leaf_shape": "悬置预期（种级描述不含叶形——数据格式真相）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=5<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "2-3 态剧目带内（dom≤0.7 剧目分支）",
+    "leaf_shape": "悬置预期",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：3 态 herb/subshrub/shrub 剧目判定——generic 状态数下界（≥2 态）；calibrated 2-3 态带内且 dom≤0.7 剧目分支（均匀三态候选检127 苎麻属口径）。",
+    "leaf_shape": "判定池 0 可判→悬置（种级描述简略属间差异如实——数据格式真相非提取缺陷）。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=5<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=5 双悬置预登记兑现",
+    "leaf_shape 0 可判——种级描述简略（属间描述详略差异如实入账，非提取缺陷）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）",
+    "FOC 胡枝子属种级块较短（<800 字符）——块过滤 200 字符下限可能截尾少量块（显式池 24/25 实测正常）"
+  ]
+}
