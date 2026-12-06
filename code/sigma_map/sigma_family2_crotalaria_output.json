@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检211 真盲评第211属 Crotalaria 猪屎豆属（FABACEAE legume 链第6属——科内对照链第六属）",
+ "n_blocks": 42,
+ "n_explicit": 42,
+ "n_sample": 16,
+ "species": [
+  "acicularis",
+  "assamica",
+  "chinensis",
+  "incana",
+  "juncea",
+  "lanceolata",
+  "medicaginea",
+  "micans",
+  "ochroleuca",
+  "pallida",
+  "retusa",
+  "sessiliflora",
+  "spectabilis",
+  "trichotoma",
+  "uncinella",
+  "verrucosa"
+ ],
+ "fits": {
+  "logH": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": 4.650809763090532,
+    "aic": -5.301619526181064,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 5.093065205488772,
+    "aic": -4.186130410977544,
+    "k": 3,
+    "alpha": 2.5118864315095824
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.808165150525099,
+    "aic": -3.6163303010501977,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 2.5118864315095824,
+   "lambda_hat": 0.0,
+   "range_dex": 0.44715803134221926
+  },
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": -1.4802141039986658,
+    "aic": 6.960428207997332,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.43984594258554566,
+    "aic": 6.879691885171091,
+    "k": 3,
+    "alpha": 3.1622776601683795
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.5688412252411386,
+    "aic": 7.137682450482277,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 3.1622776601683795,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6989700043360189
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 16,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub"
+   ],
+   "counts": {
+    "herb": 15,
+    "shrub": 1
+   },
+   "mk1_q": 9.554,
+   "mk1_ll": -11.09,
+   "n": 16
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "oblong": 4,
+    "elliptic": 6,
+    "lanceolate": 1,
+    "linear": 3,
+    "obovate": 1,
+    "ovate": 1
+   },
+   "mk1_q": 9.4833,
+   "mk1_ll": -28.668,
+   "n": 16
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第6属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['herb', 'shrub'] 计 {'herb': 15, 'shrub': 1} dom=0.94",
+   "generic_pred": "草本单态宪章化（猪屎豆属全草本 41/42）",
+   "calibrated_pred": "草本单态宪章化（dom≥0.8 且例外≤4）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=9.4833（6 态 ['elliptic', 'lanceolate', 'linear', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 6 态带内上限候选）",
+   "calibrated_pred": "3-6 态带内（判定池 6 态带内上限候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目（BM 或 OU——判定池 n=11）",
+   "calibrated_pred": "BM 或 OU 剧目（n=11）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "悬置预期（判定池 n=7<8）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第6属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "草本单态宪章化（猪屎豆属全草本 41/42）",
+   "calibrated": "草本单态宪章化（dom≥0.8 且例外≤4）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 6 态带内上限候选）",
+   "calibrated": "3-6 态带内（判定池 6 态带内上限候选）"
+  },
+  "logL": {
+   "generic": "剧目（BM 或 OU——判定池 n=11）",
+   "calibrated": "BM 或 OU 剧目（n=11）"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=7<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
