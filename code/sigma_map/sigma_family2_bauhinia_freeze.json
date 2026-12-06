@@ -1,0 +1,47 @@
+{
+  "test_no": 213,
+  "genus": "Bauhinia",
+  "family": "FABACEAE (legume chain 8th genus — intra-family chain continuation)",
+  "lineage": "族2检213 真盲评第213属 Bauhinia 羊蹄甲属——豆科 legume 链第8属（科内对照链第八属）+liana 攀援态首次入生活型谱判定（检170 Hoya 附生态先例链第二类生态态）+logL n=9连续拟合恢复",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 19,
+    "legume_explicit": "18/19 (94%)",
+    "habit_precheck": "3 态 liana 11/shrub 6/tree 2（判定池 liana 3/shrub 4/tree 2 dom=4/9=0.44 均匀——3 态剧目候选含 liana 生态态首例）",
+    "shape_precheck_full": {"ovate": 12, "cordate": 4, "orbicular": 1},
+    "shape_pool_precheck": {"ovate": 4, "cordate": 3, "orbicular": 1},
+    "shape_pool_states": 3,
+    "height_judgeable": 1,
+    "leaf_judgeable": 18,
+    "tree_pool": 9,
+    "pool_note": "判定力样本上树9；判定池 logL n=9≥8 连续拟合恢复可判、logH n=1<8 悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第8属）",
+    "habit": "3 态或以上剧目（判定池 liana/shrub/tree 3 态含攀援生态态——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 ovate/cordate/orbicular 预期）",
+    "logL": "剧目（BM 或 OU——判定池 n=9）",
+    "logH": "悬置预期（判定池 n=1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.44 均匀候选检209 口径）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内候选）",
+    "logL": "BM 或 OU 剧目（n=9）",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 2-3 态剧目带内（dom≤0.7）双分支判定（检209 口径）——liana 词族（lianas?|woody vines?|climbing）首次入生活型提取（检170 附生态先例链第二类生态态）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 cordate/orbicular——羊蹄甲属叶形预检词，羊蹄甲属特征双裂叶 ovate 主导口径如实）；n=9 池判定力样本；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "连续性状 BM/OU/λ 三模型 AIC（检15 口径），n=9。",
+    "logH": "判定池 n=1<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=9 连续拟合为本次判定力核心读数；logH n=1<8 悬置预登记兑现",
+    "判定池 habit 3 态含 liana——生态态入谱候选（liana 攀援态与检170 epiphytic 附生态同属生态态类）",
+    "判定池 leaf_shape 3 态含 cordate/orbicular——羊蹄甲属特征双裂叶描述的形状词风险预登记（bilobed 不在词表，ovate 主导如实）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

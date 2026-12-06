@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检213 真盲评第213属 Bauhinia 羊蹄甲属（FABACEAE legume 链第8属——科内对照链第八属）",
+ "n_blocks": 46,
+ "n_explicit": 46,
+ "n_sample": 15,
+ "species": [
+  "apertilobata",
+  "brachycarpa",
+  "championii",
+  "corymbosa",
+  "glauca",
+  "nervosa",
+  "ornata",
+  "purpurea",
+  "racemosa",
+  "scandens",
+  "tomentosa",
+  "touranensis",
+  "variegata",
+  "viridescens",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 1,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": 4.093446346024347,
+    "aic": -4.186892692048694,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.236366217254853,
+    "aic": -8.472732434509705,
+    "k": 3,
+    "alpha": 7.943282347242821
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.966962440155344,
+    "aic": -7.933924880310688,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 7.943282347242821,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5563025007672872
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 15,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 2,
+    "tree": 4
+   },
+   "mk1_q": 18.9344,
+   "mk1_ll": -4.159,
+   "n": 6
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "elliptic",
+    "orbicular",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 5,
+    "cordate": 6,
+    "orbicular": 1,
+    "elliptic": 1
+   },
+   "mk1_q": 12.2295,
+   "mk1_ll": -18.022,
+   "n": 13
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第8属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 2, 'tree': 4} dom=0.67",
+   "generic_pred": "3 态或以上剧目（判定池 liana/shrub/tree 3 态含攀援生态态——状态数下界）",
+   "calibrated_pred": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.44 均匀候选检209 口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.2295（4 态 ['cordate', 'elliptic', 'orbicular', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 3 态 ovate/cordate/orbicular 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 3 态带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=7.94）",
+   "generic_pred": "剧目（BM 或 OU——判定池 n=9）",
+   "calibrated_pred": "BM 或 OU 剧目（n=9）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第8属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "3 态或以上剧目（判定池 liana/shrub/tree 3 态含攀援生态态——状态数下界）",
+   "calibrated": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.44 均匀候选检209 口径）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 3 态 ovate/cordate/orbicular 预期）",
+   "calibrated": "3-6 态带内（判定池 3 态带内候选）"
+  },
+  "logL": {
+   "generic": "剧目（BM 或 OU——判定池 n=9）",
+   "calibrated": "BM 或 OU 剧目（n=9）"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=1<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
