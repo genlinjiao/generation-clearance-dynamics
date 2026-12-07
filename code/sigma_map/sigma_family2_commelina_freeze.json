@@ -1,0 +1,47 @@
+{
+  "test_no": 221,
+  "genus": "Commelina",
+  "family": "COMMELINACEAE (first genus of family — capsule chain new family, 11th family in capsule cross-family list)",
+  "lineage": "族2检221 真盲评第221属 Commelina 鸭跖草属——鸭跖草科首属跨科验证（capsule 链新科第 11 科）+capsule 100% 满格+herb 8/8 全满格+判定池叶形两态窄谱候选",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 8,
+    "capsule_explicit": "8/8 = 100% 满格（纪录级）",
+    "habit_precheck": "herb 8/8 全满格单态（草本主态宪章化最强样本之一）",
+    "shape_precheck_full": {"lanceolate": 5, "ovate": 2, "elliptic": 1},
+    "shape_pool_precheck": {"lanceolate": 3, "ovate": 1},
+    "shape_pool_states": 2,
+    "height_judgeable": 0,
+    "leaf_judgeable": 7,
+    "tree_pool": 4,
+    "pool_note": "判定门之下弱档 Mk 照判先例链（检190 1池先例）；判定池 logL n=4<8 悬置、logH n=0<8 悬置——双悬置预期（鸭跖草科草本无 cm tall 惯例缺失）"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（鸭跖草科蒴果共衍征——capsule 链新科第 11 科）",
+    "habit": "草本单态宪章化（鸭跖草属全草本 8/8）",
+    "leaf_shape": "3 态或以上剧目（预检全谱 3 态 lanceolate/ovate/elliptic——判定池两态收窄为失配预期真实窄谱候选）",
+    "logL": "悬置预期（判定池 n=4<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内——判定池两态收窄则双集失配（真实窄谱第八+例候选检179/181/186/191/195/198/203 先例）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=4 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6；判定池两态收窄为失配预期。",
+    "logL": "判定池 n=4<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（鸭跖草科草本无 cm tall 惯例）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=4/logH n=0 双悬置预登记兑现（鸭跖草科高度描述缺失）",
+    "判定池 habit herb 全满格——草本主态宪章化候选（检202 口径）",
+    "判定池 leaf_shape 两态收窄——真实窄谱候选（预检全谱 3 态 vs 判定池预期 2 态）",
+    "同科异属换装——PDF COMMELINACEAE.published.pdf 新科首属（无同 PDF 先例）"
+  ]
+}
