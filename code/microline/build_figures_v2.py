@@ -103,16 +103,17 @@ def fig3():
     dec = amp
 
     fig = plt.figure(figsize=(9.2, 3.1))
-    gs = fig.add_gridspec(1, 3, wspace=0.20, left=0.06, right=0.99, top=0.86, bottom=0.18)
+    gs = fig.add_gridspec(1, 3, wspace=0.12, left=0.06, right=0.99, top=0.86, bottom=0.18)
 
     # (a) 放大比
     ax = fig.add_subplot(gs[0, 0])
-    ax.bar(range(len(loops)), ratios, width=0.62,
+    ax.bar(range(len(loops)), ratios, width=0.72,
            color=[ORANGE if r > 1.05 else BLUE for r in ratios], alpha=0.9)
     ax.axhline(1.0, color=INK, lw=0.8, ls="--", alpha=0.7)
     ax.set_xticks(range(len(loops)))
     ax.set_xticklabels(loops, fontsize=9)
     ax.set_ylabel("cascade amplification", fontsize=8.5)
+    ax.set_xlim(-0.6, 3.6)
     ax.set_ylim(0, 1.6)
     for i, r in enumerate(ratios):
         ax.text(i, r + 0.05, "%.2f" % r, ha="center", fontsize=8, color=INK)
