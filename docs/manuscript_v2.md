@@ -8,46 +8,32 @@
 ---
 
 ## Abstract
-
 Mechanistic digital-twin clocks compress each aging clock into a named
-molecular circuit, but existing constructions couple their loops through a
-single backbone — a star topology whose operational standing in this
-paper is stated plainly: the decoupled arm (identical pipelines,
-identical ROS backbone, κ = 0) is the v1 star *re-implemented*, not a
-coupled-star control; the controlled zero-hypothesis topology is the
-no-feedback arm (same budget, acyclic), introduced in the Results
+molecular circuit, but existing constructions couple their loops through
+a single backbone — a star topology that cannot represent the independent
 driver role of innate immunity and glucose metabolism. We extend a
-five-loop ODE family with two additional loops (immune tone **C/I**,
-beta-cell capacity × insulin resistance **G**) and five named coupling
-edges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and
-a SASP–autophagy feedback loop), each verified in isolation by three
-pre-registered channels before entering the network. Integrating the
-seven-loop network, against two controls — the decoupled arm (identical
-pipelines sharing only the ROS backbone: the v1 star) and a no-feedback
-arm (same budget, feedback cycle removed, remaining edges acyclic) —
-yields three behaviors that neither control expresses: cascade
-amplification localized to the feedback pathway (full-network deviations
-exceed nominal single-edge deviations by 4.4–6.6×, a budget-plus-topology
-mixture we decompose; the no-feedback control collapses every deviation
-by 62–100%, tying the excess to the cycle rather than to edge count; on
-an equal-parameter-budget basis the feedback-pathway advantage is mild,
-1.33–1.49×, and concentrated arms win on directly-driven loops), cascade ordering with same-layer self-verification (crossings
-L→C→R→G at 32.8 → 37.5 → 51.5 → 82.2 years; the decoupled baseline
-reproduces every original clock trajectory bitwise at the verified
-endpoints, and the network
-advances the glucose crossing from 95.5 to 82.2 years), and an
-equal-budget control that makes intervention compounding
-**topology-dependent** rather than generic: the five-target stack beats
-the best equal-budget single edge by only 1.33–1.49× on the
-feedback-amplified loops (R, G, L) and *loses* to concentration on the
-directly-driven loops (E 0.84×; C qualitatively — its only input edge is
-starved by any spread, though its precise ratio at κ = 5.4 sits in the
-extrapolation regime disclosed below) — mild, sub-multiplicative, and
-routed by the network's feedback structure. All coupling constants are
-nominal (level-4); the defended claim is architectural — that these three
-behaviors follow from the topology of inflammation–metabolism–proteostasis
-coupling, not from tuned parameters.
-
+five-loop ODE family with two additional loops (immune tone C/I,
+beta-cell capacity × insulin resistance G) and five named coupling edges
+(SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and a
+SASP–autophagy feedback loop), each verified in isolation by three
+pre-registered channels before entering the network. The integrated
+network is compared against two controls run under the identical
+pipeline: the decoupled arm (the v1 star re-implemented: same clocks,
+same ROS backbone, no inter-loop edges) and a no-feedback arm (same
+budget, coupling cycle removed). Three behaviors that neither control
+expresses: (i) cascade amplification localized to the feedback pathway —
+full-network deviations exceed nominal single-edge deviations by
+4.4–6.6×, and the no-feedback control collapses every deviation by
+62–100%; (ii) cascade ordering with same-layer self-verification —
+crossings run L→C→R→G at 32.8 → 37.5 → 51.5 → 82.2 years, the decoupled
+baseline is bitwise-identical to the original clocks at the verified
+endpoints, and the network advances the glucose crossing from 95.5 to
+82.2 years; and (iii) topology-dependent intervention compounding — on
+an equal-parameter-budget basis the feedback-amplified loops gain only
+1.33–1.49× over concentration while directly-driven loops lose to it.
+All coupling constants are nominal (level-4); the defended claim is
+architectural: these behaviors follow from the topology of
+inflammation–metabolism–proteostasis coupling, not from tuned parameters.
 ## Introduction
 
 The predecessor to this work (v1) built five tissue-typed mechanistic ODE
@@ -101,7 +87,7 @@ Our claims, in decreasing order of strength:
 
 1. **Per-edge verification** (independent runs, three channels each):
    all five edges pass amplification / temporal / transduction channels
-   under nominal coupling constants (Table 1).
+   under nominal coupling constants (Fig 2).
 2. **Cascade amplification** (architecture-level, literature-anchored
    direction, equal-budget basis): the five-edge allocation moves the
    feedback-pathway loops 1.33–1.49× further than the best single-edge
@@ -138,6 +124,11 @@ that the network topology, not any single tuned constant, produces these
 three behaviors.
 
 ## The seven-loop family and its five edges
+
+The network's loops, its five coupling edges, and the ROS backbone are
+shown in Fig 1.
+
+![Figure 1](figures_v2/fig1_network.png)
 
 ### The immune loop (I)
 
@@ -206,8 +197,10 @@ transduction) before entering the network simulation:
    rapamycin: L80 → 0.534) collapses the gain, which is the channel-C
    verification.
 
-Table 1 summarizes the five edges; every cell of the channel matrix is a
-PASS (Fig 2).
+The five edges are summarized in the channel matrix of Fig 2; every
+cell is a PASS.
+
+![Figure 2](figures_v2/fig2_edge_matrix.png)
 
 ### What the edges are not
 
@@ -395,6 +388,9 @@ budget more effective. On the two directly-driven loops the combo arm
 sensitivity map rather than as a readable endpoint), E 0.113 vs 0.135
 for all-budget-on-C→E (0.84×) — because
 spreading the budget starves the one edge that acts on those loops.
+
+![Figure 4](figures_v2/fig4_equal_budget.png)
+
 Both effects are mild (≤ 1.5×, sub-multiplicative); nothing here
 rehabilitates the earlier "synergy ratios", which compared combo against
 un-scaled singles and were an artefact of that design, exactly as the
@@ -598,6 +594,8 @@ so C's pacing dependence is propagated through the coupling graph and
 absorbed before the ratios are compared. The orderings and the topology
 attribution are stable across the refinement.
 
+![Figure 3](figures_v2/fig3_network_channels.png)
+
 ## References
 
 [1] Nielsen MB et al. (2013) Tumour necrosis factor-alpha infusion produced
@@ -626,3 +624,49 @@ Genome Biology 14:R115. (v1 ref, DOI 10.1186/gb-2013-14-10-r115.)
 *Note: refs [1]–[8] verified against PubMed ESummary on 2026-12-07;
 refs [9]–[12] carried over from the v1 manuscript where they were
 verified previously. `[10]`/`[11]` short forms to be expanded at M6.*
+
+## Author contributions
+
+G.J. designed the study, formulated all seven loop models and the five
+coupling edges, wrote the simulation and verification code, ran all
+experiments, and wrote the manuscript.
+
+## Competing interests
+
+The author declares no competing interests.
+
+## Data and code availability
+
+All seven loop implementations (proteostasis, epigenetic, mitochondrial
+QC, aging-senescence ratio, telomere, immune, metabolic), the coupling
+edge pipelines, and the segmented network co-simulator are deposited
+with the manuscript, together with the per-channel verification outputs
+(one JSON artifact per channel run) and the figure-generation scripts.
+The pipeline is deterministic and byte-reproducible; the κ = 0 fidelity
+channel re-verifies the integrator against the original clocks on every
+run.
+
+## Figure legends
+
+**Figure 1. The seven-loop aging network.** Six state-carrying loops
+(immune C/I, metabolic B/R/G, proteostasis L, epigenetic E) driven by an
+exogenous ROS backbone from the mitochondrial-QC clock, with telomere as
+an edge-free downstream readout; the five coupling edges are drawn as
+labelled arrows with their nominal κ values.
+
+**Figure 2. Per-edge verification matrix.** Five edges (rows) × three
+pre-registered channels (amplification, temporal, transduction;
+columns): every cell is a PASS at nominal κ.
+
+**Figure 3. Network behavior at age 80.** (a) Full-network deviation vs
+best single-edge deviation per loop (equal-budget ratio for R/G/L on the
+feedback pathway; E = dual-input convergence). (b) Threshold crossings
+in the decoupled baseline (grey) versus the full network (colored): the
+network advances every crossing. (c) κ = 0 fidelity: the decoupled
+network and the original clocks are bitwise identical at the checked
+endpoints.
+
+**Figure 4. Equal-budget control.** For each loop, the five-edge combo
+deviation (blue) against the best single-edge deviation at equal total
+budget κ = 5.4 (orange, log scale). Feedback-pathway loops (R, G, L)
+favor spreading; directly-driven loops (C, E) favor concentration.
