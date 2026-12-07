@@ -1,0 +1,50 @@
+{
+ "natural": {
+  "G_30": 86.2,
+  "G_80": 96.7,
+  "B_30": 0.941,
+  "B_80": 0.81,
+  "R_30": 0.225,
+  "R_80": 0.238,
+  "cross_preDiabetic_100": 95.25,
+  "G_slope_40_70_mgdL_yr": 0.206
+ },
+ "intervened": {
+  "G_80": 95.1,
+  "cross_preDiabetic_100": null
+ },
+ "channels": {
+  "A_discrimination": "PASS",
+  "B_rate_spectrum": "PASS",
+  "C_intervention": "PASS"
+ },
+ "readings": {
+  "dG_30_80": 10.5,
+  "slope_mgdL_yr": 0.206,
+  "delay_preDiabetic_yr": null
+ },
+ "literature_anchors": [
+  {
+   "pmid": "11103847",
+   "note": "Ryan 2000 Sports Med: insulin resistance rises with aging; diet/exercise improve"
+  },
+  {
+   "pmid": "37306399",
+   "note": "Malin 2023: beta-cell function young vs old; role of exercise"
+  },
+  {
+   "pmid": null,
+   "note": "ADA thresholds 100/126 mg/dL (clinical convention)"
+  },
+  {
+   "pmid": null,
+   "note": "fasting glucose +1-2 mg/dL/decade healthy aging (nominal, PMID to refine)"
+  }
+ ],
+ "sensitivity_scan": {
+  "grid": "k_b x k_ir = {0.0015,0.0022,0.0030} x {0.0035,0.0045,0.0055}",
+  "A_pass": "6/9 (dG>=10)",
+  "B_pass": "6/9 (slope 0.05-0.25)",
+  "note": "dt-substep bug fixed (0.25y outer x 5x0.05y inner); gamma=1.4 power-law denominator; verdict smooth"
+ }
+}
