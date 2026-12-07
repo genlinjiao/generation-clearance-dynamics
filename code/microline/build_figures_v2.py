@@ -68,15 +68,15 @@ def fig2():
          "loop gain C80 = %.2f" % E2["ip_feedback_loop"]["loop_gain_C80"]),
     ]
     n = len(edges)
-    fig, ax = plt.subplots(figsize=(7.6, 3.6))
-    ax.set_xlim(0, 10)
+    fig, ax = plt.subplots(figsize=(8.6, 3.6))
+    ax.set_xlim(0, 12.0)
     ax.set_ylim(-0.5, n - 0.2)
     ax.axis("off")
-    col_x = [6.4, 7.4, 8.4]
+    col_x = [6.0, 7.3, 8.6]   # 列距 1.3 >= 标题半宽和, 防列头重叠
     for j, lab in enumerate(("A amp.", "B temp.", "C transd.")):
         ax.text(col_x[j], n - 0.35, lab, ha="center", va="center",
                 fontsize=8.5, fontweight="bold", color=INK)
-    ax.text(9.35, n - 0.35, "nominal effect", ha="center", va="center",
+    ax.text(9.7, n - 0.35, "nominal effect", ha="left", va="center",
             fontsize=8.5, fontweight="bold", color=INK)
     for i, (name, a, b, c, eff) in enumerate(edges):
         y = n - 1.3 - i
@@ -84,9 +84,9 @@ def fig2():
         for j, ok in enumerate((a, b, c)):
             ax.add_patch(plt.Circle((col_x[j], y), 0.16,
                                     fc=GREEN if ok else RED, ec="none", zorder=3))
-        ax.text(9.35, y, eff, ha="center", va="center", fontsize=8.2, color=INK)
+        ax.text(9.7, y, eff, ha="left", va="center", fontsize=8.2, color=INK)
         if i < n - 1:
-            ax.plot([0.1, 9.95], [y - 0.5, y - 0.5], color=GRID, lw=0.6, zorder=1)
+            ax.plot([0.1, 11.9], [y - 0.5, y - 0.5], color=GRID, lw=0.6, zorder=1)
     _save(fig, "fig2_edge_matrix.png")
 
 
