@@ -95,7 +95,7 @@
 
 ## 图表清单
 
-- Fig 1：网络架构总图（**fig5 终稿已有**，数字徽章+caption 文件就绪）
+- Fig 1：网络架构总图（**fig1_network.png 已有**，沿 v1 管线旧名 fig5 已重命名；caption 文件 fig1_network_caption.txt 就绪；出图脚本 build_fig1_network.py）
 - Fig 2：五边六通道验证汇总（分面条形或矩阵表——待绘）
 - Fig 3：全网联合积分三通道轨迹（级联放大双臂 + 时序交叉点标注——待绘）
 - Fig 4：干预协同条形（五变量 combo/best_single 比值——待绘）

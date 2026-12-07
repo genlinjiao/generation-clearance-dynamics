@@ -55,7 +55,7 @@ def _arc_hits(pt_list, boxes_all, ros_c, ros_r):
     return False
 
 
-def fig5():
+def fig1():
     C = {
         "P": "#4C6EA8", "E": "#5B9B7B", "ASR": "#B08B4C", "M": "#7B5EA0",
         "T": "#4C8F9B", "ROS": "#C2504B", "bg": "#F7F5F0", "ink": "#2B2B2B",
@@ -243,11 +243,11 @@ def fig5():
             fontsize=5.8, color="#2C4A6E", zorder=5)
 
 
-    out = os.path.join(OUT, "fig5_network.png")
+    out = os.path.join(OUT, "fig1_network.png")
     fig.savefig(out, bbox_inches="tight", dpi=300, facecolor=C["bg"])
     plt.close(fig)
-    print("fig5_network written:", out)
+    print("fig1_network written:", out)
 
 
 if __name__ == "__main__":
-    fig5()
+    fig1()
