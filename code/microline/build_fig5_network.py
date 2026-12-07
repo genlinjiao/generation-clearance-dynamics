@@ -153,17 +153,7 @@ def fig5():
         p0 = _fixed_anchor(src, "bottom") if src == "I" else net_anchor(src)
         p1 = _fixed_anchor(dst, "right") if dst in ("G", "P") else net_anchor(dst)
         others = [b for k, b in boxes.items() if k not in (src, dst)]
-        rad_found = None
-        for cand in np.arange(0.30, 1.5, 0.05):
-            for cr in (cand, -cand):
-                pts = _arc3_points(p0, p1, cr)
-                if not _arc_hits(pts[2:-2], others, (cx, cy), 0.52):
-                    rad_found = cr
-                    break
-            if rad_found is not None:
-                break
-        if rad_found is None:
-            rad_found = 0.5
+        rad_found = 0.0   # 直线 (用户指定): rad=0 时贝塞尔控制点=中点, 退化为线性插值
         arc_geo.append(dict(src=src, dst=dst, num=num, col=col,
                             p0=p0, p1=p1, rad=rad_found,
                             pts=_arc3_points(p0, p1, rad_found, n=120)))
@@ -208,7 +198,7 @@ def fig5():
     # 弧线渲染 (第二遍之后统一绘制): arc3 弧线 + 箭头, 在辐条之上框之下
     for g in arc_geo:
         ax.add_patch(FancyArrowPatch(g["p0"], g["p1"],
-                                     connectionstyle=f"arc3,rad={g['rad']}",
+                                     connectionstyle="arc3,rad=0",
                                      arrowstyle="-|>", mutation_scale=11,
                                      color=g["col"], lw=3.2, zorder=4))
 
