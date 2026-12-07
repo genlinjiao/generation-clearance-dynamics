@@ -64,7 +64,7 @@ def fig5():
         "edge": "#B0885C", "loop": "#A04848",
     }
     fig, ax = plt.subplots(figsize=(8.2, 7.0))
-    ax.set_xlim(0, 12.4); ax.set_ylim(1.55, 8.90)
+    ax.set_xlim(0, 12.4); ax.set_ylim(1.30, 8.90)
     ax.axis("off")
     ax.add_patch(plt.Rectangle((0, 0), 12.4, 9.0, fc=C["bg"], ec="none", zorder=-2))
 
@@ -232,13 +232,13 @@ def fig5():
     # 底部两条件: 级联时序 (左) + 干预 (右)
     cl = CROSS.get("L>0.5"); cc = CROSS.get("C>1.3"); cr = CROSS.get("R>0.25")
     seq_txt = f"cascade: L>0.5 @{cl}y -> C>1.3 @{cc}y -> R>0.25 @{cr}y"
-    ax.add_patch(FancyBboxPatch((0.40, 1.90), 5.55, 0.48, boxstyle="round,pad=0.06",
+    ax.add_patch(FancyBboxPatch((0.40, 1.55), 5.55, 0.48, boxstyle="round,pad=0.06",
                                 fc="#FDF3E7", ec=C["loop"], lw=0.9, zorder=4))
-    ax.text(3.18, 2.14, seq_txt, ha="center", va="center",
+    ax.text(3.18, 1.79, seq_txt, ha="center", va="center",
             fontsize=6.2, color=C["loop"], fontweight="bold", zorder=5)
-    ax.add_patch(FancyBboxPatch((6.35, 1.90), 5.65, 0.48, boxstyle="round,pad=0.06",
+    ax.add_patch(FancyBboxPatch((6.35, 1.55), 5.65, 0.48, boxstyle="round,pad=0.06",
                                 fc=C["intv"], ec="#8AA0B8", lw=0.8, zorder=4))
-    ax.text(9.18, 2.14, "interventions: NMN + exercise + rapamycin"
+    ax.text(9.18, 1.79, "interventions: NMN + exercise + rapamycin"
             "+ metformin + thymus regen", ha="center", va="center",
             fontsize=5.8, color="#2C4A6E", zorder=5)
 
