@@ -112,14 +112,17 @@ def fig5():
     ax.text(cx, cy - 0.16, "backbone", ha="center", va="center", fontsize=6.0,
             color="white", zorder=7)
 
-    # ROS 辐条 (中心圆 -> 各框朝心侧锚点)
+    # ROS 辐条 (中心圆 -> 各框; 箭头尖停在绘制框缘外 0.10, 指向框缘不重叠)
+    _PAD = 0.10   # FancyBboxPatch boxstyle pad
     for L in loops:
         bx, by = pos[L["key"]]
         dx, dy = bx - cx, by - cy
         d = np.hypot(dx, dy)
         ux, uy = dx / d, dy / d
         p0 = (cx + ux * 0.55, cy + uy * 0.55)
-        p1 = (bx - ux * (bw / 2 + 0.12), by - uy * (bh / 2 + 0.12))
+        t_hit = min((bw / 2 + _PAD) / max(abs(ux), 1e-6),
+                    (bh / 2 + _PAD) / max(abs(uy), 1e-6))
+        p1 = (bx - ux * (t_hit + 0.10), by - uy * (t_hit + 0.10))
         ax.add_patch(FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=8,
                                      color=L["col"], lw=1.0, alpha=0.75, zorder=3))
 
