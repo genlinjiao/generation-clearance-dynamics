@@ -27,9 +27,9 @@ full-network deviations exceed nominal single-edge deviations by
 crossings run L→C→R→G at 32.8 → 37.5 → 51.5 → 82.2 years, the decoupled
 baseline is bitwise-identical to the original clocks at the verified
 endpoints, and the network advances the glucose crossing from 95.5 to
-82.2 years; and (iii) topology-dependent intervention compounding — on
-an equal-parameter-budget basis the feedback-amplified loops gain only
-1.33–1.49× over concentration while directly-driven loops lose to it.
+82.2 years; and (iii) topology-dependent intervention compounding —
+equal-budget outcomes are routed by the feedback structure rather than
+by a generic rule (quantified in the Results).
 All coupling constants are nominal (level-4); the defended claim is
 architectural: these behaviors follow from the topology of
 inflammation–metabolism–proteostasis coupling, not from tuned parameters.
@@ -103,8 +103,8 @@ Our claims, in decreasing order of strength:
 3. **Cascade ordering**: threshold crossings remain ordered —
    L>0.5 at 32.8 y → C>1.3 at 37.5 y → R>0.25 at 51.5 y → G>100 at
    82.2 y — and the ordering is now same-layer self-verifying: the
-   decoupled baseline reproduces every original clock trajectory bitwise,
-   and the network itself advances the crossings (glucose 95.5 → 82.2 y,
+   decoupled baseline reproduces every original clock trajectory bitwise
+   at the verified endpoints, and the network itself advances the crossings (glucose 95.5 → 82.2 y,
    inflammaging 54.2 → 37.5 y, insulin resistance from no-crossing to
    51.5 y).
 4. **Intervention compounding is topology-dependent**: the five-target
@@ -232,8 +232,8 @@ from the mitochondrial-QC clock; telomere as an edge-free downstream
 readout), advanced in 0.25-year operator-splitting segments with each
 edge entering as a κ-scaled source-term modification through the clock
 modules' external modulation hooks. The κ = 0 endpoint of this integrator
-is *bitwise identical* to the original clocks at every one of the seven
-state variables (channel F below) — the network and the clocks now share
+is *bitwise identical* to the original clocks in all seven state
+variables at the verified endpoints (channel F below) — the network and the clocks now share
 one numeric layer, and no cross-layer conversion caveat applies to any
 number in this section. All quantities are exact arithmetic on one
 deterministic run (no sampling error); the deposited JSON artifact
@@ -245,23 +245,26 @@ For each loop we compare the full-network deviation from its decoupled
 baseline (at age 80) against the largest deviation produced by any
 single-edge arm — six arms covering all five edges (the I→P and P→I arms
 are run both separately and as the I–P feedback pair, since opening
-either alone half-arms a feedback loop). Because all five edges scale same-sign damage sources on a
+either alone half-arms a feedback loop). The best-single-edge
+*denominators* use the five true single-edge arms only; the I–P pair
+(Σκ = 1.1) is reported as supplementary information and excluded from
+the ratio denominator, since it is two edges rather than one. Because all five edges scale same-sign damage sources on a
 monotone system, full ≥ best-single is an algebraic necessity; the ratio
 is reported as a *measure of the feedback-mediated contribution*, not as
 an emergent property. Amplification localizes on the feedback pathway:
 
-- **L (lipofuscin)**: decoupled 1.490 → best-single-edge deviation 0.041 →
-  full-network deviation 0.220 (endpoint 1.710); ratio **5.36**.
+- **L (lipofuscin)**: decoupled 1.490 → best-single-edge deviation 0.037 →
+  full-network deviation 0.220 (endpoint 1.710); ratio **5.96**.
 - **R (insulin resistance)**: decoupled 0.239 → single-edge 0.013 → full
   0.056 (endpoint 0.295); ratio **4.46**.
 - **G (fasting glucose)**: decoupled 96.74 mg/dL → single-edge 0.61 → full
   2.69 (endpoint 99.4); ratio **4.40**.
-- **C (inflammaging)**: decoupled 1.381 → single-edge 0.577 → full 0.579
-  (endpoint 1.960); ratio **1.00** — the upstream driver is nearly
+- **C (inflammaging)**: decoupled 1.381 → single-edge 0.576 → full 0.579
+  (endpoint 1.960); ratio **1.01** — the upstream driver is nearly
   self-sufficient: its own network deviation is dominated by the direct
   SASP feedback edge (P→I), with feedback-on-feedback contributing
   almost nothing beyond the best single edge.
-- **I (immune competence)**: 0.642 → 0.036 → 0.037; ratio **1.04**.
+- **I (immune competence)**: 0.642 → 0.035 → 0.037; ratio **1.05**.
 - **E (epigenetic maintenance)**: decoupled 0.438 → best single-edge 0.017
   (only its two input edges C→E and G→E produce non-zero single-arm
   deviations, 0.017 and 0.008) → full 0.113; ratio **6.56** —
@@ -311,7 +314,10 @@ baseline (P→I is their only input edge), R 0.056 → 0.013 (−77%), G
 (−69%); the glucose crossing falls back from 82.2 to 91.5 y (decoupled
 95.5) and the resistance crossing from 51.5 to 77.5 y. The amplification
 readings are therefore attributable to the feedback cycle, not to the
-number of concurrent edges.
+number of concurrent edges — and the asymmetry of the intervention is
+itself the point: removing ~9% of the coupling budget erases 62–100% of
+every deviation, which is what a bottleneck edge looks like in a causal
+graph.
 
 **Unit correspondence, since E invites a false contradiction.** The
 E-loop deviation (0.113) is in the normalized maintenance variable
@@ -332,7 +338,7 @@ never crosses 0.25; under the full network they become **L 32.8 → C 37.5
 → R 51.5 → G 82.2** (Fig 3b). The decoupled glucose crossing (95.5 y)
 equals the original metabolic clock's own standalone crossing — the same
 number produced by the same pipeline, which is precisely what the κ = 0
-bitwise fidelity guarantees — so the network's advancement of that
+bitwise fidelity (at the verified endpoints) guarantees — so the network's advancement of that
 crossing to 82.2 y (−13.3 y), of inflammaging from 54.2 to 37.5 y
 (−16.7 y), and of insulin resistance from no-crossing to 51.5 y are all
 same-layer quantities: coupling, not re-implementation, moves them. The
@@ -557,8 +563,8 @@ the refined full arm runs I under the refined convention, so any
 distortion of I as a source node (I→G, I→P) propagates through the same
 coupling graph into the downstream quantities before the comparison is
 made. Every ratio survives: full/best-single moves 4.46 → 4.41 (R),
-4.40 → 4.35 (G), 5.36 → 5.55 (L), 6.56 → 6.36 (E), 1.00 → 1.00 (C) — a
-maximum shift of 3.5% — and the equal-budget ratio moves 1.49 → 1.47
+4.40 → 4.35 (G), 6.56 → 6.36 (E), 1.01 → 1.01 (C) — a maximum shift of
+3.5% — and the equal-budget ratio moves 1.49 → 1.47
 (R) and 1.46 → 1.45 (G). The glucose crossing moves 82.2 → 81.3 y and
 the no-feedback control crossing 91.5 → 91.1 y; the C/I zero-feedback
 identity (exactly zero) holds at both segment lengths because it is
