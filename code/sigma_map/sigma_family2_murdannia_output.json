@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检222 真盲评第222属 Murdannia 水竹叶属（COMMELINACEAE 第2属——capsule 链科内对照链第2属）",
+ "n_blocks": 20,
+ "n_explicit": 20,
+ "n_sample": 2,
+ "species": [
+  "keisak",
+  "nudiflora"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "linear"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 capsule（宪章）",
+   "generic_pred": "capsule 单态宪章（鸭跖草科蒴果共衍征——科内第2属）",
+   "calibrated_pred": "capsule 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['herb']（主态宪章化——检13/116/196 口径任意主态扩展，dom=2/2）",
+   "generic_pred": "草本单态宪章化（水竹叶属全草本 20/20）",
+   "calibrated_pred": "草本单态宪章化（dom≥0.8 且例外≤4）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "单态 ['linear']（叶形宪章化——检38 Carex linear 同目同词对照，dom=2/2）",
+   "generic_pred": "宪章化候选（判定池单态 linear dom=2/2——检38 Carex linear 同词对照第三次科际复现：莎草科/灯心草科/鸭跖草科跨目同词）",
+   "calibrated_pred": "单态宪章化（dom≥0.8）——判定池单态 linear 为宪章化预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "capsule 单态宪章（鸭跖草科蒴果共衍征——科内第2属）",
+   "calibrated": "capsule 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "草本单态宪章化（水竹叶属全草本 20/20）",
+   "calibrated": "草本单态宪章化（dom≥0.8 且例外≤4）"
+  },
+  "leaf_shape": {
+   "generic": "宪章化候选（判定池单态 linear dom=2/2——检38 Carex linear 同词对照第三次科际复现：莎草科/灯心草科/鸭跖草科跨目同词）",
+   "calibrated": "单态宪章化（dom≥0.8）——判定池单态 linear 为宪章化预期"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
