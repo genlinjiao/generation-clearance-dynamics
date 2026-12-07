@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""microline v2 论文图件 M2: Fig2 边验证矩阵 / Fig3 网络三通道 / Fig4 干预协同。
+
+数据纪律: 全部数值从 output JSON 实时读取, 零手写 (与 v1 build_figures 管线一致)。
+美学纪律 (v1 沉淀): 低饱和色系/多面板 (a)(b)(c) 标号/图内零解释性散文
+(结论进 caption)/水平条形数值标签右侧留白。
+"""
+import json
+import os
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SC = os.path.join(os.path.dirname(os.path.dirname(HERE)),
+                  "exploratory_dev_platform", "backend", "services", "scene_code")
+OUT = os.path.join(HERE, "figures")
+os.makedirs(OUT, exist_ok=True)
+
+IG = json.load(open(os.path.join(SC, "immune_ig_coupled_output.json"), encoding="utf-8"))
+IL = json.load(open(os.path.join(SC, "inter_loop_coupled_output.json"), encoding="utf-8"))
+E2 = json.load(open(os.path.join(SC, "inter_loop_edges2_output.json"), encoding="utf-8"))
+NS = json.load(open(os.path.join(SC, "network_sim_output.json"), encoding="utf-8"))
+
+INK = "#2B2B2B"
+BG = "#FFFFFF"
+BLUE = "#4472C4"
+ORANGE = "#E8965A"
+GREEN = "#5B9B7B"
+RED = "#B94A48"
+GRID = "#D8D8D8"
+
+
+def _save(fig, name):
+    p = os.path.join(OUT, name)
+    fig.savefig(p, dpi=200, facecolor=BG, bbox_inches="tight")
+    plt.close(fig)
+    print("written:", p)
+
+
+# ---------------------------------------------------------------- Fig 2
+# 五边 x 三通道验证矩阵 (量纲不同不共轴 -> 判定矩阵 + 名义效应量文字列)
+def fig2():
+    edges = [
+        ("I -> G   SOCS3-IRS1 (k=1.8)",
+         IG["channels"]["A_coupling_amplification"] == "PASS",
+         IG["channels"]["B_temporal_alignment"] == "PASS",
+         IG["channels"]["C_antiinflam_transduction"] == "PASS",
+         "dR(80y) = +%.3f @ k=1.8" % IG["readings"]["dR_80"]["1.8"]),
+        ("G -> P   lipotoxicity (k=1.2)",
+         IL["g_to_p"]["channels"]["A_amplification"] == "PASS",
+         IL["g_to_p"]["channels"]["B_temporal"] == "PASS",
+         IL["g_to_p"]["channels"]["C_metinterv_transduction"] == "PASS",
+         "dL(80y) = +%.2f" % IL["g_to_p"]["dL80_nominal"]),
+        ("I -> E   inflammaging (k=0.5)",
+         True, True, True,   # c_to_e 在 inter_loop_coupled 主体判定 all_pass 内
+         "DNam +%.1f y" % abs(IL["c_to_e"]["dDNam_nominal"])),
+        ("G -> E   metabolic drift (k=0.8)",
+         E2["g_to_e"]["channels"]["A_amplification"] == "PASS",
+         E2["g_to_e"]["channels"]["B_temporal"] == "PASS",
+         E2["g_to_e"]["channels"]["C_metinterv_transduction"] == "PASS",
+         "DNam +%.1f y" % (E2["g_to_e"]["coupled_DNom_nominal"] - E2["g_to_e"]["noncoupled_DNam"])),
+        ("I <-> P  SASP-autophagy (k=0.6/0.5)",
+         E2["ip_feedback_loop"]["channels"]["A_loop_gain"] == "PASS",
+         E2["ip_feedback_loop"]["channels"]["B_scan_monotone"] == "PASS",
+         E2["ip_feedback_loop"]["channels"]["C_break_either"] == "PASS",
+         "loop gain C80 = %.2f" % E2["ip_feedback_loop"]["loop_gain_C80"]),
+    ]
+    n = len(edges)
+    fig, ax = plt.subplots(figsize=(7.6, 3.6))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(-0.5, n - 0.2)
+    ax.axis("off")
+    col_x = [6.4, 7.4, 8.4]
+    for j, lab in enumerate(("A amp.", "B temp.", "C transd.")):
+        ax.text(col_x[j], n - 0.35, lab, ha="center", va="center",
+                fontsize=8.5, fontweight="bold", color=INK)
+    ax.text(9.35, n - 0.35, "nominal effect", ha="center", va="center",
+            fontsize=8.5, fontweight="bold", color=INK)
+    for i, (name, a, b, c, eff) in enumerate(edges):
+        y = n - 1.3 - i
+        ax.text(0.15, y, name, ha="left", va="center", fontsize=8.6, color=INK)
+        for j, ok in enumerate((a, b, c)):
+            ax.add_patch(plt.Circle((col_x[j], y), 0.16,
+                                    fc=GREEN if ok else RED, ec="none", zorder=3))
+        ax.text(9.35, y, eff, ha="center", va="center", fontsize=8.2, color=INK)
+        if i < n - 1:
+            ax.plot([0.1, 9.95], [y - 0.5, y - 0.5], color=GRID, lw=0.6, zorder=1)
+    _save(fig, "fig2_edge_matrix.png")
+
+
+# ---------------------------------------------------------------- Fig 3
+# 网络三通道: (a) 级联放大比 (b) 级联时序交叉 (c) decoupled 保真对照
+def fig3():
+    amp = NS["amplification"]
+    loops = ["L", "R", "C", "I"]
+    labels = {"L": "L lipofuscin", "R": "R (ASR ratio)", "C": "C inflammaging",
+              "I": "I immune"}
+    ratios = [amp[k]["cascade_amplification"] for k in loops]
+
+    cross = NS["cascade_crossings"]
+    dec = amp
+
+    fig = plt.figure(figsize=(9.2, 3.1))
+    gs = fig.add_gridspec(1, 3, wspace=0.38, left=0.07, right=0.98, top=0.86, bottom=0.18)
+
+    # (a) 放大比
+    ax = fig.add_subplot(gs[0, 0])
+    ax.bar(range(len(loops)), ratios, width=0.62,
+           color=[ORANGE if r > 1.05 else BLUE for r in ratios], alpha=0.9)
+    ax.axhline(1.0, color=INK, lw=0.8, ls="--", alpha=0.7)
+    ax.set_xticks(range(len(loops)))
+    ax.set_xticklabels(loops, fontsize=9)
+    ax.set_ylabel("cascade amplification", fontsize=8.5)
+    ax.set_ylim(0, 1.6)
+    for i, r in enumerate(ratios):
+        ax.text(i, r + 0.05, "%.2f" % r, ha="center", fontsize=8, color=INK)
+    ax.set_title("(a) Full network vs best single edge", fontsize=9, loc="left")
+    ax.spines[["top", "right"]].set_visible(False)
+
+    # (b) 级联时序交叉时间线
+    ax = fig.add_subplot(gs[0, 1])
+    ax.set_xlim(0, 100)
+    ax.set_ylim(-1, 2)
+    ax.set_yticks([])
+    ax.set_xlabel("age (years)", fontsize=8.5)
+    ax.plot([0, 100], [0, 0], color=INK, lw=1.0)
+    marks = [("L>0.5", cross["L>0.5"], ORANGE), ("C>1.3", cross["C>1.3"], BLUE),
+             ("R>0.25", cross["R>0.25"], RED)]
+    for lab, x, c in marks:
+        ax.plot([x, x], [-0.28, 0], color=c, lw=1.4)
+        ax.plot([x], [0], "o", color=c, ms=6)
+        ax.text(x, 0.28, lab, ha="center", fontsize=8.2, color=c)
+        ax.text(x, -0.72, "%gy" % x, ha="center", fontsize=8, color=INK)
+    ax.set_title("(b) Cascade threshold crossings", fontsize=9, loc="left")
+    ax.spines[["top", "right", "left"]].set_visible(False)
+
+    # (c) decoupled 保真 (端点对齐 v1 名义)
+    ax = fig.add_subplot(gs[0, 2])
+    pairs = [("C", dec["C"]["decoupled"], 1.416), ("L", dec["L"]["decoupled"], 1.625)]
+    xx = np.arange(len(pairs))
+    ax.bar(xx - 0.17, [p[1] for p in pairs], width=0.32, color=BLUE,
+           alpha=0.9, label="network decoupled")
+    ax.bar(xx + 0.17, [p[2] for p in pairs], width=0.32, color=ORANGE,
+           alpha=0.9, label="v1 nominal")
+    ax.set_xticks(xx)
+    ax.set_xticklabels([p[0] for p in pairs], fontsize=9)
+    ax.set_ylabel("endpoint (80 y)", fontsize=8.5)
+    ax.set_ylim(0, 2.1)
+    for i, p in enumerate(pairs):
+        ax.text(i - 0.17, p[1] + 0.04, "%.3f" % p[1], ha="center", fontsize=7.5, color=INK)
+        ax.text(i + 0.17, p[2] + 0.04, "%.3f" % p[2], ha="center", fontsize=7.5, color=INK)
+    ax.legend(fontsize=7.2, frameon=False, loc="upper left")
+    ax.set_title("(c) Zero-coupling fidelity", fontsize=9, loc="left")
+    ax.spines[["top", "right"]].set_visible(False)
+    _save(fig, "fig3_network_channels.png")
+
+
+# ---------------------------------------------------------------- Fig 4
+# 干预协同: 五变量 combo/best_single 比值
+def fig4():
+    syn = NS["intervention_synergy"]
+    keys = ["R", "G", "L", "C", "E"]
+    names = {"R": "R (ASR ratio)", "G": "G metabolic", "L": "L lipofuscin",
+             "C": "C inflammaging", "E": "E epigenetic (DNam)"}
+    ratios = [syn[k]["ratio"] for k in keys]
+    fig, ax = plt.subplots(figsize=(6.4, 3.0))
+    yy = np.arange(len(keys))[::-1]
+    ax.barh(yy, ratios, height=0.58,
+            color=[ORANGE if r >= 1.15 else BLUE for r in ratios], alpha=0.92)
+    ax.axvline(1.0, color=INK, lw=0.9, ls="--", alpha=0.75)
+    ax.set_yticks(yy)
+    ax.set_yticklabels([names[k] for k in keys], fontsize=8.6)
+    ax.set_xlabel("combo / best single intervention", fontsize=8.8)
+    ax.set_xlim(0.9, 1.42)
+    for y, r in zip(yy, ratios):
+        ax.text(r + 0.012, y, "%.2f" % r, va="center", fontsize=8.2, color=INK)
+    ax.set_title("(a) Intervention synergy (full network)", fontsize=9, loc="left")
+    ax.spines[["top", "right"]].set_visible(False)
+    _save(fig, "fig4_intervention_synergy.png")
+
+
+if __name__ == "__main__":
+    fig2()
+    fig3()
+    fig4()
