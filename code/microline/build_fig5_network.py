@@ -70,8 +70,6 @@ def fig5():
 
     ax.text(6.2, 8.72, "Seven loops, one ROS backbone, five inter-loop edges",
             ha="center", fontsize=10.5, fontweight="bold", color=C["ink"])
-    ax.text(6.2, 8.40, "edge numbers (1-5) refer to the legend box below",
-            ha="center", fontsize=6.4, fontstyle="italic", color=C["muted"])
 
     cx, cy = 6.2, 5.15
     rx, ry = 4.0, 2.30
