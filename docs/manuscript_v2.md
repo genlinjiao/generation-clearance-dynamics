@@ -630,14 +630,14 @@ biosynthesis and palmitic acid. PMID 38054640.
 young adults. PMID 40643913.
 [9] Kakimoto Y et al. (2019) Myocardial lipofuscin accumulation in ageing and
 sudden cardiac death. PMID 30824797.
-[10] (miR-34a–NAD+–SIRT1 axis; v1 ref, PMID 36580159.)
-[11] (miR-29–DNMT3A/B drift; v1 ref, PMID 42120714.)
+[10] Batiha GE, Al-Kuraishy HM, Al-Gareeb AI et al. (2023) SIRT1 pathway in
+Parkinson's disease: a faraway snapshot but so close. Inflammopharmacology
+31:37-56. PMID 36580159.
+[11] Viglione A, Giannuzzi C, Putignano E et al. (2026) MicroRNA-29 acutely
+regulates memory stability, expression of synaptic genes, and DNA methylation
+in the mouse adult hippocampus. Cell Mol Life Sci 83:1. PMID 42120714.
 [12] Horvath S (2013) DNA methylation age of human tissues and cell types.
-Genome Biology 14:R115. (v1 ref, DOI 10.1186/gb-2013-14-10-r115.)
-
-*Note: refs [1]–[8] verified against PubMed ESummary on 2026-12-07;
-refs [9]–[12] carried over from the v1 manuscript where they were
-verified previously. `[10]`/`[11]` short forms to be expanded at M6.*
+Genome Biology 14:R115. DOI 10.1186/gb-2013-14-10-r115.
 
 ## Author contributions
 
