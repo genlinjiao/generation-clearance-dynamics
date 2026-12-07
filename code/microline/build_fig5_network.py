@@ -74,6 +74,7 @@ def fig5():
     cx, cy = 6.2, 5.15
     rx, ry = 4.0, 2.30
     bw, bh = 2.15, 1.02
+    _BW = {"M": 2.85, "I": 2.85, "G": 2.85}   # M/I/G 加宽完全容纳文本 (用户指定)
 
     _STEP = 360.0 / 7.0
     loops = [
@@ -87,20 +88,21 @@ def fig5():
     ]
     pos = {}; boxes = {}
     for L in loops:
+        w = _BW.get(L["key"], bw)
         a = np.radians(L["ang"])
-        bx = cx + rx * np.cos(a) - bw / 2
+        bx = cx + rx * np.cos(a) - w / 2
         by = cy + ry * np.sin(a) - bh / 2
-        bx = max(0.22, min(bx, 12.4 - bw - 0.22))
+        bx = max(0.22, min(bx, 12.4 - w - 0.22))
         by = max(0.60, min(by, 8.05 - bh))
-        pos[L["key"]] = (bx + bw / 2, by + bh / 2)
-        boxes[L["key"]] = (bx, by, bx + bw, by + bh)
-        ax.add_patch(FancyBboxPatch((bx, by), bw, bh, boxstyle="round,pad=0.10",
+        pos[L["key"]] = (bx + w / 2, by + bh / 2)
+        boxes[L["key"]] = (bx, by, bx + w, by + bh)
+        ax.add_patch(FancyBboxPatch((bx, by), w, bh, boxstyle="round,pad=0.10",
                                     fc="white", ec=L["col"], lw=1.4, zorder=5))
-        ax.text(bx + bw/2, by + bh - 0.20, L["name"], ha="center",
+        ax.text(bx + w/2, by + bh - 0.20, L["name"], ha="center",
                 fontsize=7.6, fontweight="bold", color=L["col"], zorder=6)
-        ax.text(bx + bw/2, by + bh - 0.48, L["mech"], ha="center",
+        ax.text(bx + w/2, by + bh - 0.48, L["mech"], ha="center",
                 fontsize=6.0, color=C["ink"], zorder=6)
-        ax.text(bx + bw/2, by + 0.16, L["age"], ha="center",
+        ax.text(bx + w/2, by + 0.16, L["age"], ha="center",
                 fontsize=6.4, fontweight="bold", color=L["col"], zorder=6)
 
     # ROS hub
@@ -118,7 +120,8 @@ def fig5():
         d = np.hypot(dx, dy)
         ux, uy = dx / d, dy / d
         p0 = (cx + ux * 0.55, cy + uy * 0.55)
-        t_hit = min((bw / 2 + _PAD) / max(abs(ux), 1e-6),
+        w = _BW.get(L["key"], bw)
+        t_hit = min((w / 2 + _PAD) / max(abs(ux), 1e-6),
                     (bh / 2 + _PAD) / max(abs(uy), 1e-6))
         p1 = (bx - ux * (t_hit + 0.10), by - uy * (t_hit + 0.10))
         ax.add_patch(FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=8,
