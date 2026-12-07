@@ -140,7 +140,9 @@ def main():
         amp[key] = dict(decoupled=round(v_dec, 3),
                         max_single_delta=round(deltas_single, 3),
                         full_delta=round(d_full, 3),
-                        cascade_amplification=round(d_full / max(deltas_single, 1e-9), 2))
+                        cascade_amplification=(round(d_full / deltas_single, 2)
+                                               if deltas_single >= 5e-4 else
+                                               None))   # 低于舍入地板: 比值无意义, 如实 None
     # A 网络放大: 关键变量 (C/R/L——三边直接靶点) full_delta > max_single_delta
     a_ok = all(amp[k]["full_delta"] > amp[k]["max_single_delta"] for k in ("C", "R", "L"))
 

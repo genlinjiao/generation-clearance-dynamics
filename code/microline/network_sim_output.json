@@ -44,7 +44,7 @@
    "decoupled": 0.492,
    "max_single_delta": 0.0,
    "full_delta": 0.028,
-   "cascade_amplification": 28091053.82
+   "cascade_amplification": null
   }
  },
  "cascade_crossings": {
