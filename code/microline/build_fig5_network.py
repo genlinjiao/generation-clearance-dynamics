@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyBboxPatch, FancyArrowPatch
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures_v2")
 os.makedirs(OUT, exist_ok=True)
 
 _NS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),

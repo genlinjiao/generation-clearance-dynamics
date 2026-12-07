@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__))
 SC = os.path.join(os.path.dirname(os.path.dirname(HERE)),
                   "exploratory_dev_platform", "backend", "services", "scene_code")
-OUT = os.path.join(HERE, "figures")
+OUT = os.path.join(HERE, "figures_v2")
 os.makedirs(OUT, exist_ok=True)
 
 IG = json.load(open(os.path.join(SC, "immune_ig_coupled_output.json"), encoding="utf-8"))
