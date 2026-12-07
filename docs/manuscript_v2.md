@@ -33,6 +33,7 @@ by a generic rule (quantified in the Results).
 All coupling constants are nominal (level-4); the defended claim is
 architectural: these behaviors follow from the topology of
 inflammation–metabolism–proteostasis coupling, not from tuned parameters.
+
 ## 1. Introduction
 
 The predecessor to this work (v1) built five tissue-typed mechanistic ODE
