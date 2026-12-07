@@ -140,11 +140,18 @@ def fig5():
             return (bx2 + 0.04, cyk) if dx > 0 else (bx - 0.04, cyk)
         return (cxk, by2 + 0.04) if dy > 0 else (cxk, by - 0.04)
 
+    # 固定锚规则 (用户指定): I 出边走下边中心; G/P 入边走右边中心
+    def _fixed_anchor(key, side):
+        bx, by, bx2, by2 = boxes[key]
+        if side == "bottom":
+            return ((bx + bx2) / 2, by - 0.04)
+        return (bx2 + 0.04, (by + by2) / 2)
+
     # 第一遍: 全部弧线几何 (rad 搜索+采样点), 徽章定位需全局弧线间距
     arc_geo = []
     for src, dst, num, col in _EDGE_PAIRS:
-        p0 = net_anchor(src)
-        p1 = net_anchor(dst)
+        p0 = _fixed_anchor(src, "bottom") if src == "I" else net_anchor(src)
+        p1 = _fixed_anchor(dst, "right") if dst in ("G", "P") else net_anchor(dst)
         others = [b for k, b in boxes.items() if k not in (src, dst)]
         rad_found = None
         for cand in np.arange(0.30, 1.5, 0.05):
