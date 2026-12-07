@@ -6,7 +6,7 @@ Jiao Genlin^1^
 
 **Affiliations**
 
-^1^Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired)
+^1^Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired), 518000 Shenzhen, China
 
 **Corresponding author**
 

@@ -47,3 +47,30 @@
 
 - v1（Vita-2026-0502）在审：本文为其七环网络扩展独立稿，cover letter 已含披露句
 - 六族 JTB 桌拒信建议方向（genetics/molecular biology）不适用于本稿（机制建模在 JTB 正常范围）
+
+## JTB 作者指引逐项合规核对（2026-12-07，用户贴入指南全文后）
+
+| 指引要求 | 状态 |
+|---|---|
+| 节编号（1./2./3.，子节 3.1…；Abstract 不编号） | ✅ 主稿 14 个标题已编号 |
+| GenAI 声明节在 References 前，标准节名+句式 | ✅ 主稿已加（GLM-5.3-Flash 代码起草+评审 pass） |
+| Highlights 独立文件（文件名含 highlights），3-5 条 ≤85 字符 | ✅ highlights.md/docx（5 条 61-79 字符） |
+| Keywords 1-7，避免 and/of 组合 | ✅ 6 个 |
+| Abstract ≤250 词，无引用 | ✅ 247 |
+| Affiliation 全名+国家名 | ✅ 已加 China |
+| CRediT author contributions | ✅ 已改 CRediT 角色列表 |
+| Research data Option C：仓库存放+提交给链接 | ✅ github.com/genlinjiao/microline-aging-network（PUBLIC，MIT，代码+逐通道 JSON 工件+图脚本+手稿源） |
+| 图 separate files+嵌入正文均接受；≥300dpi/宽≥1063px | ✅ figures/ 四 PNG（1793-2148px, 300dpi） |
+| References 初投格式宽松（一致性即可） | ✅ 编号制+PMID；接收后排版阶段套 author-year |
+| 单栏+双倍行距 | ✅ |
+| Funding 标准句 | ✅ title page |
+| Competing interests 独立 Word（Elsevier declarations tool 生成） | ⬜ 提交系统人工操作 |
+| Graphical abstract（可选） | ⬜ 可选未做 |
+| SSRN 预印本（可选） | ⬜ 默认不选（用户此前 FEM 投稿同为 NO） |
+| Acknowledgments 节 | ✅ 无致谢内容，合法省略 |
+| 拼写美式一致 | ✅（此前通读轮统一） |
+
+## 已知项（如实申报或保留）
+
+- Fig 1/Fig 2 图内边标签（I→G 等）为历史命名，与正文命名注记（乘子读 Cₙ）并存——命名注记已声明
+- 单次确定性运行+κ 名义值（level-4）已多处披露；κ 区间传播（LHS/MC）为升级路径

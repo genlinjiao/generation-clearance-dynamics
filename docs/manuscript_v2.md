@@ -33,7 +33,7 @@ by a generic rule (quantified in the Results).
 All coupling constants are nominal (level-4); the defended claim is
 architectural: these behaviors follow from the topology of
 inflammation–metabolism–proteostasis coupling, not from tuned parameters.
-## Introduction
+## 1. Introduction
 
 The predecessor to this work (v1) built five tissue-typed mechanistic ODE
 clocks — proteostasis (P), epigenetics (E), mitochondrial quality control
@@ -122,7 +122,7 @@ All parameters remain nominal (level-4); the defended claim is structural —
 that the network topology, not any single tuned constant, produces these
 three behaviors.
 
-## Materials and methods
+## 2. Materials and methods
 
 The network is a segmented co-simulation of the six original clock
 pipelines: each loop is advanced by its own production integrator
@@ -213,14 +213,14 @@ attribution are stable across the refinement.
 ![Figure 3](figures_v2/fig3_network_channels.png)
 
 
-## Results: the seven-loop family and its five edges
+## 3. Results: the seven-loop family and its five edges
 
 The network's loops, its five coupling edges, and the ROS backbone are
 shown in Fig 1.
 
 ![Figure 1](figures_v2/fig1_network.png)
 
-### The immune loop (I)
+### 3.1. The immune loop (I)
 
 Two state variables: **C** (inflammaging tone, CRP-type) and **I**
 (immune competence, thymus-output type). The loop is built so that C rises
@@ -234,7 +234,7 @@ horizon the immune loop does not "collapse" in the sense the five
 proteostasis-family loops do — it is a **tone variable**, and we treat it
 as such: it modulates other loops rather than crossing its own crisis.
 
-### The metabolic loop (G)
+### 3.2. The metabolic loop (G)
 
 Two state variables: **B** (beta-cell capacity, 0.941 → 0.81 over 30→80 y)
 and **R** (insulin resistance, 0.225 → 0.238), with fasting glucose **G**
@@ -249,7 +249,7 @@ intervention arm (beta-cell capacity support) delays the crossing beyond
 100 y (G at 80 y = 95.1 mg/dL, crossing = null). Three channels PASS;
 four literature anchors.
 
-### The five coupling edges
+### 3.3. The five coupling edges
 
 Each edge is a named molecular circuit with a nominal coupling constant
 (κ), verified in isolation by three channels (amplification / temporal /
@@ -292,7 +292,7 @@ cell is a PASS.
 
 ![Figure 2](figures_v2/fig2_edge_matrix.png)
 
-### What the edges are not
+### 3.4. What the edges are not
 
 Three boundary statements, stated once and applying to everything downstream:
 
@@ -314,7 +314,7 @@ Three boundary statements, stated once and applying to everything downstream:
   backbone reproduces every trajectory bitwise and shifts that crossing
   to 95.5 y for that input reason only.)
 
-## Results: network behavior — amplification, ordering, and budget allocation
+## 4. Results: network behavior — amplification, ordering, and budget allocation
 
 **Implementation and provenance.** All network numbers below come from
 the L1 segmented co-simulation: every loop is integrated by its *original
@@ -330,7 +330,7 @@ number in this section. All quantities are exact arithmetic on one
 deterministic run (no sampling error); the deposited JSON artifact
 records every value quoted here.
 
-### Cascade amplification
+### 4.1. Cascade amplification
 
 For each loop we compare the full-network deviation from its decoupled
 baseline (at age 80) against the largest deviation produced by any
@@ -420,7 +420,7 @@ several years of DNAm near the steep part of the inversion curve; the two
 numbers live in different units and different pipelines, and neither
 contradicts the other.
 
-### Cascade ordering
+### 4.2. Cascade ordering
 
 The network preserves the ordering skeleton and pins the crossing ages,
 now with a same-layer control arm: in the decoupled baseline the
@@ -448,7 +448,7 @@ lipofuscin burden. Reading any model crossing as a clinical event age
 would be a category error; what is invariant across the arms is their
 order, not their ages.
 
-### Equal-budget control: compounding is dominated by concentration
+### 4.3. Equal-budget control: compounding is dominated by concentration
 
 **Operational definition.** The combo arm stacks five intervention
 multipliers and runs all six edge couplings at nominal κ (total
@@ -508,7 +508,7 @@ therapy outperforms or underperforms clinically.
 earlier run for audit; they compared combo against un-scaled singles
 and are superseded by the equal-budget comparison above.)*
 
-### Sensitivity and fidelity
+### 4.4. Sensitivity and fidelity
 
 **Implementation layers after the rewrite, and what may be compared.**
 This work now maintains **two** implementation layers. **(L1)** comprises
@@ -550,7 +550,7 @@ ref| = 0.0 at the checked endpoints; channel F in the deposited
 artifact) — establishing that the network contributes structure only
 through its edges (Fig 3c).
 
-## Results: tissue typing and DNAm inversion under the network
+## 5. Results: tissue typing and DNAm inversion under the network
 
 The v1 tissue typing and DNAm inversion survive the extension unchanged
 in kind: the cardiac integrator remains a chronological integrator
@@ -563,7 +563,7 @@ edges, so an anti-inflammatory or metabolic intervention is visible in
 the methylation-age readout through couplings that do not touch E
 itself.
 
-## Discussion
+## 6. Discussion
 
 **Positioning.** As in v1, the defended claim is structural: a mechanistic
 architecture with threshold dynamics and an auditable computation
@@ -602,6 +602,14 @@ contrasts allocation strategies of a parameter budget; because the five
 edges have different dose-response slopes, its ratios are not
 dose-equivalent statements.
 
+## Declaration of generative AI and AI-assisted technologies in the manuscript preparation process
+
+During the preparation of this work the author used GLM-5.3-Flash (Zhipu AI) to
+assist with code drafting and to run structured internal review passes on the
+manuscript draft. After using this tool, the author reviewed and edited the
+content as needed and takes full responsibility for the content of the
+published article.
+
 ## References
 
 [1] Nielsen MB et al. (2013) Tumour necrosis factor-alpha infusion produced
@@ -633,9 +641,9 @@ verified previously. `[10]`/`[11]` short forms to be expanded at M6.*
 
 ## Author contributions
 
-G.J. designed the study, formulated all seven loop models and the five
-coupling edges, wrote the simulation and verification code, ran all
-experiments, and wrote the manuscript.
+G.J.: Conceptualization, Methodology, Software, Investigation, Formal
+analysis, Data curation, Visualization, Writing – original draft, Writing –
+review & editing.
 
 ## Competing interests
 
@@ -650,7 +658,8 @@ with the manuscript, together with the per-channel verification outputs
 (one JSON artifact per channel run) and the figure-generation scripts.
 The pipeline is deterministic and byte-reproducible; the κ = 0 fidelity
 channel re-verifies the integrator against the original clocks on every
-run.
+run. All code, per-run output artifacts, and figure scripts are publicly
+available at https://github.com/genlinjiao/microline-aging-network.
 
 ## Figure legends
 
