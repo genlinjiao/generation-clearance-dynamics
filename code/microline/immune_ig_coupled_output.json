@@ -1,0 +1,62 @@
+{
+ "noncoupled": {
+  "R_80": 0.238,
+  "G_80": 96.7
+ },
+ "coupled": {
+  "0.9": {
+   "R_80": 0.302,
+   "G_80": 100.0,
+   "cross_100": 80.2
+  },
+  "1.8": {
+   "R_80": 0.365,
+   "G_80": 103.4,
+   "cross_100": 70.8
+  },
+  "2.7": {
+   "R_80": 0.429,
+   "G_80": 106.8,
+   "cross_100": 62.8
+  }
+ },
+ "channels": {
+  "A_coupling_amplification": "PASS",
+  "B_temporal_alignment": "PASS",
+  "C_antiinflam_transduction": "PASS"
+ },
+ "readings": {
+  "dR_80": {
+   "0.9": 0.064,
+   "1.8": 0.128,
+   "2.7": 0.191
+  },
+  "dG_80": {
+   "0.9": 3.3,
+   "1.8": 6.7,
+   "2.7": 10.1
+  },
+  "late_rate_nc": 0.0077,
+  "late_rate_cp": 0.0408,
+  "antiinflam_dR80": -0.015,
+  "antiinflam_dG80": -0.7
+ },
+ "literature_anchors": [
+  {
+   "pmid": "23904405",
+   "note": "Nielsen 2013: TNF-alpha infusion -> IR in healthy volunteers (\u56e0\u679c\u951a)"
+  },
+  {
+   "pmid": "19386987",
+   "note": "HFD -> IRS-1/SOCS-3 co-IP increase (SOCS3-IRS1 \u673a\u5236\u951a)"
+  },
+  {
+   "pmid": "32786125",
+   "note": "Angptl7 -> IR via SOCS3 pathway"
+  },
+  {
+   "pmid": "30317615",
+   "note": "Yaribeygi 2019 IR molecular mechanisms review"
+  }
+ ]
+}
