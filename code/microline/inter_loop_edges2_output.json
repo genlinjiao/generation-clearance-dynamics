@@ -1,0 +1,41 @@
+{
+ "g_to_e": {
+  "noncoupled_E80": 0.3645,
+  "noncoupled_DNam": 90.1,
+  "coupled_E80": {
+   "0.4": 0.3536,
+   "0.8": 0.3429,
+   "1.5": 0.3251
+  },
+  "coupled_DNom_nominal": 93.0,
+  "metinterv_DNam": 90.3,
+  "dDNam_via_metinterv": 2.7,
+  "late_rate_noncoupled": -0.02257,
+  "late_rate_coupled": -0.02341,
+  "channels": {
+   "A_amplification": "PASS",
+   "B_temporal": "PASS",
+   "C_metinterv_transduction": "PASS"
+  }
+ },
+ "ip_feedback_loop": {
+  "baseline_C80": 1.416,
+  "one_way_C80": 1.416,
+  "one_way_L80": 0.613,
+  "closed_C80": 1.79,
+  "closed_L80": 0.616,
+  "closed_I80": 0.639,
+  "closed_strong_C80": 2.167,
+  "loop_gain_C80": 0.374,
+  "loop_gain_L80": 0.003,
+  "break_inflam_C80": 1.245,
+  "break_rapa_L80": 0.534,
+  "note": "不动点迭代版: 复用 immune_clock 原语义, P→I=等效 SASP ROS 放大, 无 C 方程重写",
+  "channels": {
+   "A_loop_gain": "PASS",
+   "B_scan_monotone": "PASS",
+   "C_break_either": "PASS"
+  }
+ },
+ "all_pass": true
+}
