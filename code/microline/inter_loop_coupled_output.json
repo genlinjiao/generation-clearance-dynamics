@@ -1,0 +1,59 @@
+{
+ "literature_anchors": [
+  {
+   "pmid": "38054640",
+   "note": "gluco/lipotoxicity -> ER stress -> damage (workload hypothesis)"
+  },
+  {
+   "pmid": "40643913",
+   "note": "obesity -> biological aging (G→P 正关联)"
+  },
+  {
+   "pmid": "36012914",
+   "note": "weight loss -> EAA improvement (C→E 干预锚)"
+  },
+  {
+   "pmid": "42182850",
+   "note": "HIV EAA independent of inflammation (异质性, 边强度 nominal-weak 如实标注)"
+  }
+ ],
+ "g_to_p": {
+  "noncoupled_L80": 0.497,
+  "coupled_L80": {
+   "0.6": 0.829,
+   "1.2": 1.087,
+   "2.0": 1.415
+  },
+  "dL80_nominal": 0.59,
+  "late_rate_noncoupled": 0.0048,
+  "late_rate_coupled": 0.01342,
+  "intervened_L80": 1.078,
+  "dL80_via_metinterv_vs_coupled_nointerv": 0.0092,
+  "channels": {
+   "A_amplification": "PASS",
+   "B_temporal": "PASS",
+   "C_metinterv_transduction": "PASS"
+  }
+ },
+ "c_to_e": {
+  "noncoupled_E80": 0.3645,
+  "noncoupled_DNam": 90.1,
+  "coupled_E80": {
+   "0.25": 0.2242,
+   "0.5": 0.1421,
+   "1.0": 0.0649
+  },
+  "coupled_DNam_nominal": 100.0,
+  "dDNam_nominal": -9.9,
+  "late_rate_noncoupled": -0.02257,
+  "late_rate_coupled": -0.0252,
+  "antiinflam_DNam": 90.7,
+  "dDNam_via_antinflam": 9.3,
+  "channels": {
+   "A_amplification": "PASS",
+   "B_temporal": "PASS",
+   "C_antinflam_transduction": "PASS"
+  }
+ },
+ "all_pass": true
+}
