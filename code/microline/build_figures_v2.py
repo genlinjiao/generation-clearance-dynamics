@@ -103,7 +103,7 @@ def fig3():
     dec = amp
 
     fig = plt.figure(figsize=(9.2, 3.1))
-    gs = fig.add_gridspec(1, 3, wspace=0.12, left=0.06, right=0.99, top=0.86, bottom=0.18)
+    gs = fig.add_gridspec(1, 3, wspace=0.24, left=0.06, right=0.99, top=0.86, bottom=0.18)
 
     # (a) 放大比
     ax = fig.add_subplot(gs[0, 0])
@@ -147,7 +147,7 @@ def fig3():
            alpha=0.9, label="v1 nominal")
     ax.set_xticks(xx)
     ax.set_xticklabels([p[0] for p in pairs], fontsize=9)
-    ax.set_ylabel("endpoint (80 y)", fontsize=8.5)
+    # ylabel 去除: 数值标签已在条形上方, 标题已表意——防竖排 ylabel 侵入 B 面板
     ax.set_ylim(0, 2.1)
     for i, p in enumerate(pairs):
         ax.text(i - 0.17, p[1] + 0.04, "%.3f" % p[1], ha="center", fontsize=7.5, color=INK)
