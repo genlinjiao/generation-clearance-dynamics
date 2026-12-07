@@ -25,10 +25,11 @@ rests on deviations near the artifact's rounding floor and is reported
 with that caveat),
 preserved cascade ordering (threshold crossings at 41.5 / 58.5 / 88.0
 years; the metabolic loop, whose crossing is only reached at 95.25 y in
-its original pipeline, remains the slow variable), and intervention compounding (a
-five-target stack beats the best single-target arm on every loop,
-ratios 1.04–1.31 — a construction-guaranteed ordering whose per-loop
-spread reads out damage-chain sensitivity).
+its original pipeline, remains the slow variable), and an
+equal-budget control that **refutes intervention compounding**: the
+five-target stack moves every endpoint 2–20× *less* than investing the
+identical coupling budget in the single most responsive edge — budget
+concentration dominates budget spreading on this architecture.
 Zero-coupling fidelity returns every endpoint to the predecessor's
 nominal trajectory to three decimals. All coupling constants are nominal
 (level-4); the defended claim is architectural — that these three
@@ -92,11 +93,14 @@ Our claims, in decreasing order of strength:
    axis.
 3. **Cascade ordering**: threshold crossings remain ordered —
    L>0.5 at 41.5 y → C>1.3 at 58.5 y → R>0.25 at 88.0 y — while the
-   metabolic loop stays below its pre-diabetic threshold within the
-   100-year horizon (G is the slow variable of the network).
-4. **Intervention synergy**: the five-target stack beats the best
-   single-target intervention on every loop (ratios 1.04–1.31, Fig 4).
-
+   metabolic loop reaches its pre-diabetic threshold only at 95.25 y
+   (G is the slow variable of the network).
+4. **Intervention compounding, refuted by its own control**: the
+   five-target stack beats the best single-target arm on every loop,
+   but an equal-budget control shows this advantage is budget
+   concentration, not synergy — the combo arm moves every endpoint
+   2-20x less than the same budget invested in one responsive edge
+   (Fig 4).
 All parameters remain nominal (level-4); the defended claim is structural —
 that the network topology, not any single tuned constant, produces these
 three behaviors.
@@ -256,38 +260,42 @@ lipofuscin burden. Reading any model crossing as a clinical event age
 would be a category error; what is invariant across the arms is their
 order, not their ages.
 
-### Intervention synergy
+### Equal-budget control: compounding is dominated by concentration
 
-**Operational definition.** For each loop independently, five
-single-target arms are run (NMN; exercise; rapamycin; metformin; thymus
-regeneration — each a named multiplier on its own loop's rate constants,
-applied alone with all other κ at nominal). The *best single* for that
-loop is the arm with the largest favourable change in that loop's
-80-year endpoint; the *combo* arm applies all five multipliers
-simultaneously. The synergy ratio is combo-effect / best-single-effect,
-computed per loop — it is not a pooled or cross-loop average. There is
-no dose, exposure, or duration calibration anywhere in this construction;
-all arms are pre-registered perturbation hypotheses at nominal
-multipliers, and the multiplicative stacking is a modelling convention,
-not a pharmacological combination claim.
+**Operational definition.** The combo arm stacks five intervention
+multipliers and runs all six edge couplings at nominal κ (total
+coupling budget Σκ = 5.4). The **equal-budget control** — run specifically
+to answer whether compounding beats concentration — invests that
+identical budget (κ = 5.4) in a *single* edge, one arm per edge (six
+arms). For each loop we compare the combo-arm 80-year deviation from
+baseline against the largest equal-budget single-edge deviation.
 
-The five-target stack beats the best single-target intervention on all
-five readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The
-asymmetry is informative — the largest synergy sits on the ASR ratio,
-the loop furthest downstream, consistent with edges compounding along
-the damage chain. **A structural caveat that must precede any reading of these ratios.**
-The combo arm stacks multipliers multiplicatively, so combo ≥ best
-single is mathematically near-guaranteed by construction whenever all
-multipliers push favourably — the ratios above are *not evidence of
-synergy* in a mechanistic sense. Their informative content is narrower:
-the per-loop spread (R 1.31 vs E 1.04) reads out each loop's
-sensitivity to compounded perturbation along the damage chain. Two
-boundary statements apply verbatim from v1: the intervention arms test
-preset perturbation hypotheses, not calibrated clinical doses; and
-synergy ratios are model outputs under nominal multipliers, not
-efficacy predictions. An equal-total-perturbation-budget control
-(single arm at five-fold multiplier) is the honest comparison and is
-registered as the first upgrade-path item.
+**Result: the combo arm is dominated on every loop** (Fig 4; full
+six-arm table in the deposited artifact): C 0.107 vs 1.083 for all-budget-on-π (ratio 0.10);
+R 0.004 vs 0.008 for all-budget-on-I→G (0.45); L 0.228 vs 0.875 for
+all-budget-on-I→P (0.26); G 0.002 vs 0.034 (0.05); E 0.028 vs 0.200
+for all-budget-on-C→E (0.14). Spreading the coupling budget across
+five edges yields 2–20× *less* endpoint movement than concentrating it
+on the single most responsive edge — on this architecture, **budget
+concentration dominates budget spreading**, and the earlier
+"synergy ratios" (combo ≥ best nominal single) were an artefact of
+comparing against un-scaled singles, exactly as the internal review
+predicted.
+
+Two readings survive, and both are architectural. First, the ranking
+of equal-budget arms identifies each loop's most responsive edge (π
+for C, I→G for R and G, I→P for L, C→E for E) — a perturbation
+sensitivity map that no single-arm run at nominal κ could produce.
+Second, the dominance of concentration is itself a statement about
+this damage network: its edges are near-additive sources on a
+monotone system, so marginal returns do not increase with breadth.
+Any intervention-strategy reading is confined to the model: it says
+the coupled-loop architecture rewards targeting the dominant edge,
+not that multi-target therapy underperforms clinically.
+
+*(The v1-era "synergy ratios" (1.04–1.31) remain in the deposited
+earlier run for audit; they compared combo against un-scaled singles
+and are superseded by the equal-budget comparison above.)*
 
 ### Sensitivity and fidelity
 
@@ -351,7 +359,8 @@ network-perturbed, receiving loops are.
 
 **What the model cannot do.** Nominal constants (level-4) throughout; κ
 values are conventions within literature-anchored directions; the
-synergy ratios carry no clinical semantics; the E-loop amplification
+equal-budget control refutes intervention compounding on this
+architecture (budget concentration dominates); the E-loop amplification
 ratio is reported as not computable rather than smoothed over; and no
 experiment validates any edge. The upgrade path mirrors v1: replace
 nominal κ with literature-derived quantitative anchors (the SOCS3–IRS-1

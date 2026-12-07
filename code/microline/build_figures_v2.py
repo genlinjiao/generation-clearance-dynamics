@@ -161,25 +161,35 @@ def fig3():
 # ---------------------------------------------------------------- Fig 4
 # 干预协同: 五变量 combo/best_single 比值
 def fig4():
-    syn = NS["intervention_synergy"]
+    eb = NS["equal_budget"]
     keys = ["R", "G", "L", "C", "E"]
     names = {"R": "R (ASR ratio)", "G": "G metabolic", "L": "L lipofuscin",
-             "C": "C inflammaging", "E": "E epigenetic (DNam)"}
-    ratios = [syn[k]["ratio"] for k in keys]
-    fig, ax = plt.subplots(figsize=(6.4, 3.0))
+             "C": "C inflammaging", "E": "E epigenetic"}
+    combo = [eb[k]["combo_effect"] for k in keys]
+    ebb = [eb[k]["best_equal_budget_effect"] for k in keys]
+    ebname = {k: eb[k]["best_equal_budget_name"] for k in keys}
+    fig, ax = plt.subplots(figsize=(7.2, 3.1))
     yy = np.arange(len(keys))[::-1]
-    ax.barh(yy, ratios, height=0.58,
-            color=[ORANGE if r >= 1.15 else BLUE for r in ratios], alpha=0.92)
-    ax.axvline(1.0, color=INK, lw=0.9, ls="--", alpha=0.75)
+    h = 0.34
+    ax.barh(yy + h/2 + 0.02, combo, height=h, color=BLUE, alpha=0.92,
+            label="combo (all five edges, nominal k)")
+    ax.barh(yy - h/2 - 0.02, ebb, height=h, color=ORANGE, alpha=0.92,
+            label="best equal-budget single edge (k = 5.4)")
+    ax.set_xscale("log")
+    ax.set_xlim(0.001, 3.0)
     ax.set_yticks(yy)
-    ax.set_yticklabels([names[k] for k in keys], fontsize=8.6)
-    ax.set_xlabel("combo / best single intervention", fontsize=8.8)
-    ax.set_xlim(0.9, 1.42)
-    for y, r in zip(yy, ratios):
-        ax.text(r + 0.012, y, "%.2f" % r, va="center", fontsize=8.2, color=INK)
-    ax.set_title("(a) Intervention synergy (full network)", fontsize=9, loc="left")
+    ax.set_yticklabels(["%s\n   (winner: %s)" % (names[k], ebname[k]) for k in keys],
+                       fontsize=8.0)
+    for y, cv, ev in zip(yy, combo, ebb):
+        ax.text(cv * 1.15, y + h/2 + 0.02, "%.3f" % cv, va="center", fontsize=7.4, color=INK)
+        ax.text(ev * 1.15, y - h/2 - 0.02, "%.3f" % ev, va="center", fontsize=7.4, color=INK)
+    ax.set_xlabel("80-year endpoint deviation from decoupled baseline (log scale)",
+                  fontsize=8.8)
+    ax.set_title("(a) Equal-budget control: combo vs best single-edge investment",
+                 fontsize=9, loc="left")
+    ax.legend(fontsize=7.8, loc="lower right", frameon=False)
     ax.spines[["top", "right"]].set_visible(False)
-    _save(fig, "fig4_intervention_synergy.png")
+    _save(fig, "fig4_equal_budget.png")
 
 
 if __name__ == "__main__":
