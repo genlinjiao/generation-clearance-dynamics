@@ -1,11 +1,10 @@
 # The aging loop network: inflammatory-metabolic edges amplify cascade progression in a seven-loop mechanistic twin
 
-> Status: v2 working draft (M3) — R1 + R2 sections; numbers extracted from
-> deposited per-run JSON artifacts (immune_clock / metabolic_clock /
-> immune_ig_coupled / inter_loop_coupled / inter_loop_edges2 / network_sim outputs)
-> Journal target: deferred until v1 (Vita-2026-0502) decision — see outline_v2.md §0
+**Jiao Genlin^1^**
 
----
+^1^ Independent Researcher (formerly Shenzhen Fairy Lake Botanical Garden, retired)
+
+Corresponding author: Jiao Genlin, jiaogenlin@szbg.ac.cn
 
 ## Abstract
 Mechanistic digital-twin clocks compress each aging clock into a named
