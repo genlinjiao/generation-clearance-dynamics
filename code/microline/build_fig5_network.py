@@ -170,18 +170,22 @@ def fig5():
                             p0=p0, p1=p1, rad=rad_found,
                             pts=_arc3_points(p0, p1, rad_found, n=120)))
 
-    # 第二遍: 徽章放自己弧线上距其它边线最远的点 (规则: 压自己线/避它线)
+    # 第二遍: 徽章定位 (#1/#2 固定边线中心 t=0.5; 其余放距其它边线最远的点)
     for g in arc_geo:
         src, dst, num, col = g["src"], g["dst"], g["num"], g["col"]
         pts = g["pts"]
-        others_pts = [o["pts"] for o in arc_geo if o is not g]
-        best_t, best_d = 30, -1.0
-        for ti in range(12, 109):   # t 0.10-0.91, 避开锚点区
-            pt = pts[ti]
-            dmin = min(np.hypot(pt[0] - q[0], pt[1] - q[1])
-                       for op in others_pts for q in op[::4])
-            if dmin > best_d:
-                best_d, best_t = dmin, ti
+        if num in ("1", "2"):
+            best_t = 60   # 边线中心 (用户指定)
+            best_d = -1.0
+        else:
+            others_pts = [o["pts"] for o in arc_geo if o is not g]
+            best_t, best_d = 30, -1.0
+            for ti in range(12, 109):   # t 0.10-0.91, 避开锚点区
+                pt = pts[ti]
+                dmin = min(np.hypot(pt[0] - q[0], pt[1] - q[1])
+                           for op in others_pts for q in op[::4])
+                if dmin > best_d:
+                    best_d, best_t = dmin, ti
         badge_pt = pts[best_t]
         g["badge"] = badge_pt
         g["badge_ti"] = best_t
