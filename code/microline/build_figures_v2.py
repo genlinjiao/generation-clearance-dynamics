@@ -103,7 +103,7 @@ def fig3():
     dec = amp
 
     fig = plt.figure(figsize=(9.2, 3.1))
-    gs = fig.add_gridspec(1, 3, wspace=0.38, left=0.07, right=0.98, top=0.86, bottom=0.18)
+    gs = fig.add_gridspec(1, 3, wspace=0.20, left=0.06, right=0.99, top=0.86, bottom=0.18)
 
     # (a) 放大比
     ax = fig.add_subplot(gs[0, 0])
