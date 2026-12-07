@@ -1,0 +1,47 @@
+{
+  "test_no": 220,
+  "genus": "Melicope",
+  "family": "RUTACEAE (follicle chain 2nd genus — intra-family counterpart to Zanthoxylum)",
+  "lineage": "族2检220 真盲评第220属 Melicope 蜜茱萸属——芸香科 follicle 链第2属（检51 Zanthoxylum 后科内对照链第二属）+follicle 100% 满格+判定池tree 3/3全满格宪章化",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 8,
+    "follicle_explicit": "8/8 = 100% 满格（纪录级）",
+    "habit_precheck": "2 态 tree 5/shrub 1（判定池 tree 3——dom=3/3 全满格 tree 主态宪章化候选检202 口径；shrub 1 未上树）",
+    "shape_precheck_full": {"elliptic": 6, "obovate": 1, "ovate": 1},
+    "shape_pool_precheck": {"elliptic": 3, "ovate": 1, "obovate": 1},
+    "shape_pool_states": 3,
+    "height_judgeable": 5,
+    "leaf_judgeable": 8,
+    "tree_pool": 5,
+    "pool_note": "判定门之下弱档 Mk 照判先例链（检216-219 同级）；判定池 logL n=2<8 悬置、logH n=5<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "follicle 单态宪章（芸香科蓇葖果共衍征——科内第2属）",
+    "habit": "两态或以上剧目（蜜茱萸属乔木灌木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 elliptic/ovate/obovate 预期）",
+    "logL": "悬置预期（判定池 n=2<8）",
+    "logH": "悬置预期（判定池 n=5<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "follicle 主导 ≥80%",
+    "habit": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=3/3 全满格预期命中）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内下限候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 follicle 词（re.I）纯态宪章（follicle 优先 capsule 次之）。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径；检216 liana 层延续）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=5 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=2<8 悬置预登记。",
+    "logH": "判定池 n=5<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=2/logH n=5 双悬置预登记兑现",
+    "判定池 habit tree 3/3 全满格——tree 主态宪章化候选（检202 口径）",
+    "判定池 leaf_shape 3 态带内下限——q 拟合弱样本（n=5）风险预登记（若 q<5 则剧目失配）",
+    "同科异属换装——PDF Rutaceae.pdf（检51 Zanthoxylum 同 PDF 零改动免替换保护检71 先例）"
+  ]
+}

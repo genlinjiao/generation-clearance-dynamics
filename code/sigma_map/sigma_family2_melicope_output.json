@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检220 真盲评第220属 Melicope 蜜茱萸属（RUTACEAE follicle 链第2属——科内对照链第二属）",
+ "n_blocks": 8,
+ "n_explicit": 8,
+ "n_sample": 5,
+ "species": [
+  "lunu-ankenda",
+  "pteleifolia",
+  "semecarpifolia",
+  "triphylla",
+  "viticina"
+ ],
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 5,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "n": 3,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 3,
+    "ovate": 1,
+    "obovate": 1
+   },
+   "mk1_q": 6.7867,
+   "mk1_ll": -5.493,
+   "n": 5
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 follicle（宪章）",
+   "generic_pred": "follicle 单态宪章（芸香科蓇葖果共衍征——科内第2属）",
+   "calibrated_pred": "follicle 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['tree']（主态宪章化——检13/116/196 口径任意主态扩展，dom=3/3）",
+   "generic_pred": "两态或以上剧目（蜜茱萸属乔木灌木混合——状态数下界）",
+   "calibrated_pred": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=3/3 全满格预期命中）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=6.7867（3 态 ['elliptic', 'obovate', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 3 态 elliptic/ovate/obovate 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 3 态带内下限候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "follicle 单态宪章（芸香科蓇葖果共衍征——科内第2属）",
+   "calibrated": "follicle 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "两态或以上剧目（蜜茱萸属乔木灌木混合——状态数下界）",
+   "calibrated": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=3/3 全满格预期命中）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 3 态 elliptic/ovate/obovate 预期）",
+   "calibrated": "3-6 态带内（判定池 3 态带内下限候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=2<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=5<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
