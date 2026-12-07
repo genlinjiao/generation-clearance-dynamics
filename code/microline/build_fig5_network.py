@@ -144,8 +144,8 @@ def fig5():
     def _fixed_anchor(key, side):
         bx, by, bx2, by2 = boxes[key]
         if side == "bottom":
-            return ((bx + bx2) / 2, by - 0.04)
-        return (bx2 + 0.04, (by + by2) / 2)
+            return ((bx + bx2) / 2, by - 0.14)   # 0.14 = FancyBboxPatch pad 0.10 + 0.04
+        return (bx2 + 0.14, (by + by2) / 2)
 
     # 第一遍: 全部弧线几何 (rad 搜索+采样点), 徽章定位需全局弧线间距
     arc_geo = []
