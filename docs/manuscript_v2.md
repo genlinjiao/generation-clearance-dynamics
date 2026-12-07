@@ -1,4 +1,4 @@
-# The aging loop network: inflammatory-metabolic edges amplify cascade progression and intervention synergy in a seven-loop mechanistic twin
+# The aging loop network: inflammatory-metabolic edges amplify cascade progression in a seven-loop mechanistic twin
 
 > Status: v2 working draft (M3) — R1 + R2 sections; numbers extracted from
 > deposited per-run JSON artifacts (immune_clock / metabolic_clock /
@@ -11,28 +11,40 @@
 
 Mechanistic digital-twin clocks compress each aging clock into a named
 molecular circuit, but existing constructions couple their loops through a
-single backbone — a star topology that cannot represent the independent
+single backbone — a star topology whose operational standing in this
+paper is stated plainly: the decoupled arm (identical pipelines,
+identical ROS backbone, κ = 0) is the v1 star *re-implemented*, not a
+coupled-star control; the controlled zero-hypothesis topology is the
+no-feedback arm (same budget, acyclic), introduced in the Results
 driver role of innate immunity and glucose metabolism. We extend a
 five-loop ODE family with two additional loops (immune tone **C/I**,
 beta-cell capacity × insulin resistance **G**) and five named coupling
 edges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and
 a SASP–autophagy feedback loop), each verified in isolation by three
 pre-registered channels before entering the network. Integrating the
-seven-loop network produces three behaviors a star cannot: cascade
-amplification (the full network advances lipofuscin 29% beyond the single
-most damaging edge; the ASR-ratio ratio is directionally consistent but
-rests on deviations near the artifact's rounding floor and is reported
-with that caveat),
-preserved cascade ordering (threshold crossings at 41.5 / 58.5 / 88.0
-years; the metabolic loop, whose crossing is only reached at 95.25 y in
-its original pipeline, remains the slow variable), and an
-equal-budget control that **refutes intervention compounding**: the
-five-target stack moves every endpoint 2–20× *less* than investing the
-identical coupling budget in the single most responsive edge — budget
-concentration dominates budget spreading on this architecture.
-Zero-coupling fidelity returns every endpoint to the predecessor's
-nominal trajectory to three decimals. All coupling constants are nominal
-(level-4); the defended claim is architectural — that these three
+seven-loop network, against two controls — the decoupled arm (identical
+pipelines sharing only the ROS backbone: the v1 star) and a no-feedback
+arm (same budget, feedback cycle removed, remaining edges acyclic) —
+yields three behaviors that neither control expresses: cascade
+amplification localized to the feedback pathway (full-network deviations
+exceed nominal single-edge deviations by 4.4–6.6×, a budget-plus-topology
+mixture we decompose; the no-feedback control collapses every deviation
+by 62–100%, tying the excess to the cycle rather than to edge count; on
+an equal-parameter-budget basis the feedback-pathway advantage is mild,
+1.33–1.49×, and concentrated arms win on directly-driven loops), cascade ordering with same-layer self-verification (crossings
+L→C→R→G at 32.8 → 37.5 → 51.5 → 82.2 years; the decoupled baseline
+reproduces every original clock trajectory bitwise at the verified
+endpoints, and the network
+advances the glucose crossing from 95.5 to 82.2 years), and an
+equal-budget control that makes intervention compounding
+**topology-dependent** rather than generic: the five-target stack beats
+the best equal-budget single edge by only 1.33–1.49× on the
+feedback-amplified loops (R, G, L) and *loses* to concentration on the
+directly-driven loops (E 0.84×; C qualitatively — its only input edge is
+starved by any spread, though its precise ratio at κ = 5.4 sits in the
+extrapolation regime disclosed below) — mild, sub-multiplicative, and
+routed by the network's feedback structure. All coupling constants are
+nominal (level-4); the defended claim is architectural — that these three
 behaviors follow from the topology of inflammation–metabolism–proteostasis
 coupling, not from tuned parameters.
 
@@ -53,7 +65,9 @@ drivers rather than downstream projections of ROS:
 
 1. **Innate immunity**. inflammaging — the rising tone of chronic,
    low-grade inflammation with age (CRP-type markers) — drives insulin
-   resistance through SOCS3-mediated IRS-1 inhibition [1, 2, 3], accelerates
+   resistance — in vivo inflammatory input produces insulin resistance
+   [1], with SOCS3-mediated IRS-1 inhibition as the mechanism-level anchor
+   [2, 3] — accelerates
    epigenetic drift, and feedback-feeds proteostasis loss through the
    SASP. It is upstream of metabolism and parallel to the ROS backbone.
 2. **Glucose metabolism**. beta-cell capacity decline against a rising
@@ -68,17 +82,20 @@ changes insulin sensitivity *directly*, not through any ROS channel.
 
 Adding the two loops and the five edges they motivate turns the star into a
 network, and networks can do things stars cannot. We ask the network
-question narrowly and pre-register three candidate emergents:
+question narrowly and pre-register three candidate behaviors:
 
-1. **Cascade amplification** — does the full five-edge network damage a
-   downstream loop more than the single most damaging edge? (If edges were
-   redundant, full and best-single would coincide.)
+1. **Cascade amplification** — how much more does the full five-edge
+   network damage each loop than the single most damaging edge? In a
+   monotone same-sign system the full-network deviation cannot fall below
+   the best single-edge deviation (that is additivity, not emergence), so
+   the informative quantity is the *ratio*: it measures the indirect,
+   feedback-mediated contribution on top of direct edge action.
 2. **Cascade ordering** — do the threshold crossings of the network remain
    ordered, and where do the crossing ages move relative to the
    decoupled baseline?
-3. **Intervention synergy** — does a five-target intervention stack
-   outperform the best single-target intervention by more than the
-   contributions of the additional targets alone?
+3. **Intervention compounding** — does a five-target intervention stack
+   outperform the best *equal-budget* single-edge investment, and is any
+   such advantage generic or routed by the network topology?
 
 Our claims, in decreasing order of strength:
 
@@ -86,21 +103,36 @@ Our claims, in decreasing order of strength:
    all five edges pass amplification / temporal / transduction channels
    under nominal coupling constants (Table 1).
 2. **Cascade amplification** (architecture-level, literature-anchored
-   direction): the full network advances lipofuscin accumulation by 29%
-   and the ASR decline by 35% over the best single edge (Fig 3a);
-   upstream loops (C, I) are near-neutral amplification targets (1.01,
-   1.00), localizing the amplification to the lipotoxicity-proteostasis
-   axis.
+   direction, equal-budget basis): the five-edge allocation moves the
+   feedback-pathway loops 1.33–1.49× further than the best single-edge
+   use of the same budget (R 1.49, G 1.46, L 1.33), while directly-driven
+   loops are not amplified (E 0.84; C concentration-dominated
+   qualitatively — its only input edge is starved by any spread, though
+   the precise ratio at κ = 5.4 sits in the extrapolation regime);
+   against nominal-κ single
+   edges the mixed ratios reach 4.4–6.6× (Fig 3a) — amplification
+   localizes to the feedback pathway (SASP–autophagy and lipotoxicity
+   loops that keep the coupling multipliers elevated, and whose amplified
+   sources then feed E through both of its input edges), with the
+   upstream drivers near-neutral (C 1.00, I 1.04).
 3. **Cascade ordering**: threshold crossings remain ordered —
-   L>0.5 at 41.5 y → C>1.3 at 58.5 y → R>0.25 at 88.0 y — while the
-   metabolic loop reaches its pre-diabetic threshold only at 95.25 y
-   (G is the slow variable of the network).
-4. **Intervention compounding, refuted by its own control**: the
-   five-target stack beats the best single-target arm on every loop,
-   but an equal-budget control shows this advantage is budget
-   concentration, not synergy — the combo arm moves every endpoint
-   2-20x less than the same budget invested in one responsive edge
-   (Fig 4).
+   L>0.5 at 32.8 y → C>1.3 at 37.5 y → R>0.25 at 51.5 y → G>100 at
+   82.2 y — and the ordering is now same-layer self-verifying: the
+   decoupled baseline reproduces every original clock trajectory bitwise,
+   and the network itself advances the crossings (glucose 95.5 → 82.2 y,
+   inflammaging 54.2 → 37.5 y, insulin resistance from no-crossing to
+   51.5 y).
+4. **Intervention compounding is topology-dependent**: the five-target
+   stack beats the best equal-budget single edge by only 1.33–1.49× on
+   the feedback-amplified loops (R, G, L) and loses to concentration on
+   the directly-driven loops (E 0.84×, C qualitatively) — mild,
+   sub-multiplicative,
+   and routed by the feedback structure rather than a generic synergy or a
+   generic concentration bonus (Fig 4). We state the design trade
+   explicitly: the equal-budget basis buys attribution clarity (topology
+   vs budget) at the cost of running single edges outside their verified
+   κ range — within the verified range only the budget-mixed nominal
+   comparison exists, and the trade is disclosed rather than hidden.
 All parameters remain nominal (level-4); the defended claim is structural —
 that the network topology, not any single tuned constant, produces these
 three behaviors.
@@ -127,7 +159,9 @@ Two state variables: **B** (beta-cell capacity, 0.941 → 0.81 over 30→80 y)
 and **R** (insulin resistance, 0.225 → 0.238), with fasting glucose **G**
 emerging from a power-law map of the two (86.2 → 96.7 mg/dL over the same
 window; slope 0.206 mg/dL/yr across 40–70 y). The loop's characteristic
-event — crossing the pre-diabetic threshold — sits at 95.25 y, i.e.
+event — crossing the pre-diabetic threshold — sits at 95.25 y (the
+clock's own analytic ROS backbone; under the network's mtqc-derived ROS
+backbone the decoupled crossing is 95.5 y), i.e.
 *outside* the canonical aging window: metabolism is the slow variable that
 stays compensated on the timescale where the other loops fail. An
 intervention arm (beta-cell capacity support) delays the crossing beyond
@@ -140,8 +174,11 @@ Each edge is a named molecular circuit with a nominal coupling constant
 (κ), verified in isolation by three channels (amplification / temporal /
 transduction) before entering the network simulation:
 
-1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone suppresses
-   insulin signaling. At nominal κ, the immune coupling moves the
+1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone
+   suppresses insulin signaling — in vivo grounding from inflammatory-input
+   infusion experiments [1] (whose non-classical pathway reading is why the
+   mechanism anchor is carried separately), mechanism from SOCS3–IRS-1
+   co-immunoprecipitation [2], reviewed in [3]. At nominal κ, the immune coupling moves the
    insulin-resistance endpoint by dR(80 y) = +0.023 and fasting glucose by
    +1.1 mg/dL; the late-window resistance rate rises 3.4-fold
    (0.0077 → 0.0259 yr⁻¹). The transduction channel runs the reverse
@@ -182,76 +219,138 @@ Three boundary statements, stated once and applying to everything downstream:
 - Edge verification is **internal consistency**: each edge must amplify,
   align temporally, and transduce intervention signals — it is not a fit
   to external time-series.
-- The network integrator reuses the loop equations verbatim; the only
-  inter-loop terms are the five κ-scaled edges. At κ = 0 every endpoint
-  returns to the v1 nominal trajectory to three decimals (C 1.416 vs 1.417;
-  L 1.625 vs 1.62), which is the fidelity check for "the network is the
-  star plus edges", not a new model family (Fig 3c).
+- The network integrator reuses the loop pipelines verbatim; the only
+  inter-loop terms are the five κ-scaled edges. At κ = 0, under the same
+  ROS backbone, every state variable of the network is **bitwise
+  identical** to its original clock at the checked endpoints (ages 30 and
+  80; max |net − ref| = 0.0; Fig 3c) — the fidelity check for "the
+  network is the star plus edges",
+  not a new model family. (Numbers quoted from the clocks' own standalone
+  mains, e.g. the metabolic crossing at 95.25 y, use the clocks' analytic
+  ROS backbone; the network's decoupled arm under the mtqc-derived
+  backbone reproduces every trajectory bitwise and shifts that crossing
+  to 95.5 y for that input reason only.)
 
-## Network emergence: amplification, ordering, synergy
+## Network behavior: amplification, ordering, and budget allocation
 
-All network numbers below come from a single integrator run of the
-seven-loop system with the five nominal κ values; the deposited JSON
-artifact records every quantity quoted here.
+**Implementation and provenance.** All network numbers below come from
+the L1 segmented co-simulation: every loop is integrated by its *original
+clock pipeline* (immune, metabolic, proteostasis, epigenetic; ROS backbone
+from the mitochondrial-QC clock; telomere as an edge-free downstream
+readout), advanced in 0.25-year operator-splitting segments with each
+edge entering as a κ-scaled source-term modification through the clock
+modules' external modulation hooks. The κ = 0 endpoint of this integrator
+is *bitwise identical* to the original clocks at every one of the seven
+state variables (channel F below) — the network and the clocks now share
+one numeric layer, and no cross-layer conversion caveat applies to any
+number in this section. All quantities are exact arithmetic on one
+deterministic run (no sampling error); the deposited JSON artifact
+records every value quoted here.
 
 ### Cascade amplification
 
 For each loop we compare the full-network deviation from its decoupled
-baseline against the deviation produced by the single most damaging edge.
-Amplification concentrates exactly where the topology predicts — on the
-downstream proteostasis axis:
+baseline (at age 80) against the largest deviation produced by any
+single-edge arm — six arms covering all five edges (the I→P and P→I arms
+are run both separately and as the I–P feedback pair, since opening
+either alone half-arms a feedback loop). Because all five edges scale same-sign damage sources on a
+monotone system, full ≥ best-single is an algebraic necessity; the ratio
+is reported as a *measure of the feedback-mediated contribution*, not as
+an emergent property. Amplification localizes on the feedback pathway:
 
-- **L (lipofuscin)**: decoupled 1.625 → best-single-edge 1.802 → full
-  network 1.853; amplification ratio **1.29**.
-- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio 1.35 — **caveat**:
-  both deviations sit at the 10⁻³ scale of the deposited artifact, so
-  this ratio is direction-consistent but quantitatively fragile; we
-  therefore treat lipofuscin (deviations an order of magnitude larger)
-  as the only quantitatively load-bearing amplification reading.
-- **C (inflammaging)**: 1.417 → 1.523 → 1.524; ratio 1.01 — the upstream
-  driver is nearly self-sufficient.
-- **I (immune competence)**: 0.643 → 0.646 → 0.646; ratio 1.00.
-- **G**: full deviation 0.002 mg/dL against a single-edge deviation of
-  0.011 — ratio 0.14, i.e. the metabolic endpoint is *buffered* by the
-  network, consistent with its slow-variable semantics.
-- **E**: the full-network deviation (0.028) exceeds every single-edge
-  deviation, but all single-edge effects fall below the 10⁻³ rounding
-  floor of the deposited artifact; the ratio is recorded as *not
-  computable* rather than extrapolated.
+- **L (lipofuscin)**: decoupled 1.490 → best-single-edge deviation 0.041 →
+  full-network deviation 0.220 (endpoint 1.710); ratio **5.36**.
+- **R (insulin resistance)**: decoupled 0.239 → single-edge 0.013 → full
+  0.056 (endpoint 0.295); ratio **4.46**.
+- **G (fasting glucose)**: decoupled 96.74 mg/dL → single-edge 0.61 → full
+  2.69 (endpoint 99.4); ratio **4.40**.
+- **C (inflammaging)**: decoupled 1.381 → single-edge 0.577 → full 0.579
+  (endpoint 1.960); ratio **1.00** — the upstream driver is nearly
+  self-sufficient: its own network deviation is dominated by the direct
+  SASP feedback edge (P→I), with feedback-on-feedback contributing
+  almost nothing beyond the best single edge.
+- **I (immune competence)**: 0.642 → 0.036 → 0.037; ratio **1.04**.
+- **E (epigenetic maintenance)**: decoupled 0.438 → best single-edge 0.017
+  (only its two input edges C→E and G→E produce non-zero single-arm
+  deviations, 0.017 and 0.008) → full 0.113; ratio **6.56** —
+  the largest in the family, and structurally legible: E is the
+  convergence point of two input edges whose source variables (C, R/G)
+  are themselves amplified on the feedback pathway, so both inputs
+  arrive enlarged. Caution: the denominator (0.017) sits at the edge of
+  the splitting-error band, so 6.56 should be read as "several-fold",
+  not as a precise multiple.
 
-The E- and G-loop readings matter for the claim's honesty: amplification
-is not a uniform network property but a structural signature of the
-lipotoxicity–proteostasis–ASR chain, and the two loops where the ratio
-fails to compute are reported as failures to compute (Fig 3a plots the
-four computable loops).
+The C reading carries the interpretation: amplification is not a uniform
+network property but a structural signature of the two feedback loops
+(SASP–autophagy and lipotoxicity), which keep the coupling multipliers
+elevated and let each unit of direct edge action recruit further damage
+downstream. On loops without a feedback path into their own deviation
+(C itself), the ratio collapses to unity; at the convergence point of
+amplified inputs (E), it peaks.
+
+**Two accounting bases, stated separately.** The ratios above compare the
+full network (Σκ = 5.4 spread over five edges) against single-edge arms
+run at their *nominal* κ (0.5–1.8) — they therefore mix a budget factor
+with a topology factor. In the near-linear regime the decomposition is
+explicit: the nominal ratios for R and G (4.46, 4.40) equal the budget
+factor (5.4/1.8 = 3.0) times the equal-budget topology ratio (1.49,
+1.46) to within 0.2–0.5% (4.47, 4.38). L and E sit in the nonlinear
+regime and deviate from the product form by 18% (nominal 5.37 vs product
+6.53) and 27% (6.65 vs 9.07) respectively — their feedback or saturation
+is already active at nominal κ. The topology-only quantity is therefore the
+*equal-budget ratio* (R 1.49, G 1.46, L 1.33 on the feedback pathway;
+E 0.84 on directly-driven loops, C concentration-dominated
+qualitatively — next subsection), and the
+amplification claim we defend is carried by that basis; the nominal
+basis is retained for completeness with its budget factor disclosed.
+
+**Zero-feedback control (the controlled topology null).** Because a
+ratio comparing "six edges" against "one edge" could in principle
+reflect edge count rather than feedback structure — and because the
+decoupled arm, having no inter-loop edges at all, is the re-implemented
+v1 star rather than a coupled control — the controlled topology
+null-hypothesis is a *same-budget, coupled, acyclic* arm: the full
+network with P→I removed (κ_π = 0), which leaves the remaining four
+edges coupled and forming a directed acyclic graph — no cycle, same edge
+family, same nominal constants. The endpoint
+deviations collapse to direct-effect level: C and I return *exactly* to
+baseline (P→I is their only input edge), R 0.056 → 0.013 (−77%), G
+2.69 → 0.61 mg/dL (−77%), L 0.220 → 0.084 (−62%), E 0.113 → 0.035
+(−69%); the glucose crossing falls back from 82.2 to 91.5 y (decoupled
+95.5) and the resistance crossing from 51.5 to 77.5 y. The amplification
+readings are therefore attributable to the feedback cycle, not to the
+number of concurrent edges.
 
 **Unit correspondence, since E invites a false contradiction.** The
-E-loop deviation (0.028) is in the normalized maintenance variable E ∈
-[0,1]; the +9.9 y figure attached to the I→E edge in R2 is a *DNam age*
-— an inverted readout whose local slope amplifies small E changes into
-years. A 0.001-level move in E can correspond to several years of DNAm
-near the steep part of the inversion curve; the two numbers live in
-different units and neither contradicts the other. The same applies to
-every edge-level number in R2 quoted against a network deviation in R3:
-edge pipelines report their native units, the integrator reports
-normalized-unit deviations, and the provenance paragraph above governs
-their (non-)comparability.
+E-loop deviation (0.113) is in the normalized maintenance variable
+E ∈ [0,1]; the +9.9 y figure attached to the I→E edge in R2 is a *DNam
+age* — an inverted readout whose local slope amplifies small E changes
+into years, and one produced by the standalone L2 edge pipeline rather
+than the network integrator. A 0.001-level move in E can correspond to
+several years of DNAm near the steep part of the inversion curve; the two
+numbers live in different units and different pipelines, and neither
+contradicts the other.
 
 ### Cascade ordering
 
-The network preserves the v1 ordering skeleton and pins the crossing
-ages: lipofuscin crosses its 0.5 threshold at **41.5 y**, inflammaging
-crosses 1.3 at **58.5 y**, and the ASR ratio crosses 0.25 at **88.0 y**
-(Fig 3b). The metabolic loop crosses its pre-diabetic threshold only at
-95.25 y — near the horizon and consistent with the slow-variable
-reading of R2.2. Ordering under coupling is a stronger statement than the
-v1 ordering under a single backbone: here the crossings are produced by
-five simultaneous couplings, not one shared variable.
+The network preserves the ordering skeleton and pins the crossing ages,
+now with a same-layer control arm: in the decoupled baseline the
+crossings are L>0.5 at 32.8 y, C>1.3 at 54.2 y, G>100 at 95.5 y, and R
+never crosses 0.25; under the full network they become **L 32.8 → C 37.5
+→ R 51.5 → G 82.2** (Fig 3b). The decoupled glucose crossing (95.5 y)
+equals the original metabolic clock's own standalone crossing — the same
+number produced by the same pipeline, which is precisely what the κ = 0
+bitwise fidelity guarantees — so the network's advancement of that
+crossing to 82.2 y (−13.3 y), of inflammaging from 54.2 to 37.5 y
+(−16.7 y), and of insulin resistance from no-crossing to 51.5 y are all
+same-layer quantities: coupling, not re-implementation, moves them. The
+lipofuscin crossing is unchanged (32.8 y in both arms): the network's L
+deviation accumulates mostly after age 50, past the early threshold.
 
 **Threshold semantics, stated plainly.** The 0.5 / 1.3 / 0.25 thresholds
 are nominal conventions of this model family — dimensionless markers on
 normalized state variables — not clinical or pathological cutoffs. The
-lipofuscin crossing at 41.5 y therefore does not compete with the
+lipofuscin crossing at 32.8 y therefore does not compete with the
 Kakimoto autopsy series [9], where human myocardial lipofuscin becomes
 histologically prominent late in life: that series anchors the *linear
 accumulation rate* of the cardiac arm, not a crossing age, and the
@@ -267,31 +366,51 @@ multipliers and runs all six edge couplings at nominal κ (total
 coupling budget Σκ = 5.4). The **equal-budget control** — run specifically
 to answer whether compounding beats concentration — invests that
 identical budget (κ = 5.4) in a *single* edge, one arm per edge (six
-arms). For each loop we compare the combo-arm 80-year deviation from
+arms). "Budget" here means the coupling-parameter sum Σκ, not an
+effect-equivalent dose: the edge multipliers 1 + κ·max(0, X/X₃₀ − 1) are
+state-dependent and nonlinear in κ, so the comparison contrasts
+*allocation strategies* of the same parameter budget, not equal-effect
+doses. The equal-budget arms push κ to 5.4, three to ten times the
+nominal range (0.5–1.8) verified edge-by-edge, so their individual
+magnitudes are extrapolations: the all-budget-on-P→I arm drives C to
+~7.6, well outside any physiological reading, and that arm is used only
+as a sensitivity-map entry, not as a predictable endpoint. The C-row
+concentration win (0.09×) additionally has a calibration-robust
+mechanism: C receives only one input edge (P→I), so any budget spread
+over the other four edges dilutes C's only direct channel — a structural
+statement that does not depend on the κ-scaling convention. For each loop we compare the combo-arm 80-year deviation from
 baseline against the largest equal-budget single-edge deviation.
 
-**Result: the combo arm is dominated on every loop** (Fig 4; full
-six-arm table in the deposited artifact): C 0.107 vs 1.083 for all-budget-on-π (ratio 0.10);
-R 0.004 vs 0.008 for all-budget-on-I→G (0.45); L 0.228 vs 0.875 for
-all-budget-on-I→P (0.26); G 0.002 vs 0.034 (0.05); E 0.028 vs 0.200
-for all-budget-on-C→E (0.14). Spreading the coupling budget across
-five edges yields 2–20× *less* endpoint movement than concentrating it
-on the single most responsive edge — on this architecture, **budget
-concentration dominates budget spreading**, and the earlier
-"synergy ratios" (combo ≥ best nominal single) were an artefact of
-comparing against un-scaled singles, exactly as the internal review
-predicted.
+**Result: the allocation question is answered by the topology, not by a
+generic rule** (Fig 4; full six-arm table in the deposited artifact).
+On the three feedback-amplified loops the combo arm *beats* the best
+equal-budget single edge — R 0.056 vs 0.038 for all-budget-on-I→G
+(1.49×), G 2.69 vs 1.84 (1.46×), L 0.220 vs 0.166 for all-budget-on-G→P
+(1.33×) — because the four non-target edges keep the source variables
+elevated, which raises the deviation-modulation multipliers on the
+target edge itself: the feedback pathway makes every unit of coupling
+budget more effective. On the two directly-driven loops the combo arm
+*loses* to concentration — C 0.579 vs 6.219 for all-budget-on-P→I
+(0.09× — inside the extrapolation regime disclosed above, kept for the
+sensitivity map rather than as a readable endpoint), E 0.113 vs 0.135
+for all-budget-on-C→E (0.84×) — because
+spreading the budget starves the one edge that acts on those loops.
+Both effects are mild (≤ 1.5×, sub-multiplicative); nothing here
+rehabilitates the earlier "synergy ratios", which compared combo against
+un-scaled singles and were an artefact of that design, exactly as the
+internal review predicted.
 
 Two readings survive, and both are architectural. First, the ranking
-of equal-budget arms identifies each loop's most responsive edge (π
-for C, I→G for R and G, I→P for L, C→E for E) — a perturbation
+of equal-budget arms identifies each loop's most responsive edge (P→I
+for C, I→G for R and G, G→P for L, C→E for E) — a perturbation
 sensitivity map that no single-arm run at nominal κ could produce.
-Second, the dominance of concentration is itself a statement about
-this damage network: its edges are near-additive sources on a
-monotone system, so marginal returns do not increase with breadth.
-Any intervention-strategy reading is confined to the model: it says
-the coupled-loop architecture rewards targeting the dominant edge,
-not that multi-target therapy underperforms clinically.
+Second, the sign of the combo-vs-concentration comparison is itself a
+statement about this damage network: where a loop sits downstream of a
+feedback cycle, spreading budget amplifies the direct edge; where it is
+fed by a single dominant edge, concentration wins. Any
+intervention-strategy reading is confined to the model: it says the
+coupled-loop architecture routes budget by topology, not that multi-target
+therapy outperforms or underperforms clinically.
 
 *(The v1-era "synergy ratios" (1.04–1.31) remain in the deposited
 earlier run for audit; they compared combo against un-scaled singles
@@ -299,85 +418,185 @@ and are superseded by the equal-budget comparison above.)*
 
 ### Sensitivity and fidelity
 
-**Three implementation layers, and what may be compared across them.**
-This work maintains three deliberately distinct implementation layers:
-**(L1) the original clock pipelines** — each loop's most complete
-mechanism (e.g. the metabolic loop's β-capacity × resistance → glucose
-power map, which crosses its pre-diabetic threshold at 95.25 y);
-**(L2) standalone edge pipelines** — complete loop equations plus an
-explicit transduction map, one per edge; and **(L3) the network
-integrator** — a coarse-grained integration in which every loop runs a
-linearized rate equation and every edge a normalized conduction factor.
-The layers agree in *direction and ordering*; they do not agree in
-*magnitude*, and κ = 0 endpoints already differ (the integrator's R₈₀
-baseline 0.238 vs the L2 κ-sweep value 0.302) because the integrator's
-loop equations are coarsened projections of the originals, not copies.
-**Numbers are quoted in their layer of origin and are not convertible:
-R2 edge numbers are L2; the metabolic crossing age is L1; all network
-claims (amplification, ordering, synergy) are L3 and are internally
-self-consistent there.** Replacing the integrator's loop blocks with
-the L1 originals is the first upgrade-path item — at that point the
-layers collapse into one and the cross-layer caveats disappear. Coupling
-forms across L2 and L3 were unified to deviation modulation on
-2026-12-07; before that unification, earlier drafts' edge numbers were
-produced by an incompatible multiplicative form and are superseded.
+**Implementation layers after the rewrite, and what may be compared.**
+This work now maintains **two** implementation layers. **(L1)** comprises
+the original clock pipelines *and* the network integrator built directly
+on top of them: after the present rewrite (replacing an earlier
+coarse-grained integrator whose linearized loop equations disagreed with
+the originals at κ = 0 — that integrator, and the three-layer caveat
+system it forced, are retired), every loop in the network runs its
+original clock pipeline and the network's κ = 0 baseline is bitwise
+identical to the clocks. **(L2)** comprises the standalone edge
+pipelines — complete loop equations plus an explicit transduction map,
+one per edge — which remain the venue for edge-level dose-response and
+DNam-inversion numbers. All network claims (amplification, ordering,
+budget allocation) are L1 and internally self-consistent there; R2 edge
+numbers and the κ sweep below are L2, quoted in their layer of origin.
+The one remaining cross-layer comparison in this paper — the L2 κ sweep
+against the L1 network's equal-budget I→G arm — is semantically aligned
+(deviations measured against the same 30-year reference) but is reported
+as corroboration of *direction and dose response*, not as a magnitude
+identity. Coupling forms across L1 and L2 were unified to deviation
+modulation on 2026-12-07; earlier drafts' edge numbers produced by an
+incompatible multiplicative form are superseded.
 
-The SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7}: the resistance endpoint
-moves monotonically (R₈₀ = 0.302 / 0.365 / 0.429) and the glucose
-crossing age moves inversely (80.2 / 70.8 / 62.8 y) — the edge is
-dose-responsive in both directions across a threefold κ range. At κ = 0
-every endpoint returns to the v1 nominal trajectory (C 1.417 vs 1.416;
-L 1.625 vs 1.62), establishing that the network contributes structure
-only through its edges (Fig 3c).
+The SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7} in its L2 pipeline: the
+resistance endpoint moves monotonically (R₈₀ = 0.302 / 0.365 / 0.429)
+and the glucose crossing age moves inversely (80.2 / 70.8 / 62.8 y) —
+the edge is dose-responsive in both directions across a threefold κ
+range. The L1 network corroborates the direction: investing the full
+equal budget in this same edge (κ = 5.4) produces the largest R and G
+movements of any equal-budget arm (R +0.038, G +1.84 mg/dL at 80 y,
+glucose 98.6 mg/dL with the pre-diabetic crossing advanced from 95.5 to
+85.5 y), and no sign reversal anywhere in the sweep family. (The L2
+sweep's 70.8 y at κ = 1.8 and the L1 arm's 85.5 y at κ = 5.4 must not be
+read against each other: the two pipelines have different glucose
+dynamics, and the corroboration claimed is directional only.)
+At κ = 0 the network returns **every one of the seven state variables,
+bitwise** to its original clock trajectory at the checked endpoints (max |net −
+ref| = 0.0 at the checked endpoints; channel F in the deposited
+artifact) — establishing that the network contributes structure only
+through its edges (Fig 3c).
 
 ## Tissue typing and DNAm inversion under the network
 
 The v1 tissue typing and DNAm inversion survive the extension unchanged
 in kind: the cardiac integrator remains a chronological integrator
 (Kakimoto-anchored [9]), and the epigenetic loop still inverts to a DNAm
-age [12] — the network moves the inversion target (inflammaging coupling
-alone adds 9.9 y at 80 y; the metabolic edge adds 2.9 y; a metabolic
-intervention pulls back 2.7 y). What the network adds is that the DNAm
-inversion now responds to interventions on loops other than E itself —
-an anti-inflammatory or metabolic intervention is visible in the
-methylation-age readout through the I→E and G→E edges respectively.
+age [12]. The DNam figures quoted here (inflammaging coupling adds 9.9 y
+at 80 y; the metabolic edge 2.9 y; a metabolic intervention pulls back
+2.7 y) are L2 edge-pipeline readouts; at the network layer the same
+property holds structurally — the E loop receives the C→E and G→E
+edges, so an anti-inflammatory or metabolic intervention is visible in
+the methylation-age readout through couplings that do not touch E
+itself.
 
 ## Discussion
 
 **Positioning.** As in v1, the defended claim is structural: a mechanistic
 architecture with threshold dynamics and an auditable computation
 workflow. The seven-loop network is not a quantitative forecast of any
-cohort, and the three emergents are architecture-level phenomena whose
+cohort, and the three behaviors are architecture-level phenomena whose
 *directions* — not magnitudes — are literature-anchored.
 
-**Why amplification is the strongest reading.** The 1.29/1.35 ratios are
-structurally guaranteed by the topology only if edges are non-redundant;
-their observability in the model says the lipotoxicity–proteostasis axis
-is the network's damage highway. The near-unity ratios upstream (C, I)
-say the same thing from the other side: driving loops are barely
-network-perturbed, receiving loops are.
+**Why amplification is the strongest reading.** The 4.4–5.4× ratios on
+the feedback pathway (L, R, G) measure how strongly the two feedback
+loops (SASP–autophagy, lipotoxicity) recruit further damage once a
+direct edge acts; full ≥ best-single is an algebraic necessity of
+additivity, and the *ratio* — not its sign — is the informative
+quantity. The near-unity ratios upstream (C 1.00, I 1.04) say the same
+thing from the other side: driving loops are barely network-perturbed
+beyond their own direct edge, receiving loops on the feedback pathway
+are.
 
 **What the model cannot do.** Nominal constants (level-4) throughout; κ
 values are conventions within literature-anchored directions; the
-equal-budget control refutes intervention compounding on this
-architecture (budget concentration dominates); the E-loop amplification
-ratio is reported as not computable rather than smoothed over; and no
-experiment validates any edge. The upgrade path mirrors v1: replace
+equal-budget control makes intervention compounding topology-dependent
+rather than generic (mild amplification on the feedback pathway,
+concentration favored on directly-driven loops); the E-loop amplification
+ratio, once the single-edge arms cover its input edges, turns out to be
+the family maximum (6.56×, the dual-input convergence reading) — an
+earlier draft had recorded it as not computable when those arms were
+absent, and that honest absence is what motivated the six-arm design;
+and no experiment validates any edge. The earlier upgrade-path
+item "replace the integrator's loop blocks with the L1 originals" is
+completed by this rewrite; the remaining path mirrors v1: replace
 nominal κ with literature-derived quantitative anchors (the SOCS3–IRS-1
-edge already has a four-anchor literature table), then re-run the same
-pre-registered channel suite.
+edge already has a four-anchor literature table), propagate interval
+uncertainty over the κ priors (Latin-hypercube or Monte Carlo — absent
+here, all ratios are single deterministic runs), then re-run the same
+pre-registered channel suite. The equal-budget comparison, finally,
+contrasts allocation strategies of a parameter budget; because the five
+edges have different dose-response slopes, its ratios are not
+dose-equivalent statements.
 
 ## Materials and methods (summary)
 
-Seven loops integrated with Euler stepping at production step sizes
-(mitochondrial/epigenetic/telomere 0.05 y, proteostasis/ASR 0.25 y;
-convergence checked at 16× refinement in v1, unchanged here); the five
-edges enter as κ-scaled source-term modifications; network arms are
-decoupled (κ = 0), best-single-edge, and full; interventions are
-multiplier perturbations applied to named rate constants. Deterministic
-ODEs with no stochastic components; outputs are byte-reproducible from
-the deposited scripts. All verification channels were pre-registered
-before their runs.
+The network is a segmented co-simulation of the six original clock
+pipelines: each loop is advanced by its own production integrator
+(mitochondrial/epigenetic/telomere/proteostasis internal step 0.05 y;
+immune/metabolic native grid 0.25 y) in 0.25-year operator-splitting
+segments; the five edges enter as κ-scaled source-term modifications
+injected through each clock module's external modulation hooks
+(deviation modulation, multiplier = 1 + κ·max(0, X/X₃₀ − 1), with X₃₀
+the same-arm decoupled 30-year reference; the max(0,·) clamp confines
+edges to damage semantics — no negative source terms). The clock
+modules' hook and explicit-step parameters are fully backward-compatible
+(mod = None reproduces pre-rewrite trajectories bit-for-bit; verified
+against the deposited pre-rewrite outputs). Segment boundaries preserve
+the original clocks' floating-point time-accumulation path so that the
+network's κ = 0 trajectory matches the standalone clocks bitwise at
+the checked endpoints.
+Network arms are decoupled (κ = 0), six single-edge arms (one per edge,
+with I→P and P→I additionally combined as the I–P feedback pair; the
+I–P pair sums to κ = 1.1, disclosed as distinct from the true single-edge
+arms), full
+(Σκ = 5.4), four intervention arms, six equal-budget arms
+(single edge at κ = 5.4), and a zero-feedback control (full minus P→I). Interventions map to native mechanisms
+(NMN+exercise: the mitochondrial clock's own NMN/exercise mode plus
+SASP-source ×0.45; metformin: R-source ×0.75; rapamycin: the proteostasis
+pipeline's native rapamycin mode; the ×0.45/×0.75 multipliers are the
+nominal perturbation presets carried over from v1's intervention arms —
+level-4 conventions, not calibrated doses). Deterministic ODEs with no stochastic
+components; outputs are byte-reproducible from the deposited scripts.
+All verification channels were pre-registered before their runs.
+
+**Operator-splitting error, quantified.** The 0.25-year coupling segment
+is the production choice because it is the only segment length at which
+the κ = 0 bitwise anchor holds (each clock keeps its native stepping
+convention). Refining the coupling segment to 0.05 y (with the metabolic
+sub-step count rescaled to preserve each clock's internal time
+semantics) changes the 80-year endpoint deviations of C/L/R/G/E by
+4–14%, and changes the immune deviation qualitatively (0.037 → 0.351):
+the immune clock's native convention advances one internal step per
+coupling segment, so I's effective time pace is intrinsically coupled to
+the segment length, and I — which carries no ratio claim — is the one
+variable whose coupled magnitude is segment-convention-dependent. The
+*ratio* quantities are robust to the refinement: full/best-single for R
+moves 4.46 → 4.41 and for G 4.40 → 4.35, and the equal-budget ratio
+moves 1.49 → 1.47 (R) and 1.46 → 1.45 (G) — the numerator and denominator
+share the splitting error to first order. Endpoint deviations should
+accordingly be read with a 5–15% splitting-error band. The claims we
+defend were re-verified at the refined segment in a full-chain rerun —
+the refined full arm runs I under the refined convention, so any
+distortion of I as a source node (I→G, I→P) propagates through the same
+coupling graph into the downstream quantities before the comparison is
+made. Every ratio survives: full/best-single moves 4.46 → 4.41 (R),
+4.40 → 4.35 (G), 5.36 → 5.55 (L), 6.56 → 6.36 (E), 1.00 → 1.00 (C) — a
+maximum shift of 3.5% — and the equal-budget ratio moves 1.49 → 1.47
+(R) and 1.46 → 1.45 (G). The glucose crossing moves 82.2 → 81.3 y and
+the no-feedback control crossing 91.5 → 91.1 y; the C/I zero-feedback
+identity (exactly zero) holds at both segment lengths because it is
+structural, not numerical. I's absolute deviation is a function of the
+segment convention, and I therefore enters no ratio, crossing, or
+attribution claim anywhere in this paper.
+
+**Why I's sensitivity cannot propagate (structural, not just empirical).**
+A naming note first, because it matters here: in the edge labels, the
+prefix "I" denotes the immune-*system inflammation pathway*, whose state
+carrier is C — a historical abbreviation, not a reference to the immune
+*competence* variable I. In the implementation, every one of the five
+edge multipliers reads Cₙ, Rₙ, or Lₙ (e.g. the edge labelled I→G
+computes 1 + κ·max(0, Cₙ − 1): SOCS3 signaling is carried by the
+inflammation variable). The state variable I — immune competence —
+enters no edge multiplier anywhere in the coupling graph, and it also
+does not feed back into C within the immune loop: the inflammation
+equation is dC = k_sasp·S(t) − k_clear·(C − C_base), whose terms depend
+only on ROS — no I term exists. I is therefore a pure receiver inside
+its own loop (decaying through the α·C thymic term); the edge labelled
+P→I feeds C, not I I's segment-convention sensitivity therefore has no
+channel by which it could reach any downstream variable — the
+full-chain rerun above (whose refined arm runs I under the refined
+convention) verifies this empirically (ratios move ≤ 3.5%), and the
+multiplier graph explains why it must. The receiving variable C — the multiplier source for three edges — is
+itself advanced by the immune clock one internal step per coupling
+segment, so its absolute trajectory is segment-convention-dependent too:
+at the refined segment C's deviation moves 0.579 → 0.606 (+4.7%, inside
+the reported band). That movement is included in every refined-ratio
+check above (the ratios are computed from refined arms on both sides),
+so C's pacing dependence is propagated through the coupling graph and
+absorbed before the ratios are compared. The orderings and the topology
+attribution are stable across the refinement.
 
 ## References
 

@@ -35,18 +35,27 @@ K = dict(
 YEARS = np.arange(0, 100.0, 0.25)
 
 
-def simulate(ros_by_year, years=100.0, antagomir=False, nmn=False):
-    """ros_by_year: M 环 ROS 轨迹 (int 键); 返回 mi29/D_eff/E 轨迹。"""
+def simulate(ros_by_year, years=100.0, antagomir=False, nmn=False,
+             mod=None, mi0=0.08, E0=0.95, t0=0.0, return_state=False,
+             steps=None):
+    """ros_by_year: M 环 ROS 轨迹 (int 键); 返回 mi29/D_eff/E 轨迹。
+
+    分段与外源调制钩子 (network_sim L1 重写注入点; 全部缺省时逐位向后兼容):
+      mi0/E0/t0          从任意年龄与状态续算 (缺省 0.08/0.95/0.0 = 原版初值)
+      mod["drift_mult"]  = callable(t, e) -> float  # 乘在漂移项 k_drift*ros*mi29*E (C->E/G->E 边)
+      return_state=True  返回 (dict, mi29_final, E_final) 供分段链式取末态
+    """
     k_ros_mi = K["k_ros_mi"] * (0.75 if nmn else 1.0)  # NMN 上游 ROS↓ 经接口传导
     mi_base = K["mi_base"]
     K_mi = K["K_mi"]
     k_maint = K["k_maint"]
     k_drift = K["k_drift"]
-    mi29, E = 0.08, 0.95
+    m_drift = (mod or {}).get("drift_mult")
+    mi29, E = mi0, E0
     dt = 0.05
-    ts, mi_s, de_s, E_s = [0.0], [mi29], [1.0], [E]
-    t = 0.0
-    steps = int(years / dt)
+    ts, mi_s, de_s, E_s = [t0], [mi29], [1.0], [E]
+    t = t0
+    steps = int(years / dt) if steps is None else int(steps)
     for i in range(steps):
         yr = int(t)
         ros = ros_by_year.get(yr, ros_by_year.get(max(ros_by_year), 0.3))
@@ -55,6 +64,8 @@ def simulate(ros_by_year, years=100.0, antagomir=False, nmn=False):
         mi29 = max(0.0, mi29 + dmi * dt)
         d_eff = 1.0 / (1.0 + mi29 / K_mi)
         drift = k_drift * ros * mi29
+        if m_drift is not None:
+            drift = drift * m_drift(float(t), E)
         dE = k_maint * d_eff * (1.0 - E) - drift * E
         E = max(0.0, min(E + dE * dt, 1.0))
         t += dt
@@ -62,7 +73,10 @@ def simulate(ros_by_year, years=100.0, antagomir=False, nmn=False):
             ts.append(int(round(t)))
             mi_s.append(mi29); de_s.append(d_eff); E_s.append(E)
     idx = {y: i for i, y in enumerate(ts)}
-    return dict(ts=ts, mi=mi_s, d_eff=de_s, E=E_s, idx=idx)
+    out = dict(ts=ts, mi=mi_s, d_eff=de_s, E=E_s, idx=idx)
+    if return_state:
+        return out, mi29, E
+    return out
 
 
 def collapse(E_s, idx, thresh=0.55):

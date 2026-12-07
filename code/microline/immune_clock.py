@@ -34,20 +34,26 @@ def ros_year(mtqc_years=None, mtqc_ros=None):
 
 def immune_sim(years, ros_by_year, k_sasp=0.9, k_clear=1.2, C_base=0.8,
                k_thymic=0.028, alpha_C=0.85, k_educ0=0.30, edu_half=25.0,
-               I0=0.98, C0=0.85, dt=0.05):
+               I0=0.98, C0=0.85, dt=0.05, mod=None):
     """双变量模拟: C 炎症负荷 (CRP 归一代理), I 免疫功能.
 
     返回 dict(ts, C, I, CRP_mgL)
     CRP_mgL = 0.6 + 5.5 * C  (名义映射: C=0 -> 0.6 mg/L 年轻基线; C=1 -> 6.1 mg/L 高炎症)
+
+    外源调制钩子 (network_sim 跨环耦合注入, mod=None 时逐位向后兼容):
+      mod["dC_source_mult"] = callable(t, c) -> float   # 乘在 SASP 源项 k_sasp*S 上 (P->I 边)
     """
     yrs = np.asarray(years, dtype=float)
     n = len(yrs)
     C = np.zeros(n); I = np.zeros(n)
+    m_src = (mod or {}).get("dC_source_mult")
     c, i = C0, I0
     for k, t in enumerate(yrs):
         C[k] = c; I[k] = i
         ros = float(np.interp(t, years, ros_by_year))
         S = 0.25 + 0.9 * ros                                  # SASP 信号 (ROS 驱动)
+        if m_src is not None:
+            S = S * m_src(float(t), c)
         edu = k_educ0 * 0.5 ** (max(0.0, t - 20.0) / edu_half)  # 胸腺教育能力随发育后指数衰减
         dC = k_sasp * S - k_clear * (c - C_base)
         dI = -(k_thymic * (1.0 + alpha_C * c)) * i + edu * i * (1.0 - i)

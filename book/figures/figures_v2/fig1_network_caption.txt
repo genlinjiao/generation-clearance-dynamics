@@ -1,0 +1,8 @@
+Fig. 5  Seven-loop aging network with one ROS backbone and five inter-loop edges.
+Numbers on the edges refer to the legend below.
+
+1  SOCS3 -> IRS-1 (k=1.8):  inflammaging -> insulin resistance   [I -> G]
+2  lipotoxicity (k=1.2):  ER stress + AGEs -> proteostasis damage   [G -> P]
+3  inflammaging (k=0.5, weak):  -> DNAm drift   [I -> E]
+4  metabolic state (k=0.8):  -> DNAm drift   [G -> E]
+5  I-P feedback loop (k=0.6/0.5):  SASP <-> autophagy loss   [I <-> P]

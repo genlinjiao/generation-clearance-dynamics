@@ -25,35 +25,53 @@ def ros_profile(nmn=False, exercise=False):
 def lipofuscin_sim(ros_by_year, years=100.0, dt=0.05,
                    k_form0=0.05, k_couple=1.5, L_cap=0.35,
                    phi=0.02, phi_ox=0.004, k_deg=0.005,
-                   coupled=True, rapa=False):
+                   coupled=True, rapa=False,
+                   mod=None, t0=0.0, D0=None, L0=None, return_state=False,
+                   steps=None):
     """P 环神经型: k_dmg(t) = k_form0 + (k_age线性 | k_couple·ROS(t))。
 
     coupled=False: k_dmg(t) = k_form0 + k_age_lin·t      (原版线性年龄)
     coupled=True : k_dmg(t) = k_form0 + k_couple·ROS(t)  (M 环 ROS 驱动)
     rapa: k_form0×0.7 + L_cap×1.5 (与 mtqc 干预同施 → 双环同调)
+
+    分段与外源调制钩子 (network_sim L1 重写注入点; 全部缺省时逐位向后兼容):
+      t0/D0/L0            从任意年龄与状态续算 (D0/L0 缺省 0.05 = 原版初值)
+      mod["dL_source_mult"] = callable(t, l) -> float  # 乘在沉积通道 phi*B_eff*D+phi_ox*D (G->P 边)
+      mod["clear_div"]      = callable(t, l) -> float  # 作除数除在清除项 k_deg*L (I->P 边)
+      return_state=True     返回 (dict, D_final, L_final) 供分段链式取末态
     """
     k_age_lin = 0.012
     kf0 = k_form0 * (0.7 if rapa else 1.0)
     cap = L_cap * (1.5 if rapa else 1.0)
-    D, L = 0.05, 0.05
-    ts, Ls = [0.0], [L]
-    t = 0.0
-    steps = int(years / dt)
+    m_lsrc = (mod or {}).get("dL_source_mult")
+    m_clr = (mod or {}).get("clear_div")
+    D, L = (0.05 if D0 is None else D0), (0.05 if L0 is None else L0)
+    ts, Ls = [t0], [L]
+    t = t0
+    steps = int(years / dt) if steps is None else int(steps)
     for i in range(steps):
         yr = int(t)
-        ros = ros_by_year.get(yr, ros_by_year.get(years - 1, 0.2))
+        ros = ros_by_year.get(yr, ros_by_year.get(int(t0 + years) - 1, 0.2))
         if coupled:
             k_dmg = kf0 + k_couple * ros
         else:
             k_dmg = kf0 + k_age_lin * t
         b_eff = max(0.05, 1.0 - L / cap)
         dD = k_dmg - b_eff * D
-        dL = phi * b_eff * D + phi_ox * D + 0.001 - k_deg * L
+        dep = phi * b_eff * D + phi_ox * D
+        if m_lsrc is not None:
+            dep = dep * m_lsrc(float(t), L)
+        sink = k_deg * L
+        if m_clr is not None:
+            sink = sink / max(m_clr(float(t), L), 1e-9)
+        dL = dep + 0.001 - sink
         D = max(0.0, min(D + dD * dt, 5.0))
         L = max(0.0, min(L + dL * dt, 3.0))
         t += dt
         if abs(t - round(t)) < dt / 2:
             ts.append(round(t)); Ls.append(round(L, 4))
+    if return_state:
+        return dict(zip(ts, Ls)), D, L
     return dict(zip(ts, Ls))
 
 

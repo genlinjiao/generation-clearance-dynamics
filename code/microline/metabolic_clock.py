@@ -29,20 +29,29 @@ def ros_year():
 
 def metabolic_sim(years, ros_by_year, k_b=0.0022, rho=1.6, k_regen=0.0,
                   k_ir=0.0045, g_ros=0.55, k_ex=0.10, R_base=0.18,
-                  B0=0.97, R0=0.22, dt=0.05):
-    """B beta 容量 (0-1), R 抵抗 (0-1), G 空腹血糖 (mg/dL)."""
+                  B0=0.97, R0=0.22, dt=0.05, mod=None, sub=5):
+    """B beta 容量 (0-1), R 抵抗 (0-1), G 空腹血糖 (mg/dL).
+
+    外源调制钩子 (network_sim 跨环耦合注入, mod=None 时逐位向后兼容):
+      mod["dR_source_mult"] = callable(t, r) -> float   # 乘在 R 源项 k_ir*(1+g_ros*ros) 上 (I->G 边)
+    """
     yrs = np.asarray(years, dtype=float)
     n = len(yrs)
     B = np.zeros(n); R = np.zeros(n); G = np.zeros(n)
+    m_rsrc = (mod or {}).get("dR_source_mult")
     b, r = B0, R0
-    sub = 5  # 外层步长 0.25 年, 内部 5 子步 x dt=0.05 保证积分正确
+    # 内部子步: 缺省 5 对应外层格点 0.25 年 (5 x dt=0.05); network_sim
+    # 变外层分裂段长时显式传 sub=int(delta/0.05) 保持时间语义不变
     for k, t in enumerate(yrs):
         B[k] = b; R[k] = r
         G[k] = glucose_from(b, r)
         for _ in range(sub):
             ros = float(np.interp(t, years, ros_by_year))
             dB = -k_b * (1.0 + rho * r) * b + k_regen * b * (1.0 - b)
-            dR = k_ir * (1.0 + g_ros * ros) - k_ex * (r - R_base)
+            s_ir = k_ir * (1.0 + g_ros * ros)
+            if m_rsrc is not None:
+                s_ir = s_ir * m_rsrc(float(t), r)
+            dR = s_ir - k_ex * (r - R_base)
             b = min(1.0, max(0.01, b + dB * dt))
             r = min(1.0, max(0.0, r + dR * dt))
     return {"ts": yrs, "B": B, "R": R, "G": G}
