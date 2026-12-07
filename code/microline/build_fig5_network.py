@@ -80,9 +80,9 @@ def fig5():
     _STEP = 360.0 / 7.0
     loops = [
         dict(ang=38.6,         key="M",   name="M - mito QC",      mech="miR-34a -> NAD+ -> mitophagy", age="cross 79 y",  col=C["M"]),
-        dict(ang=90+_STEP,     key="E",   name="E - epigenetic",   mech="miR-29 -> DNMT3 down",         age="cross 61 y",  col=C["E"]),
+        dict(ang=90+_STEP,     key="G",   name="G - metabolic",    mech="beta-cell x insulin resistance", age="no collapse (100 y)", col=C["G"]),
         dict(ang=90+2*_STEP,   key="P",   name="P - proteostasis", mech="lipofuscin vs autophagy",      age="cross 56 y",  col=C["P"]),
-        dict(ang=90+3*_STEP,   key="G",   name="G - metabolic",    mech="beta-cell x insulin resistance", age="no collapse (100 y)", col=C["G"]),
+        dict(ang=90+3*_STEP,   key="E",   name="E - epigenetic",   mech="miR-29 -> DNMT3 down",         age="cross 61 y",  col=C["E"]),
         dict(ang=90+4*_STEP,   key="ASR", name="ASR",              mech="d_in(t) = base + k*ROS",       age="ratio<1 @ 74 y", col=C["ASR"]),
         dict(ang=90+5*_STEP,   key="T",   name="T - telomere",     mech="erosion x (1 + a*ROS)",        age="crisis 91.8 y", col=C["T"]),
         dict(ang=90,           key="I",   name="I - immune",       mech="CRP/inflammaging vs thymus",   age="no collapse (100 y)", col=C["I"]),
