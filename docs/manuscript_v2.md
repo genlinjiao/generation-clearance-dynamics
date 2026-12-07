@@ -122,7 +122,98 @@ All parameters remain nominal (level-4); the defended claim is structural —
 that the network topology, not any single tuned constant, produces these
 three behaviors.
 
-## The seven-loop family and its five edges
+## Materials and methods
+
+The network is a segmented co-simulation of the six original clock
+pipelines: each loop is advanced by its own production integrator
+(mitochondrial/epigenetic/telomere/proteostasis internal step 0.05 y;
+immune/metabolic native grid 0.25 y) in 0.25-year operator-splitting
+segments; the five edges enter as κ-scaled source-term modifications
+injected through each clock module's external modulation hooks
+(deviation modulation, multiplier = 1 + κ·max(0, X/X₃₀ − 1), with X₃₀
+the same-arm decoupled 30-year reference; the max(0,·) clamp confines
+edges to damage semantics — no negative source terms). The clock
+modules' hook and explicit-step parameters are fully backward-compatible
+(mod = None reproduces pre-rewrite trajectories bit-for-bit; verified
+against the deposited pre-rewrite outputs). Segment boundaries preserve
+the original clocks' floating-point time-accumulation path so that the
+network's κ = 0 trajectory matches the standalone clocks bitwise at
+the checked endpoints.
+Network arms are decoupled (κ = 0), six single-edge arms (one per edge,
+with I→P and P→I additionally combined as the I–P feedback pair; the
+I–P pair sums to κ = 1.1, disclosed as distinct from the true single-edge
+arms), full
+(Σκ = 5.4), four intervention arms, six equal-budget arms
+(single edge at κ = 5.4), and a zero-feedback control (full minus P→I). Interventions map to native mechanisms
+(NMN+exercise: the mitochondrial clock's own NMN/exercise mode plus
+SASP-source ×0.45; metformin: R-source ×0.75; rapamycin: the proteostasis
+pipeline's native rapamycin mode; the ×0.45/×0.75 multipliers are the
+nominal perturbation presets carried over from v1's intervention arms —
+level-4 conventions, not calibrated doses). Deterministic ODEs with no stochastic
+components; outputs are byte-reproducible from the deposited scripts.
+All verification channels were pre-registered before their runs.
+
+**Operator-splitting error, quantified.** The 0.25-year coupling segment
+is the production choice because it is the only segment length at which
+the κ = 0 bitwise anchor holds (each clock keeps its native stepping
+convention). Refining the coupling segment to 0.05 y (with the metabolic
+sub-step count rescaled to preserve each clock's internal time
+semantics) changes the 80-year endpoint deviations of C/L/R/G/E by
+4–14%, and changes the immune deviation qualitatively (0.037 → 0.351):
+the immune clock's native convention advances one internal step per
+coupling segment, so I's effective time pace is intrinsically coupled to
+the segment length, and I — which carries no ratio claim — is the one
+variable whose coupled magnitude is segment-convention-dependent. The
+*ratio* quantities are robust to the refinement: full/best-single for R
+moves 4.46 → 4.41 and for G 4.40 → 4.35, and the equal-budget ratio
+moves 1.49 → 1.47 (R) and 1.46 → 1.45 (G) — the numerator and denominator
+share the splitting error to first order. Endpoint deviations should
+accordingly be read with a 5–15% splitting-error band. The claims we
+defend were re-verified at the refined segment in a full-chain rerun —
+the refined full arm runs I under the refined convention, so any
+distortion of I as a source node (I→G, I→P) propagates through the same
+coupling graph into the downstream quantities before the comparison is
+made. Every ratio survives: full/best-single moves 4.46 → 4.41 (R),
+4.40 → 4.35 (G), 6.56 → 6.36 (E), 1.01 → 1.01 (C) — a maximum shift of
+3.5% — and the equal-budget ratio moves 1.49 → 1.47
+(R) and 1.46 → 1.45 (G). The glucose crossing moves 82.2 → 81.3 y and
+the no-feedback control crossing 91.5 → 91.1 y; the C/I zero-feedback
+identity (exactly zero) holds at both segment lengths because it is
+structural, not numerical. I's absolute deviation is a function of the
+segment convention, and I therefore enters no ratio, crossing, or
+attribution claim anywhere in this paper.
+
+**Why I's sensitivity cannot propagate (structural, not just empirical).**
+A naming note first, because it matters here: in the edge labels, the
+prefix "I" denotes the immune-*system inflammation pathway*, whose state
+carrier is C — a historical abbreviation, not a reference to the immune
+*competence* variable I. In the implementation, every one of the five
+edge multipliers reads Cₙ, Rₙ, or Lₙ (e.g. the edge labelled I→G
+computes 1 + κ·max(0, Cₙ − 1): SOCS3 signaling is carried by the
+inflammation variable). The state variable I — immune competence —
+enters no edge multiplier anywhere in the coupling graph, and it also
+does not feed back into C within the immune loop: the inflammation
+equation is dC = k_sasp·S(t) − k_clear·(C − C_base), whose terms depend
+only on ROS — no I term exists. I is therefore a pure receiver inside
+its own loop (decaying through the α·C thymic term); the edge labelled
+P→I feeds C, not I I's segment-convention sensitivity therefore has no
+channel by which it could reach any downstream variable — the
+full-chain rerun above (whose refined arm runs I under the refined
+convention) verifies this empirically (ratios move ≤ 3.5%), and the
+multiplier graph explains why it must. The receiving variable C — the multiplier source for three edges — is
+itself advanced by the immune clock one internal step per coupling
+segment, so its absolute trajectory is segment-convention-dependent too:
+at the refined segment C's deviation moves 0.579 → 0.606 (+4.7%, inside
+the reported band). That movement is included in every refined-ratio
+check above (the ratios are computed from refined arms on both sides),
+so C's pacing dependence is propagated through the coupling graph and
+absorbed before the ratios are compared. The orderings and the topology
+attribution are stable across the refinement.
+
+![Figure 3](figures_v2/fig3_network_channels.png)
+
+
+## Results: the seven-loop family and its five edges
 
 The network's loops, its five coupling edges, and the ROS backbone are
 shown in Fig 1.
@@ -223,7 +314,7 @@ Three boundary statements, stated once and applying to everything downstream:
   backbone reproduces every trajectory bitwise and shifts that crossing
   to 95.5 y for that input reason only.)
 
-## Network behavior: amplification, ordering, and budget allocation
+## Results: network behavior — amplification, ordering, and budget allocation
 
 **Implementation and provenance.** All network numbers below come from
 the L1 segmented co-simulation: every loop is integrated by its *original
@@ -459,7 +550,7 @@ ref| = 0.0 at the checked endpoints; channel F in the deposited
 artifact) — establishing that the network contributes structure only
 through its edges (Fig 3c).
 
-## Tissue typing and DNAm inversion under the network
+## Results: tissue typing and DNAm inversion under the network
 
 The v1 tissue typing and DNAm inversion survive the extension unchanged
 in kind: the cardiac integrator remains a chronological integrator
@@ -510,96 +601,6 @@ pre-registered channel suite. The equal-budget comparison, finally,
 contrasts allocation strategies of a parameter budget; because the five
 edges have different dose-response slopes, its ratios are not
 dose-equivalent statements.
-
-## Materials and methods (summary)
-
-The network is a segmented co-simulation of the six original clock
-pipelines: each loop is advanced by its own production integrator
-(mitochondrial/epigenetic/telomere/proteostasis internal step 0.05 y;
-immune/metabolic native grid 0.25 y) in 0.25-year operator-splitting
-segments; the five edges enter as κ-scaled source-term modifications
-injected through each clock module's external modulation hooks
-(deviation modulation, multiplier = 1 + κ·max(0, X/X₃₀ − 1), with X₃₀
-the same-arm decoupled 30-year reference; the max(0,·) clamp confines
-edges to damage semantics — no negative source terms). The clock
-modules' hook and explicit-step parameters are fully backward-compatible
-(mod = None reproduces pre-rewrite trajectories bit-for-bit; verified
-against the deposited pre-rewrite outputs). Segment boundaries preserve
-the original clocks' floating-point time-accumulation path so that the
-network's κ = 0 trajectory matches the standalone clocks bitwise at
-the checked endpoints.
-Network arms are decoupled (κ = 0), six single-edge arms (one per edge,
-with I→P and P→I additionally combined as the I–P feedback pair; the
-I–P pair sums to κ = 1.1, disclosed as distinct from the true single-edge
-arms), full
-(Σκ = 5.4), four intervention arms, six equal-budget arms
-(single edge at κ = 5.4), and a zero-feedback control (full minus P→I). Interventions map to native mechanisms
-(NMN+exercise: the mitochondrial clock's own NMN/exercise mode plus
-SASP-source ×0.45; metformin: R-source ×0.75; rapamycin: the proteostasis
-pipeline's native rapamycin mode; the ×0.45/×0.75 multipliers are the
-nominal perturbation presets carried over from v1's intervention arms —
-level-4 conventions, not calibrated doses). Deterministic ODEs with no stochastic
-components; outputs are byte-reproducible from the deposited scripts.
-All verification channels were pre-registered before their runs.
-
-**Operator-splitting error, quantified.** The 0.25-year coupling segment
-is the production choice because it is the only segment length at which
-the κ = 0 bitwise anchor holds (each clock keeps its native stepping
-convention). Refining the coupling segment to 0.05 y (with the metabolic
-sub-step count rescaled to preserve each clock's internal time
-semantics) changes the 80-year endpoint deviations of C/L/R/G/E by
-4–14%, and changes the immune deviation qualitatively (0.037 → 0.351):
-the immune clock's native convention advances one internal step per
-coupling segment, so I's effective time pace is intrinsically coupled to
-the segment length, and I — which carries no ratio claim — is the one
-variable whose coupled magnitude is segment-convention-dependent. The
-*ratio* quantities are robust to the refinement: full/best-single for R
-moves 4.46 → 4.41 and for G 4.40 → 4.35, and the equal-budget ratio
-moves 1.49 → 1.47 (R) and 1.46 → 1.45 (G) — the numerator and denominator
-share the splitting error to first order. Endpoint deviations should
-accordingly be read with a 5–15% splitting-error band. The claims we
-defend were re-verified at the refined segment in a full-chain rerun —
-the refined full arm runs I under the refined convention, so any
-distortion of I as a source node (I→G, I→P) propagates through the same
-coupling graph into the downstream quantities before the comparison is
-made. Every ratio survives: full/best-single moves 4.46 → 4.41 (R),
-4.40 → 4.35 (G), 6.56 → 6.36 (E), 1.01 → 1.01 (C) — a maximum shift of
-3.5% — and the equal-budget ratio moves 1.49 → 1.47
-(R) and 1.46 → 1.45 (G). The glucose crossing moves 82.2 → 81.3 y and
-the no-feedback control crossing 91.5 → 91.1 y; the C/I zero-feedback
-identity (exactly zero) holds at both segment lengths because it is
-structural, not numerical. I's absolute deviation is a function of the
-segment convention, and I therefore enters no ratio, crossing, or
-attribution claim anywhere in this paper.
-
-**Why I's sensitivity cannot propagate (structural, not just empirical).**
-A naming note first, because it matters here: in the edge labels, the
-prefix "I" denotes the immune-*system inflammation pathway*, whose state
-carrier is C — a historical abbreviation, not a reference to the immune
-*competence* variable I. In the implementation, every one of the five
-edge multipliers reads Cₙ, Rₙ, or Lₙ (e.g. the edge labelled I→G
-computes 1 + κ·max(0, Cₙ − 1): SOCS3 signaling is carried by the
-inflammation variable). The state variable I — immune competence —
-enters no edge multiplier anywhere in the coupling graph, and it also
-does not feed back into C within the immune loop: the inflammation
-equation is dC = k_sasp·S(t) − k_clear·(C − C_base), whose terms depend
-only on ROS — no I term exists. I is therefore a pure receiver inside
-its own loop (decaying through the α·C thymic term); the edge labelled
-P→I feeds C, not I I's segment-convention sensitivity therefore has no
-channel by which it could reach any downstream variable — the
-full-chain rerun above (whose refined arm runs I under the refined
-convention) verifies this empirically (ratios move ≤ 3.5%), and the
-multiplier graph explains why it must. The receiving variable C — the multiplier source for three edges — is
-itself advanced by the immune clock one internal step per coupling
-segment, so its absolute trajectory is segment-convention-dependent too:
-at the refined segment C's deviation moves 0.579 → 0.606 (+4.7%, inside
-the reported band). That movement is included in every refined-ratio
-check above (the ratios are computed from refined arms on both sides),
-so C's pacing dependence is propagated through the coupling graph and
-absorbed before the ratios are compared. The orderings and the topology
-attribution are stable across the refinement.
-
-![Figure 3](figures_v2/fig3_network_channels.png)
 
 ## References
 
