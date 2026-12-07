@@ -140,18 +140,30 @@ def fig5():
             return (bx2 + 0.04, cyk) if dx > 0 else (bx - 0.04, cyk)
         return (cxk, by2 + 0.04) if dy > 0 else (cxk, by - 0.04)
 
-    # 固定锚规则 (用户指定): I 出边走下边中心; G/P 入边走右边中心
+    # 固定锚规则 (用户指定): I 出边走下边中心; G/P 入边走右边中心; 边级覆盖见下表
     def _fixed_anchor(key, side):
         bx, by, bx2, by2 = boxes[key]
         if side == "bottom":
             return ((bx + bx2) / 2, by - 0.14)   # 0.14 = FancyBboxPatch pad 0.10 + 0.04
+        if side == "left":
+            return (bx - 0.14, (by + by2) / 2)
+        if side == "top":
+            return ((bx + bx2) / 2, by2 + 0.14)
         return (bx2 + 0.14, (by + by2) / 2)
+
+    # 边级锚点覆盖 (用户指定): #1 I->G 出 I 左缘中心; #2 G->P 入 P 上缘中心
+    _EDGE_ANCHOR = {("I", "G"): ("left", None), ("G", "P"): (None, "top")}
 
     # 第一遍: 全部弧线几何 (rad 搜索+采样点), 徽章定位需全局弧线间距
     arc_geo = []
     for src, dst, num, col in _EDGE_PAIRS:
-        p0 = _fixed_anchor(src, "bottom") if src == "I" else net_anchor(src)
-        p1 = _fixed_anchor(dst, "right") if dst in ("G", "P") else net_anchor(dst)
+        a_src, a_dst = _EDGE_ANCHOR.get((src, dst), (None, None))
+        if a_src is None:
+            a_src = "bottom" if src == "I" else None
+        if a_dst is None:
+            a_dst = "right" if dst in ("G", "P") else None
+        p0 = _fixed_anchor(src, a_src) if a_src else net_anchor(src)
+        p1 = _fixed_anchor(dst, a_dst) if a_dst else net_anchor(dst)
         others = [b for k, b in boxes.items() if k not in (src, dst)]
         rad_found = 0.0   # 直线 (用户指定): rad=0 时贝塞尔控制点=中点, 退化为线性插值
         arc_geo.append(dict(src=src, dst=dst, num=num, col=col,
