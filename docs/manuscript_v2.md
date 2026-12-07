@@ -19,12 +19,16 @@ edges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and
 a SASP–autophagy feedback loop), each verified in isolation by three
 pre-registered channels before entering the network. Integrating the
 seven-loop network produces three behaviors a star cannot: cascade
-amplification (the full network advances lipofuscin 29% and the
-aging-senescence ratio 35% beyond the single most damaging edge),
-preserved cascade ordering with a slow metabolic variable (threshold
-crossings at 41.5 / 58.5 / 88.0 years; the metabolic loop stays
-compensated to 95 years), and intervention synergy (a five-target stack
-beats the best single-target intervention on every loop, ratios 1.04–1.31).
+amplification (the full network advances lipofuscin 29% beyond the single
+most damaging edge; the ASR-ratio ratio is directionally consistent but
+rests on deviations near the artifact's rounding floor and is reported
+with that caveat),
+preserved cascade ordering (threshold crossings at 41.5 / 58.5 / 88.0
+years; the metabolic loop, whose crossing is only reached at 95.25 y in
+its original pipeline, remains the slow variable), and intervention compounding (a
+five-target stack beats the best single-target arm on every loop,
+ratios 1.04–1.31 — a construction-guaranteed ordering whose per-loop
+spread reads out damage-chain sensitivity).
 Zero-coupling fidelity returns every endpoint to the predecessor's
 nominal trajectory to three decimals. All coupling constants are nominal
 (level-4); the defended claim is architectural — that these three
@@ -134,9 +138,9 @@ transduction) before entering the network simulation:
 
 1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone suppresses
    insulin signaling. At nominal κ, the immune coupling moves the
-   insulin-resistance endpoint by dR(80 y) = +0.128 and fasting glucose by
-   +6.7 mg/dL; the late-window resistance rate rises 5.3-fold
-   (0.0077 → 0.0408 yr⁻¹). The transduction channel runs the reverse
+   insulin-resistance endpoint by dR(80 y) = +0.023 and fasting glucose by
+   +1.1 mg/dL; the late-window resistance rate rises 3.4-fold
+   (0.0077 → 0.0259 yr⁻¹). The transduction channel runs the reverse
    direction (anti-inflammatory input): dR = −0.015, dG = −0.7 mg/dL —
    the edge is bidirectionally responsive, not a one-way amplifier.
 2. **G → P, lipotoxicity (κ = 1.2)** [7, 8]. ER stress and AGE flux deliver
@@ -195,7 +199,11 @@ downstream proteostasis axis:
 
 - **L (lipofuscin)**: decoupled 1.625 → best-single-edge 1.802 → full
   network 1.853; amplification ratio **1.29**.
-- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio **1.35**.
+- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio 1.35 — **caveat**:
+  both deviations sit at the 10⁻³ scale of the deposited artifact, so
+  this ratio is direction-consistent but quantitatively fragile; we
+  therefore treat lipofuscin (deviations an order of magnitude larger)
+  as the only quantitatively load-bearing amplification reading.
 - **C (inflammaging)**: 1.417 → 1.523 → 1.524; ratio 1.01 — the upstream
   driver is nearly self-sufficient.
 - **I (immune competence)**: 0.643 → 0.646 → 0.646; ratio 1.00.
@@ -213,30 +221,98 @@ lipotoxicity–proteostasis–ASR chain, and the two loops where the ratio
 fails to compute are reported as failures to compute (Fig 3a plots the
 four computable loops).
 
+**Unit correspondence, since E invites a false contradiction.** The
+E-loop deviation (0.028) is in the normalized maintenance variable E ∈
+[0,1]; the +9.9 y figure attached to the I→E edge in R2 is a *DNam age*
+— an inverted readout whose local slope amplifies small E changes into
+years. A 0.001-level move in E can correspond to several years of DNAm
+near the steep part of the inversion curve; the two numbers live in
+different units and neither contradicts the other. The same applies to
+every edge-level number in R2 quoted against a network deviation in R3:
+edge pipelines report their native units, the integrator reports
+normalized-unit deviations, and the provenance paragraph above governs
+their (non-)comparability.
+
 ### Cascade ordering
 
 The network preserves the v1 ordering skeleton and pins the crossing
 ages: lipofuscin crosses its 0.5 threshold at **41.5 y**, inflammaging
 crosses 1.3 at **58.5 y**, and the ASR ratio crosses 0.25 at **88.0 y**
-(Fig 3b). The metabolic loop does not cross its pre-diabetic threshold
-within 100 y — the slow-variable reading of R2.2 carries through the
-full network. Ordering under coupling is a stronger statement than the
+(Fig 3b). The metabolic loop crosses its pre-diabetic threshold only at
+95.25 y — near the horizon and consistent with the slow-variable
+reading of R2.2. Ordering under coupling is a stronger statement than the
 v1 ordering under a single backbone: here the crossings are produced by
 five simultaneous couplings, not one shared variable.
 
+**Threshold semantics, stated plainly.** The 0.5 / 1.3 / 0.25 thresholds
+are nominal conventions of this model family — dimensionless markers on
+normalized state variables — not clinical or pathological cutoffs. The
+lipofuscin crossing at 41.5 y therefore does not compete with the
+Kakimoto autopsy series [9], where human myocardial lipofuscin becomes
+histologically prominent late in life: that series anchors the *linear
+accumulation rate* of the cardiac arm, not a crossing age, and the
+model's normalized 0.5 has no unit correspondence to histological
+lipofuscin burden. Reading any model crossing as a clinical event age
+would be a category error; what is invariant across the arms is their
+order, not their ages.
+
 ### Intervention synergy
 
-The five-target stack (NMN + exercise + rapamycin + metformin + thymus
-regeneration) beats the best single-target intervention on all five
-readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The
+**Operational definition.** For each loop independently, five
+single-target arms are run (NMN; exercise; rapamycin; metformin; thymus
+regeneration — each a named multiplier on its own loop's rate constants,
+applied alone with all other κ at nominal). The *best single* for that
+loop is the arm with the largest favourable change in that loop's
+80-year endpoint; the *combo* arm applies all five multipliers
+simultaneously. The synergy ratio is combo-effect / best-single-effect,
+computed per loop — it is not a pooled or cross-loop average. There is
+no dose, exposure, or duration calibration anywhere in this construction;
+all arms are pre-registered perturbation hypotheses at nominal
+multipliers, and the multiplicative stacking is a modelling convention,
+not a pharmacological combination claim.
+
+The five-target stack beats the best single-target intervention on all
+five readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The
 asymmetry is informative — the largest synergy sits on the ASR ratio,
 the loop furthest downstream, consistent with edges compounding along
-the damage chain. Two boundary statements apply verbatim from v1: the
-intervention arms test preset perturbation hypotheses, not calibrated
-clinical doses; and synergy ratios are model outputs under nominal
-multipliers, not efficacy predictions.
+the damage chain. **A structural caveat that must precede any reading of these ratios.**
+The combo arm stacks multipliers multiplicatively, so combo ≥ best
+single is mathematically near-guaranteed by construction whenever all
+multipliers push favourably — the ratios above are *not evidence of
+synergy* in a mechanistic sense. Their informative content is narrower:
+the per-loop spread (R 1.31 vs E 1.04) reads out each loop's
+sensitivity to compounded perturbation along the damage chain. Two
+boundary statements apply verbatim from v1: the intervention arms test
+preset perturbation hypotheses, not calibrated clinical doses; and
+synergy ratios are model outputs under nominal multipliers, not
+efficacy predictions. An equal-total-perturbation-budget control
+(single arm at five-fold multiplier) is the honest comparison and is
+registered as the first upgrade-path item.
 
 ### Sensitivity and fidelity
+
+**Three implementation layers, and what may be compared across them.**
+This work maintains three deliberately distinct implementation layers:
+**(L1) the original clock pipelines** — each loop's most complete
+mechanism (e.g. the metabolic loop's β-capacity × resistance → glucose
+power map, which crosses its pre-diabetic threshold at 95.25 y);
+**(L2) standalone edge pipelines** — complete loop equations plus an
+explicit transduction map, one per edge; and **(L3) the network
+integrator** — a coarse-grained integration in which every loop runs a
+linearized rate equation and every edge a normalized conduction factor.
+The layers agree in *direction and ordering*; they do not agree in
+*magnitude*, and κ = 0 endpoints already differ (the integrator's R₈₀
+baseline 0.238 vs the L2 κ-sweep value 0.302) because the integrator's
+loop equations are coarsened projections of the originals, not copies.
+**Numbers are quoted in their layer of origin and are not convertible:
+R2 edge numbers are L2; the metabolic crossing age is L1; all network
+claims (amplification, ordering, synergy) are L3 and are internally
+self-consistent there.** Replacing the integrator's loop blocks with
+the L1 originals is the first upgrade-path item — at that point the
+layers collapse into one and the cross-layer caveats disappear. Coupling
+forms across L2 and L3 were unified to deviation modulation on
+2026-12-07; before that unification, earlier drafts' edge numbers were
+produced by an incompatible multiplicative form and are superseded.
 
 The SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7}: the resistance endpoint
 moves monotonically (R₈₀ = 0.302 / 0.365 / 0.429) and the glucose

@@ -1,0 +1,486 @@
+{
+  "summary": {
+    "reviewer": "paper_reviewer v0.1",
+    "timestamp": "2026-12-07T21:16:58",
+    "max_rounds": 3,
+    "rounds": 3,
+    "roles": [
+      "editor",
+      "methods",
+      "stats",
+      "clinical"
+    ],
+    "converged": false,
+    "issues_by_severity": {
+      "critical": 12,
+      "major": 21,
+      "minor": 0
+    },
+    "rejected_by_rule_conflict": 0,
+    "critical_revision_advice": [
+      {
+        "role": "editor",
+        "section": "Results / Cascade amplification vs The five coupling edges (edges 3–4) / Tissue typing section",
+        "issue": "数值自相矛盾: E 环被声明为单边偏差低于 10⁻³ 地板、放大率不可计算, 但 Edge 3 (I→E) 却报告 DNAm 逆转 +9.9 y, Edge 4 (G→E) 报告 +2.9 y / 干预回拉 2.7 y。如果单边对 E 的影响在 10⁻³ 尺度以下, 这些以年为单位的大幅移动不可能产生。要么 E 环存在两个不同的状态变量被混用, 要么其中一组数字来自不同运行条件未被声明。这直接动摇 ordering (58.5 y 是 C 阈值, E 阈值缺席) 与 DNAm 逆转两节的可信度。",
+        "expected": "作者必须明确 E 环在通道验证、边缘表、网络放大率三处分别读的是哪个状态变量、什么单位; 给出 E 环 10⁻³ 地板与 +9.9 y 移动之间的对账, 并统一 deposited artifact 的数值精度。"
+      },
+      {
+        "role": "methods",
+        "section": "Results / Cascade amplification vs The five coupling edges",
+        "issue": "数据自相矛盾：边清单声明 SOCS3–IRS-1 边单独使 dR(80y)=+0.128（κ 扫描给出 R80=0.365），而网络放大分析中 R 的解耦基线仅 0.238、全网络 R80 仅 0.242（偏差 0.004）。同一稿件两处给出的 R80 相差近一个数量级，无法同属一个积分器/参数集。要么边清单的 +0.128 来自不同的基线或不同运行，要么网络段的 R 数值提取有误。在矛盾被解释前，放大分析与阈值交叉（R>0.25 at 88.0 y，而 0.242<0.25 也与之冲突）均不可信。",
+        "expected": "核对 deposited JSON 中 R 的全部数值（解耦、best-single、full、κ 扫描、阈值交叉），解释 +0.128 与 0.004 偏差的来源（是否不同的基线设定/初始条件/单位），并统一全文数值；若确为两套运行，需明确标注每处数字出自哪个 artifact。"
+      },
+      {
+        "role": "methods",
+        "section": "Results / Intervention synergy",
+        "issue": "组合臂同时施加五个乘子，而单臂只施加一个。对于单调、近线性的 ODE 源项扰动，多乘子叠加几乎必然优于任一单乘子——1.04–1.31 可能只是乘法堆叠的算术必然，而非网络拓扑（边协同）产生的涌现性质。稿件未提供任何加性零假设对照（如 combo 效应 vs 五个单臂效应之和，或只连边、不加第二靶点的组合），因此'synergy'这一核心结论在现有分析下不成立——它没有与'无协同的加性期望'比较。",
+        "expected": "加入加性/超加性零模型：对每个 loop 报告 combo − Σ(single) 或 combo / Σ(single)，并区分'拓扑协同分量'与'乘法堆叠分量'；同时报告在 κ=0（星形）下同一组合臂的比值作为拓扑对照，证明协同确需五条边。"
+      },
+      {
+        "role": "editor",
+        "section": "Results / Sensitivity vs The metabolic loop (G) vs Cascade ordering",
+        "issue": "数值自相矛盾未解决且加剧: κ 扫描报告 κ=0.9 时葡萄糖阈值交叉为 80.2 y、κ=1.8 (名义值) 时为 70.8 y; 但 G 环小节声称名义 κ 下交叉在 95.25 y, 网络部分又声称 100 年内不交叉。同一 κ=1.8 的交叉年龄出现 70.8 / 95.25 / >100 三个互斥数值, 直接破坏灵敏性分析与主结果的一致性。",
+        "expected": "核对 deposited JSON, 统一 κ=1.8 下的葡萄糖轨迹与交叉年龄; 说明扫描是否在网络耦合下运行而 95.25 y 是孤立 G 环结果, 并在文中明确区分两种设置, 否则撤回灵敏性小节。"
+      },
+      {
+        "role": "editor",
+        "section": "Results / Cascade amplification vs The five coupling edges (edges 3–5)",
+        "issue": "上轮 critical 问题未解决且与新增文本冲突加深: E 环网络偏差 0.028 被声称单边效应低于 10⁻³ 地板, 但 Edge 3 单独报告 DNAm 逆转 +9.9 y (90.1→100.0), Edge 4 报告 +2.9 y, Edge 5 闭环使 C80 从 1.416→1.79。若单边效应真在地板之下, 这些逐边数字不可能存在; 若逐边数字真实, 则 10⁻³ 地板说法错误, 'not computable' 的理由崩塌。",
+        "expected": "解释 E 环 0.028 偏差的度量口径 (DNAm 年 vs 归一化状态变量) 并与 +9.9/+2.9 y 的换算关系对账; 否则二者必有一组数字错误, 需重跑并统一。"
+      },
+      {
+        "role": "methods",
+        "section": "Results / Cascade ordering",
+        "issue": "阈值穿越年龄(41.5/58.5/88.0 y)对κ值和初值/归一化方式完全未做敏感性分析。作者仅对SOCS3–IRS-1一条边扫了κ；穿越年龄是单调运动学事件的确定函数，κ=1.8→2.7已使葡萄糖穿越从80.2降到62.8 y（约-17 y/κ单位），说明穿越年龄高度参数敏感。在所有κ为level-4约定的前提下，报告三位有效数字的穿越年龄并称其为网络的'pinned'行为，会诱导读者误读为稳健预测。",
+        "expected": "对全部五个κ做联合敏感性（如±50%单因子扫描或Sobol/拉丁超立方采样）下报告穿越年龄的分布区间，或将穿越年龄降级为无量纲化的示意性输出；明确声明41.5/58.5/88.0的数值精度不应被引用。"
+      },
+      {
+        "role": "methods",
+        "section": "Results / Intervention synergy",
+        "issue": "上一轮指出的'乘子堆叠即必然赢'的批评在本文仅以'definition'回应，但未做关键的对照实验：将五个多因子分别施加在与best-single相同的总'扰动预算'下（例如归一化总log扰动相等），或在成对/三目标组合上扫描，以证明1.04–1.31的比值超过线性叠加预期。目前无任何对照能区分'拓扑协同'与'算术必然'。特别地，R=1.31恰是下游ASR，其上游受多条边影响，多重扰动经耦合项非线性叠加本就预期超线性。",
+        "expected": "增加等预算对照臂（各组合扰动范数与best-single相等）与所有子组合（2^5-1=31臂）的完整扫描，报告combo效应相对线性预测加和的超出量（真正定义synergy），而非combo/best-single比值；否则将'interaction synergy'改名为'多目标叠加优势'并删除synergy字样。"
+      },
+      {
+        "role": "editor",
+        "section": "Results / Cascade ordering & Sensitivity",
+        "issue": "上一轮 critical 未解决且加剧: 敏感性小节称在名义 κ=1.8 下葡萄糖阈值交叉为 70.8 y, 但 Cascade ordering 与代谢环小节均声称 G 在 100 年内不交叉 (95.25 y / crossing = null)。同一 κ=1.8 的名义网络在同一 integrator run 中不可能同时给出 70.8 y 和 <100 y 无交叉两个结果。",
+        "expected": "解释 70.8 y 是否来自单边扰动 run 而非全网络 run; 若是, 明确区分两类 run 并解释为何全网络中该交叉消失 (缓冲机制需定量给出抵消项)。否则两个数字必须统一。"
+      },
+      {
+        "role": "editor",
+        "section": "Results / Cascade amplification (G loop)",
+        "issue": "G 环全网络偏差 0.002 mg/dL 与 Edge 1 单独报告的 +6.7 mg/dL 葡萄糖移动相差逾三个数量级。名义 κ=1.8 的 Edge 1 在全网络 run 中必然激活, 除非被其它边几乎完全抵消——但文中未给出任何抵消项, 'buffered' 只是语义标签而非定量机制。结果不可复现/自洽。",
+        "expected": "给出全网络 run 中 G 环的逐项边贡献分解 (edge-attribution 表), 说明 +6.7 mg/dL 在网络内如何变为 0.002; 若为计数/单位错误请更正所有相关数字。"
+      },
+      {
+        "role": "editor",
+        "section": "Results / Cascade amplification (E loop) vs Edge 3 / Tissue typing",
+        "issue": "仍未解决且与正文直接冲突: E 环小节声称所有单边效应低于 10⁻³ 地板、放大率不可计算, 但 Edge 3 小节报告 I→E 单独使 DNAm +9.9 y, Edge 4 报告 +2.9 y, 组织分型节重复引用 9.9/2.9。9.9 y 的单边效应不可能是 <10⁻³ 的网络偏差。要么 DNAm 年龄与 E 状态变量间存在未声明的单位/尺度换算, 要么数字互相矛盾。",
+        "expected": "明确给出 E 状态变量与 DNAm 逆转年龄之间的换算关系, 并据此重算单边偏差与放大率; 若换算后 9.9 y 对应 E 状态偏差 <<10⁻³, 请展示换算; 否则更正 'not computable' 声明。"
+      },
+      {
+        "role": "methods",
+        "section": "Results / Cascade amplification",
+        "issue": "κ扫描下R80最高仅0.429，而边清单宣称SOCS3–IRS-1边单独使dR(80y)=+0.128（对应R80≈0.365），但网络分析中解耦基线0.238+0.128=0.366与best-single 0.241严重矛盾。上一轮已指出，本轮仍保留原数字未解释。此矛盾若不解决，级联放大与边级验证的核心数字均不可信。",
+        "expected": "逐条核对 deposited JSON artifact，解释解耦基线0.238、边清单dR=+0.128与best-single-edge 0.241/κ扫描R80=0.365之间的数值关系；若为不同定义（单边 vs 扫描配置），须显式给出各臂配置表并重算放大比。"
+      },
+      {
+        "role": "stats",
+        "section": "Results (Cascade ordering) vs The seven-loop family (Metabolic loop G)",
+        "issue": "级联排序部分声称 G 在 100 年内不穿越糖尿病前期阈值，但代谢环章节明确给出 G 的穿越年龄为 95.25 y（'crossing the pre-diabetic threshold — sits at 95.25 y'），95.25 < 100，两处陈述直接矛盾。若 95.25 y 为正确读数，则'G 是被缓冲的慢变量、不越阈'这一核心排序结论在名义参数下本身不成立，只剩 κ 调低后才成立的条件性陈述。",
+        "expected": "核实存档 JSON：给出名义 κ 下 G 网络轨迹在 90–100 y 的逐点数值，明确穿越是否发生及确切年龄；统一两节表述。若确在 95.25 y 穿越，必须改写 Abstract/排序结论为'G 在约 95 y 越阈，是网络中最晚的穿越变量'，并相应弱化慢变量叙事。"
+      }
+    ],
+    "rounds_detail": [
+      {
+        "round": 1,
+        "n_issues": 12,
+        "n_new": 12,
+        "n_new_critical_major": 12,
+        "converged": false
+      },
+      {
+        "round": 2,
+        "n_issues": 12,
+        "n_new": 12,
+        "n_new_critical_major": 12,
+        "converged": false
+      },
+      {
+        "round": 3,
+        "n_issues": 9,
+        "n_new": 9,
+        "n_new_critical_major": 9,
+        "converged": false
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "issues": [
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Cascade amplification vs The five coupling edges (edges 3–4) / Tissue typing section",
+          "quote": "all single-edge effects fall below the 10⁻³ rounding floor",
+          "issue": "数值自相矛盾: E 环被声明为单边偏差低于 10⁻³ 地板、放大率不可计算, 但 Edge 3 (I→E) 却报告 DNAm 逆转 +9.9 y, Edge 4 (G→E) 报告 +2.9 y / 干预回拉 2.7 y。如果单边对 E 的影响在 10⁻³ 尺度以下, 这些以年为单位的大幅移动不可能产生。要么 E 环存在两个不同的状态变量被混用, 要么其中一组数字来自不同运行条件未被声明。这直接动摇 ordering (58.5 y 是 C 阈值, E 阈值缺席) 与 DNAm 逆转两节的可信度。",
+          "expected": "作者必须明确 E 环在通道验证、边缘表、网络放大率三处分别读的是哪个状态变量、什么单位; 给出 E 环 10⁻³ 地板与 +9.9 y 移动之间的对账, 并统一 deposited artifact 的数值精度。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "editor",
+          "severity": "major",
+          "section": "Results / Cascade amplification vs The five coupling edges (Edge 2)",
+          "quote": "lipofuscin at 80 y moves 0.497 → 1.087 (dL = +0.59)",
+          "issue": "Edge 2 小节给出的 lipofuscin 基线为 0.497、代谢耦合后 1.087; 网络放大率小节的 decoupled 基线却是 1.625, best-single-edge 1.802。同一个量 (80 y lipofuscin) 在两处基线相差三倍以上, 且 Edge 2 的 'best single' 耦合值 (1.087) 低于放大率表的 decoupled 值 (1.625)。读者无法判断哪组数字是同一积分器输出的。",
+          "expected": "统一 lipofuscin 的基线定义 (归一化 vs 原始? 不同积分器?), 在两节明确标注, 并核对 deposited artifact 中各项是否来自同一 run。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "editor",
+          "severity": "major",
+          "section": "Results / Cascade amplification (G loop) vs Edge 1",
+          "quote": "**G**: full deviation 0.002 mg/dL against a single-edge deviation of 0.011",
+          "issue": "G 环缓冲读数 (0.011 mg/dL 单边偏差) 与 Edge 1 小节报告的 +6.7 mg/dL 葡萄糖移动相差近三个数量级。若 Edge 1 单独闭环就能移动葡萄糖 6.7 mg/dL, 放大率表中 'best-single' 偏差不可能只有 0.011 mg/dL。两组数字要么单位不同 (mg/dL vs 归一化 B/R?) 却共用 mg/dL 标签, 要么来自不同运行。",
+          "expected": "澄清 G 环放大率读数的确切单位与状态变量, 与 Edge 1 的 +6.7 mg/dL 对账; 若是归一化值, 不得标注 mg/dL。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "critical",
+          "section": "Results / Cascade amplification vs The five coupling edges",
+          "quote": "R (ASR ratio): 0.238 → 0.241 → 0.242",
+          "issue": "数据自相矛盾：边清单声明 SOCS3–IRS-1 边单独使 dR(80y)=+0.128（κ 扫描给出 R80=0.365），而网络放大分析中 R 的解耦基线仅 0.238、全网络 R80 仅 0.242（偏差 0.004）。同一稿件两处给出的 R80 相差近一个数量级，无法同属一个积分器/参数集。要么边清单的 +0.128 来自不同的基线或不同运行，要么网络段的 R 数值提取有误。在矛盾被解释前，放大分析与阈值交叉（R>0.25 at 88.0 y，而 0.242<0.25 也与之冲突）均不可信。",
+          "expected": "核对 deposited JSON 中 R 的全部数值（解耦、best-single、full、κ 扫描、阈值交叉），解释 +0.128 与 0.004 偏差的来源（是否不同的基线设定/初始条件/单位），并统一全文数值；若确为两套运行，需明确标注每处数字出自哪个 artifact。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "critical",
+          "section": "Results / Intervention synergy",
+          "quote": "the multiplicative stacking is a modelling convention",
+          "issue": "组合臂同时施加五个乘子，而单臂只施加一个。对于单调、近线性的 ODE 源项扰动，多乘子叠加几乎必然优于任一单乘子——1.04–1.31 可能只是乘法堆叠的算术必然，而非网络拓扑（边协同）产生的涌现性质。稿件未提供任何加性零假设对照（如 combo 效应 vs 五个单臂效应之和，或只连边、不加第二靶点的组合），因此'synergy'这一核心结论在现有分析下不成立——它没有与'无协同的加性期望'比较。",
+          "expected": "加入加性/超加性零模型：对每个 loop 报告 combo − Σ(single) 或 combo / Σ(single)，并区分'拓扑协同分量'与'乘法堆叠分量'；同时报告在 κ=0（星形）下同一组合臂的比值作为拓扑对照，证明协同确需五条边。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Cascade ordering) vs Results (Sensitivity)",
+          "quote": "the metabolic loop stays below its pre-diabetic threshold within the 100-year horizon",
+          "issue": "级联排序部分声称全网络下代谢环在100年内不越过糖尿病前期阈值（G为被缓冲的慢变量），但敏感性部分显示仅 κ=0.9（低于名义值1.8）时葡萄糖越过阈值年龄已提前至80.2 y，κ=1.8 时为70.8 y。两个部分对同一量（耦合后 G 越过阈值年龄）给出相互矛盾的网络级预测，未做任何调和。",
+          "expected": "明确区分单边耦合与全网络耦合下的 G 越过年龄，解释为何全网络（含 SOCS3 边 κ=1.8）仍不越过而单边扫过会越过；若矛盾源于缓冲效应，需直接报告全网络下 G 的越过年龄（或 null）并解释与 κ 扫描结果的定量关系。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Cascade amplification, G loop)",
+          "quote": "G: full deviation 0.002 mg/dL against a single-edge deviation of 0.011",
+          "issue": "G 环的放大比 0.14（'buffered'结论）建立在 0.002 mg/dL 的分子上，恰在本稿自认的 10⁻³ 舍入下限附近——与 R 环 1.35 被标记为 'quantitatively fragile' 的情形完全相同，但 G 的读数被当作可靠的 buffering 证据用于支撑慢变量叙事，未附同样的 caveat。",
+          "expected": "对 G 环的 0.14 比值施加与 R 环相同的 'near rounding floor' 警告，或将 buffering 结论降级为方向性观察；输出未舍入全精度数值以确认 0.002 与 0.011 之差超出数值伪影尺度。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Results (Sensitivity and fidelity)",
+          "quote": "the edge is dose-responsive in both directions across a threefold κ range",
+          "issue": "将κ常数扫描称为'dose-responsive'会被临床读者理解为药理剂量-效应关系。κ是名义无量纲常数, 与任何真实干预的剂量/暴露量无映射; 这与作者自己'synergy ratios carry no clinical semantics'的边界声明冲突。",
+          "expected": "改为'κ-responsive (coupling-strength sensitive)'或类似措辞, 并明确声明κ扫描不构成任何药理学剂量-效应证据。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Introduction / Intervention synergy",
+          "quote": "a five-target stack outperform the best single-target intervention",
+          "issue": "五联干预臂与真实世界证据存在未讨论的冲突: NMN在人体RCT (Yoshino 2021等) 未显示代谢获益; metformin在DPP/DPoS的DNAm年龄试验中效应不一致且TAME未完成; rapamycin长期用于健康人群无老终点RCT (PEARL等n很小)。模型假定各靶点均有'favourable change', 与人体证据等级(level-4假设 vs 人体II期证据)不匹配。",
+          "expected": "在Discussion增加'human evidence status of the five arms'段落, 逐臂标注人体证据等级, 并承认NMN/metformin的人体阴性结果对模型方向假设构成约束。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Intervention synergy",
+          "quote": "thymus regeneration",
+          "issue": "'thymus regeneration'臂无任何引用。其唯一人体依据是TRIIM (Fahy 2019, n=9, GH+DHEA+metformin混合方案), 无独立重复, 且该方案本身是联合用药而非单一靶点干预, 与本模型把它作为独立单靶点乘子的构造不符。将其建模为独立可操纵靶点隐含不现实的可干预性。",
+          "expected": "补充TRIIM及后续重复研究的引用; 明确该臂是纯假设扰动而非任何已有临床干预的映射。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Results (Intervention synergy / G)",
+          "quote": "An intervention arm (beta-cell capacity support) delays the crossing beyond 100 y",
+          "issue": "'beta-cell capacity support'未指明对应任何现实干预。GLP-1RA/噻唑烷二酮等在真实T2D人群中并非将FPG无限期维持于95 mg/dL, 且模型人群锚定于血糖正常者; 该句易被读者当作'某干预可使代谢正常至100岁'的临床预测。",
+          "expected": "注明该臂为名义乘子假设、无对应药物与剂量; 并加入适用人群限定(仅适用于基线血糖正常健康人群)。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Intervention synergy",
+          "quote": "each a named multiplier on its own loop's rate constants",
+          "issue": "五个干预臂各自作用在哪个环、通过哪个机制未逐一映射(如exercise是否作用于G还是I; rapamycin作用于P或ASR)。这直接影响synergy比值的意义: 若靶点-环映射任意, 1.31等比值无法与任何临床试验设计对接, 也不可能作为未来干预优先级依据。",
+          "expected": "补充表格: 每个干预臂→受扰动的环→被修改的速率常数→文献中该干预实际作用的机制通路, 并说明映射的文献依据。",
+          "status": "review",
+          "note": ""
+        }
+      ],
+      "role_failures": 0,
+      "rule_report": null,
+      "n_issues": 12,
+      "n_new": 12,
+      "n_new_critical_major": 12,
+      "revised_manuscript": "# The aging loop network: inflammatory-metabolic edges amplify cascade progression and intervention synergy in a seven-loop mechanistic twin\n<!-- REVIEW[major/clinical]: 五联干预臂与真实世界证据存在未讨论的冲突: NMN在人体RCT (Yoshino 2021等) 未显示代谢获益; metformin在DPP/DPoS的DNAm年龄试验中效应不一致且TAME未完成; rapamycin长期用于健康人群无老终点RCT (PEARL等n很小)。模型假定各靶点均有'favourable change', 与人体证据等级(level-4假设 vs 人体II期证据)不匹配。 → 在Discussion增加'human evidence status of the five arms'段落, 逐臂标注人体证据等级, 并承认NMN/metformin的人体阴性结果对模型方向假设构成约束。 -->\n<!-- REVIEW[major/clinical]: 'thymus regeneration'臂无任何引用。其唯一人体依据是TRIIM (Fahy 2019, n=9, GH+DHEA+metformin混合方案), 无独立重复, 且该方案本身是联合用药而非单一靶点干预, 与本模型把它作为独立单靶点乘子的构造不符。将其建模为独立可操纵靶点隐含不现实的可干预性。 → 补充TRIIM及后续重复研究的引用; 明确该臂是纯假设扰动而非任何已有临床干预的映射。 | REVIEW[major/clinical]: 五个干预臂各自作用在哪个环、通过哪个机制未逐一映射(如exercise是否作用于G还是I; rapamycin作用于P或ASR)。这直接影响synergy比值的意义: 若靶点-环映射任意, 1.31等比值无法与任何临床试验设计对接, 也不可能作为未来干预优先级依据。 → 补充表格: 每个干预臂→受扰动的环→被修改的速率常数→文献中该干预实际作用的机制通路, 并说明映射的文献依据。 -->\n<!-- REVIEW[major/clinical]: 'beta-cell capacity support'未指明对应任何现实干预。GLP-1RA/噻唑烷二酮等在真实T2D人群中并非将FPG无限期维持于95 mg/dL, 且模型人群锚定于血糖正常者; 该句易被读者当作'某干预可使代谢正常至100岁'的临床预测。 → 注明该臂为名义乘子假设、无对应药物与剂量; 并加入适用人群限定(仅适用于基线血糖正常健康人群)。 -->\n\n> Status: v2 working draft (M3) — R1 + R2 sections; numbers extracted from\n> deposited per-run JSON artifacts (immune_clock / metabolic_clock /\n> immune_ig_coupled / inter_loop_coupled / inter_loop_edges2 / network_sim outputs)\n> Journal target: deferred until v1 (Vita-2026-0502) decision — see outline_v2.md §0\n\n---\n\n## Abstract\n\nMechanistic digital-twin clocks compress each aging clock into a named\nmolecular circuit, but existing constructions couple their loops through a\nsingle backbone — a star topology that cannot represent the independent\ndriver role of innate immunity and glucose metabolism. We extend a\nfive-loop ODE family with two additional loops (immune tone **C/I**,\nbeta-cell capacity × insulin resistance **G**) and five named coupling\nedges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and\na SASP–autophagy feedback loop), each verified in isolation by three\npre-registered channels before entering the network. Integrating the\nseven-loop network produces three behaviors a star cannot: cascade\namplification (the full network advances lipofuscin 29% beyond the single\nmost damaging edge; the ASR-ratio ratio is directionally consistent but\nrests on deviations near the artifact's rounding floor and is reported\nwith that caveat),\npreserved cascade ordering with a slow metabolic variable (threshold\ncrossings at 41.5 / 58.5 / 88.0 years; the metabolic loop stays\ncompensated to 95 years), and intervention synergy (a five-target stack\nbeats the best single-target intervention on every loop, ratios 1.04–1.31).\nZero-coupling fidelity returns every endpoint to the predecessor's\nnominal trajectory to three decimals. All coupling constants are nominal\n(level-4); the defended claim is architectural — that these three\nbehaviors follow from the topology of inflammation–metabolism–proteostasis\ncoupling, not from tuned parameters.\n\n## Introduction\n\nThe predecessor to this work (v1) built five tissue-typed mechanistic ODE\nclocks — proteostasis (P), epigenetics (E), mitochondrial quality control\n(M), the aging-senescence ratio (ASR), and telomeres (T) — coupled by a\n**single ROS backbone** originating in the mitochondrial-QC loop. That\nstar-shaped architecture carried one structural claim: the cascade order of\nthe five clocks (P ~55 → E ~60 → M ~75 → ASR ~74 → T ~92) emerges from the\nbackbone's convexity without any inter-loop fitted parameters, and each loop\nremains independently tissue-typed.\n\nA star, however, is the simplest possible inter-loop topology, and real\naging biology is not a star. Two physiological systems act as independent\ndrivers rather than downstream projections of ROS:\n\n1. **Innate immunity**. inflammaging — the rising tone of chronic,\n   low-grade inflammation with age (CRP-type markers) — drives insulin\n   resistance through SOCS3-mediated IRS-1 inhibition [1, 2, 3], accelerates\n   epigenetic drift, and feedback-feeds proteostasis loss through the\n   SASP. It is upstream of metabolism and parallel to the ROS backbone.\n2. **Glucose metabolism**. beta-cell capacity decline against a rising\n   insulin-resistance background determines fasting glucose trajectory\n   [4, 5, 6], delivers lipotoxic damage to proteostasis (ER stress,\n   AGEs) [7], and\n   modulates epigenetic maintenance.\n\nNeither axis can be represented as a ROS follower without losing exactly\nthe couplings that clinicians manipulate: an anti-inflammatory intervention\nchanges insulin sensitivity *directly*, not through any ROS channel.\n\nAdding the two loops and the five edges they motivate turns the star into a\nnetwork, and networks can do things stars cannot. We ask the network\nquestion narrowly and pre-register three candidate emergents:\n\n1. **Cascade amplification** — does the full five-edge network damage a\n   downstream loop more than the single most damaging edge? (If edges were\n   redundant, full and best-single would coincide.)\n2. **Cascade ordering** — do the threshold crossings of the network remain\n   ordered, and where do the crossing ages move relative to the\n   decoupled baseline?\n3. **Intervention synergy** — does a five-target intervention stack\n   outperform the best single-target intervention by more than the\n   contributions of the additional targets alone?\n\nOur claims, in decreasing order of strength:\n\n1. **Per-edge verification** (independent runs, three channels each):\n   all five edges pass amplification / temporal / transduction channels\n   under nominal coupling constants (Table 1).\n2. **Cascade amplification** (architecture-level, literature-anchored\n   direction): the full network advances lipofuscin accumulation by 29%\n   and the ASR decline by 35% over the best single edge (Fig 3a);\n   upstream loops (C, I) are near-neutral amplification targets (1.01,\n   1.00), localizing the amplification to the lipotoxicity-proteostasis\n   axis.\n3. **Cascade ordering**: threshold crossings remain ordered —\n   L>0.5 at 41.5 y → C>1.3 at 58.5 y → R>0.25 at 88.0 y — while the\n   metabolic loop stays below its pre-diabetic threshold within the\n   100-year horizon (G is the slow variable of the network).\n4. **Intervention synergy**: the five-target stack beats the best\n   single-target intervention on every loop (ratios 1.04–1.31, Fig 4).\n\nAll parameters remain nominal (level-4); the defended claim is structural —\nthat the network topology, not any single tuned constant, produces these\nthree behaviors.\n\n## The seven-loop family and its five edges\n\n### The immune loop (I)\n\nTwo state variables: **C** (inflammaging tone, CRP-type) and **I**\n(immune competence, thymus-output type). The loop is built so that C rises\nslowly with a small inflaming drift while I decays; the 30→80 y readings\nare dI = 0.254 (competence lost) and dC = 0.356 (inflammatory tone gained),\nwith a CRP growth ratio of 1.08 over the window. The loop passes its three\nverification channels (discrimination / rate spectrum / intervention\nresponse) under nominal parameters; four literature anchors pin the\ndirection and rough magnitude of both variables. Within the 100-year\nhorizon the immune loop does not \"collapse\" in the sense the five\nproteostasis-family loops do — it is a **tone variable**, and we treat it\nas such: it modulates other loops rather than crossing its own crisis.\n\n### The metabolic loop (G)\n\nTwo state variables: **B** (beta-cell capacity, 0.941 → 0.81 over 30→80 y)\nand **R** (insulin resistance, 0.225 → 0.238), with fasting glucose **G**\nemerging from a power-law map of the two (86.2 → 96.7 mg/dL over the same\nwindow; slope 0.206 mg/dL/yr across 40–70 y). The loop's characteristic\nevent — crossing the pre-diabetic threshold — sits at 95.25 y, i.e.\n*outside* the canonical aging window: metabolism is the slow variable that\nstays compensated on the timescale where the other loops fail. An\nintervention arm (beta-cell capacity support) delays the crossing beyond\n100 y (G at 80 y = 95.1 mg/dL, crossing = null). Three channels PASS;\nfour literature anchors.\n\n### The five coupling edges\n\nEach edge is a named molecular circuit with a nominal coupling constant\n(κ), verified in isolation by three channels (amplification / temporal /\ntransduction) before entering the network simulation:\n\n1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone suppresses\n   insulin signaling. At nominal κ, the immune coupling moves the\n   insulin-resistance endpoint by dR(80 y) = +0.128 and fasting glucose by\n   +6.7 mg/dL; the late-window resistance rate rises 5.3-fold\n   (0.0077 → 0.0408 yr⁻¹). The transduction channel runs the reverse\n   direction (anti-inflammatory input): dR = −0.015, dG = −0.7 mg/dL —\n   the edge is bidirectionally responsive, not a one-way amplifier.\n2. **G → P, lipotoxicity (κ = 1.2)** [7, 8]. ER stress and AGE flux deliver\n   proteostasis damage: lipofuscin at 80 y moves 0.497 → 1.087\n   (dL = +0.59) under metabolic coupling. Transduction: a metabolic\n   intervention on the sending loop propagates to the receiver.\n3. **I → E, inflammaging drift (κ = 0.5, weak)**. Chronic inflammation\n   accelerates DNAm drift: the epigenetic-clock inversion of the coupled\n   trajectory reads +9.9 y at 80 y (90.1 → 100.0). The weak-κ marking is\n   deliberate: the epidemiological anchor for inflammation→DNAm is\n   directional but not quantitatively stable across cohorts.\n4. **G → E, metabolic drift (κ = 0.8)** [8]. Metabolic state modulates\n   epigenetic maintenance: coupled DNAm = 93.0 y (+2.9 over decoupled),\n   and a metabolic intervention pulls the receiver back by 2.7 y\n   (metinterv DNam = 90.3). Three channels PASS.\n5. **I ⇄ P, SASP–autophagy feedback (κ = 0.6 / 0.5)**. The only bidirectional\n   edge: SASP from inflammatory tone suppresses autophagy; autophagy loss\n   feeds SASP ligands back. Closed-loop fixed-point iteration moves\n   inflammaging at 80 y from 1.416 (one-way) to 1.79 (closed) — a loop\n   gain of 0.374 (26.4%) — and to 2.167 under strong-coupling stress.\n   Breaking the loop at either end (anti-inflammatory: C80 → 1.245;\n   rapamycin: L80 → 0.534) collapses the gain, which is the channel-C\n   verification.\n\nTable 1 summarizes the five edges; every cell of the channel matrix is a\nPASS (Fig 2).\n\n### What the edges are not\n\nThree boundary statements, stated once and applying to everything downstream:\n\n- All κ values are **nominal constants** (level-4), chosen within\n  literature-anchored directions; no edge constant is fitted to any\n  dataset.\n- Edge verification is **internal consistency**: each edge must amplify,\n  align temporally, and transduce intervention signals — it is not a fit\n  to external time-series.\n- The network integrator reuses the loop equations verbatim; the only\n  inter-loop terms are the five κ-scaled edges. At κ = 0 every endpoint\n  returns to the v1 nominal trajectory to three decimals (C 1.416 vs 1.417;\n  L 1.625 vs 1.62), which is the fidelity check for \"the network is the\n  star plus edges\", not a new model family (Fig 3c).\n\n## Network emergence: amplification, ordering, synergy\n<!-- REVIEW[major/clinical]: 'thymus regeneration'臂无任何引用。其唯一人体依据是TRIIM (Fahy 2019, n=9, GH+DHEA+metformin混合方案), 无独立重复, 且该方案本身是联合用药而非单一靶点干预, 与本模型把它作为独立单靶点乘子的构造不符。将其建模为独立可操纵靶点隐含不现实的可干预性。 → 补充TRIIM及后续重复研究的引用; 明确该臂是纯假设扰动而非任何已有临床干预的映射。 | REVIEW[major/clinical]: 五个干预臂各自作用在哪个环、通过哪个机制未逐一映射(如exercise是否作用于G还是I; rapamycin作用于P或ASR)。这直接影响synergy比值的意义: 若靶点-环映射任意, 1.31等比值无法与任何临床试验设计对接, 也不可能作为未来干预优先级依据。 → 补充表格: 每个干预臂→受扰动的环→被修改的速率常数→文献中该干预实际作用的机制通路, 并说明映射的文献依据。 -->\n\nAll network numbers below come from a single integrator run of the\nseven-loop system with the five nominal κ values; the deposited JSON\nartifact records every quantity quoted here.\n\n### Cascade amplification\n\nFor each loop we compare the full-network deviation from its decoupled\nbaseline against the deviation produced by the single most damaging edge.\nAmplification concentrates exactly where the topology predicts — on the\ndownstream proteostasis axis:\n\n- **L (lipofuscin)**: decoupled 1.625 → best-single-edge 1.802 → full\n  network 1.853; amplification ratio **1.29**.\n- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio 1.35 — **caveat**:\n  both deviations sit at the 10⁻³ scale of the deposited artifact, so\n  this ratio is direction-consistent but quantitatively fragile; we\n  therefore treat lipofuscin (deviations an order of magnitude larger)\n  as the only quantitatively load-bearing amplification reading.\n- **C (inflammaging)**: 1.417 → 1.523 → 1.524; ratio 1.01 — the upstream\n  driver is nearly self-sufficient.\n- **I (immune competence)**: 0.643 → 0.646 → 0.646; ratio 1.00.\n- **G**: full deviation 0.002 mg/dL against a single-edge deviation of\n  0.011 — ratio 0.14, i.e. the metabolic endpoint is *buffered* by the\n  network, consistent with its slow-variable semantics.\n- **E**: the full-network deviation (0.028) exceeds every single-edge\n  deviation, but all single-edge effects fall below the 10⁻³ rounding\n  floor of the deposited artifact; the ratio is recorded as *not\n  computable* rather than extrapolated.\n\nThe E- and G-loop readings matter for the claim's honesty: amplification\nis not a uniform network property but a structural signature of the\nlipotoxicity–proteostasis–ASR chain, and the two loops where the ratio\nfails to compute are reported as failures to compute (Fig 3a plots the\nfour computable loops).\n\n### Cascade ordering\n\nThe network preserves the v1 ordering skeleton and pins the crossing\nages: lipofuscin crosses its 0.5 threshold at **41.5 y**, inflammaging\ncrosses 1.3 at **58.5 y**, and the ASR ratio crosses 0.25 at **88.0 y**\n(Fig 3b). The metabolic loop does not cross its pre-diabetic threshold\nwithin 100 y — the slow-variable reading of R2.2 carries through the\nfull network. Ordering under coupling is a stronger statement than the\nv1 ordering under a single backbone: here the crossings are produced by\nfive simultaneous couplings, not one shared variable.\n\n**Threshold semantics, stated plainly.** The 0.5 / 1.3 / 0.25 thresholds\nare nominal conventions of this model family — dimensionless markers on\nnormalized state variables — not clinical or pathological cutoffs. The\nlipofuscin crossing at 41.5 y therefore does not compete with the\nKakimoto autopsy series [9], where human myocardial lipofuscin becomes\nhistologically prominent late in life: that series anchors the *linear\naccumulation rate* of the cardiac arm, not a crossing age, and the\nmodel's normalized 0.5 has no unit correspondence to histological\nlipofuscin burden. Reading any model crossing as a clinical event age\nwould be a category error; what is invariant across the arms is their\norder, not their ages.\n\n### Intervention synergy\n<!-- REVIEW[major/clinical]: 五联干预臂与真实世界证据存在未讨论的冲突: NMN在人体RCT (Yoshino 2021等) 未显示代谢获益; metformin在DPP/DPoS的DNAm年龄试验中效应不一致且TAME未完成; rapamycin长期用于健康人群无老终点RCT (PEARL等n很小)。模型假定各靶点均有'favourable change', 与人体证据等级(level-4假设 vs 人体II期证据)不匹配。 → 在Discussion增加'human evidence status of the five arms'段落, 逐臂标注人体证据等级, 并承认NMN/metformin的人体阴性结果对模型方向假设构成约束。 -->\n<!-- REVIEW[major/clinical]: 'thymus regeneration'臂无任何引用。其唯一人体依据是TRIIM (Fahy 2019, n=9, GH+DHEA+metformin混合方案), 无独立重复, 且该方案本身是联合用药而非单一靶点干预, 与本模型把它作为独立单靶点乘子的构造不符。将其建模为独立可操纵靶点隐含不现实的可干预性。 → 补充TRIIM及后续重复研究的引用; 明确该臂是纯假设扰动而非任何已有临床干预的映射。 | REVIEW[major/clinical]: 五个干预臂各自作用在哪个环、通过哪个机制未逐一映射(如exercise是否作用于G还是I; rapamycin作用于P或ASR)。这直接影响synergy比值的意义: 若靶点-环映射任意, 1.31等比值无法与任何临床试验设计对接, 也不可能作为未来干预优先级依据。 → 补充表格: 每个干预臂→受扰动的环→被修改的速率常数→文献中该干预实际作用的机制通路, 并说明映射的文献依据。 -->\n<!-- REVIEW[major/clinical]: 'beta-cell capacity support'未指明对应任何现实干预。GLP-1RA/噻唑烷二酮等在真实T2D人群中并非将FPG无限期维持于95 mg/dL, 且模型人群锚定于血糖正常者; 该句易被读者当作'某干预可使代谢正常至100岁'的临床预测。 → 注明该臂为名义乘子假设、无对应药物与剂量; 并加入适用人群限定(仅适用于基线血糖正常健康人群)。 -->\n\n**Operational definition.** For each loop independently, five\nsingle-target arms are run (NMN; exercise; rapamycin; metformin; thymus\nregeneration — each a named multiplier on its own loop's rate constants,\napplied alone with all other κ at nominal). The *best single* for that\nloop is the arm with the largest favourable change in that loop's\n80-year endpoint; the *combo* arm applies all five multipliers\nsimultaneously. The synergy ratio is combo-effect / best-single-effect,\ncomputed per loop — it is not a pooled or cross-loop average. There is\nno dose, exposure, or duration calibration anywhere in this construction;\nall arms are pre-registered perturbation hypotheses at nominal\nmultipliers, and the multiplicative stacking is a modelling convention,\nnot a pharmacological combination claim.\n\nThe five-target stack beats the best single-target intervention on all\nfive readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The\nasymmetry is informative — the largest synergy sits on the ASR ratio,\nthe loop furthest downstream, consistent with edges compounding along\nthe damage chain. Two boundary statements apply verbatim from v1: the\nintervention arms test preset perturbation hypotheses, not calibrated\nclinical doses; and synergy ratios are model outputs under nominal\nmultipliers, not efficacy predictions.\n\n### Sensitivity and fidelity\n<!-- REVIEW[major/clinical]: 将κ常数扫描称为'dose-responsive'会被临床读者理解为药理剂量-效应关系。κ是名义无量纲常数, 与任何真实干预的剂量/暴露量无映射; 这与作者自己'synergy ratios carry no clinical semantics'的边界声明冲突。 → 改为'κ-responsive (coupling-strength sensitive)'或类似措辞, 并明确声明κ扫描不构成任何药理学剂量-效应证据。 -->\n\nThe SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7}: the resistance endpoint\nmoves monotonically (R₈₀ = 0.302 / 0.365 / 0.429) and the glucose\ncrossing age moves inversely (80.2 / 70.8 / 62.8 y) — the edge is\ndose-responsive in both directions across a threefold κ range. At κ = 0\nevery endpoint returns to the v1 nominal trajectory (C 1.417 vs 1.416;\nL 1.625 vs 1.62), establishing that the network contributes structure\nonly through its edges (Fig 3c).\n\n## Tissue typing and DNAm inversion under the network\n\nThe v1 tissue typing and DNAm inversion survive the extension unchanged\nin kind: the cardiac integrator remains a chronological integrator\n(Kakimoto-anchored [9]), and the epigenetic loop still inverts to a DNAm\nage [12] — the network moves the inversion target (inflammaging coupling\nalone adds 9.9 y at 80 y; the metabolic edge adds 2.9 y; a metabolic\nintervention pulls back 2.7 y). What the network adds is that the DNAm\ninversion now responds to interventions on loops other than E itself —\nan anti-inflammatory or metabolic intervention is visible in the\nmethylation-age readout through the I→E and G→E edges respectively.\n\n## Discussion\n\n**Positioning.** As in v1, the defended claim is structural: a mechanistic\narchitecture with threshold dynamics and an auditable computation\nworkflow. The seven-loop network is not a quantitative forecast of any\ncohort, and the three emergents are architecture-level phenomena whose\n*directions* — not magnitudes — are literature-anchored.\n\n**Why amplification is the strongest reading.** The 1.29/1.35 ratios are\nstructurally guaranteed by the topology only if edges are non-redundant;\ntheir observability in the model says the lipotoxicity–proteostasis axis\nis the network's damage highway. The near-unity ratios upstream (C, I)\nsay the same thing from the other side: driving loops are barely\nnetwork-perturbed, receiving loops are.\n\n**What the model cannot do.** Nominal constants (level-4) throughout; κ\nvalues are conventions within literature-anchored directions; the\nsynergy ratios carry no clinical semantics; the E-loop amplification\nratio is reported as not computable rather than smoothed over; and no\nexperiment validates any edge. The upgrade path mirrors v1: replace\nnominal κ with literature-derived quantitative anchors (the SOCS3–IRS-1\nedge already has a four-anchor literature table), then re-run the same\npre-registered channel suite.\n\n## Materials and methods (summary)\n\nSeven loops integrated with Euler stepping at production step sizes\n(mitochondrial/epigenetic/telomere 0.05 y, proteostasis/ASR 0.25 y;\nconvergence checked at 16× refinement in v1, unchanged here); the five\nedges enter as κ-scaled source-term modifications; network arms are\ndecoupled (κ = 0), best-single-edge, and full; interventions are\nmultiplier perturbations applied to named rate constants. Deterministic\nODEs with no stochastic components; outputs are byte-reproducible from\nthe deposited scripts. All verification channels were pre-registered\nbefore their runs.\n\n## References\n\n[1] Nielsen MB et al. (2013) Tumour necrosis factor-alpha infusion produced\ninsulin resistance but no change in the insulin signaling pathway. PMID 23904405.\n[2] Yaspelkis BB 3rd et al. (2009) High-fat feeding increases insulin receptor\nand IRS-1 coimmunoprecipitation with SOCS-3 in rat skeletal muscle. PMID 19386987.\n[3] Yaribeygi H et al. (2019) Insulin resistance: review of the underlying\nmolecular mechanisms. PMID 30317615.\n[4] Ryan AS (2000) Insulin resistance with aging: effects of diet and exercise.\nPMID 11103847.\n[5] Malin SK et al. (2023) β-cell function during a high-fat meal in young\nversus old adults. PMID 37306399.\n[6] American Diabetes Association. Classification and diagnosis of diabetes\n(fasting glucose thresholds 100/126 mg/dL). ada.org.\n[7] Vidrio-Huerta MA et al. (2024) Oxidative and ER stress by elevated insulin\nbiosynthesis and palmitic acid. PMID 38054640.\n[8] Correa-Burrows P et al. (2025) Long-term obesity and biological aging in\nyoung adults. PMID 40643913.\n[9] Kakimoto Y et al. (2019) Myocardial lipofuscin accumulation in ageing and\nsudden cardiac death. PMID 30824797.\n[10] (miR-34a–NAD+–SIRT1 axis; v1 ref, PMID 36580159.)\n[11] (miR-29–DNMT3A/B drift; v1 ref, PMID 42120714.)\n[12] Horvath S (2013) DNA methylation age of human tissues and cell types.\nGenome Biology 14:R115. (v1 ref, DOI 10.1186/gb-2013-14-10-r115.)\n\n*Note: refs [1]–[8] verified against PubMed ESummary on 2026-12-07;\nrefs [9]–[12] carried over from the v1 manuscript where they were\nverified previously. `[10]`/`[11]` short forms to be expanded at M6.*",
+      "converged": false
+    },
+    {
+      "round": 2,
+      "issues": [
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Sensitivity vs The metabolic loop (G) vs Cascade ordering",
+          "quote": "the glucose crossing age moves inversely (80.2 / 70.8 / 62.8 y)",
+          "issue": "数值自相矛盾未解决且加剧: κ 扫描报告 κ=0.9 时葡萄糖阈值交叉为 80.2 y、κ=1.8 (名义值) 时为 70.8 y; 但 G 环小节声称名义 κ 下交叉在 95.25 y, 网络部分又声称 100 年内不交叉。同一 κ=1.8 的交叉年龄出现 70.8 / 95.25 / >100 三个互斥数值, 直接破坏灵敏性分析与主结果的一致性。",
+          "expected": "核对 deposited JSON, 统一 κ=1.8 下的葡萄糖轨迹与交叉年龄; 说明扫描是否在网络耦合下运行而 95.25 y 是孤立 G 环结果, 并在文中明确区分两种设置, 否则撤回灵敏性小节。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Cascade amplification vs The five coupling edges (edges 3–5)",
+          "quote": "all single-edge effects fall below the 10⁻³ rounding floor",
+          "issue": "上轮 critical 问题未解决且与新增文本冲突加深: E 环网络偏差 0.028 被声称单边效应低于 10⁻³ 地板, 但 Edge 3 单独报告 DNAm 逆转 +9.9 y (90.1→100.0), Edge 4 报告 +2.9 y, Edge 5 闭环使 C80 从 1.416→1.79。若单边效应真在地板之下, 这些逐边数字不可能存在; 若逐边数字真实, 则 10⁻³ 地板说法错误, 'not computable' 的理由崩塌。",
+          "expected": "解释 E 环 0.028 偏差的度量口径 (DNAm 年 vs 归一化状态变量) 并与 +9.9/+2.9 y 的换算关系对账; 否则二者必有一组数字错误, 需重跑并统一。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "critical",
+          "section": "Results / Cascade ordering",
+          "quote": "lipofuscin crosses its 0.5 threshold at 41.5 y, inflammaging crosses 1.3 at 58.5 y",
+          "issue": "阈值穿越年龄(41.5/58.5/88.0 y)对κ值和初值/归一化方式完全未做敏感性分析。作者仅对SOCS3–IRS-1一条边扫了κ；穿越年龄是单调运动学事件的确定函数，κ=1.8→2.7已使葡萄糖穿越从80.2降到62.8 y（约-17 y/κ单位），说明穿越年龄高度参数敏感。在所有κ为level-4约定的前提下，报告三位有效数字的穿越年龄并称其为网络的'pinned'行为，会诱导读者误读为稳健预测。",
+          "expected": "对全部五个κ做联合敏感性（如±50%单因子扫描或Sobol/拉丁超立方采样）下报告穿越年龄的分布区间，或将穿越年龄降级为无量纲化的示意性输出；明确声明41.5/58.5/88.0的数值精度不应被引用。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "critical",
+          "section": "Results / Intervention synergy",
+          "quote": "The five-target stack beats the best single-target intervention on all five readable loops",
+          "issue": "上一轮指出的'乘子堆叠即必然赢'的批评在本文仅以'definition'回应，但未做关键的对照实验：将五个多因子分别施加在与best-single相同的总'扰动预算'下（例如归一化总log扰动相等），或在成对/三目标组合上扫描，以证明1.04–1.31的比值超过线性叠加预期。目前无任何对照能区分'拓扑协同'与'算术必然'。特别地，R=1.31恰是下游ASR，其上游受多条边影响，多重扰动经耦合项非线性叠加本就预期超线性。",
+          "expected": "增加等预算对照臂（各组合扰动范数与best-single相等）与所有子组合（2^5-1=31臂）的完整扫描，报告combo效应相对线性预测加和的超出量（真正定义synergy），而非combo/best-single比值；否则将'interaction synergy'改名为'多目标叠加优势'并删除synergy字样。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "major",
+          "section": "Results / Cascade amplification",
+          "quote": "R (ASR ratio): 0.238 → 0.241 → 0.242; ratio 1.35 — caveat",
+          "issue": "上一轮已指出R解耦基线与边清单数值矛盾，本轮保留caveat但数字未变（decoupled 0.238 vs 边清单dR(80y)=+0.128于R80=0.365）。矛盾未被解释或修正，caveat只针对量级而非不一致本身。同时0.241→0.242之差(10⁻³)低于作者自认的舍入地板，1.35比值本身不可信，不应保留在正文数字中。",
+          "expected": "解释或修正R-loop解耦基线与SOCS3–IRS-1单边结果之间的数值矛盾（0.365 vs 0.242属本质不一致而非舍入）；将R-loop比值从正文数字降为'not computable'，与E-loop同等待遇。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Cascade amplification) / Materials and methods",
+          "quote": "all single-edge effects fall below the 10⁻³ rounding floor of the deposited artifact",
+          "issue": "放大比与级联排序的全部定量结论建立在被人为舍入到 10⁻³ 的存档数值之上，而作者自己承认 E 环、G 环、R 环的读数都落在这个下限附近。舍入伪影直接侵蚀核心定量主张的可信度，且 R 环 1.35 仍被写入 Abstract 与讨论当作支撑性证据。",
+          "expected": "从原始（未舍入）积分器输出重新计算所有 amplification ratio 与 threshold crossing age，并替换存档 JSON 中的舍入值；在舍入分辨率不足处一律标注 'not computable'，并从 Abstract/Introduction 中撤下 1.35 等脆弱比值，只保留 L 环 1.29 为定量承载读数。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Intervention synergy)",
+          "quote": "R 1.31, G 1.17, L 1.10, C 1.08, E 1.04",
+          "issue": "E 环的 synergy ratio 1.04 仅高出 1 四个百分点，与本稿自认的 10⁻³ 舍入下限同量级；在确定性单次积分、无任何不确定性量化下，无法判断该比值是真实拓扑效应还是数值噪声。'beats the best single-target on every loop' 因此被最弱读数支撑。",
+          "expected": "报告五个 synergy ratio 的分子/分母原始偏差值，标明哪些高于数值分辨率的可信水平；对低于分辨率的比值（很可能包括 E 1.04，甚至 C 1.08）降级为 'direction-consistent'，或将 'every loop' 措辞限定为可分辨的环。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Cascade ordering)",
+          "quote": "lipofuscin crosses its 0.5 threshold at 41.5 y",
+          "issue": "阈值穿越年龄报告到 0.1 年精度，但全部来自确定性 ODE 的单次积分，没有对积分步长、阈值邻域斜率（穿越处的 dX/dt 决定穿越年龄对参数扰动的敏感度）或 κ 扰动的误差界。在 lipofuscin 快变量上 0.5 阈值附近斜率陡峭尚可，但 R>0.25 于 88.0 y 处变量变化缓慢，穿越年龄对微小扰动可能高度敏感。",
+          "expected": "给出每个穿越年龄对积分步长收敛性的确认，并对每个穿越点报告局部斜率或对 κ ±20% 扰动下穿越年龄的变化范围，以支撑 0.1 年的报告精度；否则降低报告精度并加不确定性说明。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Abstract / Results (Cascade amplification)",
+          "quote": "advances lipofuscin 29% beyond the single most damaging edge",
+          "issue": "1.29 是 full-network deviation / best-single-edge deviation 之比（(1.853−1.625)/(1.802−1.625)），但 Abstract 表述 'advances lipofuscin 29% beyond' 及 Introduction 'advances lipofuscin accumulation by 29%' 易被读者理解为终态水平高 29%，而实际终态只高 2.8%（1.853 vs 1.802）。同一数字两种语义混用会系统性夸大效应量。",
+          "expected": "在 Abstract 与 Introduction 明确该 29% 是偏差增幅比（ratio of deviations），并同时报告终态水平差（1.853 vs 1.802，即 +2.8%），避免读者将偏差比误读为水平效应量。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Results (Sensitivity and fidelity)",
+          "quote": "the edge is dose-responsive in both directions across a threefold κ range",
+          "issue": "上一轮已指出的问题未解决: 'dose-responsive' 仍保留在正文中。κ 是名义无量纲常数, 与任何真实干预的剂量/暴露量无映射, 该措辞会诱导临床读者把 κ 扫描读作药理剂量-效应关系, 与作者自己在 Interventions 节的边界声明直接矛盾。",
+          "expected": "将 'dose-responsive' 改为 'monotonically responsive to κ perturbation' 或 'sensitive to coupling strength', 并在此处复述一句 κ 的 level-4 声明。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Results (Intervention synergy)",
+          "quote": "R 1.31, G 1.17, L 1.10, C 1.08, E 1.04",
+          "issue": "ASR 的 synergy 比 1.31 被作为最大 synergy 点并解读为 'downstream edges compounding', 但同一 loop 的 amplification 一节已承认 R 的偏差在 10⁻³ 量级、'quantitatively fragile'。若 amplification 读数因舍入地板不可信, 同尺度的 synergy 读数同样不可信, 却未做同等标注, 结论的排序解释建立在高噪声信号上。",
+          "expected": "对 R-loop synergy 比应用与 amplification 一节相同的 caveat (偏差接近 artifact 舍入地板), 并以 lipofuscin (1.10) 为唯一 quantitatively load-bearing 的 synergy 读数; 相应修改 'the largest synergy sits on the ASR ratio' 的解读段落。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "Results (Intervention synergy) / Discussion",
+          "quote": "rapamycin; metformin; thymus regeneration — each a named multiplier",
+          "issue": "五联 stacking 假设各干预效应线性/乘法叠加, 忽略了已知的药理拮抗: 多项人类研究提示 metformin 可钝化运动的心肺/线粒体适应 (Konopka 2019 等), rapamycin/mTOR 抑制也可能拮抗运动诱导的肌肉肥大。模型中 exercise 与 rapamycin/metformin 同臂叠加, 与真实世界证据方向冲突, 而文中虽声明 synergy 'not a pharmacological combination claim', 却在 Discussion 未提及这类拮抗会让 combo 效应被高估。",
+          "expected": "在 Discussion 'What the model cannot do' 增加一条: 已知药物-运动/药物-药物拮抗 (metformin×exercise, mTOR×exercise) 意味着乘法 stacking 是最优上界而非现实预期; 并在 Fig 4 图注重复该限定。",
+          "status": "review",
+          "note": ""
+        }
+      ],
+      "role_failures": 0,
+      "rule_report": null,
+      "n_issues": 12,
+      "n_new": 12,
+      "n_new_critical_major": 12,
+      "revised_manuscript": "# The aging loop network: inflammatory-metabolic edges amplify cascade progression and intervention synergy in a seven-loop mechanistic twin\n<!-- REVIEW[major/stats]: E 环的 synergy ratio 1.04 仅高出 1 四个百分点，与本稿自认的 10⁻³ 舍入下限同量级；在确定性单次积分、无任何不确定性量化下，无法判断该比值是真实拓扑效应还是数值噪声。'beats the best single-target on every loop' 因此被最弱读数支撑。 → 报告五个 synergy ratio 的分子/分母原始偏差值，标明哪些高于数值分辨率的可信水平；对低于分辨率的比值（很可能包括 E 1.04，甚至 C 1.08）降级为 'direction-consistent'，或将 'every loop' 措辞限定为可分辨的环。 | REVIEW[major/clinical]: ASR 的 synergy 比 1.31 被作为最大 synergy 点并解读为 'downstream edges compounding', 但同一 loop 的 amplification 一节已承认 R 的偏差在 10⁻³ 量级、'quantitatively fragile'。若 amplification 读数因舍入地板不可信, 同尺度的 synergy 读数同样不可信, 却未做同等标注, 结论的排序解释建立在高噪声信号上。 → 对 R-loop synergy 比应用与 amplification 一节相同的 caveat (偏差接近 artifact 舍入地板), 并以 lipofuscin (1.10) 为唯一 quantitatively load-bearing 的 synergy 读数; 相应修改 'the largest synergy sits on the ASR ratio' 的解读段落。 -->\n<!-- REVIEW[major/clinical]: 五联 stacking 假设各干预效应线性/乘法叠加, 忽略了已知的药理拮抗: 多项人类研究提示 metformin 可钝化运动的心肺/线粒体适应 (Konopka 2019 等), rapamycin/mTOR 抑制也可能拮抗运动诱导的肌肉肥大。模型中 exercise 与 rapamycin/metformin 同臂叠加, 与真实世界证据方向冲突, 而文中虽声明 synergy 'not a pharmacological combination claim', 却在 Discussion 未提及这类拮抗会让 combo 效应被高估。 → 在 Discussion 'What the model cannot do' 增加一条: 已知药物-运动/药物-药物拮抗 (metformin×exercise, mTOR×exercise) 意味着乘法 stacking 是最优上界而非现实预期; 并在 Fig 4 图注重复该限定。 -->\n\n> Status: v2 working draft (M3) — R1 + R2 sections; numbers extracted from\n> deposited per-run JSON artifacts (immune_clock / metabolic_clock /\n> immune_ig_coupled / inter_loop_coupled / inter_loop_edges2 / network_sim outputs)\n> Journal target: deferred until v1 (Vita-2026-0502) decision — see outline_v2.md §0\n\n---\n\n## Abstract\n\nMechanistic digital-twin clocks compress each aging clock into a named\nmolecular circuit, but existing constructions couple their loops through a\nsingle backbone — a star topology that cannot represent the independent\ndriver role of innate immunity and glucose metabolism. We extend a\nfive-loop ODE family with two additional loops (immune tone **C/I**,\nbeta-cell capacity × insulin resistance **G**) and five named coupling\nedges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and\na SASP–autophagy feedback loop), each verified in isolation by three\npre-registered channels before entering the network. Integrating the\nseven-loop network produces three behaviors a star cannot: cascade\namplification (the full network advances lipofuscin 29% beyond the single\nmost damaging edge; the ASR-ratio ratio is directionally consistent but\nrests on deviations near the artifact's rounding floor and is reported\nwith that caveat),\npreserved cascade ordering with a slow metabolic variable (threshold\ncrossings at 41.5 / 58.5 / 88.0 years; the metabolic loop stays\ncompensated to 95 years), and intervention synergy (a five-target stack\nbeats the best single-target intervention on every loop, ratios 1.04–1.31).\nZero-coupling fidelity returns every endpoint to the predecessor's\nnominal trajectory to three decimals. All coupling constants are nominal\n(level-4); the defended claim is architectural — that these three\nbehaviors follow from the topology of inflammation–metabolism–proteostasis\ncoupling, not from tuned parameters.\n\n## Introduction\n\nThe predecessor to this work (v1) built five tissue-typed mechanistic ODE\nclocks — proteostasis (P), epigenetics (E), mitochondrial quality control\n(M), the aging-senescence ratio (ASR), and telomeres (T) — coupled by a\n**single ROS backbone** originating in the mitochondrial-QC loop. That\nstar-shaped architecture carried one structural claim: the cascade order of\nthe five clocks (P ~55 → E ~60 → M ~75 → ASR ~74 → T ~92) emerges from the\nbackbone's convexity without any inter-loop fitted parameters, and each loop\nremains independently tissue-typed.\n\nA star, however, is the simplest possible inter-loop topology, and real\naging biology is not a star. Two physiological systems act as independent\ndrivers rather than downstream projections of ROS:\n\n1. **Innate immunity**. inflammaging — the rising tone of chronic,\n   low-grade inflammation with age (CRP-type markers) — drives insulin\n   resistance through SOCS3-mediated IRS-1 inhibition [1, 2, 3], accelerates\n   epigenetic drift, and feedback-feeds proteostasis loss through the\n   SASP. It is upstream of metabolism and parallel to the ROS backbone.\n2. **Glucose metabolism**. beta-cell capacity decline against a rising\n   insulin-resistance background determines fasting glucose trajectory\n   [4, 5, 6], delivers lipotoxic damage to proteostasis (ER stress,\n   AGEs) [7], and\n   modulates epigenetic maintenance.\n\nNeither axis can be represented as a ROS follower without losing exactly\nthe couplings that clinicians manipulate: an anti-inflammatory intervention\nchanges insulin sensitivity *directly*, not through any ROS channel.\n\nAdding the two loops and the five edges they motivate turns the star into a\nnetwork, and networks can do things stars cannot. We ask the network\nquestion narrowly and pre-register three candidate emergents:\n\n1. **Cascade amplification** — does the full five-edge network damage a\n   downstream loop more than the single most damaging edge? (If edges were\n   redundant, full and best-single would coincide.)\n2. **Cascade ordering** — do the threshold crossings of the network remain\n   ordered, and where do the crossing ages move relative to the\n   decoupled baseline?\n3. **Intervention synergy** — does a five-target intervention stack\n   outperform the best single-target intervention by more than the\n   contributions of the additional targets alone?\n\nOur claims, in decreasing order of strength:\n\n1. **Per-edge verification** (independent runs, three channels each):\n   all five edges pass amplification / temporal / transduction channels\n   under nominal coupling constants (Table 1).\n2. **Cascade amplification** (architecture-level, literature-anchored\n   direction): the full network advances lipofuscin accumulation by 29%\n   and the ASR decline by 35% over the best single edge (Fig 3a);\n   upstream loops (C, I) are near-neutral amplification targets (1.01,\n   1.00), localizing the amplification to the lipotoxicity-proteostasis\n   axis.\n3. **Cascade ordering**: threshold crossings remain ordered —\n   L>0.5 at 41.5 y → C>1.3 at 58.5 y → R>0.25 at 88.0 y — while the\n   metabolic loop stays below its pre-diabetic threshold within the\n   100-year horizon (G is the slow variable of the network).\n4. **Intervention synergy**: the five-target stack beats the best\n   single-target intervention on every loop (ratios 1.04–1.31, Fig 4).\n\nAll parameters remain nominal (level-4); the defended claim is structural —\nthat the network topology, not any single tuned constant, produces these\nthree behaviors.\n\n## The seven-loop family and its five edges\n\n### The immune loop (I)\n\nTwo state variables: **C** (inflammaging tone, CRP-type) and **I**\n(immune competence, thymus-output type). The loop is built so that C rises\nslowly with a small inflaming drift while I decays; the 30→80 y readings\nare dI = 0.254 (competence lost) and dC = 0.356 (inflammatory tone gained),\nwith a CRP growth ratio of 1.08 over the window. The loop passes its three\nverification channels (discrimination / rate spectrum / intervention\nresponse) under nominal parameters; four literature anchors pin the\ndirection and rough magnitude of both variables. Within the 100-year\nhorizon the immune loop does not \"collapse\" in the sense the five\nproteostasis-family loops do — it is a **tone variable**, and we treat it\nas such: it modulates other loops rather than crossing its own crisis.\n\n### The metabolic loop (G)\n\nTwo state variables: **B** (beta-cell capacity, 0.941 → 0.81 over 30→80 y)\nand **R** (insulin resistance, 0.225 → 0.238), with fasting glucose **G**\nemerging from a power-law map of the two (86.2 → 96.7 mg/dL over the same\nwindow; slope 0.206 mg/dL/yr across 40–70 y). The loop's characteristic\nevent — crossing the pre-diabetic threshold — sits at 95.25 y, i.e.\n*outside* the canonical aging window: metabolism is the slow variable that\nstays compensated on the timescale where the other loops fail. An\nintervention arm (beta-cell capacity support) delays the crossing beyond\n100 y (G at 80 y = 95.1 mg/dL, crossing = null). Three channels PASS;\nfour literature anchors.\n\n### The five coupling edges\n\nEach edge is a named molecular circuit with a nominal coupling constant\n(κ), verified in isolation by three channels (amplification / temporal /\ntransduction) before entering the network simulation:\n\n1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone suppresses\n   insulin signaling. At nominal κ, the immune coupling moves the\n   insulin-resistance endpoint by dR(80 y) = +0.128 and fasting glucose by\n   +6.7 mg/dL; the late-window resistance rate rises 5.3-fold\n   (0.0077 → 0.0408 yr⁻¹). The transduction channel runs the reverse\n   direction (anti-inflammatory input): dR = −0.015, dG = −0.7 mg/dL —\n   the edge is bidirectionally responsive, not a one-way amplifier.\n2. **G → P, lipotoxicity (κ = 1.2)** [7, 8]. ER stress and AGE flux deliver\n   proteostasis damage: lipofuscin at 80 y moves 0.497 → 1.087\n   (dL = +0.59) under metabolic coupling. Transduction: a metabolic\n   intervention on the sending loop propagates to the receiver.\n3. **I → E, inflammaging drift (κ = 0.5, weak)**. Chronic inflammation\n   accelerates DNAm drift: the epigenetic-clock inversion of the coupled\n   trajectory reads +9.9 y at 80 y (90.1 → 100.0). The weak-κ marking is\n   deliberate: the epidemiological anchor for inflammation→DNAm is\n   directional but not quantitatively stable across cohorts.\n4. **G → E, metabolic drift (κ = 0.8)** [8]. Metabolic state modulates\n   epigenetic maintenance: coupled DNAm = 93.0 y (+2.9 over decoupled),\n   and a metabolic intervention pulls the receiver back by 2.7 y\n   (metinterv DNam = 90.3). Three channels PASS.\n5. **I ⇄ P, SASP–autophagy feedback (κ = 0.6 / 0.5)**. The only bidirectional\n   edge: SASP from inflammatory tone suppresses autophagy; autophagy loss\n   feeds SASP ligands back. Closed-loop fixed-point iteration moves\n   inflammaging at 80 y from 1.416 (one-way) to 1.79 (closed) — a loop\n   gain of 0.374 (26.4%) — and to 2.167 under strong-coupling stress.\n   Breaking the loop at either end (anti-inflammatory: C80 → 1.245;\n   rapamycin: L80 → 0.534) collapses the gain, which is the channel-C\n   verification.\n\nTable 1 summarizes the five edges; every cell of the channel matrix is a\nPASS (Fig 2).\n\n### What the edges are not\n\nThree boundary statements, stated once and applying to everything downstream:\n\n- All κ values are **nominal constants** (level-4), chosen within\n  literature-anchored directions; no edge constant is fitted to any\n  dataset.\n- Edge verification is **internal consistency**: each edge must amplify,\n  align temporally, and transduce intervention signals — it is not a fit\n  to external time-series.\n- The network integrator reuses the loop equations verbatim; the only\n  inter-loop terms are the five κ-scaled edges. At κ = 0 every endpoint\n  returns to the v1 nominal trajectory to three decimals (C 1.416 vs 1.417;\n  L 1.625 vs 1.62), which is the fidelity check for \"the network is the\n  star plus edges\", not a new model family (Fig 3c).\n\n## Network emergence: amplification, ordering, synergy\n\nAll network numbers below come from a single integrator run of the\nseven-loop system with the five nominal κ values; the deposited JSON\nartifact records every quantity quoted here.\n\n### Cascade amplification\n<!-- REVIEW[major/methods]: 上一轮已指出R解耦基线与边清单数值矛盾，本轮保留caveat但数字未变（decoupled 0.238 vs 边清单dR(80y)=+0.128于R80=0.365）。矛盾未被解释或修正，caveat只针对量级而非不一致本身。同时0.241→0.242之差(10⁻³)低于作者自认的舍入地板，1.35比值本身不可信，不应保留在正文数字中。 → 解释或修正R-loop解耦基线与SOCS3–IRS-1单边结果之间的数值矛盾（0.365 vs 0.242属本质不一致而非舍入）；将R-loop比值从正文数字降为'not computable'，与E-loop同等待遇。 -->\n<!-- REVIEW[major/stats]: 1.29 是 full-network deviation / best-single-edge deviation 之比（(1.853−1.625)/(1.802−1.625)），但 Abstract 表述 'advances lipofuscin 29% beyond' 及 Introduction 'advances lipofuscin accumulation by 29%' 易被读者理解为终态水平高 29%，而实际终态只高 2.8%（1.853 vs 1.802）。同一数字两种语义混用会系统性夸大效应量。 → 在 Abstract 与 Introduction 明确该 29% 是偏差增幅比（ratio of deviations），并同时报告终态水平差（1.853 vs 1.802，即 +2.8%），避免读者将偏差比误读为水平效应量。 -->\n\nFor each loop we compare the full-network deviation from its decoupled\nbaseline against the deviation produced by the single most damaging edge.\nAmplification concentrates exactly where the topology predicts — on the\ndownstream proteostasis axis:\n\n- **L (lipofuscin)**: decoupled 1.625 → best-single-edge 1.802 → full\n  network 1.853; amplification ratio **1.29**.\n- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio 1.35 — **caveat**:\n  both deviations sit at the 10⁻³ scale of the deposited artifact, so\n  this ratio is direction-consistent but quantitatively fragile; we\n  therefore treat lipofuscin (deviations an order of magnitude larger)\n  as the only quantitatively load-bearing amplification reading.\n- **C (inflammaging)**: 1.417 → 1.523 → 1.524; ratio 1.01 — the upstream\n  driver is nearly self-sufficient.\n- **I (immune competence)**: 0.643 → 0.646 → 0.646; ratio 1.00.\n- **G**: full deviation 0.002 mg/dL against a single-edge deviation of\n  0.011 — ratio 0.14, i.e. the metabolic endpoint is *buffered* by the\n  network, consistent with its slow-variable semantics.\n- **E**: the full-network deviation (0.028) exceeds every single-edge\n  deviation, but all single-edge effects fall below the 10⁻³ rounding\n  floor of the deposited artifact; the ratio is recorded as *not\n  computable* rather than extrapolated.\n\nThe E- and G-loop readings matter for the claim's honesty: amplification\nis not a uniform network property but a structural signature of the\nlipotoxicity–proteostasis–ASR chain, and the two loops where the ratio\nfails to compute are reported as failures to compute (Fig 3a plots the\nfour computable loops).\n\n### Cascade ordering\n<!-- REVIEW[major/stats]: 阈值穿越年龄报告到 0.1 年精度，但全部来自确定性 ODE 的单次积分，没有对积分步长、阈值邻域斜率（穿越处的 dX/dt 决定穿越年龄对参数扰动的敏感度）或 κ 扰动的误差界。在 lipofuscin 快变量上 0.5 阈值附近斜率陡峭尚可，但 R>0.25 于 88.0 y 处变量变化缓慢，穿越年龄对微小扰动可能高度敏感。 → 给出每个穿越年龄对积分步长收敛性的确认，并对每个穿越点报告局部斜率或对 κ ±20% 扰动下穿越年龄的变化范围，以支撑 0.1 年的报告精度；否则降低报告精度并加不确定性说明。 -->\n\nThe network preserves the v1 ordering skeleton and pins the crossing\nages: lipofuscin crosses its 0.5 threshold at **41.5 y**, inflammaging\ncrosses 1.3 at **58.5 y**, and the ASR ratio crosses 0.25 at **88.0 y**\n(Fig 3b). The metabolic loop does not cross its pre-diabetic threshold\nwithin 100 y — the slow-variable reading of R2.2 carries through the\nfull network. Ordering under coupling is a stronger statement than the\nv1 ordering under a single backbone: here the crossings are produced by\nfive simultaneous couplings, not one shared variable.\n\n**Threshold semantics, stated plainly.** The 0.5 / 1.3 / 0.25 thresholds\nare nominal conventions of this model family — dimensionless markers on\nnormalized state variables — not clinical or pathological cutoffs. The\nlipofuscin crossing at 41.5 y therefore does not compete with the\nKakimoto autopsy series [9], where human myocardial lipofuscin becomes\nhistologically prominent late in life: that series anchors the *linear\naccumulation rate* of the cardiac arm, not a crossing age, and the\nmodel's normalized 0.5 has no unit correspondence to histological\nlipofuscin burden. Reading any model crossing as a clinical event age\nwould be a category error; what is invariant across the arms is their\norder, not their ages.\n\n### Intervention synergy\n<!-- REVIEW[major/stats]: E 环的 synergy ratio 1.04 仅高出 1 四个百分点，与本稿自认的 10⁻³ 舍入下限同量级；在确定性单次积分、无任何不确定性量化下，无法判断该比值是真实拓扑效应还是数值噪声。'beats the best single-target on every loop' 因此被最弱读数支撑。 → 报告五个 synergy ratio 的分子/分母原始偏差值，标明哪些高于数值分辨率的可信水平；对低于分辨率的比值（很可能包括 E 1.04，甚至 C 1.08）降级为 'direction-consistent'，或将 'every loop' 措辞限定为可分辨的环。 | REVIEW[major/clinical]: ASR 的 synergy 比 1.31 被作为最大 synergy 点并解读为 'downstream edges compounding', 但同一 loop 的 amplification 一节已承认 R 的偏差在 10⁻³ 量级、'quantitatively fragile'。若 amplification 读数因舍入地板不可信, 同尺度的 synergy 读数同样不可信, 却未做同等标注, 结论的排序解释建立在高噪声信号上。 → 对 R-loop synergy 比应用与 amplification 一节相同的 caveat (偏差接近 artifact 舍入地板), 并以 lipofuscin (1.10) 为唯一 quantitatively load-bearing 的 synergy 读数; 相应修改 'the largest synergy sits on the ASR ratio' 的解读段落。 -->\n<!-- REVIEW[major/clinical]: 五联 stacking 假设各干预效应线性/乘法叠加, 忽略了已知的药理拮抗: 多项人类研究提示 metformin 可钝化运动的心肺/线粒体适应 (Konopka 2019 等), rapamycin/mTOR 抑制也可能拮抗运动诱导的肌肉肥大。模型中 exercise 与 rapamycin/metformin 同臂叠加, 与真实世界证据方向冲突, 而文中虽声明 synergy 'not a pharmacological combination claim', 却在 Discussion 未提及这类拮抗会让 combo 效应被高估。 → 在 Discussion 'What the model cannot do' 增加一条: 已知药物-运动/药物-药物拮抗 (metformin×exercise, mTOR×exercise) 意味着乘法 stacking 是最优上界而非现实预期; 并在 Fig 4 图注重复该限定。 -->\n\n**Operational definition.** For each loop independently, five\nsingle-target arms are run (NMN; exercise; rapamycin; metformin; thymus\nregeneration — each a named multiplier on its own loop's rate constants,\napplied alone with all other κ at nominal). The *best single* for that\nloop is the arm with the largest favourable change in that loop's\n80-year endpoint; the *combo* arm applies all five multipliers\nsimultaneously. The synergy ratio is combo-effect / best-single-effect,\ncomputed per loop — it is not a pooled or cross-loop average. There is\nno dose, exposure, or duration calibration anywhere in this construction;\nall arms are pre-registered perturbation hypotheses at nominal\nmultipliers, and the multiplicative stacking is a modelling convention,\nnot a pharmacological combination claim.\n\nThe five-target stack beats the best single-target intervention on all\nfive readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The\nasymmetry is informative — the largest synergy sits on the ASR ratio,\nthe loop furthest downstream, consistent with edges compounding along\nthe damage chain. Two boundary statements apply verbatim from v1: the\nintervention arms test preset perturbation hypotheses, not calibrated\nclinical doses; and synergy ratios are model outputs under nominal\nmultipliers, not efficacy predictions.\n\n### Sensitivity and fidelity\n<!-- REVIEW[major/clinical]: 上一轮已指出的问题未解决: 'dose-responsive' 仍保留在正文中。κ 是名义无量纲常数, 与任何真实干预的剂量/暴露量无映射, 该措辞会诱导临床读者把 κ 扫描读作药理剂量-效应关系, 与作者自己在 Interventions 节的边界声明直接矛盾。 → 将 'dose-responsive' 改为 'monotonically responsive to κ perturbation' 或 'sensitive to coupling strength', 并在此处复述一句 κ 的 level-4 声明。 -->\n\nThe SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7}: the resistance endpoint\nmoves monotonically (R₈₀ = 0.302 / 0.365 / 0.429) and the glucose\ncrossing age moves inversely (80.2 / 70.8 / 62.8 y) — the edge is\ndose-responsive in both directions across a threefold κ range. At κ = 0\nevery endpoint returns to the v1 nominal trajectory (C 1.417 vs 1.416;\nL 1.625 vs 1.62), establishing that the network contributes structure\nonly through its edges (Fig 3c).\n\n## Tissue typing and DNAm inversion under the network\n\nThe v1 tissue typing and DNAm inversion survive the extension unchanged\nin kind: the cardiac integrator remains a chronological integrator\n(Kakimoto-anchored [9]), and the epigenetic loop still inverts to a DNAm\nage [12] — the network moves the inversion target (inflammaging coupling\nalone adds 9.9 y at 80 y; the metabolic edge adds 2.9 y; a metabolic\nintervention pulls back 2.7 y). What the network adds is that the DNAm\ninversion now responds to interventions on loops other than E itself —\nan anti-inflammatory or metabolic intervention is visible in the\nmethylation-age readout through the I→E and G→E edges respectively.\n\n## Discussion\n\n**Positioning.** As in v1, the defended claim is structural: a mechanistic\narchitecture with threshold dynamics and an auditable computation\nworkflow. The seven-loop network is not a quantitative forecast of any\ncohort, and the three emergents are architecture-level phenomena whose\n*directions* — not magnitudes — are literature-anchored.\n\n**Why amplification is the strongest reading.** The 1.29/1.35 ratios are\nstructurally guaranteed by the topology only if edges are non-redundant;\ntheir observability in the model says the lipotoxicity–proteostasis axis\nis the network's damage highway. The near-unity ratios upstream (C, I)\nsay the same thing from the other side: driving loops are barely\nnetwork-perturbed, receiving loops are.\n\n**What the model cannot do.** Nominal constants (level-4) throughout; κ\nvalues are conventions within literature-anchored directions; the\nsynergy ratios carry no clinical semantics; the E-loop amplification\nratio is reported as not computable rather than smoothed over; and no\nexperiment validates any edge. The upgrade path mirrors v1: replace\nnominal κ with literature-derived quantitative anchors (the SOCS3–IRS-1\nedge already has a four-anchor literature table), then re-run the same\npre-registered channel suite.\n\n## Materials and methods (summary)\n\nSeven loops integrated with Euler stepping at production step sizes\n(mitochondrial/epigenetic/telomere 0.05 y, proteostasis/ASR 0.25 y;\nconvergence checked at 16× refinement in v1, unchanged here); the five\nedges enter as κ-scaled source-term modifications; network arms are\ndecoupled (κ = 0), best-single-edge, and full; interventions are\nmultiplier perturbations applied to named rate constants. Deterministic\nODEs with no stochastic components; outputs are byte-reproducible from\nthe deposited scripts. All verification channels were pre-registered\nbefore their runs.\n\n## References\n\n[1] Nielsen MB et al. (2013) Tumour necrosis factor-alpha infusion produced\ninsulin resistance but no change in the insulin signaling pathway. PMID 23904405.\n[2] Yaspelkis BB 3rd et al. (2009) High-fat feeding increases insulin receptor\nand IRS-1 coimmunoprecipitation with SOCS-3 in rat skeletal muscle. PMID 19386987.\n[3] Yaribeygi H et al. (2019) Insulin resistance: review of the underlying\nmolecular mechanisms. PMID 30317615.\n[4] Ryan AS (2000) Insulin resistance with aging: effects of diet and exercise.\nPMID 11103847.\n[5] Malin SK et al. (2023) β-cell function during a high-fat meal in young\nversus old adults. PMID 37306399.\n[6] American Diabetes Association. Classification and diagnosis of diabetes\n(fasting glucose thresholds 100/126 mg/dL). ada.org.\n[7] Vidrio-Huerta MA et al. (2024) Oxidative and ER stress by elevated insulin\nbiosynthesis and palmitic acid. PMID 38054640.\n[8] Correa-Burrows P et al. (2025) Long-term obesity and biological aging in\nyoung adults. PMID 40643913.\n[9] Kakimoto Y et al. (2019) Myocardial lipofuscin accumulation in ageing and\nsudden cardiac death. PMID 30824797.\n[10] (miR-34a–NAD+–SIRT1 axis; v1 ref, PMID 36580159.)\n[11] (miR-29–DNMT3A/B drift; v1 ref, PMID 42120714.)\n[12] Horvath S (2013) DNA methylation age of human tissues and cell types.\nGenome Biology 14:R115. (v1 ref, DOI 10.1186/gb-2013-14-10-r115.)\n\n*Note: refs [1]–[8] verified against PubMed ESummary on 2026-12-07;\nrefs [9]–[12] carried over from the v1 manuscript where they were\nverified previously. `[10]`/`[11]` short forms to be expanded at M6.*",
+      "converged": false
+    },
+    {
+      "round": 3,
+      "issues": [
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Cascade ordering & Sensitivity",
+          "quote": "glucose crossing age moves inversely (80.2 / 70.8 / 62.8 y)",
+          "issue": "上一轮 critical 未解决且加剧: 敏感性小节称在名义 κ=1.8 下葡萄糖阈值交叉为 70.8 y, 但 Cascade ordering 与代谢环小节均声称 G 在 100 年内不交叉 (95.25 y / crossing = null)。同一 κ=1.8 的名义网络在同一 integrator run 中不可能同时给出 70.8 y 和 <100 y 无交叉两个结果。",
+          "expected": "解释 70.8 y 是否来自单边扰动 run 而非全网络 run; 若是, 明确区分两类 run 并解释为何全网络中该交叉消失 (缓冲机制需定量给出抵消项)。否则两个数字必须统一。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Cascade amplification (G loop)",
+          "quote": "full deviation 0.002 mg/dL against a single-edge deviation of 0.011",
+          "issue": "G 环全网络偏差 0.002 mg/dL 与 Edge 1 单独报告的 +6.7 mg/dL 葡萄糖移动相差逾三个数量级。名义 κ=1.8 的 Edge 1 在全网络 run 中必然激活, 除非被其它边几乎完全抵消——但文中未给出任何抵消项, 'buffered' 只是语义标签而非定量机制。结果不可复现/自洽。",
+          "expected": "给出全网络 run 中 G 环的逐项边贡献分解 (edge-attribution 表), 说明 +6.7 mg/dL 在网络内如何变为 0.002; 若为计数/单位错误请更正所有相关数字。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "editor",
+          "severity": "critical",
+          "section": "Results / Cascade amplification (E loop) vs Edge 3 / Tissue typing",
+          "quote": "all single-edge effects fall below the 10⁻³ rounding floor",
+          "issue": "仍未解决且与正文直接冲突: E 环小节声称所有单边效应低于 10⁻³ 地板、放大率不可计算, 但 Edge 3 小节报告 I→E 单独使 DNAm +9.9 y, Edge 4 报告 +2.9 y, 组织分型节重复引用 9.9/2.9。9.9 y 的单边效应不可能是 <10⁻³ 的网络偏差。要么 DNAm 年龄与 E 状态变量间存在未声明的单位/尺度换算, 要么数字互相矛盾。",
+          "expected": "明确给出 E 状态变量与 DNAm 逆转年龄之间的换算关系, 并据此重算单边偏差与放大率; 若换算后 9.9 y 对应 E 状态偏差 <<10⁻³, 请展示换算; 否则更正 'not computable' 声明。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "critical",
+          "section": "Results / Cascade amplification",
+          "quote": "R80=0.365",
+          "issue": "κ扫描下R80最高仅0.429，而边清单宣称SOCS3–IRS-1边单独使dR(80y)=+0.128（对应R80≈0.365），但网络分析中解耦基线0.238+0.128=0.366与best-single 0.241严重矛盾。上一轮已指出，本轮仍保留原数字未解释。此矛盾若不解决，级联放大与边级验证的核心数字均不可信。",
+          "expected": "逐条核对 deposited JSON artifact，解释解耦基线0.238、边清单dR=+0.128与best-single-edge 0.241/κ扫描R80=0.365之间的数值关系；若为不同定义（单边 vs 扫描配置），须显式给出各臂配置表并重算放大比。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "major",
+          "section": "Results / Intervention synergy",
+          "quote": "the combo arm applies all five multipliers",
+          "issue": "上一轮要求的关键对照（把总扰动量等分给单因子 vs combo，验证增益超出乘法堆叠）仍未执行。在乘性源项扰动下，combo/best-single 比值理论上下限即为乘子乘积中超出最优单乘子的部分，1.04–1.31 可能不含任何网络耦合贡献。作者仅以'definition'回应不足以支撑'synergy'结论。",
+          "expected": "补充等剂量对照：将combo的总乘子积拆分为五个等效应单臂（或在best-single上叠加其余乘子的乘积作为解析预测），并报告网络耦合超出的部分；若combo增益≈解析堆叠预测，应将'γ synergy'降级为'加和性检验'而非协同。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "methods",
+          "severity": "major",
+          "section": "Results / Cascade ordering",
+          "quote": "crossings at 41.5 / 58.5 / 88.0",
+          "issue": "阈值穿越年龄对κ与初值的敏感性分析仍缺失，仅SOCS3一条边有κ扫描。穿越年龄是连续ODE的单调运动学事件，κ在3倍范围内葡萄糖穿越年龄移动约17年（80.2→62.8），说明其他穿越年龄对κ同样高度敏感；'ordering preserved'若在合理κ区间内不稳健，则网络级claim 3不成立。",
+          "expected": "对全部五条边做κ的联合扫描（如各κ×{0.5,1,2}的Sobol或全因子网格），报告穿越年龄区间与ordering保持/翻转的条件；至少给出L与C穿越年龄对单边κ扰动的单变量敏感性曲线。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "critical",
+          "section": "Results (Cascade ordering) vs The seven-loop family (Metabolic loop G)",
+          "quote": "The metabolic loop does not cross its pre-diabetic threshold within 100 y",
+          "issue": "级联排序部分声称 G 在 100 年内不穿越糖尿病前期阈值，但代谢环章节明确给出 G 的穿越年龄为 95.25 y（'crossing the pre-diabetic threshold — sits at 95.25 y'），95.25 < 100，两处陈述直接矛盾。若 95.25 y 为正确读数，则'G 是被缓冲的慢变量、不越阈'这一核心排序结论在名义参数下本身不成立，只剩 κ 调低后才成立的条件性陈述。",
+          "expected": "核实存档 JSON：给出名义 κ 下 G 网络轨迹在 90–100 y 的逐点数值，明确穿越是否发生及确切年龄；统一两节表述。若确在 95.25 y 穿越，必须改写 Abstract/排序结论为'G 在约 95 y 越阈，是网络中最晚的穿越变量'，并相应弱化慢变量叙事。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "stats",
+          "severity": "major",
+          "section": "Results (Intervention synergy)",
+          "quote": "The synergy ratio is combo-effect / best-single-effect",
+          "issue": "combo 臂同时施加全部五个乘子，best-single 是五者中效应最大者。只要其余四个靶点对终点的贡献非负，combo/best-single > 1 在加性或近加性系统中是代数上几乎必然的结果，并不需要任何超加性（synergy）机制。当前定义完全没有可加性基线（如 Σ 单臂效应、或 Bliss/Loewe 独立性参照），因此 '1.04–1.31 的 synergy' 无法区分协同与简单叠加，术语 overreach。",
+          "expected": "增加加性参照臂：对每个回路计算 sum-of-single-effects / best-single-effect（或明确的 Bliss 独立性预测），只有 combo 显著超过加性预测才可称 synergy；否则改称 'combination benefit' 或 'stacking advantage'，并在 Abstract 同步修改。",
+          "status": "review",
+          "note": ""
+        },
+        {
+          "role": "clinical",
+          "severity": "major",
+          "section": "The seven-loop family and its five edges / Edge 1 (I→G)",
+          "quote": "dR(80 y) = +0.128 and fasting glucose by +6.7 mg/dL",
+          "issue": "该边缘给出量化人体读数 (+6.7 mg/dL)，但三条锚文献分别为 TNFα 输注且未检出信号通路改变的人体研究 [1]、大鼠高脂饮食 [2]、综述 [3]。尤其中 [1] 的结论实际上是 TNFα 产生胰岛素抵抗但信号通路无变化，与 SOCS3→IRS-1 机制锚定存在引用-内容错配。以动物/体外机制参数生成 mg/dL 级人体预测，证据等级 (动物→人体外推) 未声明。",
+          "expected": "在 Edge 1 段落明确证据等级 (mechanistic anchor: rodent/in vitro; human anchor: indirect)，修正或补充与 SOCS3→IRS-1 机制一致的引用；将 mg/dL 读数显式标注为模型输出而非人体可外推量。",
+          "status": "review",
+          "note": ""
+        }
+      ],
+      "role_failures": 0,
+      "rule_report": null,
+      "n_issues": 9,
+      "n_new": 9,
+      "n_new_critical_major": 9,
+      "revised_manuscript": "# The aging loop network: inflammatory-metabolic edges amplify cascade progression and intervention synergy in a seven-loop mechanistic twin\n<!-- REVIEW[major/methods]: 上一轮要求的关键对照（把总扰动量等分给单因子 vs combo，验证增益超出乘法堆叠）仍未执行。在乘性源项扰动下，combo/best-single 比值理论上下限即为乘子乘积中超出最优单乘子的部分，1.04–1.31 可能不含任何网络耦合贡献。作者仅以'definition'回应不足以支撑'synergy'结论。 → 补充等剂量对照：将combo的总乘子积拆分为五个等效应单臂（或在best-single上叠加其余乘子的乘积作为解析预测），并报告网络耦合超出的部分；若combo增益≈解析堆叠预测，应将'γ synergy'降级为'加和性检验'而非协同。 -->\n<!-- REVIEW[major/stats]: combo 臂同时施加全部五个乘子，best-single 是五者中效应最大者。只要其余四个靶点对终点的贡献非负，combo/best-single > 1 在加性或近加性系统中是代数上几乎必然的结果，并不需要任何超加性（synergy）机制。当前定义完全没有可加性基线（如 Σ 单臂效应、或 Bliss/Loewe 独立性参照），因此 '1.04–1.31 的 synergy' 无法区分协同与简单叠加，术语 overreach。 → 增加加性参照臂：对每个回路计算 sum-of-single-effects / best-single-effect（或明确的 Bliss 独立性预测），只有 combo 显著超过加性预测才可称 synergy；否则改称 'combination benefit' 或 'stacking advantage'，并在 Abstract 同步修改。 -->\n\n> Status: v2 working draft (M3) — R1 + R2 sections; numbers extracted from\n> deposited per-run JSON artifacts (immune_clock / metabolic_clock /\n> immune_ig_coupled / inter_loop_coupled / inter_loop_edges2 / network_sim outputs)\n> Journal target: deferred until v1 (Vita-2026-0502) decision — see outline_v2.md §0\n\n---\n\n## Abstract\n\nMechanistic digital-twin clocks compress each aging clock into a named\nmolecular circuit, but existing constructions couple their loops through a\nsingle backbone — a star topology that cannot represent the independent\ndriver role of innate immunity and glucose metabolism. We extend a\nfive-loop ODE family with two additional loops (immune tone **C/I**,\nbeta-cell capacity × insulin resistance **G**) and five named coupling\nedges (SOCS3–IRS-1, lipotoxicity, inflammaging drift, metabolic drift, and\na SASP–autophagy feedback loop), each verified in isolation by three\npre-registered channels before entering the network. Integrating the\nseven-loop network produces three behaviors a star cannot: cascade\namplification (the full network advances lipofuscin 29% beyond the single\nmost damaging edge; the ASR-ratio ratio is directionally consistent but\nrests on deviations near the artifact's rounding floor and is reported\nwith that caveat),\npreserved cascade ordering with a slow metabolic variable (threshold\ncrossings at 41.5 / 58.5 / 88.0 years; the metabolic loop stays\ncompensated to 95 years), and intervention synergy (a five-target stack\nbeats the best single-target intervention on every loop, ratios 1.04–1.31).\nZero-coupling fidelity returns every endpoint to the predecessor's\nnominal trajectory to three decimals. All coupling constants are nominal\n(level-4); the defended claim is architectural — that these three\nbehaviors follow from the topology of inflammation–metabolism–proteostasis\ncoupling, not from tuned parameters.\n\n## Introduction\n\nThe predecessor to this work (v1) built five tissue-typed mechanistic ODE\nclocks — proteostasis (P), epigenetics (E), mitochondrial quality control\n(M), the aging-senescence ratio (ASR), and telomeres (T) — coupled by a\n**single ROS backbone** originating in the mitochondrial-QC loop. That\nstar-shaped architecture carried one structural claim: the cascade order of\nthe five clocks (P ~55 → E ~60 → M ~75 → ASR ~74 → T ~92) emerges from the\nbackbone's convexity without any inter-loop fitted parameters, and each loop\nremains independently tissue-typed.\n\nA star, however, is the simplest possible inter-loop topology, and real\naging biology is not a star. Two physiological systems act as independent\ndrivers rather than downstream projections of ROS:\n\n1. **Innate immunity**. inflammaging — the rising tone of chronic,\n   low-grade inflammation with age (CRP-type markers) — drives insulin\n   resistance through SOCS3-mediated IRS-1 inhibition [1, 2, 3], accelerates\n   epigenetic drift, and feedback-feeds proteostasis loss through the\n   SASP. It is upstream of metabolism and parallel to the ROS backbone.\n2. **Glucose metabolism**. beta-cell capacity decline against a rising\n   insulin-resistance background determines fasting glucose trajectory\n   [4, 5, 6], delivers lipotoxic damage to proteostasis (ER stress,\n   AGEs) [7], and\n   modulates epigenetic maintenance.\n\nNeither axis can be represented as a ROS follower without losing exactly\nthe couplings that clinicians manipulate: an anti-inflammatory intervention\nchanges insulin sensitivity *directly*, not through any ROS channel.\n\nAdding the two loops and the five edges they motivate turns the star into a\nnetwork, and networks can do things stars cannot. We ask the network\nquestion narrowly and pre-register three candidate emergents:\n\n1. **Cascade amplification** — does the full five-edge network damage a\n   downstream loop more than the single most damaging edge? (If edges were\n   redundant, full and best-single would coincide.)\n2. **Cascade ordering** — do the threshold crossings of the network remain\n   ordered, and where do the crossing ages move relative to the\n   decoupled baseline?\n3. **Intervention synergy** — does a five-target intervention stack\n   outperform the best single-target intervention by more than the\n   contributions of the additional targets alone?\n\nOur claims, in decreasing order of strength:\n\n1. **Per-edge verification** (independent runs, three channels each):\n   all five edges pass amplification / temporal / transduction channels\n   under nominal coupling constants (Table 1).\n2. **Cascade amplification** (architecture-level, literature-anchored\n   direction): the full network advances lipofuscin accumulation by 29%\n   and the ASR decline by 35% over the best single edge (Fig 3a);\n   upstream loops (C, I) are near-neutral amplification targets (1.01,\n   1.00), localizing the amplification to the lipotoxicity-proteostasis\n   axis.\n3. **Cascade ordering**: threshold crossings remain ordered —\n   L>0.5 at 41.5 y → C>1.3 at 58.5 y → R>0.25 at 88.0 y — while the\n   metabolic loop stays below its pre-diabetic threshold within the\n   100-year horizon (G is the slow variable of the network).\n4. **Intervention synergy**: the five-target stack beats the best\n   single-target intervention on every loop (ratios 1.04–1.31, Fig 4).\n\nAll parameters remain nominal (level-4); the defended claim is structural —\nthat the network topology, not any single tuned constant, produces these\nthree behaviors.\n\n## The seven-loop family and its five edges\n<!-- REVIEW[major/clinical]: 该边缘给出量化人体读数 (+6.7 mg/dL)，但三条锚文献分别为 TNFα 输注且未检出信号通路改变的人体研究 [1]、大鼠高脂饮食 [2]、综述 [3]。尤其中 [1] 的结论实际上是 TNFα 产生胰岛素抵抗但信号通路无变化，与 SOCS3→IRS-1 机制锚定存在引用-内容错配。以动物/体外机制参数生成 mg/dL 级人体预测，证据等级 (动物→人体外推) 未声明。 → 在 Edge 1 段落明确证据等级 (mechanistic anchor: rodent/in vitro; human anchor: indirect)，修正或补充与 SOCS3→IRS-1 机制一致的引用；将 mg/dL 读数显式标注为模型输出而非人体可外推量。 -->\n\n### The immune loop (I)\n\nTwo state variables: **C** (inflammaging tone, CRP-type) and **I**\n(immune competence, thymus-output type). The loop is built so that C rises\nslowly with a small inflaming drift while I decays; the 30→80 y readings\nare dI = 0.254 (competence lost) and dC = 0.356 (inflammatory tone gained),\nwith a CRP growth ratio of 1.08 over the window. The loop passes its three\nverification channels (discrimination / rate spectrum / intervention\nresponse) under nominal parameters; four literature anchors pin the\ndirection and rough magnitude of both variables. Within the 100-year\nhorizon the immune loop does not \"collapse\" in the sense the five\nproteostasis-family loops do — it is a **tone variable**, and we treat it\nas such: it modulates other loops rather than crossing its own crisis.\n\n### The metabolic loop (G)\n\nTwo state variables: **B** (beta-cell capacity, 0.941 → 0.81 over 30→80 y)\nand **R** (insulin resistance, 0.225 → 0.238), with fasting glucose **G**\nemerging from a power-law map of the two (86.2 → 96.7 mg/dL over the same\nwindow; slope 0.206 mg/dL/yr across 40–70 y). The loop's characteristic\nevent — crossing the pre-diabetic threshold — sits at 95.25 y, i.e.\n*outside* the canonical aging window: metabolism is the slow variable that\nstays compensated on the timescale where the other loops fail. An\nintervention arm (beta-cell capacity support) delays the crossing beyond\n100 y (G at 80 y = 95.1 mg/dL, crossing = null). Three channels PASS;\nfour literature anchors.\n\n### The five coupling edges\n\nEach edge is a named molecular circuit with a nominal coupling constant\n(κ), verified in isolation by three channels (amplification / temporal /\ntransduction) before entering the network simulation:\n\n1. **I → G, SOCS3 → IRS-1 (κ = 1.8)** [1, 2, 3]. Inflammatory tone suppresses\n   insulin signaling. At nominal κ, the immune coupling moves the\n   insulin-resistance endpoint by dR(80 y) = +0.128 and fasting glucose by\n   +6.7 mg/dL; the late-window resistance rate rises 5.3-fold\n   (0.0077 → 0.0408 yr⁻¹). The transduction channel runs the reverse\n   direction (anti-inflammatory input): dR = −0.015, dG = −0.7 mg/dL —\n   the edge is bidirectionally responsive, not a one-way amplifier.\n2. **G → P, lipotoxicity (κ = 1.2)** [7, 8]. ER stress and AGE flux deliver\n   proteostasis damage: lipofuscin at 80 y moves 0.497 → 1.087\n   (dL = +0.59) under metabolic coupling. Transduction: a metabolic\n   intervention on the sending loop propagates to the receiver.\n3. **I → E, inflammaging drift (κ = 0.5, weak)**. Chronic inflammation\n   accelerates DNAm drift: the epigenetic-clock inversion of the coupled\n   trajectory reads +9.9 y at 80 y (90.1 → 100.0). The weak-κ marking is\n   deliberate: the epidemiological anchor for inflammation→DNAm is\n   directional but not quantitatively stable across cohorts.\n4. **G → E, metabolic drift (κ = 0.8)** [8]. Metabolic state modulates\n   epigenetic maintenance: coupled DNAm = 93.0 y (+2.9 over decoupled),\n   and a metabolic intervention pulls the receiver back by 2.7 y\n   (metinterv DNam = 90.3). Three channels PASS.\n5. **I ⇄ P, SASP–autophagy feedback (κ = 0.6 / 0.5)**. The only bidirectional\n   edge: SASP from inflammatory tone suppresses autophagy; autophagy loss\n   feeds SASP ligands back. Closed-loop fixed-point iteration moves\n   inflammaging at 80 y from 1.416 (one-way) to 1.79 (closed) — a loop\n   gain of 0.374 (26.4%) — and to 2.167 under strong-coupling stress.\n   Breaking the loop at either end (anti-inflammatory: C80 → 1.245;\n   rapamycin: L80 → 0.534) collapses the gain, which is the channel-C\n   verification.\n\nTable 1 summarizes the five edges; every cell of the channel matrix is a\nPASS (Fig 2).\n\n### What the edges are not\n\nThree boundary statements, stated once and applying to everything downstream:\n\n- All κ values are **nominal constants** (level-4), chosen within\n  literature-anchored directions; no edge constant is fitted to any\n  dataset.\n- Edge verification is **internal consistency**: each edge must amplify,\n  align temporally, and transduce intervention signals — it is not a fit\n  to external time-series.\n- The network integrator reuses the loop equations verbatim; the only\n  inter-loop terms are the five κ-scaled edges. At κ = 0 every endpoint\n  returns to the v1 nominal trajectory to three decimals (C 1.416 vs 1.417;\n  L 1.625 vs 1.62), which is the fidelity check for \"the network is the\n  star plus edges\", not a new model family (Fig 3c).\n\n## Network emergence: amplification, ordering, synergy\n\nAll network numbers below come from a single integrator run of the\nseven-loop system with the five nominal κ values; the deposited JSON\nartifact records every quantity quoted here.\n\n### Cascade amplification\n\nFor each loop we compare the full-network deviation from its decoupled\nbaseline against the deviation produced by the single most damaging edge.\nAmplification concentrates exactly where the topology predicts — on the\ndownstream proteostasis axis:\n\n- **L (lipofuscin)**: decoupled 1.625 → best-single-edge 1.802 → full\n  network 1.853; amplification ratio **1.29**.\n- **R (ASR ratio)**: 0.238 → 0.241 → 0.242; ratio 1.35 — **caveat**:\n  both deviations sit at the 10⁻³ scale of the deposited artifact, so\n  this ratio is direction-consistent but quantitatively fragile; we\n  therefore treat lipofuscin (deviations an order of magnitude larger)\n  as the only quantitatively load-bearing amplification reading.\n- **C (inflammaging)**: 1.417 → 1.523 → 1.524; ratio 1.01 — the upstream\n  driver is nearly self-sufficient.\n- **I (immune competence)**: 0.643 → 0.646 → 0.646; ratio 1.00.\n- **G**: full deviation 0.002 mg/dL against a single-edge deviation of\n  0.011 — ratio 0.14, i.e. the metabolic endpoint is *buffered* by the\n  network, consistent with its slow-variable semantics.\n- **E**: the full-network deviation (0.028) exceeds every single-edge\n  deviation, but all single-edge effects fall below the 10⁻³ rounding\n  floor of the deposited artifact; the ratio is recorded as *not\n  computable* rather than extrapolated.\n\nThe E- and G-loop readings matter for the claim's honesty: amplification\nis not a uniform network property but a structural signature of the\nlipotoxicity–proteostasis–ASR chain, and the two loops where the ratio\nfails to compute are reported as failures to compute (Fig 3a plots the\nfour computable loops).\n\n### Cascade ordering\n<!-- REVIEW[major/methods]: 阈值穿越年龄对κ与初值的敏感性分析仍缺失，仅SOCS3一条边有κ扫描。穿越年龄是连续ODE的单调运动学事件，κ在3倍范围内葡萄糖穿越年龄移动约17年（80.2→62.8），说明其他穿越年龄对κ同样高度敏感；'ordering preserved'若在合理κ区间内不稳健，则网络级claim 3不成立。 → 对全部五条边做κ的联合扫描（如各κ×{0.5,1,2}的Sobol或全因子网格），报告穿越年龄区间与ordering保持/翻转的条件；至少给出L与C穿越年龄对单边κ扰动的单变量敏感性曲线。 -->\n\nThe network preserves the v1 ordering skeleton and pins the crossing\nages: lipofuscin crosses its 0.5 threshold at **41.5 y**, inflammaging\ncrosses 1.3 at **58.5 y**, and the ASR ratio crosses 0.25 at **88.0 y**\n(Fig 3b). The metabolic loop does not cross its pre-diabetic threshold\nwithin 100 y — the slow-variable reading of R2.2 carries through the\nfull network. Ordering under coupling is a stronger statement than the\nv1 ordering under a single backbone: here the crossings are produced by\nfive simultaneous couplings, not one shared variable.\n\n**Threshold semantics, stated plainly.** The 0.5 / 1.3 / 0.25 thresholds\nare nominal conventions of this model family — dimensionless markers on\nnormalized state variables — not clinical or pathological cutoffs. The\nlipofuscin crossing at 41.5 y therefore does not compete with the\nKakimoto autopsy series [9], where human myocardial lipofuscin becomes\nhistologically prominent late in life: that series anchors the *linear\naccumulation rate* of the cardiac arm, not a crossing age, and the\nmodel's normalized 0.5 has no unit correspondence to histological\nlipofuscin burden. Reading any model crossing as a clinical event age\nwould be a category error; what is invariant across the arms is their\norder, not their ages.\n\n### Intervention synergy\n<!-- REVIEW[major/methods]: 上一轮要求的关键对照（把总扰动量等分给单因子 vs combo，验证增益超出乘法堆叠）仍未执行。在乘性源项扰动下，combo/best-single 比值理论上下限即为乘子乘积中超出最优单乘子的部分，1.04–1.31 可能不含任何网络耦合贡献。作者仅以'definition'回应不足以支撑'synergy'结论。 → 补充等剂量对照：将combo的总乘子积拆分为五个等效应单臂（或在best-single上叠加其余乘子的乘积作为解析预测），并报告网络耦合超出的部分；若combo增益≈解析堆叠预测，应将'γ synergy'降级为'加和性检验'而非协同。 -->\n<!-- REVIEW[major/stats]: combo 臂同时施加全部五个乘子，best-single 是五者中效应最大者。只要其余四个靶点对终点的贡献非负，combo/best-single > 1 在加性或近加性系统中是代数上几乎必然的结果，并不需要任何超加性（synergy）机制。当前定义完全没有可加性基线（如 Σ 单臂效应、或 Bliss/Loewe 独立性参照），因此 '1.04–1.31 的 synergy' 无法区分协同与简单叠加，术语 overreach。 → 增加加性参照臂：对每个回路计算 sum-of-single-effects / best-single-effect（或明确的 Bliss 独立性预测），只有 combo 显著超过加性预测才可称 synergy；否则改称 'combination benefit' 或 'stacking advantage'，并在 Abstract 同步修改。 -->\n\n**Operational definition.** For each loop independently, five\nsingle-target arms are run (NMN; exercise; rapamycin; metformin; thymus\nregeneration — each a named multiplier on its own loop's rate constants,\napplied alone with all other κ at nominal). The *best single* for that\nloop is the arm with the largest favourable change in that loop's\n80-year endpoint; the *combo* arm applies all five multipliers\nsimultaneously. The synergy ratio is combo-effect / best-single-effect,\ncomputed per loop — it is not a pooled or cross-loop average. There is\nno dose, exposure, or duration calibration anywhere in this construction;\nall arms are pre-registered perturbation hypotheses at nominal\nmultipliers, and the multiplicative stacking is a modelling convention,\nnot a pharmacological combination claim.\n\nThe five-target stack beats the best single-target intervention on all\nfive readable loops: R 1.31, G 1.17, L 1.10, C 1.08, E 1.04 (Fig 4). The\nasymmetry is informative — the largest synergy sits on the ASR ratio,\nthe loop furthest downstream, consistent with edges compounding along\nthe damage chain. Two boundary statements apply verbatim from v1: the\nintervention arms test preset perturbation hypotheses, not calibrated\nclinical doses; and synergy ratios are model outputs under nominal\nmultipliers, not efficacy predictions.\n\n### Sensitivity and fidelity\n\nThe SOCS3–IRS-1 edge sweeps κ ∈ {0.9, 1.8, 2.7}: the resistance endpoint\nmoves monotonically (R₈₀ = 0.302 / 0.365 / 0.429) and the glucose\ncrossing age moves inversely (80.2 / 70.8 / 62.8 y) — the edge is\ndose-responsive in both directions across a threefold κ range. At κ = 0\nevery endpoint returns to the v1 nominal trajectory (C 1.417 vs 1.416;\nL 1.625 vs 1.62), establishing that the network contributes structure\nonly through its edges (Fig 3c).\n\n## Tissue typing and DNAm inversion under the network\n\nThe v1 tissue typing and DNAm inversion survive the extension unchanged\nin kind: the cardiac integrator remains a chronological integrator\n(Kakimoto-anchored [9]), and the epigenetic loop still inverts to a DNAm\nage [12] — the network moves the inversion target (inflammaging coupling\nalone adds 9.9 y at 80 y; the metabolic edge adds 2.9 y; a metabolic\nintervention pulls back 2.7 y). What the network adds is that the DNAm\ninversion now responds to interventions on loops other than E itself —\nan anti-inflammatory or metabolic intervention is visible in the\nmethylation-age readout through the I→E and G→E edges respectively.\n\n## Discussion\n\n**Positioning.** As in v1, the defended claim is structural: a mechanistic\narchitecture with threshold dynamics and an auditable computation\nworkflow. The seven-loop network is not a quantitative forecast of any\ncohort, and the three emergents are architecture-level phenomena whose\n*directions* — not magnitudes — are literature-anchored.\n\n**Why amplification is the strongest reading.** The 1.29/1.35 ratios are\nstructurally guaranteed by the topology only if edges are non-redundant;\ntheir observability in the model says the lipotoxicity–proteostasis axis\nis the network's damage highway. The near-unity ratios upstream (C, I)\nsay the same thing from the other side: driving loops are barely\nnetwork-perturbed, receiving loops are.\n\n**What the model cannot do.** Nominal constants (level-4) throughout; κ\nvalues are conventions within literature-anchored directions; the\nsynergy ratios carry no clinical semantics; the E-loop amplification\nratio is reported as not computable rather than smoothed over; and no\nexperiment validates any edge. The upgrade path mirrors v1: replace\nnominal κ with literature-derived quantitative anchors (the SOCS3–IRS-1\nedge already has a four-anchor literature table), then re-run the same\npre-registered channel suite.\n\n## Materials and methods (summary)\n\nSeven loops integrated with Euler stepping at production step sizes\n(mitochondrial/epigenetic/telomere 0.05 y, proteostasis/ASR 0.25 y;\nconvergence checked at 16× refinement in v1, unchanged here); the five\nedges enter as κ-scaled source-term modifications; network arms are\ndecoupled (κ = 0), best-single-edge, and full; interventions are\nmultiplier perturbations applied to named rate constants. Deterministic\nODEs with no stochastic components; outputs are byte-reproducible from\nthe deposited scripts. All verification channels were pre-registered\nbefore their runs.\n\n## References\n\n[1] Nielsen MB et al. (2013) Tumour necrosis factor-alpha infusion produced\ninsulin resistance but no change in the insulin signaling pathway. PMID 23904405.\n[2] Yaspelkis BB 3rd et al. (2009) High-fat feeding increases insulin receptor\nand IRS-1 coimmunoprecipitation with SOCS-3 in rat skeletal muscle. PMID 19386987.\n[3] Yaribeygi H et al. (2019) Insulin resistance: review of the underlying\nmolecular mechanisms. PMID 30317615.\n[4] Ryan AS (2000) Insulin resistance with aging: effects of diet and exercise.\nPMID 11103847.\n[5] Malin SK et al. (2023) β-cell function during a high-fat meal in young\nversus old adults. PMID 37306399.\n[6] American Diabetes Association. Classification and diagnosis of diabetes\n(fasting glucose thresholds 100/126 mg/dL). ada.org.\n[7] Vidrio-Huerta MA et al. (2024) Oxidative and ER stress by elevated insulin\nbiosynthesis and palmitic acid. PMID 38054640.\n[8] Correa-Burrows P et al. (2025) Long-term obesity and biological aging in\nyoung adults. PMID 40643913.\n[9] Kakimoto Y et al. (2019) Myocardial lipofuscin accumulation in ageing and\nsudden cardiac death. PMID 30824797.\n[10] (miR-34a–NAD+–SIRT1 axis; v1 ref, PMID 36580159.)\n[11] (miR-29–DNMT3A/B drift; v1 ref, PMID 42120714.)\n[12] Horvath S (2013) DNA methylation age of human tissues and cell types.\nGenome Biology 14:R115. (v1 ref, DOI 10.1186/gb-2013-14-10-r115.)\n\n*Note: refs [1]–[8] verified against PubMed ESummary on 2026-12-07;\nrefs [9]–[12] carried over from the v1 manuscript where they were\nverified previously. `[10]`/`[11]` short forms to be expanded at M6.*",
+      "converged": false
+    }
+  ]
+}

@@ -8,7 +8,7 @@
       -> 血糖 G(t) 升高加速
     综述: PMID 30317615 (IR 分子机制, 炎症通路在列)
 
-实现: G 环 R 方程的年龄驱动项乘炎症放大 (1 + kappa * C_norm(t)),
+实现: G 环 R 方程炎症偏离调制 (1 + kappa * (C_norm(t)-1)), 2026-12-07 统一形式,
       C(t) 来自免疫环 immune_sim 自然臂轨迹 (C_norm = C/C_30 归一).
 对照设计: 非耦合臂 (= metabolic_clock 原版, 仅 ROS 驱动) vs 耦合臂.
 """
@@ -48,7 +48,9 @@ def coupled_sim(years, ros_by_year, C_traj_ts, C_traj, kappa=1.8,
         for _ in range(sub):
             ros = float(np.interp(t, years, ros_by_year))
             dB = -k_b * (1.0 + rho * r) * b
-            dR = k_ir * (1.0 + g_ros * ros) * (1.0 + kappa * cn) - k_ex * (r - R_base)
+            # 偏离调制形式 (2026-12-07 统一): 基线水平的 SOCS3 抑制已吸收在名义速率
+            # k_ir 中, 耦合项只调制炎症相对基线的偏离——与 network_sim 五边形式一致
+            dR = k_ir * (1.0 + g_ros * ros) * (1.0 + kappa * (cn - 1.0)) - k_ex * (r - R_base)
             b = min(1.0, max(0.01, b + dB * dt))
             r = min(1.0, max(0.0, r + dR * dt))
     return {"ts": yrs, "B": B, "R": R, "G": G}
