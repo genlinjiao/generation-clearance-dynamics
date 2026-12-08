@@ -1,0 +1,47 @@
+{
+  "test_no": 227,
+  "genus": "Alstonia",
+  "family": "APOCYNACEAE (follicle chain 2nd genus of family — intra-family counterpart to Wrightia)",
+  "lineage": "族2检227 真盲评第227属 Alstonia 鸡骨常山属——夹竹桃科 follicle 链第2属（检226 Wrightia 后科内对照链第2属）+follicle 100% 满格+判定池单态obovate叶形宪章化候选",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 8,
+    "follicle_explicit": "8/8 = 100% 满格（纪录级）",
+    "habit_precheck": "2 态 tree 3/shrub 5（判定池 tree 1/shrub 1 dom=0.50——generic 状态数下界+calibrated 2-3 态带内 dom≤0.7 双命中候选检209 口径）",
+    "shape_precheck_full": {"elliptic": 4, "obovate": 4},
+    "shape_pool_precheck": {"obovate": 2},
+    "shape_pool_states": 1,
+    "height_judgeable": 0,
+    "leaf_judgeable": 8,
+    "tree_pool": 2,
+    "pool_note": "判定门之下极弱档 Mk 照判先例链（检190/222 先例）；判定池 logL n=0<8 悬置、logH n=0<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "follicle 单态宪章（鸡骨常山属蓇葖果——follicle 链科内第2属）",
+    "habit": "两态或以上剧目（鸡骨常山属乔木灌木混合——状态数下界）",
+    "leaf_shape": "宪章化候选（判定池单态 obovate dom=2/2——检205 口径）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "follicle 主导 ≥80%",
+    "habit": "2-3 态剧目带内（dom≤0.7 剧目分支）",
+    "leaf_shape": "单态宪章化（dom≥0.8）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 follicle 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 2-3 态剧目带内（dom≤0.7）双分支判定（检209 口径）。",
+    "leaf_shape": "Mk1 离散：单态宪章化双判（检205 口径）；n=2 极弱档照判。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=0 双悬置预登记兑现",
+    "判定池 habit tree 1/shrub 1 dom=0.50——两态各 1 剧目带内候选",
+    "判定池 leaf_shape 单态 obovate n=2——宪章化候选但极弱档统计功效如实",
+    "同科同 PDF Apocynaceae.published.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}
