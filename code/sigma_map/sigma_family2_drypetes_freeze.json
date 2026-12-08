@@ -1,0 +1,47 @@
+{
+  "test_no": 224,
+  "genus": "Drypetes",
+  "family": "EUPHORBIACEAE (drupe chain first genus — fruit-type inter-genus divergence vs capsule chain 6 genera)",
+  "lineage": "族2检224 真盲评第224属 Drypetes 核果木属——大戟科 drupe 链首属（与大戟科 capsule 链六属检37/80/138/156/201/202 属间分化对照——同科两果型属间分化与木犀科 samara/drupe、榆科 samara/drupe 同款模式）+drupe 100% 满格+判定池tree 4/4全满格",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 12,
+    "drupe_explicit": "11/12 (92% drupe 主导——capsule 1 混型候选预检差异如实)",
+    "habit_precheck": "2 态 tree 8/shrub 2（判定池 tree 4——dom=4/4 全满格 tree 主态宪章化候选检202 口径）",
+    "shape_precheck_full": {"oblong": 6, "ovate": 3, "elliptic": 2, "linear": 1},
+    "shape_pool_precheck": {"ovate": 2, "elliptic": 1, "oblong": 1},
+    "shape_pool_states": 3,
+    "height_judgeable": 2,
+    "leaf_judgeable": 12,
+    "tree_pool": 4,
+    "pool_note": "判定门之下弱档 Mk 照判先例链（检216-223 同级）；判定池 logL n=0<8 悬置、logH n=4<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "drupe 单态宪章（核果木属核果——大戟科 capsule 链六属的果型属间分化对照）",
+    "habit": "两态或以上剧目（核果木属乔木灌木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 ovate/elliptic/oblong 预期）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=4<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "drupe 主导 ≥80%（capsule 1 混型容差）",
+    "habit": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=4/4 全满格预期命中）",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内下限候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 drupe 词（re.I）纯态宪章（drupe 优先 capsule 次之）——drupe 主导≥80% 单态宪章+capsule 1 混型容差如实。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径；检216 liana 层延续）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=4 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=4<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=4 双悬置预登记兑现",
+    "判定池 habit tree 4/4 全满格——tree 主态宪章化候选（检202 口径）",
+    "判定池 leaf_shape 3 态带内下限——q 拟合弱样本（n=4）风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF EUPHORBIACEAE.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}
