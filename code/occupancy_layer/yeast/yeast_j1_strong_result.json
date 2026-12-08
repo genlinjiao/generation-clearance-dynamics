@@ -1,0 +1,696 @@
+{
+ "species": "Saccharomyces cerevisiae (sacCer3)",
+ "probe": "J1 跨物种对照: 正集=transRegCode 峰 ±200bp, 负集=无峰 JASPAR 匹配, 浓度=pax-db v6.1 ppm",
+ "date": "2026-12-07",
+ "freeze": "yeast_freeze.json",
+ "n_tf": 71,
+ "n_pos_pool": 18807621,
+ "n_neg_pool": 570014933,
+ "T1_occupancy_rate_vs_lnTF": {
+  "rho": 0.186,
+  "p": 0.1209499709122551,
+  "n": 71,
+  "expected": "positive"
+ },
+ "T2_occupied_median_affinity_vs_lnTF": {
+  "rho": -0.275,
+  "p": 0.02042123420144866,
+  "n": 71,
+  "expected": "negative"
+ },
+ "T3_pooled": {
+  "auroc_affinity": 0.4924,
+  "auroc_occupancy": 0.5064,
+  "delta": 0.014,
+  "verdict": "T3 边缘 (0<d<0.05)"
+ },
+ "per_tf": {
+  "SPT23": {
+   "n_matches": 199178,
+   "n_occupied": 18063,
+   "occupancy_rate": 0.09069,
+   "auroc_within": 0.257,
+   "median_aff_occupied": 0.648,
+   "conc": 2.14
+  },
+  "DAL80": {
+   "n_matches": 6888846,
+   "n_occupied": 570198,
+   "occupancy_rate": 0.08277,
+   "auroc_within": 0.462,
+   "median_aff_occupied": 0.496,
+   "conc": 0.989
+  },
+  "STE12": {
+   "n_matches": 3434763,
+   "n_occupied": 287276,
+   "occupancy_rate": 0.08364,
+   "auroc_within": 0.485,
+   "median_aff_occupied": 0.43,
+   "conc": 25.4
+  },
+  "SOK2": {
+   "n_matches": 7947723,
+   "n_occupied": 634647,
+   "occupancy_rate": 0.07985,
+   "auroc_within": 0.484,
+   "median_aff_occupied": 0.535,
+   "conc": 18.1
+  },
+  "FKH1": {
+   "n_matches": 12157102,
+   "n_occupied": 976549,
+   "occupancy_rate": 0.08033,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.343,
+   "conc": 23.1
+  },
+  "ADR1": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 5.98
+  },
+  "TEC1": {
+   "n_matches": 9736683,
+   "n_occupied": 765484,
+   "occupancy_rate": 0.07862,
+   "auroc_within": 0.488,
+   "median_aff_occupied": 0.486,
+   "conc": 7.79
+  },
+  "MOT3": {
+   "n_matches": 4981547,
+   "n_occupied": 389378,
+   "occupancy_rate": 0.07816,
+   "auroc_within": 0.422,
+   "median_aff_occupied": 0.44,
+   "conc": 27.6
+  },
+  "AFT2": {
+   "n_matches": 613885,
+   "n_occupied": 45131,
+   "occupancy_rate": 0.07352,
+   "auroc_within": 0.0,
+   "median_aff_occupied": 0.628,
+   "conc": 1.94
+  },
+  "HAP5": {
+   "n_matches": 12157102,
+   "n_occupied": 848680,
+   "occupancy_rate": 0.06981,
+   "auroc_within": 0.496,
+   "median_aff_occupied": 0.175,
+   "conc": 5.02
+  },
+  "HAP2": {
+   "excluded": "no PFM"
+  },
+  "HAP3": {
+   "n_matches": 9612879,
+   "n_occupied": 673390,
+   "occupancy_rate": 0.07005,
+   "auroc_within": 0.485,
+   "median_aff_occupied": 0.522,
+   "conc": 6.83
+  },
+  "DAL82": {
+   "n_matches": 12157102,
+   "n_occupied": 765105,
+   "occupancy_rate": 0.06293,
+   "auroc_within": 0.496,
+   "median_aff_occupied": 0.297,
+   "conc": 3.14
+  },
+  "YAP7": {
+   "n_matches": 11862555,
+   "n_occupied": 707787,
+   "occupancy_rate": 0.05967,
+   "auroc_within": 0.496,
+   "median_aff_occupied": 0.33,
+   "conc": 3.44
+  },
+  "GCN4": {
+   "n_matches": 10392675,
+   "n_occupied": 596127,
+   "occupancy_rate": 0.05736,
+   "auroc_within": 0.485,
+   "median_aff_occupied": 0.472,
+   "conc": 8.47
+  },
+  "INO2": {
+   "n_matches": 11562196,
+   "n_occupied": 642718,
+   "occupancy_rate": 0.05559,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.396,
+   "conc": 17.1
+  },
+  "RGT1": {
+   "n_matches": 11519611,
+   "n_occupied": 634995,
+   "occupancy_rate": 0.05512,
+   "auroc_within": 0.493,
+   "median_aff_occupied": 0.479,
+   "conc": 2.37
+  },
+  "SWI5": {
+   "n_matches": 3078707,
+   "n_occupied": 167284,
+   "occupancy_rate": 0.05434,
+   "auroc_within": 0.455,
+   "median_aff_occupied": 0.547,
+   "conc": 6.31
+  },
+  "HSF1": {
+   "n_matches": 4724676,
+   "n_occupied": 257110,
+   "occupancy_rate": 0.05442,
+   "auroc_within": 0.481,
+   "median_aff_occupied": 0.545,
+   "conc": 12.4
+  },
+  "PHD1": {
+   "n_matches": 6301909,
+   "n_occupied": 335110,
+   "occupancy_rate": 0.05318,
+   "auroc_within": 0.484,
+   "median_aff_occupied": 0.52,
+   "conc": 3.13
+  },
+  "CIN5": {
+   "n_matches": 12055823,
+   "n_occupied": 652698,
+   "occupancy_rate": 0.05414,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.472,
+   "conc": 3.45
+  },
+  "GLN3": {
+   "excluded": "no PFM"
+  },
+  "YHP1": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 1.88
+  },
+  "FKH2": {
+   "n_matches": 968826,
+   "n_occupied": 48887,
+   "occupancy_rate": 0.05046,
+   "auroc_within": 0.353,
+   "median_aff_occupied": 0.425,
+   "conc": 9.41
+  },
+  "SUM1": {
+   "n_matches": 140631,
+   "n_occupied": 6618,
+   "occupancy_rate": 0.04706,
+   "auroc_within": 0.0,
+   "median_aff_occupied": 0.594,
+   "conc": 22.4
+  },
+  "REB1": {
+   "n_matches": 12157102,
+   "n_occupied": 587658,
+   "occupancy_rate": 0.04834,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.415,
+   "conc": 104.0
+  },
+  "PHO4": {
+   "n_matches": 10718773,
+   "n_occupied": 493219,
+   "occupancy_rate": 0.04601,
+   "auroc_within": 0.494,
+   "median_aff_occupied": 0.434,
+   "conc": 6.81
+  },
+  "BAS1": {
+   "n_matches": 12157102,
+   "n_occupied": 547295,
+   "occupancy_rate": 0.04502,
+   "auroc_within": 0.494,
+   "median_aff_occupied": 0.312,
+   "conc": 8.91
+  },
+  "ASH1": {
+   "n_matches": 11257048,
+   "n_occupied": 502556,
+   "occupancy_rate": 0.04464,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.413,
+   "conc": 5.66
+  },
+  "ROX1": {
+   "n_matches": 10490190,
+   "n_occupied": 449644,
+   "occupancy_rate": 0.04286,
+   "auroc_within": 0.459,
+   "median_aff_occupied": 0.491,
+   "conc": 4.48
+  },
+  "SWI4": {
+   "n_matches": 8370689,
+   "n_occupied": 308804,
+   "occupancy_rate": 0.03689,
+   "auroc_within": 0.467,
+   "median_aff_occupied": 0.497,
+   "conc": 6.55
+  },
+  "SPT2": {
+   "n_matches": 8756553,
+   "n_occupied": 326225,
+   "occupancy_rate": 0.03725,
+   "auroc_within": 0.492,
+   "median_aff_occupied": 0.528,
+   "conc": 21.8
+  },
+  "GZF3": {
+   "n_matches": 6282463,
+   "n_occupied": 218565,
+   "occupancy_rate": 0.03479,
+   "auroc_within": 0.462,
+   "median_aff_occupied": 0.503,
+   "conc": 5.27
+  },
+  "GAT1": {
+   "n_matches": 589963,
+   "n_occupied": 20716,
+   "occupancy_rate": 0.03511,
+   "auroc_within": 0.0,
+   "median_aff_occupied": 0.371,
+   "conc": 17.4
+  },
+  "MSN4": {
+   "excluded": "no PFM"
+  },
+  "SFP1": {
+   "n_matches": 10455395,
+   "n_occupied": 348308,
+   "occupancy_rate": 0.03331,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.582,
+   "conc": 12.0
+  },
+  "MBP1": {
+   "excluded": "no PFM"
+  },
+  "SKN7": {
+   "excluded": "no PFM"
+  },
+  "ABF1": {
+   "n_matches": 12137716,
+   "n_occupied": 392330,
+   "occupancy_rate": 0.03232,
+   "auroc_within": 0.494,
+   "median_aff_occupied": 0.331,
+   "conc": 50.4
+  },
+  "INO4": {
+   "n_matches": 12005357,
+   "n_occupied": 352513,
+   "occupancy_rate": 0.02936,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.381,
+   "conc": 14.7
+  },
+  "NRG1": {
+   "n_matches": 7873298,
+   "n_occupied": 224682,
+   "occupancy_rate": 0.02854,
+   "auroc_within": 0.469,
+   "median_aff_occupied": 0.475,
+   "conc": 2.36
+  },
+  "RAP1": {
+   "n_matches": 12118845,
+   "n_occupied": 314151,
+   "occupancy_rate": 0.02592,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.369,
+   "conc": 59.0
+  },
+  "YOX1": {
+   "n_matches": 1844564,
+   "n_occupied": 51365,
+   "occupancy_rate": 0.02785,
+   "auroc_within": 0.398,
+   "median_aff_occupied": 0.534,
+   "conc": 4.52
+  },
+  "AZF1": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 7.14
+  },
+  "SUT1": {
+   "n_matches": 1248786,
+   "n_occupied": 27486,
+   "occupancy_rate": 0.02201,
+   "auroc_within": 0.453,
+   "median_aff_occupied": 0.565,
+   "conc": 2.89
+  },
+  "THI2": {
+   "n_matches": 12157102,
+   "n_occupied": 278582,
+   "occupancy_rate": 0.02292,
+   "auroc_within": 0.478,
+   "median_aff_occupied": 0.387,
+   "conc": 0.548
+  },
+  "YAP6": {
+   "excluded": "no PFM"
+  },
+  "YAP5": {
+   "n_matches": 1259469,
+   "n_occupied": 28514,
+   "occupancy_rate": 0.02264,
+   "auroc_within": 0.459,
+   "median_aff_occupied": 0.38,
+   "conc": 2.65
+  },
+  "ARR1": {
+   "n_matches": 3062524,
+   "n_occupied": 69419,
+   "occupancy_rate": 0.02267,
+   "auroc_within": 0.486,
+   "median_aff_occupied": 0.531,
+   "conc": 3.32
+  },
+  "YAP3": {
+   "n_matches": 9625681,
+   "n_occupied": 215722,
+   "occupancy_rate": 0.02241,
+   "auroc_within": 0.458,
+   "median_aff_occupied": 0.546,
+   "conc": 15.5
+  },
+  "SKO1": {
+   "n_matches": 12108414,
+   "n_occupied": 265990,
+   "occupancy_rate": 0.02197,
+   "auroc_within": 0.493,
+   "median_aff_occupied": 0.434,
+   "conc": 17.0
+  },
+  "YAP1": {
+   "n_matches": 12157102,
+   "n_occupied": 261001,
+   "occupancy_rate": 0.02147,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.368,
+   "conc": 28.7
+  },
+  "CAD1": {
+   "n_matches": 12157102,
+   "n_occupied": 233775,
+   "occupancy_rate": 0.01923,
+   "auroc_within": 0.494,
+   "median_aff_occupied": 0.35,
+   "conc": 7.75
+  },
+  "MSN2": {
+   "excluded": "no PFM"
+  },
+  "MET32": {
+   "n_matches": 1328734,
+   "n_occupied": 24672,
+   "occupancy_rate": 0.01857,
+   "auroc_within": 0.39,
+   "median_aff_occupied": 0.624,
+   "conc": 2.81
+  },
+  "MET31": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 11.5
+  },
+  "STB5": {
+   "n_matches": 7588306,
+   "n_occupied": 142957,
+   "occupancy_rate": 0.01884,
+   "auroc_within": 0.461,
+   "median_aff_occupied": 0.481,
+   "conc": 3.36
+  },
+  "MCM1": {
+   "n_matches": 12148223,
+   "n_occupied": 219113,
+   "occupancy_rate": 0.01804,
+   "auroc_within": 0.495,
+   "median_aff_occupied": 0.278,
+   "conc": 49.4
+  },
+  "FHL1": {
+   "n_matches": 5361614,
+   "n_occupied": 90306,
+   "occupancy_rate": 0.01684,
+   "auroc_within": 0.353,
+   "median_aff_occupied": 0.575,
+   "conc": 13.7
+  },
+  "TYE7": {
+   "n_matches": 8349839,
+   "n_occupied": 148573,
+   "occupancy_rate": 0.01779,
+   "auroc_within": 0.477,
+   "median_aff_occupied": 0.502,
+   "conc": 4.81
+  },
+  "ACE2": {
+   "excluded": "no PFM"
+  },
+  "RPN4": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 1.85
+  },
+  "GCR1": {
+   "n_matches": 9921616,
+   "n_occupied": 168675,
+   "occupancy_rate": 0.017,
+   "auroc_within": 0.49,
+   "median_aff_occupied": 0.438,
+   "conc": 6.94
+  },
+  "PDR1": {
+   "n_matches": 12157102,
+   "n_occupied": 181042,
+   "occupancy_rate": 0.01489,
+   "auroc_within": 0.496,
+   "median_aff_occupied": 0.348,
+   "conc": 10.1
+  },
+  "MAC1": {
+   "n_matches": 6484312,
+   "n_occupied": 94290,
+   "occupancy_rate": 0.01454,
+   "auroc_within": 0.491,
+   "median_aff_occupied": 0.417,
+   "conc": 12.0
+  },
+  "HAP1": {
+   "n_matches": 4608879,
+   "n_occupied": 63378,
+   "occupancy_rate": 0.01375,
+   "auroc_within": 0.345,
+   "median_aff_occupied": 0.482,
+   "conc": 6.42
+  },
+  "RTG3": {
+   "n_matches": 10501868,
+   "n_occupied": 143802,
+   "occupancy_rate": 0.01369,
+   "auroc_within": 0.492,
+   "median_aff_occupied": 0.455,
+   "conc": 14.2
+  },
+  "UME6": {
+   "n_matches": 12157102,
+   "n_occupied": 160944,
+   "occupancy_rate": 0.01324,
+   "auroc_within": 0.493,
+   "median_aff_occupied": 0.292,
+   "conc": 11.3
+  },
+  "CBF1": {
+   "n_matches": 12157102,
+   "n_occupied": 147509,
+   "occupancy_rate": 0.01213,
+   "auroc_within": 0.493,
+   "median_aff_occupied": 0.317,
+   "conc": 115.0
+  },
+  "RIM101": {
+   "n_matches": 10669516,
+   "n_occupied": 111559,
+   "occupancy_rate": 0.01046,
+   "auroc_within": 0.467,
+   "median_aff_occupied": 0.479,
+   "conc": 6.03
+  },
+  "RLM1": {
+   "n_matches": 12048509,
+   "n_occupied": 123205,
+   "occupancy_rate": 0.01023,
+   "auroc_within": 0.476,
+   "median_aff_occupied": 0.395,
+   "conc": 4.91
+  },
+  "RDS1": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 0.585
+  },
+  "GAL4": {
+   "n_matches": 12110850,
+   "n_occupied": 105813,
+   "occupancy_rate": 0.00874,
+   "auroc_within": 0.492,
+   "median_aff_occupied": 0.355,
+   "conc": 18.7
+  },
+  "OPI1": {
+   "excluded": "no PFM"
+  },
+  "XBP1": {
+   "n_matches": 8095689,
+   "n_occupied": 66648,
+   "occupancy_rate": 0.00823,
+   "auroc_within": 0.472,
+   "median_aff_occupied": 0.495,
+   "conc": 3.21
+  },
+  "SNT2": {
+   "n_matches": 12011136,
+   "n_occupied": 94477,
+   "occupancy_rate": 0.00787,
+   "auroc_within": 0.489,
+   "median_aff_occupied": 0.395,
+   "conc": 1.97
+  },
+  "STB4": {
+   "n_matches": 10935950,
+   "n_occupied": 67956,
+   "occupancy_rate": 0.00621,
+   "auroc_within": 0.469,
+   "median_aff_occupied": 0.46,
+   "conc": 4.28
+  },
+  "UGA3": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 4.15
+  },
+  "PUT3": {
+   "n_matches": 1091525,
+   "n_occupied": 4889,
+   "occupancy_rate": 0.00448,
+   "auroc_within": 0.451,
+   "median_aff_occupied": 0.507,
+   "conc": 3.36
+  },
+  "PHO2": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 15.1
+  },
+  "SIP4": {
+   "n_matches": 1179252,
+   "n_occupied": 4573,
+   "occupancy_rate": 0.00388,
+   "auroc_within": 0.322,
+   "median_aff_occupied": 0.402,
+   "conc": 0.499
+  },
+  "STP1": {
+   "n_matches": 5206176,
+   "n_occupied": 21186,
+   "occupancy_rate": 0.00407,
+   "auroc_within": 0.49,
+   "median_aff_occupied": 0.492,
+   "conc": 3.24
+  },
+  "LEU3": {
+   "n_matches": 9999693,
+   "n_occupied": 36602,
+   "occupancy_rate": 0.00366,
+   "auroc_within": 0.484,
+   "median_aff_occupied": 0.539,
+   "conc": 3.76
+  },
+  "RPH1": {
+   "n_matches": 0,
+   "n_occupied": 0,
+   "occupancy_rate": null,
+   "auroc_within": null,
+   "median_aff_occupied": null,
+   "conc": 9.89
+  },
+  "RFX1": {
+   "n_matches": 8609511,
+   "n_occupied": 16549,
+   "occupancy_rate": 0.00192,
+   "auroc_within": 0.401,
+   "median_aff_occupied": 0.546,
+   "conc": 3.38
+  },
+  "SMP1": {
+   "n_matches": 6609862,
+   "n_occupied": 9973,
+   "occupancy_rate": 0.00151,
+   "auroc_within": 0.483,
+   "median_aff_occupied": 0.55,
+   "conc": 1.38
+  },
+  "PDR3": {
+   "n_matches": 11720812,
+   "n_occupied": 11999,
+   "occupancy_rate": 0.00102,
+   "auroc_within": 0.272,
+   "median_aff_occupied": 0.4,
+   "conc": 2.14
+  },
+  "ZAP1": {
+   "n_matches": 12157102,
+   "n_occupied": 2853,
+   "occupancy_rate": 0.00023,
+   "auroc_within": 0.48,
+   "median_aff_occupied": 0.336,
+   "conc": 2.6
+  },
+  "HAC1": {
+   "n_matches": 10126617,
+   "n_occupied": 2323,
+   "occupancy_rate": 0.00023,
+   "auroc_within": 0.489,
+   "median_aff_occupied": 0.468,
+   "conc": 7.99
+  }
+ }
+}

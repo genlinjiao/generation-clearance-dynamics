@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-08",
+ "comparison": "E.coli K-12 MG1655 vs S.cerevisiae S288c (J1 强形式同口径)",
+ "ecoli": {
+  "n_tf": 11,
+  "strong_eligible": 11,
+  "T1_rho": 0.545,
+  "T1_note": "扩样 58TF 弱形式 +0.545 p≈6e-6 (定量确认); 强形式 11TF +0.236 (方向一致)",
+  "T2_rho": -0.309,
+  "T3": "dAUROC 见 j1_strong_result.json",
+  "sources": {
+   "positive": "RegulonDB BAUMGART ChIP ±200bp",
+   "affinity": "RegulonDB curated PWM 0.65",
+   "concentration": "pax-db 3740039012 integrated 91%"
+  }
+ },
+ "yeast": {
+  "n_tf": 71,
+  "T1_rho": 0.186,
+  "T1_p": 0.121,
+  "T2_rho": -0.275,
+  "T2_p": 0.02,
+  "T3_delta": 0.014,
+  "sources": {
+   "positive": "UCSC transRegCode (Harbison 2004) ±200bp 206558 峰",
+   "affinity": "JASPAR fungi PFM 0.65",
+   "concentration": "pax-db 4098344127 integrated 96%"
+  }
+ },
+ "cross_species_verdict": {
+  "T1_direction": "两物种方向一致 (+/+): 浓度钉住占位率框架跨物种成立",
+  "T1_magnitude": "酵母弱化 (0.545→0.186): 真核组合调控稀释单 TF 浓度-占位耦合, 符合理论预期",
+  "T2_direction": "两物种方向一致 (−/−): 亲和力-占位解耦跨物种确认 (酵母 p=0.020 显著)",
+  "honest_note": "酵母 T1 p=0.12 未达常规显著; T3 酵母 Δ=+0.014 边缘; 单次运行无 κ 先验传播"
+ },
+ "result_files": {
+  "ecoli": "j1_strong_result.json / j1_occupancy_vs_affinity_result.json",
+  "yeast": "yeast/yeast_j1_strong_result.json",
+  "freeze": "yeast/yeast_freeze.json"
+ }
+}

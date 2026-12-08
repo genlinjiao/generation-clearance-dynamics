@@ -1,0 +1,33 @@
+{
+ "probe": "J1 跨物种对照 (S. cerevisiae): JME 拒稿 (single species) 后按编辑条件加比较进化成分",
+ "date": "2026-12-07",
+ "prior_submission": {
+  "journal": "Journal of Molecular Evolution",
+  "id": "3d285556-db54-4ef4-8c94-c4ff527ac272",
+  "verdict": "rejected (single species without comparative analysis); editor: extension with evolutionary component -> reconsider"
+ },
+ "design": {
+  "positive_set": "UCSC transRegCode track (Harbison 2004 全基因组 ChIP-chip, 206558 峰/102 TF, sacCer3), 逐 TF 峰 ±200bp",
+  "negative_set": "既无峰又无 curated 位点的 PWM 匹配 (该 TF JASPAR fungi PWM, >=65% 阈值)",
+  "ambiguous_exclusion": "峰与 curated 位点均覆盖判歧义——本物种无 curated 层, 退化为峰/无峰二分 (声明与 E.coli 管线差异)",
+  "affinity": "JASPAR fungi collection PWM (最新版本), log-odds 归一至 [0,1] (s/SMAX)",
+  "concentration": "pax-db v6.1 integrated 4098344127 (whole organism, coverage 96%, 6443 基因 ppm, gene_name 列)",
+  "genome": "sacCer3 (UCSC chromFa)",
+  "threshold_frac": 0.65,
+  "min_peaks": 3,
+  "promoter_scope": "全基因组扫描 (与 E.coli 相同)"
+ },
+ "readouts": {
+  "T1": "occupancy_rate x ln[TF] Spearman — 预期 + (浓度钉住占位率)",
+  "T2": "occupied median affinity x ln[TF] Spearman — 预期 − (亲和力-占位解耦)",
+  "T3": "池化 AUROC: M_aff vs M_occ — Δ>=+0.05 强形式通过",
+  "cross_species": "T1 rho 方向与幅度 E.coli(58TF, +0.545) vs yeast 同口径并列"
+ },
+ "pre_registered_before_analysis": true,
+ "differences_from_ecoli_pipeline": [
+  "正集来源: RegulonDB curated+ChIP -> UCSC transRegCode (纯 ChIP-chip)",
+  "浓度单位: Taniguchi copies/cell -> pax-db ppm (log 后同口径)",
+  "curated 层: E.coli 有 TF-RISet 策展排除歧义 -> 酵母无对应层, 二分 (已声明)",
+  "PWM 来源: RegulonDB curated motifs -> JASPAR fungi (酵母覆盖 90/102 ChIP TF)"
+ ]
+}
