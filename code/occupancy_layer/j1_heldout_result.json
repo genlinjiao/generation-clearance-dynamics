@@ -1,0 +1,427 @@
+{
+ "probe": "J1 扩样面板循环性消除检验 (held-out 位点二分: A 半建 PWM / B 半正集)",
+ "date": "2026-12-09",
+ "freeze": {
+  "H1": "held-out T1 rho>0 且 p<0.05 → 非循环伪影",
+  "H2": "否则 → 循环伪影主导, 面板降格",
+  "split": "模态长度位点按 (left,right) 排序后奇偶二分",
+  "pre_registered_before_analysis": true
+ },
+ "n_tf": 58,
+ "T1_heldout": {
+  "rho": 0.5383,
+  "p": 0.0001,
+  "n": 58
+ },
+ "auroc_heldout_median": 0.447,
+ "auroc_heldout_n": 58,
+ "per_tf": {
+  "AgaR": {
+   "n_matches": 558014,
+   "n_pos": 211,
+   "conc": 3.92,
+   "auroc_within": 0.44397,
+   "rate": 0.00038
+  },
+  "AraC": {
+   "n_matches": 772486,
+   "n_pos": 295,
+   "conc": 7.52,
+   "auroc_within": 0.49412,
+   "rate": 0.00038
+  },
+  "ArcA": {
+   "n_matches": 738274,
+   "n_pos": 7514,
+   "conc": 1368,
+   "auroc_within": 0.39279,
+   "rate": 0.01018
+  },
+  "ArgP": {
+   "n_matches": 893858,
+   "n_pos": 539,
+   "conc": 178,
+   "auroc_within": 0.44975,
+   "rate": 0.0006
+  },
+  "ArgR": {
+   "n_matches": 240306,
+   "n_pos": 394,
+   "conc": 31.8,
+   "auroc_within": 0.40017,
+   "rate": 0.00164
+  },
+  "BasR": {
+   "n_matches": 733119,
+   "n_pos": 412,
+   "conc": 88.9,
+   "auroc_within": 0.40434,
+   "rate": 0.00056
+  },
+  "CRP": {
+   "n_matches": 214637,
+   "n_pos": 3280,
+   "conc": 1003,
+   "auroc_within": 0.43455,
+   "rate": 0.01528
+  },
+  "CpxR": {
+   "n_matches": 510953,
+   "n_pos": 1523,
+   "conc": 804,
+   "auroc_within": 0.44832,
+   "rate": 0.00298
+  },
+  "Cra": {
+   "n_matches": 243489,
+   "n_pos": 438,
+   "conc": 75.7,
+   "auroc_within": 0.46468,
+   "rate": 0.0018
+  },
+  "CsgD": {
+   "n_matches": 1002798,
+   "n_pos": 1020,
+   "conc": 35.2,
+   "auroc_within": 0.40951,
+   "rate": 0.00102
+  },
+  "DcuR": {
+   "n_matches": 863243,
+   "n_pos": 545,
+   "conc": 11,
+   "auroc_within": 0.38176,
+   "rate": 0.00063
+  },
+  "DnaA": {
+   "n_matches": 888717,
+   "n_pos": 598,
+   "conc": 26.9,
+   "auroc_within": 0.44062,
+   "rate": 0.00067
+  },
+  "EvgA": {
+   "n_matches": 300353,
+   "n_pos": 84,
+   "conc": 49.1,
+   "auroc_within": 0.49435,
+   "rate": 0.00028
+  },
+  "ExuR": {
+   "n_matches": 398675,
+   "n_pos": 71,
+   "conc": 25.9,
+   "auroc_within": 0.45697,
+   "rate": 0.00018
+  },
+  "FNR": {
+   "n_matches": 353939,
+   "n_pos": 1512,
+   "conc": 209,
+   "auroc_within": 0.44553,
+   "rate": 0.00427
+  },
+  "FadR": {
+   "n_matches": 563978,
+   "n_pos": 273,
+   "conc": 152,
+   "auroc_within": 0.47377,
+   "rate": 0.00048
+  },
+  "Fis": {
+   "n_matches": 796809,
+   "n_pos": 4411,
+   "conc": 472,
+   "auroc_within": 0.46877,
+   "rate": 0.00554
+  },
+  "Fur": {
+   "n_matches": 554134,
+   "n_pos": 1891,
+   "conc": 603,
+   "auroc_within": 0.43306,
+   "rate": 0.00341
+  },
+  "GadE": {
+   "n_matches": 761980,
+   "n_pos": 656,
+   "conc": 20.7,
+   "auroc_within": 0.40089,
+   "rate": 0.00086
+  },
+  "GadW": {
+   "n_matches": 308655,
+   "n_pos": 548,
+   "conc": 10.1,
+   "auroc_within": 0.36342,
+   "rate": 0.00178
+  },
+  "GadX": {
+   "n_matches": 754892,
+   "n_pos": 1354,
+   "conc": 0.704,
+   "auroc_within": 0.36194,
+   "rate": 0.00179
+  },
+  "GalR": {
+   "n_matches": 456242,
+   "n_pos": 169,
+   "conc": 2.15,
+   "auroc_within": 0.42677,
+   "rate": 0.00037
+  },
+  "GalS": {
+   "n_matches": 544062,
+   "n_pos": 218,
+   "conc": 1.2,
+   "auroc_within": 0.45217,
+   "rate": 0.0004
+  },
+  "GcvA": {
+   "n_matches": 708573,
+   "n_pos": 265,
+   "conc": 20.2,
+   "auroc_within": 0.44386,
+   "rate": 0.00037
+  },
+  "GntR": {
+   "n_matches": 558677,
+   "n_pos": 151,
+   "conc": 91.1,
+   "auroc_within": 0.46556,
+   "rate": 0.00027
+  },
+  "IscR": {
+   "n_matches": 608890,
+   "n_pos": 273,
+   "conc": 678,
+   "auroc_within": 0.45454,
+   "rate": 0.00045
+  },
+  "LexA": {
+   "n_matches": 191143,
+   "n_pos": 257,
+   "conc": 91.6,
+   "auroc_within": 0.44628,
+   "rate": 0.00134
+  },
+  "LldR": {
+   "n_matches": 529020,
+   "n_pos": 157,
+   "conc": 2,
+   "auroc_within": 0.52691,
+   "rate": 0.0003
+  },
+  "Lrp": {
+   "n_matches": 1342736,
+   "n_pos": 4675,
+   "conc": 1188,
+   "auroc_within": 0.42634,
+   "rate": 0.00348
+  },
+  "MalT": {
+   "n_matches": 1255871,
+   "n_pos": 257,
+   "conc": 65.6,
+   "auroc_within": 0.46082,
+   "rate": 0.0002
+  },
+  "MarA": {
+   "n_matches": 988144,
+   "n_pos": 1016,
+   "conc": 8.84,
+   "auroc_within": 0.45403,
+   "rate": 0.00103
+  },
+  "MelR": {
+   "n_matches": 692495,
+   "n_pos": 87,
+   "conc": 0.465,
+   "auroc_within": 0.40522,
+   "rate": 0.00013
+  },
+  "MetJ": {
+   "n_matches": 1643416,
+   "n_pos": 982,
+   "conc": 543,
+   "auroc_within": 0.45108,
+   "rate": 0.0006
+  },
+  "MetR": {
+   "n_matches": 645622,
+   "n_pos": 86,
+   "conc": 8.8,
+   "auroc_within": 0.39202,
+   "rate": 0.00013
+  },
+  "Mlc": {
+   "n_matches": 406517,
+   "n_pos": 212,
+   "conc": 7.11,
+   "auroc_within": 0.44772,
+   "rate": 0.00052
+  },
+  "MurR": {
+   "n_matches": 848679,
+   "n_pos": 88,
+   "conc": 2,
+   "auroc_within": 0.44247,
+   "rate": 0.0001
+  },
+  "NagC": {
+   "n_matches": 158782,
+   "n_pos": 205,
+   "conc": 44.2,
+   "auroc_within": 0.39888,
+   "rate": 0.00129
+  },
+  "NanR": {
+   "n_matches": 1403106,
+   "n_pos": 67,
+   "conc": 18.5,
+   "auroc_within": 0.46525,
+   "rate": 5e-05
+  },
+  "NarL": {
+   "n_matches": 1250323,
+   "n_pos": 2433,
+   "conc": 345,
+   "auroc_within": 0.45239,
+   "rate": 0.00195
+  },
+  "NarP": {
+   "n_matches": 883252,
+   "n_pos": 489,
+   "conc": 50.5,
+   "auroc_within": 0.45715,
+   "rate": 0.00055
+  },
+  "NsrR": {
+   "n_matches": 673349,
+   "n_pos": 854,
+   "conc": 29.2,
+   "auroc_within": 0.48038,
+   "rate": 0.00127
+  },
+  "OmpR": {
+   "n_matches": 507423,
+   "n_pos": 1558,
+   "conc": 513,
+   "auroc_within": 0.39197,
+   "rate": 0.00307
+  },
+  "OxyR": {
+   "n_matches": 744033,
+   "n_pos": 1085,
+   "conc": 131,
+   "auroc_within": 0.44603,
+   "rate": 0.00146
+  },
+  "PdhR": {
+   "n_matches": 347344,
+   "n_pos": 195,
+   "conc": 23.5,
+   "auroc_within": 0.47192,
+   "rate": 0.00056
+  },
+  "PhoB": {
+   "n_matches": 508754,
+   "n_pos": 478,
+   "conc": 20.5,
+   "auroc_within": 0.41195,
+   "rate": 0.00094
+  },
+  "PhoP": {
+   "n_matches": 412376,
+   "n_pos": 660,
+   "conc": 486,
+   "auroc_within": 0.44792,
+   "rate": 0.0016
+  },
+  "PurR": {
+   "n_matches": 262834,
+   "n_pos": 151,
+   "conc": 301,
+   "auroc_within": 0.46799,
+   "rate": 0.00057
+  },
+  "RcdA": {
+   "n_matches": 783960,
+   "n_pos": 238,
+   "conc": 1.75,
+   "auroc_within": 0.42582,
+   "rate": 0.0003
+  },
+  "RcsB": {
+   "n_matches": 1030097,
+   "n_pos": 413,
+   "conc": 657,
+   "auroc_within": 0.45151,
+   "rate": 0.0004
+  },
+  "RhaS": {
+   "n_matches": 1268088,
+   "n_pos": 216,
+   "conc": 0.509,
+   "auroc_within": 0.50922,
+   "rate": 0.00017
+  },
+  "Rob": {
+   "n_matches": 1031175,
+   "n_pos": 613,
+   "conc": 170,
+   "auroc_within": 0.47127,
+   "rate": 0.00059
+  },
+  "SlyA": {
+   "n_matches": 820593,
+   "n_pos": 589,
+   "conc": 485,
+   "auroc_within": 0.40941,
+   "rate": 0.00072
+  },
+  "SoxS": {
+   "n_matches": 1382720,
+   "n_pos": 1813,
+   "conc": 2.73,
+   "auroc_within": 0.44619,
+   "rate": 0.00131
+  },
+  "TorR": {
+   "n_matches": 1033479,
+   "n_pos": 377,
+   "conc": 2.57,
+   "auroc_within": 0.45873,
+   "rate": 0.00036
+  },
+  "TrpR": {
+   "n_matches": 610402,
+   "n_pos": 125,
+   "conc": 285,
+   "auroc_within": 0.40466,
+   "rate": 0.0002
+  },
+  "TyrR": {
+   "n_matches": 699010,
+   "n_pos": 541,
+   "conc": 42.2,
+   "auroc_within": 0.46089,
+   "rate": 0.00077
+  },
+  "UxuR": {
+   "n_matches": 468021,
+   "n_pos": 16,
+   "conc": 2.71,
+   "auroc_within": 0.38645,
+   "rate": 3e-05
+  },
+  "ZraR": {
+   "n_matches": 770198,
+   "n_pos": 450,
+   "conc": 0.829,
+   "auroc_within": 0.48251,
+   "rate": 0.00058
+  }
+ },
+ "verdict": "H1 PASS (浓度关联非循环伪影)"
+}
