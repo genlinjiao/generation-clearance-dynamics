@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检238 真盲评第238属 Desmodium 山蚂蝗属（FABACEAE legume 链科内纵深第17属候选——判定力最强样本32/32 满格）",
+ "n_blocks": 32,
+ "n_explicit": 32,
+ "n_sample": 11,
+ "species": [
+  "gangeticum",
+  "heterocarpon",
+  "intortum",
+  "laxiflorum",
+  "microphyllum",
+  "oblongum",
+  "renifolium",
+  "scorpiurus",
+  "styracifolium",
+  "tortuosum",
+  "triflorum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 7,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.269096776396685,
+    "aic": 14.53819355279337,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.220803476994043,
+    "aic": -2.441606953988085,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.136778947065017,
+    "aic": -0.2735578941300343,
+    "k": 3,
+    "lam": 0.9500000000000001
+   },
+   "ou_wins": true,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.9500000000000001,
+   "range_dex": 0.5051499783199059
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 11,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub",
+    "subshrub"
+   ],
+   "counts": {
+    "shrub": 4,
+    "herb": 6,
+    "subshrub": 1
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -12.085,
+   "n": 11
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "orbicular",
+    "ovate",
+    "reniform"
+   ],
+   "counts": {
+    "elliptic": 3,
+    "ovate": 3,
+    "obovate": 2,
+    "oblong": 1,
+    "reniform": 1,
+    "orbicular": 1
+   },
+   "mk1_q": 7.3778,
+   "mk1_ll": -19.709,
+   "n": 11
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（山蚂蝗属荚果——legume 链科内纵深第17属候选）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "3 态 ['herb', 'shrub', 'subshrub'] 计 {'shrub': 4, 'herb': 6, 'subshrub': 1} dom=0.55",
+   "generic_pred": "判定实测待定（预检窗口 0/11）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3778（6 态 ['elliptic', 'oblong', 'obovate', 'orbicular', 'ovate', 'reniform']）",
+   "generic_pred": "剧目 ≥3 态候选（预检 3 态 ovate 主导 dom=0.27 均匀——判定按实测）",
+   "calibrated_pred": "3-6 态带内（dom≤0.7 剧目带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "conserved（λ=0.95）",
+   "generic_pred": "悬置预期（叶长预检 1<8）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评失配（generic 3/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（山蚂蝗属荚果——legume 链科内纵深第17属候选）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/11）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态候选（预检 3 态 ovate 主导 dom=0.27 均匀——判定按实测）",
+   "calibrated": "3-6 态带内（dom≤0.7 剧目带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 29——判定按实测具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

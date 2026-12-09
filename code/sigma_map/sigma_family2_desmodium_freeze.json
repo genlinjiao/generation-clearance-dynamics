@@ -1,0 +1,45 @@
+{
+  "test_no": 238,
+  "genus": "Desmodium",
+  "family": "FABACEAE (legume chain 17th genus candidate — intra-family depth; largest-sample in current pool)",
+  "lineage": "族2检238 真盲评第238属 Desmodium 山蚂蝗属——FABACEAE legume 链科内纵深第17属候选（legume 目录行继续）+判定力最强样本 32/32 满格上树11",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 32,
+    "legume_explicit": "32/32 = 100% 满格（纪录级）",
+    "intree": 11,
+    "pool": 11,
+    "pool_shape_pre": {"ovate": 3, "elliptic": 2, "obovate": 2, "none": 4},
+    "pool_habit_pre": "提取 0/11（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 29,
+    "pool_note": "shape 3 态候选（ovate 主导 dom=0.27 均匀多态剧目候选）；logH 可判候选（预检 29）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（山蚂蝗属荚果——legume 链科内纵深第17属候选）",
+    "habit": "判定实测待定（预检窗口 0/11）",
+    "leaf_shape": "剧目 ≥3 态候选（预检 3 态 ovate 主导 dom=0.27 均匀——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "可判候选（株高预检 29——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内 dom≤0.7 双分支判定（检65/209 口径）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 29 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 1<8——检230/233 正则过严教训风险在案）",
+    "legume 32/32 满格纪录级——legume 链科内纵深第17属候选确认",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
