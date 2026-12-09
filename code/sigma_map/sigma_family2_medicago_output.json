@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检241 真盲评第241属 Medicago 苜蓿属（FABACEAE legume 链科内纵深第20属候选——豆科批量池收尾）",
+ "n_blocks": 14,
+ "n_explicit": 14,
+ "n_sample": 11,
+ "species": [
+  "arabica",
+  "arborea",
+  "edgeworthii",
+  "falcata",
+  "lupulina",
+  "minima",
+  "monantha",
+  "polymorpha",
+  "praecox",
+  "ruthenica",
+  "sativa"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 11,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub"
+   ],
+   "counts": {
+    "herb": 9,
+    "shrub": 1
+   },
+   "mk1_q": 20.0854,
+   "mk1_ll": -6.931,
+   "n": 10
+  },
+  "leaf_shape": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（苜蓿属荚果——legume 链科内纵深第20属候选）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['herb', 'shrub'] 计 {'herb': 9, 'shrub': 1} dom=0.90",
+   "generic_pred": "判定实测待定（预检窗口 0/11——草本属级 autapomorphy 候选）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "悬置（0 可判——提取不足）",
+   "generic_pred": "剧目 ≥3 态候选（预检 6 态 obovate 主导 dom=0.55——判定按实测）",
+   "calibrated_pred": "3-6 态带内（dom≤0.7 剧目带内候选）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（苜蓿属荚果——legume 链科内纵深第20属候选）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/11——草本属级 autapomorphy 候选）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态候选（预检 6 态 obovate 主导 dom=0.55——判定按实测）",
+   "calibrated": "3-6 态带内（dom≤0.7 剧目带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（株高预检 1<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
