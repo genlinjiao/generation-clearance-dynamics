@@ -1,0 +1,3866 @@
+[
+ {
+  "arf": "ARFs",
+  "iaa": "IAAs",
+  "vernoux": "VERNOUX ET AL. 2011",
+  "this_study": "THIS STUDY",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF1",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF2",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA9",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF3",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF4",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA8",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA11",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA12",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA14",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA19",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF5",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA8",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA9",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA11",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF6",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA8",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA11",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA12",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA14",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA19",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF7",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA8",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA12",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA19",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA26",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF8",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA12",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA26",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF9",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA26",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF10",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF11",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF12",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF13",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA26",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF16",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF17",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA5",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF18",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA1",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA2",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA3",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA4",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA8",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA10",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA12",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA13",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA14",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA18",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA19",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA29",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA30",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF19",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA7",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA9",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA15",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA16",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA17",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA20",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA27",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA28",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA31",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA32",
+  "vernoux": "NO",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA33",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF20",
+  "iaa": "IAA34",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA1",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA2",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA3",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA4",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA5",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA6",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA7",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA8",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA9",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA10",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA11",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA12",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA13",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA14",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA15",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA16",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA17",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA18",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA19",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA20",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA26",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA27",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA28",
+  "vernoux": "YES",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA29",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA30",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA31",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA32",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA33",
+  "vernoux": "NO",
+  "this_study": "NO",
+  "interaction": ""
+ },
+ {
+  "arf": "ARF22",
+  "iaa": "IAA34",
+  "vernoux": "YES",
+  "this_study": "YES",
+  "interaction": ""
+ }
+]

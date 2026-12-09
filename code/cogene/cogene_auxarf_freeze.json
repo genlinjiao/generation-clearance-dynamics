@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "test": "B3: Aux/IAA-ARF 二部金标准检验（K-APC 管线审计协议第二家族应用）——检前预注册冻结",
+  "freeze_note": "本文件于数据拉取与分析运行之前写入并提交。",
+  "motivation": "cogene_test14/方法学论文终版结论=K 区差分判据无设计稳定判别力（探索性）。本检验在第二互作家族（Aux/IAA-ARF）应用同一审计协议，金标准对级标签来自 Piya et al. 2015 (PMC4274898) Supplemental Table 6 双源 Y2H 标签（Vernoux 2011 与本研究，19 ARF × 30 Aux/IAA = 552 组合，双 YES 133/双 NO 298/混合 121）。",
+  "genes": {
+    "ARF": ["ARF5", "ARF6", "ARF8", "ARF1", "ARF11", "ARF12"],
+    "Aux/IAA": ["IAA1", "IAA14", "IAA28", "IAA8", "IAA11", "IAA19"],
+    "AGI_mapping_source": "Piya 2015 Supplemental Table 1（克隆列表权威位点）；ARF5/ARF11/ARF12 核对 r116 缓存与 Ensembl lookup",
+    "note": "ARF5 缓存位点名曾错标 ETT 位点——本检验以 Table1 权威位点重挂标签，历史缓存文件按正确位点复用"
+  },
+  "window": {
+    "主判据": "每蛋白 C 端 40% 切片（domain III/IV 互作界面所在，粗界避开精确边界争议）",
+    "对照窗口": "N 端 40% 切片（内置阴性对照：同一蛋白对的自对照）",
+    "APC": "沿用 cogene_test14 口径（top-20 APC 均值，cross_mi_apc）"
+  },
+  "pre_registered": {
+    "J1_interface_constraint": {
+      "prediction": "双 YES 对的 C40-APC 高于双 NO 对的 C40-APC（互作界面受功能约束更保守）",
+      "hit_rule": "MWU 单侧 p < 0.05（方向=YES>NO）"
+    },
+    "J2_no_interface_signal_in_N40": {
+      "prediction": "N40 窗口无双 YES > 双 NO 信号（界面信号特异于互作界面窗口）",
+      "hit_rule": "N40 的 MWU 单侧 p ≥ 0.05（同方向）"
+    },
+    "J3_disclosure": {
+      "rule": "混合（一 YES 一 NO）对不进主检验主集，作为敏感性子集另报；反向显著（NO>YES p<0.05）=阴性发现如实记录并触发翻转审计"
+    }
+  },
+  "audit_protocol": "分层 MWU（按 ARF 基因/IAA 基因分层）+ 全局；混入对单列；样本不足如实记录",
+  "verdict_rule": "J1+J2 双命中 → 第二家族界面约束信号确立（PASS-auxarf）；仅 J1 → 部分信号；J1 未命中 → 阴性发现如实入账并写明与 MADS 探索性信号的差异",
+  "honest": "预注册方向预测在管线被自审计判无设计稳定判别力之后提出——本检验的定位是审计协议可迁移性的第二家族演示 + 金标准对级检验，不是对已否定判别力的复活。双向结果均有信息量。"
+}

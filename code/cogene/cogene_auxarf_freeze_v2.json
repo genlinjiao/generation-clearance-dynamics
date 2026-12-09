@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "test": "B3 功效升级：Aux/IAA-ARF 全矩阵检验（552 对全覆盖）——检前预注册冻结 v2",
+  "freeze_note": "本文件于全量拉取与扩展分析运行之前写入并提交。判据与 cogene_auxarf_freeze.json 完全一致，仅样本范围扩展（6×6=42 对 → 19×29=552 对全覆盖）；试点结果（INCONCLUSIVE，p=0.072）在扩展前已知并如实登记——本扩展的定位是功效提升而非新假设。",
+  "criteria_unchanged_from_v1": {
+    "J1": "双 YES 对 C40-APC > 双 NO 对 C40-APC，MWU 单侧 p<0.05",
+    "J2": "N40 窗口无同方向信号（p≥0.05）",
+    "windows": "per-protein C40/N40 分数切片；APC=cross_mi_apc top-20 均值",
+    "mix_handling": "混合对不进主集，敏感性子集另报"
+  },
+  "sample_expansion": {
+    "v1": "6 ARF × 6 IAA 缓存覆盖子集（42 基因对）",
+    "v2": "19 ARF × 29 IAA 全矩阵（552 对，Piya Table6 全部组合）",
+    "new_pull": "35 基因（12 ARF + 23 IAA）Compara r116 homology align_seq 缓存"
+  },
+  "pre_registered_additions": {
+    "J1b_effect_size": "报告 Cliff's delta 或 rank-biserial 相关（效应量随功效升格可读）",
+    "J4_hub_stratification": "按 ARF hub 标签（Piya 正文：ARF4-8+19=hub）分层检验——hub 内对与 non-hub 内对分别报 J1 方向与 p",
+    "multiple_testing_note": "J1/J2/J4 三个相关检验按冻结一次性家族（无追加校正——同一预注册假设的三个视图），如实声明"
+  },
+  "verdict_rule": "与 v1 同：J1+J2 双命中 → 界面约束信号确立（PASS-auxarf-full）；J1 方向命中未过线 → 功效仍不足如实；J1 反向显著 → 阴性发现翻转审计"
+}

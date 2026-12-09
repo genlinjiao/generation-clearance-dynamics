@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "test": "族1检20b 非对称保留纵深·tandem 层（亚功能化/退化判别）——检前预登记冻结",
+  "freeze_note": "本文件于分析运行之前写入并提交。",
+  "background": "检20 对 poly 桶（≤35Mya WGD）的 365 个显著非对称对完成结构判别（覆盖相近型 84%）。外部评审（Gemini 2026-12-09）指出手稿主角是 tandem 层而结构证据只覆盖 WGD 层——证据链脱节。本检验把同一判别协议原样应用于 tandem 层，补齐跨层证据。",
+  "protocol": "与检20 逐项相同：显著非对称对=tandem 桶（WGD_AGE>70，含未收录物种默认 999，与检19 分桶约定一致）内 (gene,species) 拷贝数≥2 且 perc_id 极差≥5pp；覆盖度代理=target 行非 gap 字符/AT 行非 gap 字符；保守份=perc 最高拷贝，分歧份=perc 最低拷贝。",
+  "pre_registered": {
+    "structure_retaining_majority": {
+      "prediction": "覆盖相近型（分歧份覆盖≥保守份×0.9）占 tandem 层显著非对称对多数（≥50%）——检20 的 poly 层主模式（84%）在 tandem 层复现",
+      "hit_rule": "命中=占比≥50%"
+    },
+    "degradation_minority": {
+      "prediction": "截短/退化型（分歧份覆盖<保守份×0.7）占少数（<20%）",
+      "hit_rule": "命中=占比<20%"
+    },
+    "conserved_copy_integrity": {
+      "prediction": "保守份覆盖完整（覆盖≥70% AT 参照长）占多数（≥80%）",
+      "hit_rule": "命中=占比≥80%"
+    }
+  },
+  "verdict_rule": "三项中命中 ≥2 → tandem 层结构判别完成，与 poly 层并列为跨层证据（PASS-subvsneo-tandem）；≤1 → 如实记录层间差异，两种结果都是产出",
+  "honest_note": "两个方向的运行结果均如实入账：复现=跨层证据链闭合；不复现=层间机制差异，同样回应评审关切（且本身是发现）"
+}
