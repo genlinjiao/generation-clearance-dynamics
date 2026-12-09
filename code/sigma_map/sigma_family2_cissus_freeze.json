@@ -1,0 +1,45 @@
+{
+  "test_no": 243,
+  "genus": "Cissus",
+  "family": "VITACEAE (berry chain 2nd genus — intra-family counterpart to Cayratia test236)",
+  "lineage": "族2检243 真盲评第243属 Cissus 白粉藤属——VITACEAE berry 链科内纵深第2属（检236 Cayratia 后同科双属对照——berry 目录行科内纵深第一层）+判定力样本 13/15 显式上树8",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 15,
+    "berry_explicit": "13/15 = 87%",
+    "intree": 8,
+    "pool": 7,
+    "pool_shape_pre": {"oblong": 1, "obovate": 1, "none": 5},
+    "pool_habit_pre": "提取 0/7（预检窗口——攀援藤本属级 autapomorphy 候选检216/236 先例）",
+    "leaf_len_pre": 1,
+    "height_pre": 1,
+    "pool_note": "可判性收窄候选——预检 shape/habit/两连续通道均极弱；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "berry 单态宪章（白粉藤属浆果——berry 链科内纵深第2属）",
+    "habit": "判定实测待定（预检窗口 0/7）",
+    "leaf_shape": "悬置候选（预检 2 态 n<8——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "berry 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "悬置候选（同上）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 berry 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "判定窗口实测口径判定（预检 2 态 n<8 悬置候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL/logH 双悬置预登记兑现候选",
+    "berry 13/15 显式 87%——berry 链科内纵深第2属对照确认候选（检236 Cayratia 后同科双属）",
+    "shape/habit 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
