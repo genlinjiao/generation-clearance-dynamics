@@ -1,0 +1,45 @@
+{
+  "test_no": 244,
+  "genus": "Parthenocissus",
+  "family": "VITACEAE (berry chain 3rd genus — intra-family tri-genus confirmation candidate after Cayratia test236/Cissus test243)",
+  "lineage": "族2检244 真盲评第244属 Parthenocissus 爬山虎属——VITACEAE berry 链科内纵深第3属（葡萄科浆果链三属确认候选：Cayratia 14/17+Cissus 13/15+本检——科内纵深第二层）+判定力样本 9/9 满格上树9",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 9,
+    "berry_explicit": "9/9 = 100% 满格（纪录级）",
+    "intree": 9,
+    "pool": 9,
+    "pool_shape_pre": {"obovate": 6, "ovate": 1, "none": 2},
+    "pool_habit_pre": "提取 0/9（预检窗口——攀援藤本属级 autapomorphy 候选检216/236/243 先例）",
+    "leaf_len_pre": 1,
+    "height_pre": 1,
+    "pool_note": "shape 2 态候选（obovate 主导 dom=0.75 灰区候选——预检数字只作参考检229 纪律）；logL/logH 双悬置预期；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "berry 单态宪章（爬山虎属浆果——berry 链科内纵深第3属）",
+    "habit": "判定实测待定（预检窗口 0/9）",
+    "leaf_shape": "判定按实测（预检 2 态 obovate 主导 dom=0.75 灰区候选）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "berry 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "判定按实测（灰区候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 berry 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：判定按实测（预检 2 态 obovate 主导 dom=0.75 灰区候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL/logH 双悬置预登记兑现候选",
+    "berry 9/9 满格纪录级——berry 链科内纵深第3属候选确认（葡萄科浆果链三属确认候选）",
+    "shape/habit 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
