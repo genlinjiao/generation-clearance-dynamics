@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "test": "B5 Tier2: 几何曲率特征（点云离散主曲率+shape index）——检前预注册冻结 v3",
+  "freeze_note": "本文件于分析运行之前写入并提交。结构/界面/补丁定义与 v1 完全一致；特征集新增离散几何曲率四维。",
+  "motivation": "v1（几何+元素占比）与 Tier1（化学+保守性）在 MADS 界面均阴性。几何维度 v1 仅含粗粒度近邻距离——缺曲率/shape index（MaSIF 原版几何核心）。Tier2 补离散曲率后可判定：阴性是否因几何特征粒度。",
+  "new_features_4": {
+    "si_mean": "补丁 shape index 均值（SI=(2/π)arctan((κ1+κ2)/(κ1−κ2))，∈[-1,1]）",
+    "abs_si_mean": "补丁 |SI| 均值（扁平度代理：越接近 0 越扁平）",
+    "curv_mag_mean": "补丁主曲率幅值均值 ((κ1²+κ2²)^0.5)",
+    "frac_flat": "补丁内 |SI|<0.25 表面点占比（扁平点占比）"
+  },
+  "method": "每表面点取 k=12 表面近邻（KD-tree），局部坐标系（法向为 z）拟合二次曲面 z=ax²+by²+cxy+dx+ey+f，Hessian [[2a,c],[c,2b]] 特征值=主曲率 κ1,κ2",
+  "pre_registered": {
+    "K4_flatness": {
+      "prediction": "MADS coiled-coil 型二聚化界面相对扁平——界面补丁 |SI| 均值低于非界面补丁",
+      "hit_rule": "MWU 单侧 p<0.05（方向=界面更低）"
+    },
+    "K5_curvature_magnitude": {
+      "prediction": "界面补丁主曲率幅值低于非界面补丁",
+      "hit_rule": "MWU 单侧 p<0.05（方向=界面更低）"
+    },
+    "bh": "4 特征 BH 校正"
+  },
+  "verdict_rule": "K4+K5 双命中且双结构复现 → PASS-tier2（曲率维度可检出界面指纹）；全未命中 → 三通道（序列/几何+化学/化学+保守性/曲率）联合阴性收口 B5：'在点云可导出特征全谱内，MADS 界面无可检出指纹'为最终定界结论（Tier3 原版管线降为不必要）",
+  "honest": "方向预测基于 coiled-coil 界面扁平的几何常识；离散曲率在点云上噪声大于三角网格原版——如实声明该实现保真度差距"
+}
