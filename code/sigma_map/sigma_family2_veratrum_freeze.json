@@ -1,0 +1,46 @@
+{
+  "test_no": 234,
+  "genus": "Veratrum",
+  "family": "LILIACEAE (capsule chain 3rd genus — intra-family depth after Fritillaria test228/Aletris test232; monocot herb-level charter chain 3rd candidate)",
+  "lineage": "族2检234 真盲评第234属 Veratrum 藜芦属——LILIACEAE capsule 链科内纵深第3属（检228 Fritillaria/检232 Aletris 后同科三属对照候选——单子叶草本属级宪章链第三例候选）+判定力样本 11/13 显式上树12",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 13,
+    "capsule_explicit": "11/13 = 85%",
+    "intree": 12,
+    "pool": 10,
+    "pool_shape_pre": {"elliptic": 4, "lanceolate": 2, "oblong": 2, "none": 2},
+    "pool_habit_pre": "提取 0/10（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 9,
+    "pool_note": "shape 3 态 elliptic 主导 dom=0.4 均匀多态剧目候选；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（藜芦属蒴果——capsule 链科内第3属）",
+    "habit": "判定实测待定（预检窗口 0/10）",
+    "leaf_shape": "剧目 ≥3 态候选（预检 3 态 elliptic 主导 dom=0.4 均匀——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "可判候选（株高预检 9——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内 dom≤0.7 双分支判定（检65/209 口径）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 9 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 1——检230/233 正则过严教训风险在案）",
+    "capsule 11/13 显式 85%——LILIACEAE capsule 链科内纵深第3属候选（检228/232 后同科三属对照）",
+    "单子叶草本属级宪章链第三例候选（检59 Alpinia/检228 Fritillaria 后）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
