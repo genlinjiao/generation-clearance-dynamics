@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检230 真盲评第230属 Mussaenda 玉叶金花属（RUBIACEAE berry 链科内对照第2属——检43 Rubia 后同科双属对照）",
+ "n_blocks": 29,
+ "n_explicit": 29,
+ "n_sample": 18,
+ "species": [
+  "antiloga",
+  "breviloba",
+  "chingii",
+  "divaricata",
+  "frondosa",
+  "hainanensis",
+  "hirsutula",
+  "hossei",
+  "kwangsiensis",
+  "kwangtungensis",
+  "laxiflora",
+  "macrophylla",
+  "mollissima",
+  "multinervis",
+  "pubescens",
+  "shikokiana",
+  "simpliciloba",
+  "treutleri"
+ ],
+ "fits": {
+  "logH": {
+   "n": 4,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 18,
+   "BM": {
+    "model": "BM",
+    "loglik": 7.929406486849658,
+    "aic": -11.858812973699315,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.57998647490966,
+    "aic": -9.15997294981932,
+    "k": 3,
+    "alpha": 1.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.025100140613748,
+    "aic": -10.050200281227497,
+    "k": 3,
+    "lam": 0.97
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.0,
+   "lambda_hat": 0.97,
+   "range_dex": 0.6368220975871743
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 18,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 18,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 9,
+    "ovate": 4,
+    "oblong": 4,
+    "lanceolate": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -24.953,
+   "n": 18
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 berry（宪章）",
+   "generic_pred": "berry 单态宪章（玉叶金花属浆果——berry 链科内第2属）",
+   "calibrated_pred": "berry 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（主态宪章化——检13/116/196 口径任意主态扩展，dom=18/18）",
+   "generic_pred": "预检窗口 0/18——判定窗口实测待定（预检数字不作预登记依据检229 教训）",
+   "calibrated_pred": "判定窗口实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3891（4 态 ['elliptic', 'lanceolate', 'oblong', 'ovate']）",
+   "generic_pred": "悬置候选（预检 2 态 n<8——判定按实测）",
+   "calibrated_pred": "悬置候选（同上）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "conserved（λ=0.97）",
+   "generic_pred": "悬置预期（叶长 n=1<8）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评失配（generic 3/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（玉叶金花属浆果——berry 链科内第2属）",
+   "calibrated": "berry 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "预检窗口 0/18——判定窗口实测待定（预检数字不作预登记依据检229 教训）",
+   "calibrated": "判定窗口实测待定"
+  },
+  "leaf_shape": {
+   "generic": "悬置候选（预检 2 态 n<8——判定按实测）",
+   "calibrated": "悬置候选（同上）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长 n=1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 12——判定按实测）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}
