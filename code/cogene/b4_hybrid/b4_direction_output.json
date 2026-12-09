@@ -1,0 +1,40 @@
+{
+ "n": 431,
+ "yy": 133,
+ "nn": 298,
+ "G3_direction": {
+  "yy_median": 3.7404,
+  "nn_median": 2.7963,
+  "interpretation": "YY 对窗口特征距离更大（相异者互作偏好）",
+  "mwu_p": 0.0
+ },
+ "dims_absmad": {},
+ "per_dim": {
+  "names": [
+   "kd",
+   "charge",
+   "donor",
+   "acceptor",
+   "shell"
+  ],
+  "yy_med_kd": 1.3178,
+  "nn_med_kd": 1.1913,
+  "mwu_p_kd": 0.070236,
+  "yy_med_charge": 1.0371,
+  "nn_med_charge": 0.7991,
+  "mwu_p_charge": 0.00056,
+  "yy_med_donor": 1.0917,
+  "nn_med_donor": 1.0208,
+  "mwu_p_donor": 0.538066,
+  "yy_med_acceptor": 1.7055,
+  "nn_med_acceptor": 1.0301,
+  "mwu_p_acceptor": 0.0,
+  "yy_med_shell": 1.3994,
+  "nn_med_shell": 0.8797,
+  "mwu_p_shell": 2.7e-05
+ },
+ "coev_direction": {
+  "yy_median": 0.2727,
+  "nn_median": 0.2553
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "task": "B4 混合特异性管线——序列共进化通道 × 几何通道（AF 模型表面特征）互补性检验",
+  "created": "2026-12-09",
+  "scope_statement": "只做混合管线+边界标注不承诺突破（思想站点④原话）。阴性结果与 MADS 三通道阴性同构=边界发现。",
+  "data": {
+    "labels": {
+      "source": "Piya 2015 (PMC4274898) Supplemental Table 6 双源 Y2H 对级标签",
+      "file": "output/cogene_auxarf/piya_table6_pairs.json",
+      "positive": "YY（双源 YES）",
+      "negative": "NN（双源 NO）",
+      "excluded": "mix（单源，评估集排除）",
+      "note": "551 组合中可计算交集为评估集；Y2H 本身假阴率高，双源一致性已是高置信子集"
+    },
+    "channel_coev": {
+      "source": "B3 full matrix 已算（cogene_auxarf_full_output.json）",
+      "feature": "apc_C40（K 窗口跨蛋白 APC 均值，top-20 补丁）",
+      "status": "已就绪，531 对"
+    },
+    "channel_geo": {
+      "models": "AlphaFold DB v6 单体模型（afdb_fetch_auxarf.py 下载，pdbUrl 官方端点）",
+      "surface": "Shrake-Rupley 92 探针（与 masif_v5 同参）",
+      "window": "per-protein fractional slicing C40 窗口残基（与共进化通道同窗，残基号=AF 序列号）",
+      "features": ["kd_hydrophobicity 均值", "formal_charge 均值", "frac_donor", "frac_acceptor", "shell_density 均值"],
+      "pair_score_G3": "5 维特征标准化后两蛋白窗口均值向量欧氏距离（主判据分数）",
+      "pair_score_G1_G2": "单维均值差 |kd_A-kd_B| / |charge_A-charge_B|（敏感性变体，一并报告）",
+      "direction": "AUROC 双向可读（|AUROC-0.5| 为信号量级）",
+      "plddt_guard": "窗口区域 pLDDT 中位数随结果如实报告；不做 pLDDT 过滤（避免二次自由度）"
+    }
+  },
+  "protocol": {
+    "evaluation_set": "YY ∪ NN 可计算对（估计 ~400+）",
+    "cv": "5 折分层交叉验证（sklearn StratifiedKFold, seed=20261209, shuffle=True）",
+    "model": "sklearn LogisticRegression(C=1.0, max_iter=1000)",
+    "inputs": {
+      "coev_only": "z(apc_C40)",
+      "geo_only": "z(G3) 及变体 G1/G2",
+      "hybrid": "[z(apc_C40), z(G3)]"
+    },
+    "metrics": "AUROC 主判据（AUPRC 次要记录）"
+  },
+  "predetermined_verdicts": {
+    "J1_hybrid_gain": "hybrid AUROC > max(coev_only, geo_only) + 0.05 → 混合增益成立",
+    "J2_geo_signal": "geo_only |AUROC-0.5| >= 0.05 → 几何通道有独立信号；< 0.02 → 无信号如实标注",
+    "J3_boundary": "hybrid <= 最强单通道 → 边界标注：'两通道在此标签质量下不互补'（有效结论）"
+  },
+  "honesty_boundaries": [
+    "AF 单体模型非二聚体复合物——几何通道测的是窗口表面特征分布差异，非真实界面互补几何",
+    "几何分数与标签方向不做机制声称（疏水配对/电荷互补均可能）",
+    "Y2H 标签噪声上限未知——双源一致子集是可得的最高置信标签",
+    "五维特征为粗粒度（同 B5 Tier1 口径），无 MaSIF 原版全特征——阴性可能因特征粒度",
+    "单次运行（seed 固定）无多种子方差估计"
+  ]
+}

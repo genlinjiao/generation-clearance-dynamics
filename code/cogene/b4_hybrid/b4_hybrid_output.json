@@ -1,0 +1,34 @@
+{
+ "evaluation_set": {
+  "n": 431,
+  "yy": 133,
+  "nn": 298
+ },
+ "plddt_window_median": 56.379999999999995,
+ "geo_coverage": "48/48",
+ "coev_only": {
+  "auroc": 0.6475,
+  "auprc": 0.4403
+ },
+ "geo_G1": {
+  "auroc": 0.5435,
+  "auprc": 0.3378
+ },
+ "geo_G2": {
+  "auroc": 0.5878,
+  "auprc": 0.3848
+ },
+ "geo_G3": {
+  "auroc": 0.7164,
+  "auprc": 0.4426
+ },
+ "hybrid": {
+  "auroc": 0.7255,
+  "auprc": 0.498
+ },
+ "verdict": {
+  "J1_hybrid_gain": false,
+  "J2_geo_signal": "signal",
+  "J3_boundary": false
+ }
+}

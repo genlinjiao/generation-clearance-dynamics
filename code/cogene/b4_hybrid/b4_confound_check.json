@@ -1,0 +1,26 @@
+{
+ "n": 431,
+ "spearman_wdiff_vs_g3": {
+  "r": 0.3604,
+  "p": 0.0
+ },
+ "g3_residualized": {
+  "yy_med": 0.1374,
+  "nn_med": -0.2235,
+  "mwu_p": 0.0082084986
+ },
+ "hub_layer": {
+  "tag": "hub",
+  "n_yy": 118,
+  "n_nn": 0,
+  "note": "样本<5 悬置"
+ },
+ "nonhub_layer": {
+  "tag": "non-hub",
+  "n_yy": 15,
+  "n_nn": 298,
+  "yy_med": 3.2303,
+  "nn_med": 2.7963,
+  "mwu_p": 0.10184839
+ }
+}
