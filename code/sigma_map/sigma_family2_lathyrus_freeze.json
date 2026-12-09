@@ -1,0 +1,46 @@
+{
+  "test_no": 240,
+  "genus": "Lathyrus",
+  "family": "FABACEAE (legume chain 19th genus candidate — intra-family depth; close-relative counterpart to Vicia test229 same-tribe Fabeae)",
+  "lineage": "族2检240 真盲评第240属 Lathyrus 山黧豆属——FABACEAE legume 链科内纵深第19属候选（legume 目录行继续）+Vicia 近缘属对照候选（同族 Fabeae——检229 草本宪章化先例同科近缘对照）+判定力强样本 17/18 显式上树11",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 18,
+    "legume_explicit": "17/18 = 94%",
+    "intree": 11,
+    "pool": 10,
+    "pool_shape_pre": {"elliptic": 5, "ovate": 3, "linear": 1, "lanceolate": 1},
+    "pool_habit_pre": "提取 0/10（预检窗口——攀援草本属级 autapomorphy 候选检229 Vicia 同款）",
+    "leaf_len_pre": 0,
+    "height_pre": 17,
+    "pool_note": "shape 4 态候选（elliptic 主导 dom=0.5 均匀多态剧目候选）；logL 悬置预期/logH 可判候选；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（山黧豆属荚果——legume 链科内纵深第19属候选）",
+    "habit": "判定实测待定（预检窗口 0/10——攀援草本属级 autapomorphy 候选检229 同款）",
+    "leaf_shape": "剧目 ≥3 态候选（预检 4 态 elliptic 主导 dom=0.5 均匀——判定按实测）",
+    "logL": "悬置预期（叶长预检 0）",
+    "logH": "可判候选（株高预检 17——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内 dom≤0.7 双分支判定（检65/209 口径）。",
+    "logL": "叶长预检 0——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 17 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 0——检230/233/238 正则过严教训风险在案）",
+    "legume 17/18 显式 94%——legume 链科内纵深第19属候选确认",
+    "Vicia 近缘属对照候选（同族 Fabeae——草本宪章化先例同科近缘对照）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
