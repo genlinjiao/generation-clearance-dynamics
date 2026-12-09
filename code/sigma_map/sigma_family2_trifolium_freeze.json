@@ -1,0 +1,46 @@
+{
+  "test_no": 239,
+  "genus": "Trifolium",
+  "family": "FABACEAE (legume chain 18th genus candidate — intra-family depth; herbaceous genus charter-ization candidate per test229 Vicia precedent)",
+  "lineage": "族2检239 真盲评第239属 Trifolium 三叶草属——FABACEAE legume 链科内纵深第18属候选（legume 目录行继续）+草本属宪章化候选（检229 Vicia 同款）+判定力最强样本 13/13 满格上树12",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 13,
+    "legume_explicit": "13/13 = 100% 满格（纪录级）",
+    "intree": 12,
+    "pool": 12,
+    "pool_shape_pre": {"obovate": 8, "elliptic": 2, "lanceolate": 1, "ovate": 1},
+    "pool_habit_pre": "提取 0/12（预检窗口——草本属级 autapomorphy 候选检229 Vicia 同款）",
+    "leaf_len_pre": 1,
+    "height_pre": 1,
+    "pool_note": "shape 4 态候选（obovate 主导 dom=0.67 剧目带内）；logL/logH 双悬置预期；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（三叶草属荚果——legume 链科内纵深第18属候选）",
+    "habit": "判定实测待定（预检窗口 0/12——草本属级 autapomorphy 候选）",
+    "leaf_shape": "剧目或宪章化候选（预检 4 态 obovate 主导 dom=0.67——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：判定按实测（预检 4 态 obovate 主导 dom=0.67 剧目带内候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL/logH 双悬置预登记兑现候选（预检 1<8——检230/233/238 正则过严教训风险在案）",
+    "legume 13/13 满格纪录级——legume 链科内纵深第18属候选确认",
+    "草本属宪章化候选（检229 Vicia 同款）",
+    "shape/habit 预登记按判定池实测（检229-231 纪律）"
+  ]
+}
