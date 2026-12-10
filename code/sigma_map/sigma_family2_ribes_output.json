@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-10",
+ "test": "族2检250 真盲评第250属 Ribes 茶藨子属（GROSSULARIACEAE 独型科首属——检索表级 berry autapomorphy 默认路径；批量预检排序第一）",
+ "n_blocks": 59,
+ "n_explicit": 59,
+ "n_sample": 27,
+ "species": [
+  "aciculare",
+  "alpestre",
+  "altissimum",
+  "americanum",
+  "burejense",
+  "diacanthum",
+  "fasciculatum",
+  "formosanum",
+  "giraldii",
+  "glaciale",
+  "griffithii",
+  "heterotrichum",
+  "himalense",
+  "horridum",
+  "mandshuricum",
+  "maximowiczianum",
+  "meyeri",
+  "moupinense",
+  "nigrum",
+  "orientale",
+  "rubrum",
+  "soulieanum",
+  "stenocarpum",
+  "takare",
+  "tenue",
+  "triste",
+  "vilmorinii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -24.961840320487152,
+    "aic": 53.923680640974304,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 15.20103134207557,
+    "aic": -24.40206268415114,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 15.767457352865591,
+    "aic": -25.534914705731182,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.33724216831842596
+  },
+  "logL": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.7003282088135698,
+    "aic": 0.5993435823728603,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 5.099168423921267,
+    "aic": -4.198336847842533,
+    "k": 3,
+    "alpha": 7.943282347242821
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.512779422839577,
+    "aic": -1.0255588456791536,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 7.943282347242821,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5642714304385628
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 27,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 27,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "obovate",
+    "ovate",
+    "reniform"
+   ],
+   "counts": {
+    "ovate": 14,
+    "cordate": 5,
+    "obovate": 1,
+    "reniform": 2
+   },
+   "mk1_q": 4.1137,
+   "mk1_ll": -30.498,
+   "n": 22
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "判定池单态 berry（宪章——检索表 autapomorphy 默认）",
+   "generic_pred": "berry 单态宪章（茶藨子浆果属级共衍征默认——判定池纯态）",
+   "calibrated_pred": "berry 主导 ≥80%（默认路径全池）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（主态宪章化——检13/116/196 口径任意主态扩展，dom=27/27）",
+   "generic_pred": "单态宪章化候选（预检 shrub 100% 单态——检13/17/19/49 单态宪章化先例链；判定按实测）",
+   "calibrated_pred": "单态宪章化（dom≥0.8 或纯态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=4.1137（4 态 ['cordate', 'obovate', 'ovate', 'reniform']）",
+   "generic_pred": "剧目候选（预检 4 态——≥3 态门槛；判定按实测）",
+   "calibrated_pred": "3-5 态剧目带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=7.94）",
+   "generic_pred": "边缘可判候选（预检 48% n≈13——判定按实测）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "可判候选（预检 81%——具体模型不预登记，判定按实测）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（茶藨子浆果属级共衍征默认——判定池纯态）",
+   "calibrated": "berry 主导 ≥80%（默认路径全池）"
+  },
+  "habit": {
+   "generic": "单态宪章化候选（预检 shrub 100% 单态——检13/17/19/49 单态宪章化先例链；判定按实测）",
+   "calibrated": "单态宪章化（dom≥0.8 或纯态）"
+  },
+  "leaf_shape": {
+   "generic": "剧目候选（预检 4 态——≥3 态门槛；判定按实测）",
+   "calibrated": "3-5 态剧目带内"
+  },
+  "logL": {
+   "generic": "边缘可判候选（预检 48% n≈13——判定按实测）",
+   "calibrated": "可判候选（具体模型按实测）"
+  },
+  "logH": {
+   "generic": "可判候选（预检 81%——具体模型不预登记，判定按实测）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}
