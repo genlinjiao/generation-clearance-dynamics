@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检249 真盲评第249属 Adonis 侧金盏花属（RANUNCULACEAE achene 链科内纵深——achene 目录行继续检198 Pulsatilla 后）",
+ "n_blocks": 10,
+ "n_explicit": 8,
+ "n_sample": 5,
+ "species": [
+  "aestivalis",
+  "amurensis",
+  "bobroviana",
+  "coerulea",
+  "davidii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 4,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 2,
+    "oblong": 1
+   },
+   "mk1_q": 15.5356,
+   "mk1_ll": -2.079,
+   "n": 3
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 achene（宪章）",
+   "generic_pred": "achene 单态宪章（侧金盏花属瘦果——achene 链科内纵深）",
+   "calibrated_pred": "achene 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "判定实测待定（预检窗口 0/5）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=15.5356（2 态 ['oblong', 'ovate']）",
+   "generic_pred": "悬置候选（预检 3 态 n 极弱——判定按实测）",
+   "calibrated_pred": "悬置候选（同上）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/2",
+ "calibrated_score": "1/2",
+ "verdict": "真盲评失配（generic 1/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "achene 单态宪章（侧金盏花属瘦果——achene 链科内纵深）",
+   "calibrated": "achene 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/5）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "悬置候选（预检 3 态 n 极弱——判定按实测）",
+   "calibrated": "悬置候选（同上）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 7 边缘——判定按实测具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}
