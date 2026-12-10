@@ -1,0 +1,59 @@
+{
+ "test_no": 252,
+ "genus": "Paris",
+ "family": "LILIACEAE (capsule 链科内第 3 属——检171 Tricyrtis/检175 Tulipa 之后)",
+ "lineage": "族2检252 真盲评第252属 Paris 重楼属——批量上树预检排序第三名（_scan250b score 52：pool 20+logL 85%/logH 80% 双连续可判强样本+shape 95% 5 态）+百合科 capsule 链第 3 属+半显式属口径修正（预检 600 窗低估→全块 11/22）+块边界污染发现与修正。冻结先行。",
+ "date": "2026-12-10",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 22,
+  "fruit_explicit_revision": "预检 600 字符窗读 0.0——全块口径修正：KW 显式 11/22=50%（capsule 10+berries 1 污染）——半显式属（预检排序管线口径修正产出：600 窗低估半显式属显式率，排序分数相应低估）",
+  "block_boundary_pollution": "末块 quadrifolia 吞并文件尾（934,521 字符）——本块真实内容仅前 2607 字符（Trillium 属即开始）；berries 命中全部来自被吞并的 Smilax 区（检索表+种块浆果词）——修正=末块截断到下一属开始+块长>4000 丢弃双保险",
+  "default_path": "capsule 显式优先+默认混合门（检250/251 同款）",
+  "evidence_chain": [
+   "检索表路径：19b Fruit a berry or capsule → 22a leaves whorled, outer perianth leaflike → 23a flowers 4-merous → Paris（检索行果实词 berry-or-capsule 二选分支——Paris 落 capsule 侧；种级 capsule 显式 10/22 裁定）",
+   "种级 capsule 显式 10 块（Capsule globose/purple/dehiscent 直接显式——dunniana 块 Capsule berrylike, subglobose, dehiscent=浆果状蒴果语义，dehiscent 裂开=蒴果裁定词）",
+   "科内 capsule 链：检 171 Tricyrtis 满格/检 175 Tulipa 显式 7/13——Paris 第 3 属",
+   "污染核查：berries 命中全部来自 quadrifolia 尾块吞并的 Smilax 区（截断后消除）——截断后判定池零异态混入"
+  ],
+  "intree": 24,
+  "pool": 20,
+  "pool_cov": {
+   "habit": 0.00,
+   "height_m": 0.80,
+   "leaf_cm": 0.85,
+   "leaf_shape": 0.95
+  },
+  "pool_habit_states": 0,
+  "pool_shape_states": 5,
+  "pool_note": "判定池 20（默认混合门）；logL 85%+logH 80% 双连续可判强样本（约 17/16 可判）；shape 95% 5 态（剧目候选带内上界）；habit 0%（重楼属级草本自征种级不写——检 38/56/59 先例）"
+ },
+ "predictions_generic": {
+  "fruit_type": "capsule 单态宪章（重楼属蒴果——种级显式 10/22+默认混合；判定池零异态即命中）",
+  "habit": "悬置预期（预检 0%——属级草本自征先例检 38/56/59）",
+  "leaf_shape": "剧目候选（预检 5 态 95%——generic ≥3 态；calibrated 3-5 带内上界）",
+  "logL": "可判强样本候选（预检 85% 判定池约 17——具体模型不预登记）",
+  "logH": "可判候选（预检 80% 判定池约 16——具体模型不预登记）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "capsule 主导 ≥80%（显式+默认混合池）",
+  "habit": "判定实测待定（预检 0%）",
+  "leaf_shape": "3-5 态剧目带内（预检 5 态上界）",
+  "logL": "可判候选（具体模型按实测）",
+  "logH": "可判候选（具体模型按实测）"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 capsule（KW 全块显式优先，无显式 capsule 默认）纯态宪章——单态即命中（berries 污染块经末块截断消除）。",
+  "habit": "判定窗口实测口径判定（预检 0% 悬置预期）。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（单态分支走宪章化判据检 38 口径）。",
+  "logL": "判定窗口实测口径判定（预检 85% 可判强样本——具体模型不预登记）。",
+  "logH": "判定窗口实测口径判定（预检 80% 可判——具体模型不预登记）。"
+ },
+ "risks_registered": [
+  "块边界污染修正的实现风险——末块截断+4000 上限需在派生脚本正确实现（截断后 quadrifolia 保留本块内容）",
+  "KW 全块窗口的污染风险——其它块边界完整（结束于下一 Paris 种块）全块搜索安全；末块截断后零污染",
+  "shape 5 态预检——判定池实测可能收窄（全库宽谱对抽样窄谱先例检 45/46/197）",
+  "logL/logH 双可判——判定力强样本三档读数（守恒/白噪/定向）均可能，具体模型不预登记",
+  "百合科（广义）sensu lato 内果实属间分化（浆果 Smilax/Maianthemum vs 蒴果 Paris/Tulipa/Tricyrtis）——capsule 链第 3 属科内纵深候选"
+ ]
+}
