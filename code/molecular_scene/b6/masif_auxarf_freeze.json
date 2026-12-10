@@ -1,0 +1,31 @@
+{
+  "task": "b6: 强标签×结构通道——MaSIF 式补丁描述子 × IAA-ARF PB1 界面（四格矩阵收口）",
+  "created": "2026-12-10",
+  "motivation": "四格矩阵最后一格：弱标签×序列=阴性（B5 前身 MADS）/强标签×序列=阳性（R5+B3b）/弱标签×结构=阴性（B5）/强标签×结构=本检。先验强：B3b 方向读数（相异者互作偏好）+PB1 A/B 酸碱互补文献先验。",
+  "design": {
+    "structures": "AlphaFold DB v6 单体模型 48 个（af_models/ 已在位；无实验复合物——单体表面描述子分布的对级比较，非界面互补几何）",
+    "patches": "窗口（C40，残基号≥0.6L）表面点 9Å 贪心聚类为补丁（B5 同参），每补丁 11 维描述子（rel_xyz/normal_z/neigh_dist_mean+std/eC/eN/eO/eS/shell_density，B5 同名同算）",
+    "standardization": "48 蛋白全部窗口补丁合并 z-score",
+    "pair_scores": {
+      "Gp_min": "跨蛋白补丁对欧氏距离最小值（最相似补丁对）",
+      "Gp_mean": "全部跨补丁对距离均值（分布距离，B4 G3 的补丁级版）",
+      "Gp_top3": "最小 3 个跨对距离均值"
+    }
+  },
+  "labels": {
+    "H1_quantitative": "SFLC Table S1 定量标签 96 对（b3b 已解析）——non-hub 60 对为主判据",
+    "H2_binary": "Piya YY/NN 431 对——non-hub 层 15/298（功效弱，如实）"
+  },
+  "predetermined_verdicts": {
+    "H1": "non-hub 60 对 Spearman(G_patch, SFLC) |rho|≥0.25 且 p<0.05 → 结构通道层内检出；|rho|<0.15 或 p≥0.05 → 层内不检出（与 B5 MADS 阴性同格）；0.15≤|rho|<0.25 → 弱信号区间如实",
+    "H2": "non-hub 层 MWU 双侧 p<0.05 → 支持；否则不分离（与 R6 结果并列报告）",
+    "four_cell_closure": "任一 Gp 变体在 H1 检出 → 四格矩阵完整（强标签×结构=阳性）；全部不检出 → 结构通道在强标签下仍阴性=粒度边界第二次确认（与 B5 同构）"
+  },
+  "honesty_boundaries": [
+    "AF 单体模型非二聚体复合物——补丁级相容性是表面特征分布的空间分辨代理，非界面互补几何",
+    "无实验 IAA-ARF 复合物结构可用（勘察结论），界面真值缺失",
+    "B4 已示 G3（均值级）与窗口大小差相关 ρ=0.36——补丁级分数同样需检查窗口大小混淆",
+    "描述子粒度=粗（B5 教训：MADS 界面 Tier1/Tier2 阴性可能因粒度非界面无指纹）",
+    "两方向可读（|rho|），方向不做机制声称"
+  ]
+}

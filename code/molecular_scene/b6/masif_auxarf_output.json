@@ -1,0 +1,50 @@
+{
+ "n_sflc": 96,
+ "n_nonhub": 60,
+ "H1_Gp_min": {
+  "n": 60,
+  "rho": 0.2053,
+  "p": 0.115663,
+  "verdict": "WEAK"
+ },
+ "H1_Gp_mean": {
+  "n": 60,
+  "rho": -0.4355,
+  "p": 0.000505,
+  "verdict": "DETECTED"
+ },
+ "H1_Gp_top3": {
+  "n": 60,
+  "rho": 0.2835,
+  "p": 0.028134,
+  "verdict": "DETECTED"
+ },
+ "H2_nonhub": {
+  "n": 113,
+  "yy": 8,
+  "excluded_missing": 0
+ },
+ "H2_Gp_min": {
+  "yy_med": 1.1446,
+  "nn_med": 1.0477,
+  "p": 0.159537
+ },
+ "H2_Gp_mean": {
+  "yy_med": 4.4577,
+  "nn_med": 4.5705,
+  "p": 0.04059
+ },
+ "H2_Gp_top3": {
+  "yy_med": 1.2432,
+  "nn_med": 1.1541,
+  "p": 0.166412
+ },
+ "confound_patchcount": {
+  "spearman": 0.0333,
+  "p": 0.80047
+ },
+ "four_cell": {
+  "strong_label_x_structure": "POSITIVE",
+  "closure": "四格矩阵完整（强标签×结构=阳性）"
+ }
+}
