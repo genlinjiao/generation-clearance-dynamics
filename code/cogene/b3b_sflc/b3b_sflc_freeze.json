@@ -1,0 +1,26 @@
+{
+  "task": "B3b: SFLC2011 closed-design 层内扩展检验——回应 R6 混淆审计的层内功效缺口",
+  "created": "2026-12-09",
+  "motivation": "R6 混淆审计显示 non-hub 层内 n_yy=15 功效不足。Li et al. 2011 (PMC3212559) Table S1 提供 12 IAA × 8 ARF-CTD 的 96 对封闭设计定量互作标签（相对荧光强度，ARF5-IAA28 标准化，≥3 生物学重复，Co-IP 交叉验证 R²=0.954），ARF 名单覆盖 5 个 non-hub（ARF1/9/10/12/18）+1 hub（ARF4）——正满足 R6 所述 'assay panel sampling the label space more evenly across ARF identity'。",
+  "channel_alignment": "SFLC 测的是 ARF CTD（domains III/IV, PB1），与共进化 C40 窗口（蛋白 C 端 40%，即 PB1 区）同区对应——通道同区对应优于 Piya 全长 Y2H。",
+  "data": {
+    "labels": "output/cogene_auxarf/sflc2011/s003.txt（Table S1 定量 96 格，解析 mean±SD）",
+    "coev": "C40 apc（cache_homology_r116 缓存，cogene_test1 管线同参）",
+    "genes": {"ARF": ["ARF1","ARF4","ARF5","ARF6","ARF9","ARF10","ARF12","ARF18"], "IAA": ["IAA1","IAA3","IAA6","IAA7","IAA9","IAA12","IAA13","IAA14","IAA17","IAA18","IAA19","IAA28"], "all_in_cache": true},
+    "hub_set": ["ARF4", "ARF5", "ARF6"],
+    "nonhub_arfs": ["ARF1", "ARF9", "ARF10", "ARF12", "ARF18"]
+  },
+  "predetermined_verdicts": {
+    "H1_layer_quantitative": "主判据：non-hub 5 ARF × 12 IAA = 60 对，Spearman(SFLC 相对强度, apc_C40) ≥ 0 且 p < 0.05 → 层内对级信号确认；r < 0 或 p ≥ 0.05 → 层内信号不成立（如实）",
+    "H2_binned_auxiliary": "辅助判据：SFLC 高（≥0.15）vs 低（≤0.05）二分 → one-sided MWU p < 0.05 且方向为高>低 → 支持层内分离；区间 [0.05, 0.15) 排除",
+    "H3_cross_study": "跨研究方向一致性：SFLC non-hub 高分对的 C40 中位 > SFLC 低分对（同 R5 方向）即为方向一致；不做跨研究混池（不同方法不同标尺）",
+    "power_note": "60 对连续标签、r=0.25 双侧 0.05 功效约 60%；r=0.35 约 85%（近似）——如实报告"
+  },
+  "honesty_boundaries": [
+    "SFLC 标签为 protoplast 异源表达 CTD 融合的相对荧光强度，非内源亲和力",
+    "标准化锚点=ARF5-IAA28（该对为强互作校准对照）",
+    "IAA7 全负与 Co-IP 独立验证一致（R²=0.954）——标签质量有外部支撑",
+    "SFLC 高低分位阈值（0.15/0.05）为预注册约定值，非数据驱动",
+    "C40 共进化分与 Piya 通道同参同缓存——跨研究合并仍受通道标尺限制，只做方向一致性"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+ "baseline": {
+  "delta": 0.3121,
+  "p": 1.1e-07,
+  "n": [
+   133,
+   298
+  ]
+ },
+ "lopo_arf": [
+  {
+   "dropped": "ARF1",
+   "delta": 0.3031,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF10",
+   "delta": 0.3286,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF11",
+   "delta": 0.3282,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF12",
+   "delta": 0.3094,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF13",
+   "delta": 0.3152,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF16",
+   "delta": 0.3091,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF17",
+   "delta": 0.2906,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF18",
+   "delta": 0.3293,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF19",
+   "delta": 0.3201,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF2",
+   "delta": 0.3134,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF20",
+   "delta": 0.3189,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF22",
+   "delta": 0.3251,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF3",
+   "delta": 0.2975,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF4",
+   "delta": 0.3149,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF5",
+   "delta": 0.3209,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF6",
+   "delta": 0.2762,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF7",
+   "delta": 0.292,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF8",
+   "delta": 0.3233,
+   "p": 0.0
+  },
+  {
+   "dropped": "ARF9",
+   "delta": 0.3101,
+   "p": 0.0
+  }
+ ],
+ "lopo_iaa": [
+  {
+   "dropped": "IAA1",
+   "delta": 0.3008,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA10",
+   "delta": 0.3196,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA11",
+   "delta": 0.3303,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA12",
+   "delta": 0.3233,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA13",
+   "delta": 0.3252,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA14",
+   "delta": 0.3123,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA15",
+   "delta": 0.2937,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA16",
+   "delta": 0.3185,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA17",
+   "delta": 0.3072,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA18",
+   "delta": 0.3254,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA19",
+   "delta": 0.3026,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA2",
+   "delta": 0.3,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA20",
+   "delta": 0.3142,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA26",
+   "delta": 0.3431,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA27",
+   "delta": 0.3039,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA28",
+   "delta": 0.3302,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA29",
+   "delta": 0.3111,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA3",
+   "delta": 0.3005,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA30",
+   "delta": 0.3125,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA31",
+   "delta": 0.3157,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA32",
+   "delta": 0.2925,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA33",
+   "delta": 0.3383,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA34",
+   "delta": 0.3028,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA4",
+   "delta": 0.2946,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA5",
+   "delta": 0.3081,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA6",
+   "delta": 0.3051,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA7",
+   "delta": 0.3329,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA8",
+   "delta": 0.2936,
+   "p": 0.0
+  },
+  {
+   "dropped": "IAA9",
+   "delta": 0.2996,
+   "p": 0.0
+  }
+ ],
+ "lopo_summary": {
+  "arf_delta_range": [
+   0.2762,
+   0.3293
+  ],
+  "arf_all_positive": true,
+  "iaa_delta_range": [
+   0.2925,
+   0.3431
+  ],
+  "iaa_all_positive": true
+ },
+ "power_curve_n133_298": {
+  "0.1": 0.501,
+  "0.2": 0.955,
+  "0.31": 1.0,
+  "0.4": 1.0,
+  "0.5": 1.0,
+  "0.6": 1.0
+ }
+}
