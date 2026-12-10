@@ -1,0 +1,416 @@
+{
+ "freeze": "b6b_multidim_freeze.json",
+ "n": 60,
+ "per_dim": {
+  "x_rel": {
+   "rho": 0.1191,
+   "p": 0.364539,
+   "p_bh": 0.479565,
+   "sig_bh": false
+  },
+  "y_rel": {
+   "rho": -0.2157,
+   "p": 0.097922,
+   "p_bh": 0.183604,
+   "sig_bh": false
+  },
+  "z_rel": {
+   "rho": -0.2582,
+   "p": 0.046388,
+   "p_bh": 0.11597,
+   "sig_bh": false
+  },
+  "normal_z": {
+   "rho": -0.1145,
+   "p": 0.383652,
+   "p_bh": 0.479565,
+   "sig_bh": false
+  },
+  "neigh_dist_mean": {
+   "rho": -0.3531,
+   "p": 0.005654,
+   "p_bh": 0.016962,
+   "sig_bh": true
+  },
+  "neigh_dist_std": {
+   "rho": -0.0272,
+   "p": 0.836338,
+   "p_bh": 0.965005,
+   "sig_bh": false
+  },
+  "eC": {
+   "rho": -0.3618,
+   "p": 0.00451,
+   "p_bh": 0.016913,
+   "sig_bh": true
+  },
+  "eN": {
+   "rho": 0.363,
+   "p": 0.004363,
+   "p_bh": 0.016913,
+   "sig_bh": true
+  },
+  "eO": {
+   "rho": 0.243,
+   "p": 0.061343,
+   "p_bh": 0.131449,
+   "sig_bh": false
+  },
+  "eS": {
+   "rho": -0.718,
+   "p": 0.0,
+   "p_bh": 0.0,
+   "sig_bh": true
+  },
+  "shell_density": {
+   "rho": 0.1944,
+   "p": 0.136566,
+   "p_bh": 0.22761,
+   "sig_bh": false
+  },
+  "si_mean": {
+   "rho": -0.5395,
+   "p": 9e-06,
+   "p_bh": 6.8e-05,
+   "sig_bh": true
+  },
+  "abs_si_mean": {
+   "rho": NaN,
+   "p": NaN,
+   "p_bh": 1.0,
+   "sig_bh": false
+  },
+  "curv_mag_mean": {
+   "rho": -0.127,
+   "p": 0.33361,
+   "p_bh": 0.479565,
+   "sig_bh": false
+  },
+  "frac_flat": {
+   "rho": NaN,
+   "p": NaN,
+   "p_bh": 1.0,
+   "sig_bh": false
+  }
+ },
+ "merged": {
+  "rho_11dim": -0.4346,
+  "p_11": 0.00052092,
+  "rho_15dim": -0.5761,
+  "p_15": 1.46e-06,
+  "curvature_gain": true
+ },
+ "verdict": {
+  "J1_carriers": [
+   "neigh_dist_mean",
+   "eC",
+   "eN",
+   "eS",
+   "si_mean"
+  ],
+  "J1_detected": true,
+  "J2_curvature_gain": true
+ },
+ "rows": [
+  {
+   "arf": "ARF1",
+   "iaa": "IAA1",
+   "sflc": 0.014
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA1",
+   "sflc": 0.017
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA1",
+   "sflc": 0.01
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA1",
+   "sflc": 0.015
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA1",
+   "sflc": 0.022
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA3",
+   "sflc": 0.025
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA3",
+   "sflc": 0.025
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA3",
+   "sflc": 0.009
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA3",
+   "sflc": 0.015
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA3",
+   "sflc": 0.032
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA6",
+   "sflc": 0.064
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA6",
+   "sflc": 0.144
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA6",
+   "sflc": 0.031
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA6",
+   "sflc": 0.041
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA6",
+   "sflc": 0.214
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA7",
+   "sflc": 0.002
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA7",
+   "sflc": 0.002
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA7",
+   "sflc": 0.001
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA7",
+   "sflc": 0.001
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA7",
+   "sflc": 0.001
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA9",
+   "sflc": 0.044
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA9",
+   "sflc": 0.081
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA9",
+   "sflc": 0.025
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA9",
+   "sflc": 0.024
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA9",
+   "sflc": 0.139
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA12",
+   "sflc": 0.175
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA12",
+   "sflc": 0.089
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA12",
+   "sflc": 0.024
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA12",
+   "sflc": 0.079
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA12",
+   "sflc": 0.127
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA13",
+   "sflc": 0.14
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA13",
+   "sflc": 0.087
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA13",
+   "sflc": 0.025
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA13",
+   "sflc": 0.082
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA13",
+   "sflc": 0.105
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA14",
+   "sflc": 0.012
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA14",
+   "sflc": 0.028
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA14",
+   "sflc": 0.007
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA14",
+   "sflc": 0.009
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA14",
+   "sflc": 0.061
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA17",
+   "sflc": 0.021
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA17",
+   "sflc": 0.037
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA17",
+   "sflc": 0.011
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA17",
+   "sflc": 0.023
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA17",
+   "sflc": 0.051
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA18",
+   "sflc": 0.247
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA18",
+   "sflc": 0.086
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA18",
+   "sflc": 0.032
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA18",
+   "sflc": 0.063
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA18",
+   "sflc": 0.229
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA19",
+   "sflc": 0.093
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA19",
+   "sflc": 0.154
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA19",
+   "sflc": 0.047
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA19",
+   "sflc": 0.048
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA19",
+   "sflc": 0.174
+  },
+  {
+   "arf": "ARF1",
+   "iaa": "IAA28",
+   "sflc": 0.735
+  },
+  {
+   "arf": "ARF9",
+   "iaa": "IAA28",
+   "sflc": 0.431
+  },
+  {
+   "arf": "ARF10",
+   "iaa": "IAA28",
+   "sflc": 0.229
+  },
+  {
+   "arf": "ARF12",
+   "iaa": "IAA28",
+   "sflc": 0.192
+  },
+  {
+   "arf": "ARF18",
+   "iaa": "IAA28",
+   "sflc": 0.588
+  }
+ ]
+}

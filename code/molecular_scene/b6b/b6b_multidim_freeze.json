@@ -1,0 +1,24 @@
+{
+  "task": "b6b: 结构通道多维化升级——描述子维度分解 + 曲率扩展（15 维）",
+  "created": "2026-12-10",
+  "motivation": "b6 用 3 个标量分数（Gp_min/mean/top3）在 11 维合并 z-score 上检出层内信号（Gp_mean ρ=-0.44）。升级问题两问：(1) 11 维中哪些物理化学维承载信号（维度分解）；(2) 曲率维（Tier2 管线 si/abs_si/curv_mag/frac_flat）加入是否改善（MaSIF 原版特征方向的第一步）。",
+  "design": {
+    "base": "b6 同参（48/48 AF v6 单体、C40 窗口、9Å 聚类、11 维描述子）",
+    "curvature_extension": "principal_curvature（Tier2 同函数，k=12 局部二次曲面拟合→shape index/曲率幅值）在窗口全部表面点计算，按补丁聚合 4 维（si_mean/abs_si_mean/curv_mag_mean/frac_flat）",
+    "expanded_dim": "15 维 = 11 base + 4 curvature",
+    "per_dim_scores": "逐维 v：Gp_mean_v = 跨蛋白补丁对在该维 z-score 距离的均值",
+    "merged_scores": "11 维合并（=b6 Gp_mean 复算）与 15 维合并（含曲率）"
+  },
+  "labels": "H1 = SFLC 定量 96 对 non-hub 60 对（与 b6/B3b 同集可比）",
+  "predetermined_verdicts": {
+    "J1_perdim_carriers": "逐维 |rho|≥0.25 且 BH 校正后 p<0.05 的维度 ≥3 → 多维分解检出承载维（如实列出维度名=物理解读入口）",
+    "J2_curvature_gain": "15 维合并 |rho| > 11 维合并 |rho| → 曲率扩展改善；≤ → 曲率不加信息（如实，Tier2 粒度教训延续）",
+    "J3_direction": "全部报告维的方向与 b6 Gp_mean（负=距离大者互作）一致性如实记录，方向翻转的维单独标注"
+  },
+  "honesty_boundaries": [
+    "15 维逐维检验存在多重性——BH 校正前后并列如实",
+    "曲率计算的切平面基构造在极点附近退化（Tier2 已知，clip 语义一致）",
+    "ARF 窗口表面点多（~1e4），曲率逐点 lstsq 计算成本高——后台运行",
+    "承载维的物理化学解读是入口非结论（粗粒度描述子的维≠单一物理量）"
+  ]
+}
