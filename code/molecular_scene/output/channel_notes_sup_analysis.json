@@ -1,0 +1,110 @@
+{
+ "y2h_aligned": {
+  "n_yy": 133,
+  "n_nn": 298,
+  "yy_med": 0.2727,
+  "nn_med": 0.2553,
+  "mwu_one_sided_p": 1.1292852970345004e-07,
+  "cliffs_delta": 0.3121,
+  "delta_boot_ci": [
+   0.2004,
+   0.42
+  ],
+  "note": "与 JME 共进化稿对齐（IAA17 AGI 修正后全矩阵口径）"
+ },
+ "discordant_position": {
+  "n_mix": 119,
+  "kw_p": 4.949947493115519e-07,
+  "yy_med": 0.2727,
+  "mix_med": 0.2683,
+  "nn_med": 0.2553,
+  "mix_between_frac": 0.2101,
+  "note": "mix 组剔除是否条件在中间强度的直接检验（between=落在两中位之间比例）",
+  "sensitivity": {
+   "mix_into_nn_conservative": {
+    "p": 3.1565590290064933e-06,
+    "delta": 0.2599
+   },
+   "mix_into_yy": {
+    "p": 1.7584607202329303e-07,
+    "delta": 0.2519
+   },
+   "note": "两种并入方案下信号均存活——剔除规则不承重"
+  }
+ },
+ "subset60_channels": {
+  "desc": {
+   "rho": -0.4355,
+   "p_nominal": 0.000505,
+   "boot_ci": [
+    -0.5956,
+    -0.2249
+   ],
+   "p_row_perm": 0.075
+  },
+  "iptm": {
+   "rho": 0.2542,
+   "p_nominal": 0.049981,
+   "boot_ci": [
+    -0.0204,
+    0.5128
+   ],
+   "p_row_perm": 0.1207
+  },
+  "c40": {
+   "rho": 0.3119,
+   "p_nominal": 0.015255,
+   "boot_ci": [
+    0.0331,
+    0.5655
+   ],
+   "p_row_perm": 0.1983
+  }
+ },
+ "subset60_design": {
+  "n": 60,
+  "n_iaa": 12,
+  "n_arf": 5,
+  "note": "12 IAA × 5 non-hub ARF 完整子矩阵；行置换=IAA 整行标签置换（保持行内相关结构）"
+ },
+ "iptm_confound": {
+  "msa_depth": {
+   "n": 96,
+   "rho": -0.217,
+   "p": 0.0337,
+   "depth_minmax": [
+    3139,
+    6814
+   ]
+  },
+  "chain_len": {
+   "n": 96,
+   "rho": -0.0058,
+   "p": 0.9555,
+   "len_minmax": [
+    164,
+    204
+   ],
+   "note": "两链 query 长度和（PB1 域构造，长度近似恒定）"
+  }
+ },
+ "dynamic_range": {
+  "iptm": {
+   "range": [
+    0.5079,
+    0.8623
+   ],
+   "med": 0.6678,
+   "cv": 0.1232
+  },
+  "sflc": {
+   "range": [
+    0.001,
+    1.026
+   ],
+   "med": 0.0725,
+   "cv": 1.4133
+  },
+  "note": "C2 定量判据：标签宽动态范围对照通道窄带（CV 比）"
+ }
+}
