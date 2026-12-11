@@ -155,5 +155,320 @@
    "p_iaa_block_perm": 0.0442,
    "note": "两强标签一致性：67 对交集（SFLC 96 ∩ Y2H concordant）"
   }
+ },
+ "r4_supplement": {
+  "kw_block_perm": {
+   "stat": 29.037,
+   "p_iaa_block_perm": 0.2706
+  },
+  "discordant_block_perm": {
+   "sensitivity": {
+    "mix_into_nn": {
+     "delta": 0.2599,
+     "p_iaa_block_perm": 0.4268
+    },
+    "mix_into_yy": {
+     "delta": 0.2519,
+     "p_iaa_block_perm": 0.1472
+    }
+   },
+   "ordinal_trend": {
+    "spearman": 0.2299,
+    "p_nominal": 0.0,
+    "p_iaa_block_perm": 0.2008,
+    "note": "NN=0 < mix=1 < YY=2 序数趋势"
+   }
+  },
+  "delta_cluster_bootstrap": {
+   "ci": [
+    -0.2293,
+    0.4595
+   ],
+   "p_le0": 0.1799,
+   "note": "IAA 行 cluster bootstrap（12 行有放回）——比 pair 级更保守的 Δ 推断"
+  },
+  "two_sided": {
+   "y2h_mwu_two_sided": 2.2585705940690008e-07,
+   "sflc_desc_two_sided": 0.0005048718547142424,
+   "sflc_iptm_two_sided": 0.04998108778260327
+  }
+ },
+ "r5_supplement": {
+  "y2h_delta_cluster_ci_iaa": {
+   "ci": [
+    0.1783,
+    0.4616
+   ],
+   "n_blocks": 29,
+   "method": "块有放回重采样 10000 次"
+  },
+  "y2h_delta_cluster_ci_arf": {
+   "ci": [
+    0.1934,
+    0.42
+   ],
+   "n_blocks": 19,
+   "method": "块有放回重采样 10000 次"
+  },
+  "iptm_partial_msa_depth": {
+   "n": 96,
+   "rho_raw": 0.2021,
+   "p_raw": 0.0484,
+   "rho_partial": 0.2276,
+   "p_partial": 0.0257,
+   "note": "ipTM–SFLC 秩偏相关控制较浅链 MSA 深度（96 对全矩阵）"
+  },
+  "discordant_delta_sensitivity": {
+   "delta_excluding": 0.3121,
+   "delta_mix_into_nn": 0.2599,
+   "delta_mix_into_yy": 0.2519,
+   "inflation_from_exclusion": 0.0522,
+   "note": "剔除 discordant 使点估计升高——效应量对剔除规则敏感(方向不变)，如实量化"
+  }
+ },
+ "r6_supplement": {
+  "window_block_perm": {
+   "C30": {
+    "delta": 0.1616,
+    "p_iaa_block_perm": 0.0337
+   },
+   "C40": {
+    "delta": 0.1959,
+    "p_iaa_block_perm": 0.014
+   },
+   "C50": {
+    "delta": 0.2242,
+    "p_iaa_block_perm": 0.0079
+   }
+  },
+  "msa_partial_row_perm": {
+   "n": 96,
+   "partial_rho": 0.2276,
+   "p_iaa_row_perm": 0.052,
+   "note": "ipTM–SFLC 秩偏相关（控制 MSA 深度）在 IAA 行置换 null 下的 p"
+  }
+ },
+ "r7_supplement": {
+  "shared_species_confound": {
+   "n_pairs": 417,
+   "range": [
+    32,
+    108
+   ],
+   "spearman_n_score": -0.5209,
+   "p": 0.0,
+   "n_median_yy": 61.0,
+   "n_median_nn": 66.0,
+   "mwu_groups_p": 0.0045,
+   "note": "共享物种数 vs C40 分数 + 共享数在 YY/NN 组的分布（聚合可比性混杂）"
+  },
+  "provenance_strata": {
+   "strata": {
+    "vernoux_only": {
+     "n_yes": 127,
+     "n_no": 290,
+     "delta": 0.3072,
+     "p_one_sided": 2.9496394883902035e-07
+    },
+    "this_study_only": {
+     "n_yes": 127,
+     "n_no": 290,
+     "delta": 0.3072,
+     "p_one_sided": 2.9496394883902035e-07
+    }
+   },
+   "note": "单源标签分层重算（Vernoux-only / Piya-new-only）——批次零假设直接检验"
+  },
+  "depth_conf": {
+   "delta_raw": 0.3072,
+   "delta_resid": 0.2897,
+   "strata": {
+    "cuts": [
+     60.0,
+     78.0
+    ],
+    "strata": {
+     "shallow": {
+      "n_yy": 61,
+      "n_nn": 78,
+      "delta": 0.1236,
+      "p": 0.10642536671055719
+     },
+     "mid": {
+      "n_yy": 35,
+      "n_nn": 108,
+      "delta": 0.7929,
+      "p": 1.004554221448689e-12
+     },
+     "deep": {
+      "n_yy": 31,
+      "n_nn": 104,
+      "delta": -0.09,
+      "p": 0.7767320467725616
+     }
+    }
+   },
+   "resid_block_perm_p": 0.0001
+  },
+  "provenance_full": {
+   "vernoux_only": {
+    "n_yes": 173,
+    "n_no": 377,
+    "delta": 0.2157,
+    "p_one_sided": 2.4169179655650367e-05
+   },
+   "this_study_only": {
+    "n_yes": 212,
+    "n_no": 338,
+    "delta": 0.2689,
+    "p_one_sided": 5.4765402541311265e-08
+   }
+  }
+ },
+ "r8_supplement": {
+  "mid_composition": {
+   "arfs": {
+    "ARF1": 10,
+    "ARF2": 10,
+    "ARF3": 9,
+    "ARF5": 6,
+    "ARF6": 4,
+    "ARF7": 5,
+    "ARF8": 7,
+    "ARF9": 7,
+    "ARF10": 10,
+    "ARF11": 11,
+    "ARF12": 11,
+    "ARF13": 10,
+    "ARF16": 7,
+    "ARF17": 4,
+    "ARF18": 8,
+    "ARF19": 6,
+    "ARF20": 9,
+    "ARF22": 9
+   },
+   "iaas": {
+    "IAA1": 11,
+    "IAA2": 12,
+    "IAA3": 9,
+    "IAA4": 9,
+    "IAA5": 12,
+    "IAA6": 12,
+    "IAA8": 15,
+    "IAA9": 9,
+    "IAA15": 14,
+    "IAA19": 17,
+    "IAA32": 8,
+    "IAA10": 6,
+    "IAA13": 4,
+    "IAA16": 2,
+    "IAA12": 3
+   },
+   "n_pairs": 143,
+   "yy_frac_mid": 0.245,
+   "yy_frac_all": 0.305
+  },
+  "delta_without_mid": {
+   "delta": 0.1436,
+   "p": 0.026162227782895887,
+   "n_yy": 92,
+   "n_nn": 182
+  },
+  "lop_iaa": {
+   "min": 0.2873,
+   "max": 0.3389,
+   "min_protein": [
+    "IAA32",
+    0.2873
+   ],
+   "note": "leave-one-protein-out δ 全矩阵"
+  },
+  "lop_arf": {
+   "min": 0.2709,
+   "max": 0.3264,
+   "min_protein": [
+    "ARF6",
+    0.2709
+   ],
+   "note": "leave-one-protein-out δ 全矩阵"
+  },
+  "lop_mid_iaa": [
+   [
+    "IAA1",
+    0.7944
+   ],
+   [
+    "IAA10",
+    0.7915
+   ],
+   [
+    "IAA12",
+    0.7758
+   ],
+   [
+    "IAA13",
+    0.7703
+   ],
+   [
+    "IAA15",
+    0.7721
+   ],
+   [
+    "IAA16",
+    0.8302
+   ],
+   [
+    "IAA19",
+    0.8068
+   ],
+   [
+    "IAA2",
+    0.7984
+   ],
+   [
+    "IAA3",
+    0.7775
+   ],
+   [
+    "IAA32",
+    0.8092
+   ],
+   [
+    "IAA4",
+    0.7867
+   ],
+   [
+    "IAA5",
+    0.8073
+   ],
+   [
+    "IAA6",
+    0.8021
+   ],
+   [
+    "IAA8",
+    0.7831
+   ],
+   [
+    "IAA9",
+    0.7833
+   ]
+  ]
+ },
+ "r9_supplement": {
+  "depth_strata_block_perm": {
+   "shallow": {
+    "delta": 0.1236,
+    "p_iaa_block_perm": 0.1133
+   },
+   "mid": {
+    "delta": 0.7929,
+    "p_iaa_block_perm": 0.0
+   },
+   "deep": {
+    "delta": -0.09,
+    "p_iaa_block_perm": 0.754
+   }
+  }
  }
 }
