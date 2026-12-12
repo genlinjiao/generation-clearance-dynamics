@@ -470,5 +470,24 @@
     "p_iaa_block_perm": 0.754
    }
   }
+ },
+ "r12_supplement": {
+  "sflc_window_sensitivity": {
+   "C30": {
+    "n": 60,
+    "rho": 0.2831,
+    "p_nominal": 0.02838
+   },
+   "C40": {
+    "n": 60,
+    "rho": 0.3115,
+    "p_nominal": 0.01541
+   },
+   "C50": {
+    "n": 60,
+    "rho": 0.1663,
+    "p_nominal": 0.20407
+   }
+  }
  }
 }
