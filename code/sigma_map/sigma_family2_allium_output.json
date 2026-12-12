@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-12",
+ "test": "族2检256 真盲评第256属 Allium 葱属（LILIACEAE capsule 链科内第4属——蒴果侧纵深；检索表 umbel+spathe autapomorphy 佐证；末块截断 fourth application；判定池61 可判性收窄样本）",
+ "n_blocks": 138,
+ "n_explicit": 138,
+ "n_sample": 30,
+ "species": [
+  "altaicum",
+  "caeruleum",
+  "carolinianum",
+  "chinense",
+  "condensatum",
+  "fasciculatum",
+  "flavidum",
+  "forrestii",
+  "galanthum",
+  "kingdonii",
+  "listera",
+  "macranthum",
+  "mairei",
+  "maximowiczii",
+  "mongolicum",
+  "neriniflorum",
+  "obliquum",
+  "oreoprasum",
+  "petraeum",
+  "prattii",
+  "przewalskianum",
+  "rubens",
+  "sacculiferum",
+  "sikkimense",
+  "splendens",
+  "strictum",
+  "tanguticum",
+  "teretifolium",
+  "trifurcatum",
+  "tubiflorum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear"
+   ],
+   "counts": {
+    "linear": 15,
+    "elliptic": 1
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -11.09,
+   "n": 16
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "判定池单态 capsule（宪章——科共识级默认，检171/175/252 蒴果侧链）",
+   "generic_pred": "capsule 单态宪章（葱属蒴果——科共识级默认全池；判定池零异态即命中）",
+   "calibrated_pred": "capsule 主导 ≥80%（默认全池）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "悬置预期（预检 0%——属级鳞茎草本自征）",
+   "calibrated_pred": "判定实测待定（预检 0%）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1825（2 态 ['elliptic', 'linear']）",
+   "generic_pred": "剧目候选（预检 4 态——≥3 态门槛；3-6 带内；判定按实测）",
+   "calibrated_pred": "3-6 态剧目带内（检65/66 制度化口径）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/2",
+ "calibrated_score": "1/2",
+ "verdict": "真盲评失配（generic 1/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "capsule 单态宪章（葱属蒴果——科共识级默认全池；判定池零异态即命中）",
+   "calibrated": "capsule 主导 ≥80%（默认全池）"
+  },
+  "habit": {
+   "generic": "悬置预期（预检 0%——属级鳞茎草本自征）",
+   "calibrated": "判定实测待定（预检 0%）"
+  },
+  "leaf_shape": {
+   "generic": "剧目候选（预检 4 态——≥3 态门槛；3-6 带内；判定按实测）",
+   "calibrated": "3-6 态剧目带内（检65/66 制度化口径）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 7%<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（株高预检 0%<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}
