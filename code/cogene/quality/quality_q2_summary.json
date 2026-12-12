@@ -1,0 +1,125 @@
+{
+ "n_pairs": 114,
+ "partners": [
+  "AG",
+  "KAN",
+  "LFY",
+  "PHB",
+  "PIN1",
+  "SEP3"
+ ],
+ "A_class_contrast_irrelevant_partner": {
+  "n_yy_only": 6,
+  "n_nn_only": 6,
+  "med_yy_only": 0.3011,
+  "med_nn_only": 0.2621,
+  "p": 0.004329004329004329,
+  "perfect_separation": false
+ },
+ "B_arf_level_correlation": {
+  "n_arf": 19,
+  "spearman": 0.863,
+  "p": 1.9850825040094104e-06
+ },
+ "C_paired_real_vs_irrelevant": {
+  "wilcoxon_p": 0.000125885009765625,
+  "median_diff": -0.0153
+ },
+ "arf_table": {
+  "ARF1": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2558,
+   "irrelevant_partner_med": 0.2603
+  },
+  "ARF10": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.2652,
+   "irrelevant_partner_med": 0.2778
+  },
+  "ARF11": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2631,
+   "irrelevant_partner_med": 0.2991
+  },
+  "ARF12": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2576,
+   "irrelevant_partner_med": 0.2638
+  },
+  "ARF13": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2572,
+   "irrelevant_partner_med": 0.2725
+  },
+  "ARF16": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.244,
+   "irrelevant_partner_med": 0.2497
+  },
+  "ARF17": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2246,
+   "irrelevant_partner_med": 0.2177
+  },
+  "ARF18": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.2592,
+   "irrelevant_partner_med": 0.285
+  },
+  "ARF19": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.2815,
+   "irrelevant_partner_med": 0.3014
+  },
+  "ARF2": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.2511,
+   "irrelevant_partner_med": 0.2734
+  },
+  "ARF20": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.2594,
+   "irrelevant_partner_med": 0.2638
+  },
+  "ARF22": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.2583,
+   "irrelevant_partner_med": 0.2638
+  },
+  "ARF3": {
+   "cls": "NN-only",
+   "y2h_partner_med": 0.2398,
+   "irrelevant_partner_med": 0.2393
+  },
+  "ARF4": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.265,
+   "irrelevant_partner_med": 0.2998
+  },
+  "ARF5": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.2699,
+   "irrelevant_partner_med": 0.3052
+  },
+  "ARF6": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.2924,
+   "irrelevant_partner_med": 0.2963
+  },
+  "ARF7": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.2853,
+   "irrelevant_partner_med": 0.3086
+  },
+  "ARF8": {
+   "cls": "YY-only",
+   "y2h_partner_med": 0.2657,
+   "irrelevant_partner_med": 0.3007
+  },
+  "ARF9": {
+   "cls": "mixed",
+   "y2h_partner_med": 0.252,
+   "irrelevant_partner_med": 0.2772
+  }
+ }
+}

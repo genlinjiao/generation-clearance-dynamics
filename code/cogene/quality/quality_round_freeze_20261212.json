@@ -1,0 +1,66 @@
+{
+  "id": "channel_notes_quality_round_20261212",
+  "created": "2026-12-12",
+  "freeze_note": "本文件在任何 Q2/Q3/Q4 分数计算之前写入并提交。Q1（标签结构审计）使用已存档分数，在本文件之前完成，其结果在 context 中如实记录。",
+  "context_known_before_freeze": {
+    "Q1_label_structure_audit": {
+      "source": "output/cogene_auxarf/y2h_label_structure_audit.json（既有 cogene_auxarf_full_output.json 的再分析，无新分数）",
+      "ARF_identity_alone_predicts_label": 0.965,
+      "IAA_identity_alone_predicts_label": 0.712,
+      "all_YES_ARFs": ["ARF4", "ARF5", "ARF6", "ARF7", "ARF8", "ARF19"],
+      "all_NO_ARFs": ["ARF1", "ARF3", "ARF11", "ARF12", "ARF13", "ARF17"],
+      "mixed_ARFs": ["ARF2", "ARF9", "ARF10", "ARF16", "ARF18", "ARF20", "ARF22"],
+      "ARF_level_allYES_vs_allNO_median_C40": {"n": "6 vs 6", "0.2757_vs_0.2565": "MWU two-sided p = 2.2e-3（6 对 6 的最小可能值，完全分离）"},
+      "within_mixed_ARFs": {"15_YY_vs_145_NN": "median 0.2625 vs 0.2576; one-sided p = 0.35; two-sided p = 0.71; Cliff's δ = 0.06"},
+      "between_ARF_component": "每对分数替换为该 ARF 中位数后 δ = 0.90（总 δ = 0.31）"
+    },
+    "one_pair_timing_probe": "ARF5×IAA1（既有分数对）：MAFFT×2 8.2s，cross_mi_apc 0.07s，窗口列 363×67"
+  },
+  "status_of_new_analyses": "Q2/Q3/Q4 均为标签结构审计之后新增的事后分析（exploratory），冻结只为固定判据先于分数；它们不改变任何既有格子的预注册主检验判据。",
+  "Q2_irrelevant_partner_control": {
+    "question": "全YES ARF 与全NO ARF 之间的 C40 top-20 分数差异，是否依赖 Aux/IAA 伙伴？",
+    "design": "与主管线逐步相同（read_r116 → 共同物种 → 各自 MAFFT → 双方 C40 窗口 → encode → cross_mi_apc → top-20 均值），对全部 19 个 Y2H 面板 ARF × 6 个不与 ARF 互作的伙伴：SEP3、AG（MADS-box）、PHB（HD-ZIP III）、KAN（KANADI）、LFY、PIN1。",
+    "statistics": {
+      "S1": "ARF 级：全YES ARF(6) vs 全NO ARF(6) 的无关伙伴中位分（先对每个 ARF 取 6 伙伴中位），MWU 双侧",
+      "S2": "19 个 ARF 的无关伙伴中位分 与 其 Y2H 伙伴中位分 的 Spearman 相关"
+    },
+    "readings": {
+      "H_partner_independent": "S1 p<0.05 且方向与 Y2H 伙伴下相同 → 分数差异是 ARF 内禀性质，不需要 Aux/IAA 伙伴；Y2H 格不能读作对级共进化",
+      "H_partner_specific": "S1 p≥0.05 且 S2 |ρ|<0.5 → ARF 类差异需要 Aux/IAA 伙伴才出现；与同路共进化相容（但不排除共享系统发育史）"
+    },
+    "honesty": "两种结果都如实报告；双侧；伙伴选择依据为不参与生长素信号通路的家族，未按结果筛选"
+  },
+  "Q3_descriptor_x_Y2H_new_cell": {
+    "question": "表面描述子通道在 Y2H 标签上是否有结构稳健的关联？",
+    "design": "参数与 b6 完全一致（masif_auxarf_test.window_patches：AF v6 单体 C40 窗口、9Å 聚类、11 维描述子、48 蛋白合并 z-score）；431 个 concordant 对（133 YY / 298 NN）；三个聚合变体 Gp_mean（主）、Gp_top3、Gp_min。",
+    "label_structure_note": "由 Q1 已知该标签近似由 ARF 身份决定，因此本格主要检验的是 ARF 间对比，这一点在判读中强制声明。",
+    "primary_test": "Gp_mean，MWU 双侧，全部 431 对；结构尊重：IAA 块（29）与 ARF 块（19）置换各 10000 次",
+    "verdict_rule": {
+      "structurally_robust": "名义双侧 p<0.05 且 IAA 块置换 p<0.05 且 ARF 块置换 p<0.05",
+      "nominal": "仅名义 p<0.05",
+      "negative": "名义 p≥0.05"
+    },
+    "secondary_descriptive": "混合 ARF 内 15 YY vs 145 NN（名义 p，设计上功效不足，永不用作检出判据）；ARF 间成分（ARF 中位 δ）与混合 ARF 内成分",
+    "direction": "双侧（SFLC 下三变体符号不稳定，不做方向预测）"
+  },
+  "Q4_species_pairing_row_permutation_null": {
+    "question": "top-20 分数的 ARF 类差异，是有限样本/极值选择性质（池大小与列边缘分布），还是列间关联特有的？",
+    "design": "全部 431 个 concordant 对：先按主管线重算 C40 top-20（复现检查：合并 δ 须复现 0.3121）；零模型为 M2 相对 M1 的行序置换（打乱物种配对），N_perm=40，seed=20261212；逐对记录 obs、null_mean、null_sd、excess=obs−null_mean、z=(obs−null_mean)/null_sd，以及池大小 C1×C2 与物种数。",
+    "statistics": {
+      "T1": "ARF 级：全YES(6) vs 全NO(6) 的 ARF 中位 excess（MWU 双侧），并对 null_mean 做同样检验",
+      "T2": "全部 431 对：obs、null_mean、excess 三者的 Cliff's δ；excess 的 IAA 块与 ARF 块置换 p",
+      "T3": "混合 ARF 内 15 vs 145 的 excess 对比（描述性）",
+      "T4": "ARF 级：池大小 C1×C2 与 ARF 中位 obs / excess 的 Spearman"
+    },
+    "readings": {
+      "H_extreme_value": "null_mean 自身分离 ARF 类，而 excess 不分离（T1 excess p≥0.05 且 T2 excess 块置换 p≥0.05）→ top-k 差异是有限样本/极值性质",
+      "H_excess": "excess 保留 ARF 类差异且块置换 p<0.05 → 差异是列间关联特有的（耦合或共享系统发育史），不是池大小或边缘分布"
+    },
+    "honesty": "物种配对置换同时破坏真实耦合与共享系统发育史导致的列相关，二者在本检验中不可分离；全窗均值已知为 null，不重复。"
+  },
+  "not_in_this_freeze": {
+    "ipTM_x_Y2H": "成本约 14 CPU 小时，待用户决定",
+    "plmDCA_standard_method_comparison": "待定",
+    "Boltz_multi_seed_expansion": "成本高，待定"
+  }
+}

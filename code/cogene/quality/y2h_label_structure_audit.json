@@ -1,0 +1,141 @@
+{
+ "identity_alone_accuracy": {
+  "ARF": 0.9652,
+  "IAA": 0.7123
+ },
+ "A_ARF_level": {
+  "n_yy_only": 6,
+  "n_nn_only": 6,
+  "med_yy_only": 0.2757,
+  "med_nn_only": 0.2565,
+  "p": 0.0021645021645021645,
+  "medians": {
+   "ARF1": 0.2558,
+   "ARF10": 0.2652,
+   "ARF11": 0.2631,
+   "ARF12": 0.2576,
+   "ARF13": 0.2572,
+   "ARF16": 0.244,
+   "ARF17": 0.2246,
+   "ARF18": 0.2592,
+   "ARF19": 0.2815,
+   "ARF2": 0.2511,
+   "ARF20": 0.2594,
+   "ARF22": 0.2583,
+   "ARF3": 0.2398,
+   "ARF4": 0.265,
+   "ARF5": 0.2699,
+   "ARF6": 0.2924,
+   "ARF7": 0.2853,
+   "ARF8": 0.2657,
+   "ARF9": 0.252
+  }
+ },
+ "B_within_mixed": {
+  "n_yy": 15,
+  "n_nn": 145,
+  "med_yy": 0.2625,
+  "med_nn": 0.2576,
+  "p_one_sided": 0.35286851898618865,
+  "p_two_sided": 0.7057370379723773,
+  "cliffs_delta": 0.0598
+ },
+ "C_all_non_YYonly": {
+  "n_yy": 15,
+  "n_nn": 298,
+  "p_two_sided": 0.4046516912822885,
+  "cliffs_delta": 0.1277
+ },
+ "D_decomposition": {
+  "delta_total": 0.3121,
+  "delta_between_ARF": 0.8996
+ },
+ "E_per_mixed_ARF": {
+  "ARF10": {
+   "n_yy": 3,
+   "n_nn": 23,
+   "med_yy": 0.2715,
+   "med_nn": 0.264,
+   "yy_above_nn_median": 2
+  },
+  "ARF16": {
+   "n_yy": 3,
+   "n_nn": 24,
+   "med_yy": 0.2545,
+   "med_nn": 0.2432,
+   "yy_above_nn_median": 2
+  },
+  "ARF18": {
+   "n_yy": 3,
+   "n_nn": 19,
+   "med_yy": 0.2687,
+   "med_nn": 0.2568,
+   "yy_above_nn_median": 2
+  },
+  "ARF2": {
+   "n_yy": 1,
+   "n_nn": 24,
+   "med_yy": 0.2994,
+   "med_nn": 0.2509,
+   "yy_above_nn_median": 1
+  },
+  "ARF20": {
+   "n_yy": 1,
+   "n_nn": 23,
+   "med_yy": 0.2595,
+   "med_nn": 0.2593,
+   "yy_above_nn_median": 1
+  },
+  "ARF22": {
+   "n_yy": 2,
+   "n_nn": 20,
+   "med_yy": 0.2548,
+   "med_nn": 0.2606,
+   "yy_above_nn_median": 0
+  },
+  "ARF9": {
+   "n_yy": 2,
+   "n_nn": 12,
+   "med_yy": 0.2673,
+   "med_nn": 0.2446,
+   "yy_above_nn_median": 2
+  }
+ },
+ "F_IAA_side": {
+  "YY_only": [],
+  "NN_only": [
+   "IAA6"
+  ],
+  "yy_frac_by_iaa": {
+   "IAA1": 0.31,
+   "IAA10": 0.36,
+   "IAA11": 0.19,
+   "IAA12": 0.25,
+   "IAA13": 0.31,
+   "IAA14": 0.21,
+   "IAA15": 0.36,
+   "IAA16": 0.36,
+   "IAA17": 0.43,
+   "IAA18": 0.31,
+   "IAA19": 0.24,
+   "IAA2": 0.29,
+   "IAA20": 0.29,
+   "IAA26": 0.09,
+   "IAA27": 0.27,
+   "IAA28": 0.31,
+   "IAA29": 0.31,
+   "IAA3": 0.29,
+   "IAA30": 0.27,
+   "IAA31": 0.23,
+   "IAA32": 0.73,
+   "IAA33": 0.43,
+   "IAA34": 0.58,
+   "IAA4": 0.31,
+   "IAA5": 0.46,
+   "IAA6": 0.0,
+   "IAA7": 0.31,
+   "IAA8": 0.28,
+   "IAA9": 0.09
+  }
+ }
+}

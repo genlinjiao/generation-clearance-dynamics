@@ -1,0 +1,90 @@
+{
+ "n_pairs": 431,
+ "n_YY": 133,
+ "n_perm_per_pair": 40,
+ "reproduction": {
+  "spearman_vs_archived": 1.0,
+  "max_abs_diff": 0.0,
+  "delta_pooled": 0.3121
+ },
+ "pair_level": {
+  "obs": {
+   "delta": 0.3121,
+   "IAA_block_p": 0.0001,
+   "ARF_block_p": 0.0004,
+   "med_YY": 0.2727,
+   "med_NN": 0.2553
+  },
+  "null_mean": {
+   "delta": 0.1015,
+   "IAA_block_p": 0.11169,
+   "ARF_block_p": 0.09859,
+   "med_YY": 0.1483,
+   "med_NN": 0.1424
+  },
+  "excess": {
+   "delta": 0.3917,
+   "IAA_block_p": 0.0001,
+   "ARF_block_p": 0.0008,
+   "med_YY": 0.1215,
+   "med_NN": 0.1022
+  },
+  "z": {
+   "delta": 0.1704,
+   "IAA_block_p": 0.0057,
+   "ARF_block_p": 0.0419,
+   "med_YY": 16.688,
+   "med_NN": 14.315
+  }
+ },
+ "ARF_level": {
+  "obs": {
+   "med_yy_only": 0.2757,
+   "med_nn_only": 0.2565,
+   "p": 0.0021645021645021645,
+   "perfect_separation": true
+  },
+  "null_mean": {
+   "med_yy_only": 0.146,
+   "med_nn_only": 0.1419,
+   "p": 0.1993972627538182,
+   "perfect_separation": false
+  },
+  "excess": {
+   "med_yy_only": 0.1194,
+   "med_nn_only": 0.0938,
+   "p": 0.025974025974025976,
+   "perfect_separation": false
+  }
+ },
+ "pool_size": {
+  "n_arf": 19,
+  "spearman_ARFmedian_pool_vs_obs": 0.698,
+  "p_obs": 0.0008846991322268252,
+  "spearman_pool_vs_null_mean": 0.167,
+  "p_null": 0.49507414349981416,
+  "spearman_pool_vs_excess": 0.551,
+  "p_excess": 0.014508498261036222
+ },
+ "within_mixed_ARFs": {
+  "obs": {
+   "n_yy": 15,
+   "n_nn": 145,
+   "med_yy": 0.2625,
+   "med_nn": 0.2576,
+   "p_two_sided": 0.7057370379723773
+  },
+  "excess": {
+   "n_yy": 15,
+   "n_nn": 145,
+   "med_yy": 0.1087,
+   "med_nn": 0.1062,
+   "p_two_sided": 0.8422332908996195
+  }
+ },
+ "excess_distribution": {
+  "frac_positive": 1.0,
+  "median_z": 15.32,
+  "frac_z_gt_2": 1.0
+ }
+}
