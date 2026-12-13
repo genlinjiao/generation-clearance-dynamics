@@ -4,6 +4,13 @@
 复用 masif_mads_test.py 的界面定义与补丁聚类；新增每表面点离散主曲率
 （k=12 近邻局部二次曲面拟合→Hessian 特征值）→ 4 维补丁特征 MWU+BH。
 输出: masif_mads_tier2_output.json
+
+【勘误 2026-12-13】本脚本的曲率读数与 TIER2-NEGATIVE 判定的依据已失效。
+principal_curvature 用 p/|p|（相对坐标原点的方向）代替表面法向: 形状指数只取 ±1,
+结果随结构平移而变(平移后 37–45% 的补丁凸凹号翻转, 曲率幅值与原值相关 0.06–0.11),
+幅值中位 1.3–1.5 /Å 物理不可能。校准过的替代: geom_gap_common.curvature_normals
+(解析面上精确, 平移不变)。依据: output/geom_gap_old_estimator_check.json 与
+output/geom_gap_test1_output.json。本脚本保留只为复现历史输出, 其输出不构成几何测量。
 """
 import json, os, sys
 import numpy as np
@@ -20,7 +27,14 @@ OUT = os.path.join(HERE, 'output', 'masif_mads_tier2_output.json')
 KNN = 12
 
 def principal_curvature(sp, tree):
-    """每表面点离散主曲率（局部二次曲面拟合，切平面坐标系）"""
+    """每表面点离散主曲率（局部二次曲面拟合，切平面坐标系）
+
+    【勘误 2026-12-13，勿作几何测量使用】切平面是用 nvec = sp[j]/|sp[j]| 建的，
+    那是表面点相对坐标原点的方向，不是表面法向。后果：返回的 si 只取 -1 或 +1
+    （abs(si) 恒为 1）；把结构平移 (60, 25, -40) Å 后，37–45% 的补丁凸凹号翻转，
+    cmag 与原值的相关只有 0.06–0.11；cmag 中位 1.3–1.5 /Å，物理上不可能。
+    平移不变的替代：geom_gap_common.curvature_normals（传入表面点与解析法向）。
+    证据：output/geom_gap_old_estimator_check.json。本函数只为复现历史输出而保留。"""
     n = len(sp)
     si_arr = np.zeros(n); cmag_arr = np.zeros(n)
     for j in range(n):

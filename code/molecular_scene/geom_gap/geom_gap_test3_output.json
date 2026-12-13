@@ -1,0 +1,955 @@
+{
+ "freeze": "geom_gap_freeze.json",
+ "test": "test3",
+ "seed": 20261213,
+ "K_main": 64,
+ "K_explore": 32,
+ "n_steps": 120,
+ "calibration": {
+  "PC_easy": {
+   "f_free": 1.0,
+   "p_bound": 0.4,
+   "tau": 0.9,
+   "d_far_A": 32.99,
+   "n_directions": 64,
+   "axial_direction": {
+    "p_max": 0.0,
+    "first_contact_s": null,
+    "cos_to_centroid_axis": 0.98,
+    "clash_free": true,
+    "n_steps_evaluated": 0
+   },
+   "n_directions_clashing_by_more_than_2A": 0,
+   "passed": true
+  },
+  "PC_lock": {
+   "f_free": 0.0312,
+   "p_bound": 0.0,
+   "tau": 0.5,
+   "d_far_A": 33.51,
+   "n_directions": 64,
+   "axial_direction": {
+    "p_max": 2.961,
+    "first_contact_s": 9.77,
+    "cos_to_centroid_axis": 0.98,
+    "clash_free": false,
+    "n_steps_evaluated": 35
+   },
+   "n_directions_clashing_by_more_than_2A": 56,
+   "passed": true
+  },
+  "C1_pass": true
+ },
+ "J3": {
+  "6L5K": {
+   "receptor_chain": "A",
+   "ligand_chain": "B",
+   "n_atoms_rec": 729,
+   "n_atoms_lig": 652,
+   "f_free": 0.2188,
+   "p_bound": 0.832,
+   "tau": 1.332,
+   "d_far_A": 49.99,
+   "n_directions": 64,
+   "axial_direction": {
+    "p_max": 0.616,
+    "first_contact_s": 2.5,
+    "cos_to_centroid_axis": 0.965,
+    "clash_free": true,
+    "n_steps_evaluated": 53
+   },
+   "n_directions_clashing_by_more_than_2A": 3,
+   "class_": "中度限制"
+  },
+  "4OX0": {
+   "receptor_chain": "B",
+   "ligand_chain": "C",
+   "n_atoms_rec": 778,
+   "n_atoms_lig": 741,
+   "f_free": 0.0156,
+   "p_bound": 0.24,
+   "tau": 0.74,
+   "d_far_A": 81.87,
+   "n_directions": 64,
+   "axial_direction": {
+    "p_max": 3.265,
+    "first_contact_s": 20.47,
+    "cos_to_centroid_axis": 0.977,
+    "clash_free": false,
+    "n_steps_evaluated": 117
+   },
+   "n_directions_clashing_by_more_than_2A": 48,
+   "class_": "强限制"
+  },
+  "8CRA": {
+   "receptor_chain": "A",
+   "ligand_chain": "E",
+   "n_atoms_rec": 788,
+   "n_atoms_lig": 787,
+   "f_free": 0.0,
+   "p_bound": 0.562,
+   "tau": 1.062,
+   "d_far_A": 84.06,
+   "n_directions": 64,
+   "axial_direction": {
+    "p_max": 3.31,
+    "first_contact_s": 35.72,
+    "cos_to_centroid_axis": 1.0,
+    "clash_free": false,
+    "n_steps_evaluated": 120
+   },
+   "n_directions_clashing_by_more_than_2A": 55,
+   "class_": "强限制"
+  }
+ },
+ "J4_exploratory": {
+  "6L5K": {
+   "n_poses": 31,
+   "n_tries": 35,
+   "native": {
+    "pose": "native",
+    "f_free": 0.1875,
+    "p_bound": 0.832,
+    "SC_v2": 0.22029131645680522,
+    "buried_points": 974,
+    "contacts": 348
+   },
+   "decoy_means": {
+    "SC_v2": 0.3106,
+    "buried_points": 175.4333,
+    "f_free": 0.4885,
+    "contacts": 26.2667
+   },
+   "native_rank": {
+    "SC_v2": {
+     "native_rank": 25,
+     "n_poses": 31
+    },
+    "buried_points": {
+     "native_rank": 1,
+     "n_poses": 31
+    },
+    "f_free": {
+     "native_rank": 31,
+     "n_poses": 31
+    },
+    "contacts": {
+     "native_rank": 1,
+     "n_poses": 31
+    }
+   },
+   "decoys_with_f_free_ge_native": 30,
+   "decoys_with_SC_ge_native": 24,
+   "decoys_with_buried_ge_native": 0,
+   "poses": [
+    {
+     "pose": "decoy_00",
+     "f_free": 0.5,
+     "p_bound": 0.346,
+     "SC_v2": 0.4033397320742016,
+     "buried_points": 136,
+     "contacts": 14
+    },
+    {
+     "pose": "decoy_01",
+     "f_free": 0.5312,
+     "p_bound": 0.131,
+     "SC_v2": 0.4265205024304056,
+     "buried_points": 199,
+     "contacts": 19
+    },
+    {
+     "pose": "decoy_02",
+     "f_free": 0.5,
+     "p_bound": 0.061,
+     "SC_v2": 0.41950485437552876,
+     "buried_points": 205,
+     "contacts": 24
+    },
+    {
+     "pose": "decoy_03",
+     "f_free": 0.5,
+     "p_bound": 0.234,
+     "SC_v2": 0.08575013899205328,
+     "buried_points": 58,
+     "contacts": 11
+    },
+    {
+     "pose": "decoy_04",
+     "f_free": 0.4688,
+     "p_bound": 0.426,
+     "SC_v2": 0.3732312358284995,
+     "buried_points": 158,
+     "contacts": 29
+    },
+    {
+     "pose": "decoy_05",
+     "f_free": 0.5,
+     "p_bound": 0.316,
+     "SC_v2": 0.302921953650869,
+     "buried_points": 205,
+     "contacts": 25
+    },
+    {
+     "pose": "decoy_06",
+     "f_free": 0.5312,
+     "p_bound": 0.273,
+     "SC_v2": 0.33790996457944567,
+     "buried_points": 141,
+     "contacts": 21
+    },
+    {
+     "pose": "decoy_07",
+     "f_free": 0.4062,
+     "p_bound": 0.158,
+     "SC_v2": 0.3832993657792679,
+     "buried_points": 223,
+     "contacts": 24
+    },
+    {
+     "pose": "decoy_08",
+     "f_free": 0.4688,
+     "p_bound": 0.428,
+     "SC_v2": 0.28672541459243883,
+     "buried_points": 220,
+     "contacts": 29
+    },
+    {
+     "pose": "decoy_09",
+     "f_free": 0.4688,
+     "p_bound": 0.35,
+     "SC_v2": 0.20689083245516943,
+     "buried_points": 172,
+     "contacts": 31
+    },
+    {
+     "pose": "decoy_10",
+     "f_free": 0.5,
+     "p_bound": 0.254,
+     "SC_v2": 0.2780264468844769,
+     "buried_points": 138,
+     "contacts": 20
+    },
+    {
+     "pose": "decoy_11",
+     "f_free": 0.3438,
+     "p_bound": 0.284,
+     "SC_v2": 0.39097067153099363,
+     "buried_points": 325,
+     "contacts": 37
+    },
+    {
+     "pose": "decoy_12",
+     "f_free": 0.5312,
+     "p_bound": 0.124,
+     "SC_v2": 0.32721468113060237,
+     "buried_points": 168,
+     "contacts": 21
+    },
+    {
+     "pose": "decoy_13",
+     "f_free": 0.4062,
+     "p_bound": 0.428,
+     "SC_v2": 0.2847055313061172,
+     "buried_points": 292,
+     "contacts": 34
+    },
+    {
+     "pose": "decoy_14",
+     "f_free": 0.5625,
+     "p_bound": 0.155,
+     "SC_v2": 0.25030737030619377,
+     "buried_points": 87,
+     "contacts": 11
+    },
+    {
+     "pose": "decoy_15",
+     "f_free": 0.375,
+     "p_bound": 0.381,
+     "SC_v2": 0.41447210398143175,
+     "buried_points": 233,
+     "contacts": 38
+    },
+    {
+     "pose": "decoy_16",
+     "f_free": 0.4062,
+     "p_bound": 0.297,
+     "SC_v2": 0.315009811558776,
+     "buried_points": 221,
+     "contacts": 46
+    },
+    {
+     "pose": "decoy_17",
+     "f_free": 0.5625,
+     "p_bound": 0.448,
+     "SC_v2": 0.14620056977562101,
+     "buried_points": 55,
+     "contacts": 10
+    },
+    {
+     "pose": "decoy_18",
+     "f_free": 0.5312,
+     "p_bound": 0.428,
+     "SC_v2": 0.4088611957697872,
+     "buried_points": 154,
+     "contacts": 16
+    },
+    {
+     "pose": "decoy_19",
+     "f_free": 0.5312,
+     "p_bound": 0.344,
+     "SC_v2": 0.4289129516126511,
+     "buried_points": 204,
+     "contacts": 24
+    },
+    {
+     "pose": "decoy_20",
+     "f_free": 0.4375,
+     "p_bound": 0.246,
+     "SC_v2": 0.4464892683345145,
+     "buried_points": 211,
+     "contacts": 18
+    },
+    {
+     "pose": "decoy_21",
+     "f_free": 0.2188,
+     "p_bound": 0.176,
+     "SC_v2": 0.27979308750956744,
+     "buried_points": 289,
+     "contacts": 66
+    },
+    {
+     "pose": "decoy_22",
+     "f_free": 0.5312,
+     "p_bound": 0.124,
+     "SC_v2": 0.2065549579109655,
+     "buried_points": 83,
+     "contacts": 13
+    },
+    {
+     "pose": "decoy_23",
+     "f_free": 0.5312,
+     "p_bound": 0.482,
+     "SC_v2": 0.29340466063454795,
+     "buried_points": 177,
+     "contacts": 19
+    },
+    {
+     "pose": "decoy_24",
+     "f_free": 0.5625,
+     "p_bound": 0.484,
+     "SC_v2": 0.292699908713283,
+     "buried_points": 136,
+     "contacts": 14
+    },
+    {
+     "pose": "decoy_25",
+     "f_free": 0.5938,
+     "p_bound": 0.228,
+     "SC_v2": 0.20502837498517712,
+     "buried_points": 92,
+     "contacts": 13
+    },
+    {
+     "pose": "decoy_26",
+     "f_free": 0.5312,
+     "p_bound": 0.102,
+     "SC_v2": 0.3586717755520258,
+     "buried_points": 162,
+     "contacts": 22
+    },
+    {
+     "pose": "decoy_27",
+     "f_free": 0.5625,
+     "p_bound": 0.468,
+     "SC_v2": 0.27765657067570143,
+     "buried_points": 176,
+     "contacts": 63
+    },
+    {
+     "pose": "decoy_28",
+     "f_free": 0.5625,
+     "p_bound": 0.399,
+     "SC_v2": 0.30473376305756583,
+     "buried_points": 234,
+     "contacts": 41
+    },
+    {
+     "pose": "decoy_29",
+     "f_free": 0.5,
+     "p_bound": 0.469,
+     "SC_v2": 0.18085135274021175,
+     "buried_points": 109,
+     "contacts": 35
+    }
+   ],
+   "seconds": 24.9
+  },
+  "4OX0": {
+   "n_poses": 31,
+   "n_tries": 62,
+   "native": {
+    "pose": "native",
+    "f_free": 0.0,
+    "p_bound": 0.24,
+    "SC_v2": 0.25984614615255275,
+    "buried_points": 1419,
+    "contacts": 425
+   },
+   "decoy_means": {
+    "SC_v2": 0.3087,
+    "buried_points": 188.6,
+    "f_free": 0.4292,
+    "contacts": 26.3
+   },
+   "native_rank": {
+    "SC_v2": {
+     "native_rank": 25,
+     "n_poses": 31
+    },
+    "buried_points": {
+     "native_rank": 1,
+     "n_poses": 31
+    },
+    "f_free": {
+     "native_rank": 31,
+     "n_poses": 31
+    },
+    "contacts": {
+     "native_rank": 1,
+     "n_poses": 31
+    }
+   },
+   "decoys_with_f_free_ge_native": 30,
+   "decoys_with_SC_ge_native": 24,
+   "decoys_with_buried_ge_native": 0,
+   "poses": [
+    {
+     "pose": "decoy_00",
+     "f_free": 0.4375,
+     "p_bound": 0.466,
+     "SC_v2": 0.27866876208515046,
+     "buried_points": 148,
+     "contacts": 13
+    },
+    {
+     "pose": "decoy_01",
+     "f_free": 0.5312,
+     "p_bound": 0.0,
+     "SC_v2": 0.4687263910134774,
+     "buried_points": 277,
+     "contacts": 20
+    },
+    {
+     "pose": "decoy_02",
+     "f_free": 0.4375,
+     "p_bound": 0.203,
+     "SC_v2": 0.1617762452397442,
+     "buried_points": 148,
+     "contacts": 30
+    },
+    {
+     "pose": "decoy_03",
+     "f_free": 0.4375,
+     "p_bound": 0.303,
+     "SC_v2": 0.29755250933427096,
+     "buried_points": 173,
+     "contacts": 45
+    },
+    {
+     "pose": "decoy_04",
+     "f_free": 0.4688,
+     "p_bound": 0.175,
+     "SC_v2": 0.2825334494545353,
+     "buried_points": 126,
+     "contacts": 12
+    },
+    {
+     "pose": "decoy_05",
+     "f_free": 0.3438,
+     "p_bound": 0.378,
+     "SC_v2": 0.31000881286429083,
+     "buried_points": 224,
+     "contacts": 22
+    },
+    {
+     "pose": "decoy_06",
+     "f_free": 0.4375,
+     "p_bound": 0.171,
+     "SC_v2": 0.40394014779843457,
+     "buried_points": 159,
+     "contacts": 45
+    },
+    {
+     "pose": "decoy_07",
+     "f_free": 0.375,
+     "p_bound": 0.298,
+     "SC_v2": 0.3438281717931149,
+     "buried_points": 297,
+     "contacts": 54
+    },
+    {
+     "pose": "decoy_08",
+     "f_free": 0.4062,
+     "p_bound": 0.0,
+     "SC_v2": 0.41895992813038185,
+     "buried_points": 179,
+     "contacts": 22
+    },
+    {
+     "pose": "decoy_09",
+     "f_free": 0.4688,
+     "p_bound": 0.419,
+     "SC_v2": 0.12549824647210486,
+     "buried_points": 77,
+     "contacts": 14
+    },
+    {
+     "pose": "decoy_10",
+     "f_free": 0.4688,
+     "p_bound": 0.218,
+     "SC_v2": 0.3709456084679842,
+     "buried_points": 114,
+     "contacts": 11
+    },
+    {
+     "pose": "decoy_11",
+     "f_free": 0.3438,
+     "p_bound": 0.181,
+     "SC_v2": 0.42604634515583617,
+     "buried_points": 380,
+     "contacts": 45
+    },
+    {
+     "pose": "decoy_12",
+     "f_free": 0.3125,
+     "p_bound": 0.271,
+     "SC_v2": 0.2994358234692581,
+     "buried_points": 242,
+     "contacts": 39
+    },
+    {
+     "pose": "decoy_13",
+     "f_free": 0.4688,
+     "p_bound": 0.498,
+     "SC_v2": 0.2059182345256878,
+     "buried_points": 94,
+     "contacts": 11
+    },
+    {
+     "pose": "decoy_14",
+     "f_free": 0.4375,
+     "p_bound": 0.44,
+     "SC_v2": 0.2924381314317246,
+     "buried_points": 162,
+     "contacts": 28
+    },
+    {
+     "pose": "decoy_15",
+     "f_free": 0.5,
+     "p_bound": 0.381,
+     "SC_v2": 0.2949152235708212,
+     "buried_points": 115,
+     "contacts": 13
+    },
+    {
+     "pose": "decoy_16",
+     "f_free": 0.3438,
+     "p_bound": 0.283,
+     "SC_v2": 0.29200283010477224,
+     "buried_points": 204,
+     "contacts": 28
+    },
+    {
+     "pose": "decoy_17",
+     "f_free": 0.5,
+     "p_bound": 0.393,
+     "SC_v2": 0.33570274042295306,
+     "buried_points": 234,
+     "contacts": 30
+    },
+    {
+     "pose": "decoy_18",
+     "f_free": 0.25,
+     "p_bound": 0.399,
+     "SC_v2": 0.294967173976041,
+     "buried_points": 355,
+     "contacts": 69
+    },
+    {
+     "pose": "decoy_19",
+     "f_free": 0.4688,
+     "p_bound": 0.492,
+     "SC_v2": 0.15891116093519603,
+     "buried_points": 148,
+     "contacts": 23
+    },
+    {
+     "pose": "decoy_20",
+     "f_free": 0.4688,
+     "p_bound": 0.424,
+     "SC_v2": 0.45260667720741005,
+     "buried_points": 168,
+     "contacts": 19
+    },
+    {
+     "pose": "decoy_21",
+     "f_free": 0.5312,
+     "p_bound": 0.272,
+     "SC_v2": 0.266664736941558,
+     "buried_points": 124,
+     "contacts": 14
+    },
+    {
+     "pose": "decoy_22",
+     "f_free": 0.5312,
+     "p_bound": 0.29,
+     "SC_v2": 0.1752984601601233,
+     "buried_points": 83,
+     "contacts": 15
+    },
+    {
+     "pose": "decoy_23",
+     "f_free": 0.3438,
+     "p_bound": 0.32,
+     "SC_v2": 0.33194987712475127,
+     "buried_points": 165,
+     "contacts": 20
+    },
+    {
+     "pose": "decoy_24",
+     "f_free": 0.4062,
+     "p_bound": 0.401,
+     "SC_v2": 0.3814753257077848,
+     "buried_points": 263,
+     "contacts": 33
+    },
+    {
+     "pose": "decoy_25",
+     "f_free": 0.5938,
+     "p_bound": 0.258,
+     "SC_v2": 0.17745109114332575,
+     "buried_points": 135,
+     "contacts": 14
+    },
+    {
+     "pose": "decoy_26",
+     "f_free": 0.3438,
+     "p_bound": 0.165,
+     "SC_v2": 0.28118768649085585,
+     "buried_points": 173,
+     "contacts": 21
+    },
+    {
+     "pose": "decoy_27",
+     "f_free": 0.375,
+     "p_bound": 0.239,
+     "SC_v2": 0.38793828118089935,
+     "buried_points": 255,
+     "contacts": 33
+    },
+    {
+     "pose": "decoy_28",
+     "f_free": 0.375,
+     "p_bound": 0.339,
+     "SC_v2": 0.40440578063995614,
+     "buried_points": 277,
+     "contacts": 25
+    },
+    {
+     "pose": "decoy_29",
+     "f_free": 0.4688,
+     "p_bound": 0.237,
+     "SC_v2": 0.3394440852629824,
+     "buried_points": 159,
+     "contacts": 21
+    }
+   ],
+   "seconds": 53.2
+  },
+  "8CRA": {
+   "n_poses": 31,
+   "n_tries": 169,
+   "native": {
+    "pose": "native",
+    "f_free": 0.0,
+    "p_bound": 0.562,
+    "SC_v2": 0.24914739346900933,
+    "buried_points": 2960,
+    "contacts": 947
+   },
+   "decoy_means": {
+    "SC_v2": 0.3086,
+    "buried_points": 244.5333,
+    "f_free": 0.2948,
+    "contacts": 34.7667
+   },
+   "native_rank": {
+    "SC_v2": {
+     "native_rank": 26,
+     "n_poses": 31
+    },
+    "buried_points": {
+     "native_rank": 1,
+     "n_poses": 31
+    },
+    "f_free": {
+     "native_rank": 31,
+     "n_poses": 31
+    },
+    "contacts": {
+     "native_rank": 1,
+     "n_poses": 31
+    }
+   },
+   "decoys_with_f_free_ge_native": 30,
+   "decoys_with_SC_ge_native": 25,
+   "decoys_with_buried_ge_native": 0,
+   "poses": [
+    {
+     "pose": "decoy_00",
+     "f_free": 0.4062,
+     "p_bound": 0.354,
+     "SC_v2": 0.26882573225943174,
+     "buried_points": 284,
+     "contacts": 36
+    },
+    {
+     "pose": "decoy_01",
+     "f_free": 0.2812,
+     "p_bound": 0.273,
+     "SC_v2": 0.2505438279245397,
+     "buried_points": 218,
+     "contacts": 39
+    },
+    {
+     "pose": "decoy_02",
+     "f_free": 0.3438,
+     "p_bound": 0.091,
+     "SC_v2": 0.3923128256570968,
+     "buried_points": 214,
+     "contacts": 43
+    },
+    {
+     "pose": "decoy_03",
+     "f_free": 0.375,
+     "p_bound": 0.118,
+     "SC_v2": 0.2433710020914692,
+     "buried_points": 136,
+     "contacts": 17
+    },
+    {
+     "pose": "decoy_04",
+     "f_free": 0.2812,
+     "p_bound": 0.2,
+     "SC_v2": 0.2707978881626806,
+     "buried_points": 233,
+     "contacts": 24
+    },
+    {
+     "pose": "decoy_05",
+     "f_free": 0.3438,
+     "p_bound": 0.391,
+     "SC_v2": 0.33763001205879517,
+     "buried_points": 111,
+     "contacts": 21
+    },
+    {
+     "pose": "decoy_06",
+     "f_free": 0.1875,
+     "p_bound": 0.493,
+     "SC_v2": 0.41713950496019636,
+     "buried_points": 363,
+     "contacts": 31
+    },
+    {
+     "pose": "decoy_07",
+     "f_free": 0.25,
+     "p_bound": 0.388,
+     "SC_v2": 0.311663789961033,
+     "buried_points": 198,
+     "contacts": 46
+    },
+    {
+     "pose": "decoy_08",
+     "f_free": 0.3438,
+     "p_bound": 0.429,
+     "SC_v2": 0.17390423560467744,
+     "buried_points": 327,
+     "contacts": 62
+    },
+    {
+     "pose": "decoy_09",
+     "f_free": 0.2812,
+     "p_bound": 0.403,
+     "SC_v2": 0.3385028469542259,
+     "buried_points": 243,
+     "contacts": 34
+    },
+    {
+     "pose": "decoy_10",
+     "f_free": 0.2812,
+     "p_bound": 0.41,
+     "SC_v2": 0.2534347760508766,
+     "buried_points": 207,
+     "contacts": 33
+    },
+    {
+     "pose": "decoy_11",
+     "f_free": 0.2812,
+     "p_bound": 0.341,
+     "SC_v2": 0.3252770692285283,
+     "buried_points": 343,
+     "contacts": 48
+    },
+    {
+     "pose": "decoy_12",
+     "f_free": 0.3125,
+     "p_bound": 0.438,
+     "SC_v2": 0.32101736608318887,
+     "buried_points": 283,
+     "contacts": 43
+    },
+    {
+     "pose": "decoy_13",
+     "f_free": 0.2188,
+     "p_bound": 0.184,
+     "SC_v2": 0.3313975258055881,
+     "buried_points": 310,
+     "contacts": 39
+    },
+    {
+     "pose": "decoy_14",
+     "f_free": 0.375,
+     "p_bound": 0.308,
+     "SC_v2": 0.349043676170668,
+     "buried_points": 167,
+     "contacts": 24
+    },
+    {
+     "pose": "decoy_15",
+     "f_free": 0.3438,
+     "p_bound": 0.184,
+     "SC_v2": 0.4220353777850545,
+     "buried_points": 141,
+     "contacts": 15
+    },
+    {
+     "pose": "decoy_16",
+     "f_free": 0.25,
+     "p_bound": 0.367,
+     "SC_v2": 0.33522271051458097,
+     "buried_points": 181,
+     "contacts": 19
+    },
+    {
+     "pose": "decoy_17",
+     "f_free": 0.2188,
+     "p_bound": 0.341,
+     "SC_v2": 0.3616935620458449,
+     "buried_points": 320,
+     "contacts": 31
+    },
+    {
+     "pose": "decoy_18",
+     "f_free": 0.1875,
+     "p_bound": 0.31,
+     "SC_v2": 0.363748659567219,
+     "buried_points": 262,
+     "contacts": 41
+    },
+    {
+     "pose": "decoy_19",
+     "f_free": 0.25,
+     "p_bound": 0.384,
+     "SC_v2": 0.37134745268308667,
+     "buried_points": 247,
+     "contacts": 34
+    },
+    {
+     "pose": "decoy_20",
+     "f_free": 0.2812,
+     "p_bound": 0.216,
+     "SC_v2": 0.2772456608211942,
+     "buried_points": 232,
+     "contacts": 28
+    },
+    {
+     "pose": "decoy_21",
+     "f_free": 0.3438,
+     "p_bound": 0.273,
+     "SC_v2": 0.4105779668508121,
+     "buried_points": 210,
+     "contacts": 16
+    },
+    {
+     "pose": "decoy_22",
+     "f_free": 0.3125,
+     "p_bound": 0.484,
+     "SC_v2": 0.2772588107600523,
+     "buried_points": 260,
+     "contacts": 40
+    },
+    {
+     "pose": "decoy_23",
+     "f_free": 0.4062,
+     "p_bound": 0.413,
+     "SC_v2": 0.17842260004468213,
+     "buried_points": 64,
+     "contacts": 10
+    },
+    {
+     "pose": "decoy_24",
+     "f_free": 0.3438,
+     "p_bound": 0.292,
+     "SC_v2": 0.14877907946284266,
+     "buried_points": 128,
+     "contacts": 22
+    },
+    {
+     "pose": "decoy_25",
+     "f_free": 0.375,
+     "p_bound": 0.458,
+     "SC_v2": 0.3049997629204063,
+     "buried_points": 270,
+     "contacts": 36
+    },
+    {
+     "pose": "decoy_26",
+     "f_free": 0.1562,
+     "p_bound": 0.12,
+     "SC_v2": 0.4181751838881359,
+     "buried_points": 380,
+     "contacts": 31
+    },
+    {
+     "pose": "decoy_27",
+     "f_free": 0.1875,
+     "p_bound": 0.493,
+     "SC_v2": 0.24962292588458485,
+     "buried_points": 499,
+     "contacts": 91
+    },
+    {
+     "pose": "decoy_28",
+     "f_free": 0.3438,
+     "p_bound": 0.387,
+     "SC_v2": 0.2397159729713379,
+     "buried_points": 205,
+     "contacts": 34
+    },
+    {
+     "pose": "decoy_29",
+     "f_free": 0.2812,
+     "p_bound": 0.086,
+     "SC_v2": 0.3145166963102416,
+     "buried_points": 300,
+     "contacts": 55
+    }
+   ],
+   "seconds": 69.6
+  }
+ },
+ "verdict": "kinematics-is-a-candidate",
+ "seconds": 163.2
+}

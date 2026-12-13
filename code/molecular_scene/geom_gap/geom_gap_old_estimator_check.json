@@ -1,0 +1,58 @@
+{
+ "label": "事后诊断(未冻结): 旧曲率估计器的平移不变性检查",
+ "shift_A": [
+  60,
+  25,
+  -40
+ ],
+ "per_gene": {
+  "ARF1": {
+   "n_patches": 157,
+   "old_si_mean": {
+    "pearson_orig_vs_translated": 0.363,
+    "mean_abs_change": 0.275,
+    "frac_patches_sign_flipped": 0.389
+   },
+   "old_curv_mag_mean": {
+    "pearson_orig_vs_translated": 0.058,
+    "mean_abs_change": 1.39
+   },
+   "new_H_mean": {
+    "pearson_orig_vs_translated": 1.0,
+    "max_abs_change": 6.938893903907228e-17
+   }
+  },
+  "ARF17": {
+   "n_patches": 164,
+   "old_si_mean": {
+    "pearson_orig_vs_translated": 0.236,
+    "mean_abs_change": 0.303,
+    "frac_patches_sign_flipped": 0.451
+   },
+   "old_curv_mag_mean": {
+    "pearson_orig_vs_translated": 0.111,
+    "mean_abs_change": 1.38
+   },
+   "new_H_mean": {
+    "pearson_orig_vs_translated": 1.0,
+    "max_abs_change": 1.1102230246251565e-16
+   }
+  },
+  "IAA17": {
+   "n_patches": 38,
+   "old_si_mean": {
+    "pearson_orig_vs_translated": 0.153,
+    "mean_abs_change": 0.265,
+    "frac_patches_sign_flipped": 0.368
+   },
+   "old_curv_mag_mean": {
+    "pearson_orig_vs_translated": 0.068,
+    "mean_abs_change": 1.256
+   },
+   "new_H_mean": {
+    "pearson_orig_vs_translated": 1.0,
+    "max_abs_change": 4.163336342344337e-17
+   }
+  }
+ }
+}

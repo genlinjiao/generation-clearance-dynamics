@@ -1,4 +1,22 @@
 {
+ "correction_20261213": {
+  "status": "曲率相关读数撤回",
+  "withdrawn": [
+   "per_dim 中的 si_mean / abs_si_mean / curv_mag_mean / frac_flat 四维",
+   "merged 中 rho_15dim 与 rho_11dim 的对比（曲率增益）",
+   "verdict.J1_carriers 里的 si_mean",
+   "verdict.J2_curvature_gain"
+  ],
+  "reason": "曲率数值来自 masif_mads_tier2.principal_curvature，该估计器用 p/|p|（相对坐标原点的方向）代替表面法向：形状指数只取 ±1；结构平移 (60, 25, -40) Å 后 37–45% 的补丁凸凹号翻转，曲率幅值与原值相关仅 0.06–0.11（校准过的估计器为 1.000000）；幅值中位 1.3–1.5 /Å，物理上不可能",
+  "corrected": "换成校准过的估计器（球面、平面、圆柱上精确，平移不变）后：15 维合并 rho=-0.360，低于 11 维 -0.435；新曲率各维 |rho| 均不超过 0.08",
+  "still_valid": "11 维读数（rho_11dim=-0.4346）与非曲率维度的数值按原样保留；其解读的后续修订见 docs/channel_codetermination_notes/",
+  "evidence": [
+   "scene_mathematics/extended/molecular_scene/output/geom_gap_old_estimator_check.json",
+   "scene_mathematics/extended/molecular_scene/output/geom_gap_test1_output.json",
+   "scene_mathematics/extended/molecular_scene/geom_gap_freeze.json",
+   "提交 29bfd371a9f"
+  ]
+ },
  "freeze": "b6b_multidim_freeze.json",
  "n": 60,
  "per_dim": {

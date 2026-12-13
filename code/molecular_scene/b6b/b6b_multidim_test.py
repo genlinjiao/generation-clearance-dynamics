@@ -2,7 +2,13 @@
 """b6b_multidim_test.py — 结构通道多维化升级（冻结 b6b_multidim_freeze.json 字面执行）。
 
 15 维 = 11 base（b6）+ 4 曲率（Tier2 principal_curvature）。
-J1 逐维承载分解 / J2 曲率增益 / J3 方向一致性。"""
+J1 逐维承载分解 / J2 曲率增益 / J3 方向一致性。
+
+【勘误 2026-12-13】4 个曲率维度来自未校准的估计器 masif_mads_tier2.principal_curvature
+(见该函数说明)。"曲率增益"与 si_mean 承载维已撤回: 换成校准过的估计器后 15 维合并
+rho=-0.360, 低于 11 维 -0.435; 新曲率各维 |rho| 不超过 0.08。依据:
+output/geom_gap_test1_output.json 与 output/geom_gap_old_estimator_check.json。
+本脚本保留只为复现历史输出; 11 维读数不受此勘误影响。"""
 import json, os, sys, importlib.util
 import numpy as np
 from scipy import stats as sps

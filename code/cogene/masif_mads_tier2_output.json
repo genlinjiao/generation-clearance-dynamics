@@ -1,4 +1,16 @@
 {
+ "correction_20261213": {
+  "status": "TIER2-NEGATIVE 判定的依据失效（不是被推翻）",
+  "reason": "曲率数值来自 masif_mads_tier2.principal_curvature，该估计器用 p/|p|（相对坐标原点的方向）代替表面法向：形状指数只取 ±1；结构平移 (60, 25, -40) Å 后 37–45% 的补丁凸凹号翻转，曲率幅值与原值相关仅 0.06–0.11（校准过的估计器为 1.000000）；幅值中位 1.3–1.5 /Å，物理上不可能",
+  "corrected": "校准过的估计器重检（geom_gap_test1_output.json 的 interface 节）：界面补丁一致地更凹或更平，只在 8CRA 显著（补丁级区分度 0.63@6 Å；0.72@9 Å 属支持性读数），4OX0 不显著（0.55–0.63），6L5K 界面补丁仅 3 个无法检验；预登记判据未达，判定 negative-stands。准确读法是『有弱而方向一致的界面指纹，未达预登记阈值』，不是『无指纹』",
+  "note": "structures 的键名 SEP3（4OX0）与 AG（8CRA）只是主要分子名：4OX0 是 SEP3 四聚体，8CRA 是 AG（A–D）加 SEP3（E–H）的复合物",
+  "evidence": [
+   "scene_mathematics/extended/molecular_scene/output/geom_gap_old_estimator_check.json",
+   "scene_mathematics/extended/molecular_scene/output/geom_gap_test1_output.json",
+   "scene_mathematics/extended/molecular_scene/geom_gap_freeze.json",
+   "提交 29bfd371a9f"
+  ]
+ },
  "date": "2026-12-09",
  "freeze": "masif_mads_freeze_tier2.json",
  "verdict": "TIER2-NEGATIVE",
