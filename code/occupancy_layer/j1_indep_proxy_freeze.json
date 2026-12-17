@@ -1,0 +1,40 @@
+{
+ "name": "占位层 J1 独立亲和力口径复核（PRODORIC 权重矩阵 + TF-RISet PWM + BLI 实测 Kd）",
+ "date": "2026-12-17",
+ "frozen_before": "脚本 j1_indep_proxy.py 运行之前写入本文件。",
+ "honesty_note": "本冻结写于主结果（j1_strict_confirm_result.json）与对 PRODORIC 权重矩阵的一轮探索性查看之后（已看到 PRODORIC 6 个 TF 上 T1 约为 +0.77 的初步读数、以及 BLI Kd 只覆盖 5 个体外 TF）。不是盲预注册；写明口径只是为了把做法固定下来。",
+ "question": "把亲和力代理从 Galagan WM 换成独立来源（PRODORIC 权重矩阵、TF-RISet PWM、BLI 实测 Kd）后，冻结的严格面板上 T1（占位率 × ln 浓度，预期正）与 T2（占位位点中位亲和力 × ln 浓度，预期负）是否仍成立。",
+ "panel_source": "j1_strict_confirm_result.json 的 panel（8 个 TF: agaR, gadW, galR, galS, lexA, marA, mraZ, pdhR）。不因新代理重选面板；代理只覆盖子集时，在覆盖子集上检验。",
+ "proxies": {
+  "A_PRODORIC": {
+   "source": "PRODORIC API https://www.prodoric.de/api/matrix 的 Escherichia coli 矩阵快照（prodoric_matrix_list_20261217.json，109 个大肠杆菌矩阵）。严格面板覆盖 6/8：gadW (mx392), galR (mx129), galS (mx130), lexA (mx140), marA (mx165), pdhR (mx157)；缺 agaR 与 mraZ。",
+   "scoring": "与 j1_lally_galagan 完全同口径：wm 形状 (4, L) 按 A,C,G,T 取 PRODORIC pwm 数组；smax = sum_pos max_base；全基因组 fwd 与 revcomp 取较大；matches = score >= 0.65*smax；s01 = min(1, best/smax)；occupied = match 落在 Lally native 峰中心 ±200 bp 内；unoccupied = 既不在峰窗口内也不在 TF-RISet 策展位点 ±100 bp 内。",
+   "gate_note": "面板由 Galagan gate 冻结，不因 PRODORIC 的位点内区分度重新选 TF；PRODORIC 的 gate 只作诊断报告。"
+  },
+  "B_TFRISET_PWM": {
+   "source": "j1_lally_same_study_result.json 的 per_tf（TF-RISet 策展位点建 PWM，MIN_SITES=10、模态长度；严格面板覆盖 7/8：agaR, gadW, galR, galS, lexA, marA, pdhR；缺 mraZ）。直接引用该次冻结口径（阈值 0.65×smax、峰 ±200 bp）。",
+   "note": "不是新算，仅把 1a 的 per_tf 数值限制到严格面板子集上做检验。"
+  },
+  "C_BLI_Kd": {
+   "source": "Lally 2025 补充数据 10（MOESM10，71 条 BLI 解离常数）与补充数据 9（MOESM9，oligo 序列）；EC Ref oligo 经 continuous_dose_test.reference_sites 映射基因组 = 17 个位点 / 5 个体外 TF（AllR 6, GlnG 2, Nac 3, PdhR 3, UlaR 3）。严格面板内仅 pdhR（3 个位点）；UlaR 在 Lally 51 体内面板内但不在严格面板。",
+   "use": "不足做跨 TF 的 T2；只作位点级描述：Kd 值 vs 体内 native 峰是否覆盖（site center 与最近峰中心距离 <=200 bp）以及两个 PWM 打分。"
+  }
+ },
+ "tests_frozen": {
+  "T1": "Spearman(ln(conc_integrated), occupancy_rate) > 0，双侧 p < 0.05 判 PASS（同时报告单侧）。",
+  "T2": "Spearman(ln(conc_integrated), median_aff_occupied) < 0，双侧 p < 0.05 判 PASS（n >= 3 才评）。",
+  "T3": "池化 AUROC delta（affinity vs affinity+ln(conc)/10）>= +0.05（辅助）。",
+  "verdict_rule": "T1 方向一致（rho > 0）为方向复现；p<0.05 才算独立代理确认。T2 以方向与显著性并报，不单独宣布。",
+  "alpha": 0.05, "multiple_comparison": "无多重校正（3 个代理各有自己的面板与样本量；主看方向是否一致）。"
+ },
+ "secondary_frozen": {
+  "proxy_consistency": "同一 6 个 TF（gadW galR galS lexA marA pdhR）上 Galagan WM 与 PRODORIC 的 per-TF 占位率、gate、median 亲和力的秩相关（描述性）。",
+  "gate_comparison": "两个代理在 6 TF 上的位点内区分度 gate 是否同向。"
+ },
+ "what_would_be_negative": [
+  "独立代理上 T1 rho <= 0 或明显低于 Galagan 值",
+  "T2 在不同代理间方向翻转（说明 T2 不稳健）",
+  "BLI Kd 与体内占位无任何方向对应（仅 3 位点，描述性）"
+ ],
+ "outputs": ["j1_indep_proxy_result.json"]
+}

@@ -1,0 +1,419 @@
+{
+ "probe": "占位层 J1 独立亲和力口径复核（PRODORIC 矩阵 / TF-RISet PWM / BLI Kd）",
+ "date": "2026-12-17",
+ "freeze_file": "j1_indep_proxy_freeze.json",
+ "freeze_md5": "34190676638c7bfb416a5712df065fc8",
+ "honesty_note": "本冻结写于主结果（j1_strict_confirm_result.json）与对 PRODORIC 权重矩阵的一轮探索性查看之后（已看到 PRODORIC 6 个 TF 上 T1 约为 +0.77 的初步读数、以及 BLI Kd 只覆盖 5 个体外 TF）。不是盲预注册；写明口径只是为了把做法固定下来。",
+ "frozen_panel": [
+  "agaR",
+  "gadW",
+  "galR",
+  "galS",
+  "lexA",
+  "marA",
+  "mraZ",
+  "pdhR"
+ ],
+ "A_PRODORIC": {
+  "covered": [
+   "gadW",
+   "galR",
+   "galS",
+   "lexA",
+   "marA",
+   "pdhR"
+  ],
+  "n_covered": 6,
+  "missing": [
+   "agaR",
+   "mraZ"
+  ],
+  "per_tf": {
+   "agaR": {
+    "available": false
+   },
+   "gadW": {
+    "available": true,
+    "mx": 392,
+    "motif_len": 18,
+    "consensus": "wymkGwTTwyGwTAyTww",
+    "n_matches": 27086,
+    "gate_auroc_within": 0.574,
+    "conc_integrated": 10.1,
+    "n_occupied": 30,
+    "occupancy_rate": 0.001108,
+    "unoccupied_n": 27026,
+    "median_aff_occupied": 0.686,
+    "auroc_occ_vs_unocc_affinity": 0.583
+   },
+   "galR": {
+    "available": true,
+    "mx": 129,
+    "motif_len": 16,
+    "consensus": "htgTAAvCGhTThCah",
+    "n_matches": 35252,
+    "gate_auroc_within": 0.591,
+    "conc_integrated": 2.15,
+    "n_occupied": 28,
+    "occupancy_rate": 0.000794,
+    "unoccupied_n": 35208,
+    "median_aff_occupied": 0.687,
+    "auroc_occ_vs_unocc_affinity": 0.558
+   },
+   "galS": {
+    "available": true,
+    "mx": 130,
+    "motif_len": 12,
+    "consensus": "bkghAaCgvTTt",
+    "n_matches": 177333,
+    "gate_auroc_within": 0.584,
+    "conc_integrated": 1.2,
+    "n_occupied": 50,
+    "occupancy_rate": 0.000282,
+    "unoccupied_n": 177207,
+    "median_aff_occupied": 0.695,
+    "auroc_occ_vs_unocc_affinity": 0.534
+   },
+   "lexA": {
+    "available": true,
+    "mx": 140,
+    "motif_len": 16,
+    "consensus": "cTGtatatahathcag",
+    "n_matches": 39901,
+    "gate_auroc_within": 0.69,
+    "conc_integrated": 91.6,
+    "n_occupied": 40,
+    "occupancy_rate": 0.001002,
+    "unoccupied_n": 39787,
+    "median_aff_occupied": 0.72,
+    "auroc_occ_vs_unocc_affinity": 0.691
+   },
+   "marA": {
+    "available": true,
+    "mx": 165,
+    "motif_len": 20,
+    "consensus": "atngcacnnnntgnnaannn",
+    "n_matches": 229719,
+    "gate_auroc_within": 0.544,
+    "conc_integrated": 8.84,
+    "n_occupied": 171,
+    "occupancy_rate": 0.000744,
+    "unoccupied_n": 229137,
+    "median_aff_occupied": 0.693,
+    "auroc_occ_vs_unocc_affinity": 0.525
+   },
+   "mraZ": {
+    "available": false
+   },
+   "pdhR": {
+    "available": true,
+    "mx": 157,
+    "motif_len": 17,
+    "consensus": "dAyyGGyhwGACmAdyT",
+    "n_matches": 31797,
+    "gate_auroc_within": 0.697,
+    "conc_integrated": 23.5,
+    "n_occupied": 712,
+    "occupancy_rate": 0.022392,
+    "unoccupied_n": 31074,
+    "median_aff_occupied": 0.696,
+    "auroc_occ_vs_unocc_affinity": 0.593
+   }
+  },
+  "tests": {
+   "n": 6,
+   "T1_rho": 0.771,
+   "T1_p": 0.07239650145772594,
+   "T2_rho": 0.486,
+   "T2_p": 0.3287230320699709,
+   "n_T2": 6
+  },
+  "tests_galagan_same_subset": {
+   "n": 6,
+   "T1_rho": 0.829,
+   "T1_p": 0.04156268221574334,
+   "T2_rho": -0.6,
+   "T2_p": 0.28475697986529375,
+   "n_T2": 5
+  },
+  "T3_pooled": {
+   "auroc_affinity": 0.5269,
+   "auroc_affinity_plus_conc": 0.795,
+   "delta": 0.268,
+   "n_pos": 1031,
+   "n_neg": 539439
+  },
+  "proxy_comparison_shared6": {
+   "shared_tfs": [
+    "gadW",
+    "galR",
+    "galS",
+    "lexA",
+    "marA",
+    "pdhR"
+   ],
+   "occupancy_rate_rank_corr_Galagan_vs_PRODORIC": {
+    "n": 6,
+    "rho": 0.714,
+    "p": 0.1107871720116617
+   },
+   "gate_rank_corr_Galagan_vs_PRODORIC": {
+    "n": 6,
+    "rho": 0.486,
+    "p": 0.3287230320699709
+   },
+   "median_aff_rank_corr_Galagan_vs_PRODORIC": {
+    "n": 5,
+    "rho": -0.6,
+    "p": 0.28475697986529375
+   }
+  }
+ },
+ "B_TFRISET_PWM": {
+  "covered": [
+   "agaR",
+   "gadW",
+   "galR",
+   "galS",
+   "lexA",
+   "marA",
+   "pdhR"
+  ],
+  "n_covered": 7,
+  "missing": [
+   "mraZ"
+  ],
+  "tests": {
+   "n": 7,
+   "T1_rho": 0.5,
+   "T1_p": 0.2531699951003227,
+   "T2_rho": -0.143,
+   "T2_p": 0.7871720116618075,
+   "n_T2": 6
+  },
+  "source": "j1_lally_same_study_result.json per_tf (1a, frozen)"
+ },
+ "C_BLI_Kd": {
+  "n_genome_sites": 17,
+  "n_sites_in_strict_panel_tfs": 3,
+  "rows": [
+   {
+    "tf": "AllR",
+    "idx": 1,
+    "start": 533812,
+    "end": 533972,
+    "strand": "+",
+    "kd_nM": 9.61,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "AllR",
+    "idx": 2,
+    "start": 532262,
+    "end": 532422,
+    "strand": "+",
+    "kd_nM": 8.69,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "AllR",
+    "idx": 3,
+    "start": 2096052,
+    "end": 2096212,
+    "strand": "+",
+    "kd_nM": 45.85,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "AllR",
+    "idx": 4,
+    "start": 1772561,
+    "end": 1772721,
+    "strand": "+",
+    "kd_nM": 53.13,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "AllR",
+    "idx": 5,
+    "start": 3331476,
+    "end": 3331636,
+    "strand": "+",
+    "kd_nM": 98.9,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "AllR",
+    "idx": 6,
+    "start": 102095,
+    "end": 102255,
+    "strand": "+",
+    "kd_nM": 231.6,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "GlnG",
+    "idx": 2,
+    "start": 2426873,
+    "end": 2427033,
+    "strand": "+",
+    "kd_nM": 5.52,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "GlnG",
+    "idx": 3,
+    "start": 2914418,
+    "end": 2914578,
+    "strand": "+",
+    "kd_nM": 41.38,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "Nac",
+    "idx": 1,
+    "start": 358638,
+    "end": 358798,
+    "strand": "+",
+    "kd_nM": 3.31,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": 0.918
+   },
+   {
+    "tf": "Nac",
+    "idx": 2,
+    "start": 754674,
+    "end": 754834,
+    "strand": "+",
+    "kd_nM": 5.78,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": 0.758
+   },
+   {
+    "tf": "Nac",
+    "idx": 3,
+    "start": 2128825,
+    "end": 2128985,
+    "strand": "+",
+    "kd_nM": 8.98,
+    "in_strict_panel": false,
+    "near_native_peak": null,
+    "galagan_s01": null,
+    "prodoric_s01": 0.94
+   },
+   {
+    "tf": "PdhR",
+    "idx": 1,
+    "start": 121978,
+    "end": 122138,
+    "strand": "+",
+    "kd_nM": 3.73,
+    "in_strict_panel": true,
+    "n_native_peaks": 437,
+    "min_dist_to_native_peak_center": 1.0,
+    "near_native_peak": true,
+    "galagan_s01": 0.854,
+    "prodoric_s01": 0.983
+   },
+   {
+    "tf": "PdhR",
+    "idx": 2,
+    "start": 451738,
+    "end": 451898,
+    "strand": "+",
+    "kd_nM": 3.95,
+    "in_strict_panel": true,
+    "n_native_peaks": 437,
+    "min_dist_to_native_peak_center": 5586.5,
+    "near_native_peak": false,
+    "galagan_s01": 0.816,
+    "prodoric_s01": 0.88
+   },
+   {
+    "tf": "PdhR",
+    "idx": 3,
+    "start": 1165876,
+    "end": 1166036,
+    "strand": "+",
+    "kd_nM": 3.5,
+    "in_strict_panel": true,
+    "n_native_peaks": 437,
+    "min_dist_to_native_peak_center": 3.0,
+    "near_native_peak": true,
+    "galagan_s01": 0.851,
+    "prodoric_s01": 0.772
+   },
+   {
+    "tf": "UlaR",
+    "idx": 1,
+    "start": 2178091,
+    "end": 2178251,
+    "strand": "+",
+    "kd_nM": 18.45,
+    "in_strict_panel": false,
+    "n_native_peaks": 31,
+    "min_dist_to_native_peak_center": 5.5,
+    "near_native_peak": true,
+    "galagan_s01": 0.699,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "UlaR",
+    "idx": 2,
+    "start": 4419596,
+    "end": 4419756,
+    "strand": "+",
+    "kd_nM": 10.72,
+    "in_strict_panel": false,
+    "n_native_peaks": 31,
+    "min_dist_to_native_peak_center": 225.0,
+    "near_native_peak": false,
+    "galagan_s01": 0.699,
+    "prodoric_s01": null
+   },
+   {
+    "tf": "UlaR",
+    "idx": 3,
+    "start": 1423658,
+    "end": 1423818,
+    "strand": "+",
+    "kd_nM": 57.54,
+    "in_strict_panel": false,
+    "n_native_peaks": 31,
+    "min_dist_to_native_peak_center": 110131.0,
+    "near_native_peak": false,
+    "galagan_s01": 0.431,
+    "prodoric_s01": null
+   }
+  ],
+  "note": "panel 内仅 pdhR 3 个参考位点（UlaR 在 Lally 51 体内面板但不在严格面板）；n 过小只作描述"
+ }
+}
