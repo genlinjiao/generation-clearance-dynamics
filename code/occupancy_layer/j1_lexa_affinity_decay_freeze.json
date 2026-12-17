@@ -1,0 +1,28 @@
+{
+  "name": "lexA 时间序列：位点亲和力与表观衰减速率的关系（20 位点冻结核查）",
+  "date": "2026-12-17",
+  "frozen_before": "脚本 j1_lexa_affinity_decay.py 运行之前写入本文件。",
+  "honesty_note": "写于已看到探索性读数（Spearman s01~k = +0.69, p<0.001；控制 cov15 偏相关 +0.30, p=0.20；k3060 ~ s01 +0.67）之后——不是盲预注册；用冻结固定判定规则。",
+  "question": "位点的 PWM 亲和力评分（s01）是否与表观衰减速率 k（补19）相关？模型直觉预期：高亲和→慢衰减（负）。若正相关，是亲和力直接影响，还是初始占位高者的比例衰减更大（回归到共同水平）？",
+  "data": {
+    "sites": "j1_lexa_timecourse_result.json secondary.peaks['15'] 的 20 个峰及 score（Galagan WM 峰 ±50bp 内最大分 / smax，补17）",
+    "k": "j1_lexa_decay_result.json per_site 的 k_per_min（逐位点 log C ~ t，t=15/30/60 min 的 -slope，补19）",
+    "cov": "同 per_site 的 cov15/cov30/cov60（补19）"
+  },
+  "primary": {
+    "H1": "Spearman(s01, k)，双侧",
+    "predicted_direction": "negative（高亲和→慢衰减）",
+    "decision_rule": "SUPPORT if rho<0 且 p<0.05；DIRECTION-OPPOSITE if rho>0 且 p<0.05；否则 NULL"
+  },
+  "secondary": {
+    "H2_partial_logcov15": "偏 Spearman（控制 log cov15；秩残差 + t 检验 df=n-3；判据 |rho_partial|>=0.3 且 p<0.05 → direct-affinity-signal，否则 baseline-coverage-explained）",
+    "H3_k3060": "仅用 30→60 区间定义 k3060 = -ln(C60/C30)/30；Spearman(s01, k3060)",
+    "H4_regression_to_common_level": "OLS ln C60 ~ ln C15 的斜率 β（β<1 表示初始高者比例下降多）；报告 β、95% CI、R²",
+    "descriptive": "Spearman(log cov15, k)；绝对损失 (C15-C60) 与 s01 的相关"
+  },
+  "caveats_prestated": [
+    "n=20 位点、单 TF（lexA）、单样本时间点；亲和力 s01 是 Galagan WM 打分（同批 ChIP 数据拟合）。",
+    "k 从 3 点线性回归估计，含测量噪声；cov15 与 s01 相关（0.66）——偏相关用于分离，不能证明因果。",
+    "结论仅针对 15min 峰集内的 20 个位点（峰集合已按 15min 覆盖度预筛）。"
+  ]
+}
