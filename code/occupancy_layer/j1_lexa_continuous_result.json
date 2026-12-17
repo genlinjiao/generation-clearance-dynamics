@@ -1,0 +1,206 @@
+{
+ "title": "lexA 时间序列阈值无关复核（60min 连续覆盖度 lost vs retained）",
+ "date": "2026-12-17",
+ "freeze": "j1_lexa_continuous_freeze.json",
+ "freeze_md5": "cd141136ed1e261626945e51b21fe7c1",
+ "data": {
+  "reads": {
+   "15": {
+    "srr": "SRR29236662",
+    "gsm_gff": "GSM8296831_JG-0712_pBAD_lexA_Flag0_ara15mins_filtered_regions.gff.gz"
+   },
+   "30": {
+    "srr": "SRR29236660",
+    "gsm_gff": "GSM8296833_JG-0712_pBAD_lexA_Flag0_ara30mins_filtered_regions.gff.gz"
+   },
+   "60": {
+    "srr": "SRR29236661",
+    "gsm_gff": "GSM8296832_JG-0712_pBAD_lexA_Flag0_ara1hr_filtered_regions.gff.gz"
+   },
+   "native": {
+    "srr": "SRR29236663",
+    "gsm_gff": "GSM8296830_JG-0817_lexA-FLAG_M9glyGlcNac5_filtered_regions.gff.gz"
+   }
+  },
+  "track_info": {
+   "15": {
+    "fq_reads": 1145157,
+    "mapped_reads": 938979,
+    "fragment_length": 66.0,
+    "half_shift": 33.0,
+    "scaling_per_million": true
+   },
+   "30": {
+    "fq_reads": 1044013,
+    "mapped_reads": 852791,
+    "fragment_length": 65.0,
+    "half_shift": 32.5,
+    "scaling_per_million": true
+   },
+   "60": {
+    "fq_reads": 989526,
+    "mapped_reads": 755150,
+    "fragment_length": 60.0,
+    "half_shift": 30.0,
+    "scaling_per_million": true
+   },
+   "native": {
+    "fq_reads": 314864,
+    "mapped_reads": 294432,
+    "fragment_length": 82.0,
+    "half_shift": 41.0,
+    "scaling_per_million": true
+   }
+  },
+  "genome_len": 4641652
+ },
+ "sites": {
+  "n_15min": 20,
+  "n_lost": 6,
+  "n_retained": 14
+ },
+ "primary_H1c": {
+  "n_lost": 6,
+  "n_retained": 14,
+  "median_lost": 54.29,
+  "median_retained": 87.4,
+  "mwu_U": 8.0,
+  "mwu_p_one_sided_less": 0.002845151863506349,
+  "lost_values": [
+   35.8,
+   41.1,
+   51.6,
+   56.9,
+   60.9,
+   66.2
+  ],
+  "retained_values": [
+   45.0,
+   50.3,
+   72.8,
+   78.1,
+   78.1,
+   86.1,
+   87.4,
+   87.4,
+   88.7,
+   90.0,
+   104.6,
+   129.8,
+   149.6,
+   1994.3
+  ],
+  "verdict": "SUPPORT"
+ },
+ "secondary": {
+  "cmp_30": {
+   "n_lost": 6,
+   "n_retained": 14,
+   "median_lost": 82.67,
+   "median_retained": 168.27,
+   "mwu_U": 6.0,
+   "mwu_p_one_sided_less": 0.0016937487715786572,
+   "lost_values": [
+    38.7,
+    55.1,
+    76.2,
+    89.1,
+    91.5,
+    92.6
+   ],
+   "retained_values": [
+    77.4,
+    77.4,
+    105.5,
+    105.5,
+    132.5,
+    140.7,
+    151.3,
+    185.3,
+    187.6,
+    188.8,
+    190.0,
+    233.4,
+    345.9,
+    5235.7
+   ]
+  },
+  "cmp_15": {
+   "n_lost": 6,
+   "n_retained": 14,
+   "median_lost": 94.78,
+   "median_retained": 253.47,
+   "mwu_U": 10.0,
+   "mwu_p_one_sided_less": 0.003224974200206398,
+   "lost_values": [
+    56.4,
+    74.5,
+    92.7,
+    96.9,
+    106.5,
+    116.1
+   ],
+   "retained_values": [
+    85.2,
+    91.6,
+    100.1,
+    122.5,
+    196.0,
+    208.7,
+    244.9,
+    262.0,
+    272.6,
+    274.8,
+    325.9,
+    432.4,
+    438.8,
+    9223.8
+   ]
+  },
+  "cmp_native": {
+   "n_lost": 6,
+   "n_retained": 14,
+   "median_lost": 25.47,
+   "median_retained": 73.02,
+   "mwu_U": 9.5,
+   "mwu_p_one_sided_less": 0.0040931162236631,
+   "lost_values": [
+    17.0,
+    20.4,
+    23.8,
+    27.2,
+    37.4,
+    61.1
+   ],
+   "retained_values": [
+    27.2,
+    27.2,
+    30.6,
+    40.8,
+    47.5,
+    61.1,
+    71.3,
+    74.7,
+    84.9,
+    91.7,
+    105.3,
+    149.4,
+    176.6,
+    387.2
+   ]
+  },
+  "ratio_60_over_15": {
+   "median_lost": 0.509,
+   "median_retained": 0.348,
+   "mwu_p_two_sided": 0.025644994840041277
+  },
+  "bg_60min_track": {
+   "median": 9.269681930541992,
+   "p75": 13.242402076721191,
+   "p90": 15.89088249206543,
+   "p99": 23.83632469177246
+  },
+  "frac_lost_above_p90": 1.0,
+  "frac_retained_above_p90": 1.0
+ }
+}

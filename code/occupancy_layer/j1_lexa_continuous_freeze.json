@@ -1,0 +1,30 @@
+{
+  "name": "lexA 时间序列的阈值无关复核（连续覆盖度）",
+  "date": "2026-12-17",
+  "frozen_before": "脚本 j1_lexa_continuous.py 运行之前写入本文件。",
+  "honesty_note": "本冻结写于下载原始 reads 的过程中（ENA 当前速率约 0.2-0.3 MB/s，故每样本只下载 fastq 前缀 ~50-60MB 作为降采样）——不是盲预注册；口径与判据在此定死。",
+  "question": "补17 的 H1（15min 峰中 60min 丢失的位点亲和力更低）是否只是 peak-calling 阈值伪影？用不经 peak 阈值的连续覆盖度：60min 时 lost 位点的覆盖度是否仍低于 retained 位点？",
+  "data": {
+    "reads": "ENA fastq: 15min SRR29236662 (GSM8296831), 30min SRR29236660 (GSM8296833), 60min SRR29236661 (GSM8296832), native SRR29236663 (GSM8296830)；每样本 fastq.gz 前缀（部分文件，解压至截断处，读到多少用多少）",
+    "genome": "NC_000913.3.fasta（完整 U00096.3, 4,641,652 bp）",
+    "sites": "j1_lexa_timecourse_result.json：15min 的 20 个峰（start/end）；按 60min 峰（中心 ±200bp）匹配分为 lost(6) / retained(14)"
+  },
+  "processing": "同 continuous_dose_test.build_track 管线：bowtie2 --local --sensitive -p 8 -x bt2/ecoli -U <fastq> | samtools view -b -F 4 -q 10 → 片段中心（shift 中位来自对应 GFF；无 GFF 则用 250bp 默认，记录）→ bedtools genomecov -bg → 每百万读数归一 × 51bp 平滑（HALF_WIN=25）",
+  "primary": {
+    "H1c": "60min 连续覆盖度在 lost 位点低于 retained 位点",
+    "site_metric": "每个 15min 峰区间 [start,end) 内 60min 覆盖度轨的最大值（同 step3 region_measure 口径）",
+    "test": "单侧 Mann-Whitney U（lost < retained）",
+    "decision_rule": "SUPPORT if p<0.05 且 lost median < retained median；若 p>=0.05 且 lost median 与 retained median 相差 <20% 记 THRESHOLD-ARTIFACT；否则 NOT-SUPPORTED。"
+  },
+  "secondary_descriptive": [
+    "同法用 30min / 15min 轨比较 lost vs retained",
+    "60min/15min 覆盖度比 lost vs retained（若 15min 轨可用）",
+    "lost 位点 60min 覆盖度是否高于全基因组背景（例如 > 75 百分位）",
+    "各轨的比对读数、比对率、片段长度"
+  ],
+  "caveats_prestated": [
+    "只有 lexA 一个 TF、3 个时间点、每时间点单样本；指纹仍含单样本噪声。",
+    "部分 fastq 前缀=降采样：每百万读数归一后位点间可比，但低覆盖位点噪声大。",
+    "连续覆盖度仍在'被占位'与'背景'之间连续；lost 位点可能有残余信号但低于 peak 阈值——两种读法如实并列。"
+  ]
+}
