@@ -1,0 +1,633 @@
+{
+ "probe": "J1 同研究重做: Lally 2025 51-TF 体内面板 (native 峰) × PWM 亲和力 × 浓度",
+ "date": "2026-12-17",
+ "data": {
+  "occupancy": "vivo_manifest.json + vivo_cache/ (Lally 2025, GSE268698; native 启动子 ChIP 峰, artifact regions excluded)",
+  "affinity": "TF-RISet.txt curated sites -> PWM (modal length, >=10 sites, threshold 0.65 x smax)",
+  "concentration": "pax-db integrated (ppm), primary; Schmidt 2016 Table S6 copies/cell (Glycerol/Glucose/LB), sensitivity"
+ },
+ "n_lally_tfs": 51,
+ "n_pwm_buildable": 9,
+ "gate_panel": [
+  "agaR",
+  "gadW",
+  "galR",
+  "galS",
+  "lexA",
+  "metR",
+  "ompR",
+  "pdhR"
+ ],
+ "n_gate_panel": 8,
+ "tests_gate_panel": {
+  "integrated": {
+   "n": 8,
+   "T1_rho": 0.19,
+   "T1_p": 0.6514014957024814,
+   "T2_rho": -0.27,
+   "T2_p": 0.5577307488053698,
+   "n_T2": 7
+  },
+  "schmidt_glycerol": {
+   "n": 7,
+   "T1_rho": 0.071,
+   "T1_p": 0.8790481931481541,
+   "T2_rho": 0.108,
+   "T2_p": 0.8175332656241182,
+   "n_T2": 7
+  },
+  "schmidt_glucose": {
+   "n": 7,
+   "T1_rho": 0.321,
+   "T1_p": 0.4820720382996776,
+   "T2_rho": -0.108,
+   "T2_p": 0.8175332656241182,
+   "n_T2": 7
+  }
+ },
+ "tests_pwm_panel_integrated": {
+  "n": 9,
+  "T1_rho": 0.217,
+  "T1_p": 0.5755148957119259,
+  "T2_rho": -0.24,
+  "T2_p": 0.5677721522592929,
+  "n_T2": 8
+ },
+ "T3_pooled_integrated": {
+  "auroc_aff": 0.6954,
+  "auroc_occ_plus_conc": 0.689,
+  "delta": -0.0063,
+  "n_pos": 57,
+  "n_neg": 1133
+ },
+ "secondary_peak_count_vs_concentration": {
+  "n": 44,
+  "native_peak_count_rho": 0.322,
+  "native_peak_count_p": 0.033013604248050554,
+  "inducible_peak_count_rho": -0.189,
+  "inducible_peak_count_p": 0.21969857322801725
+ },
+ "per_tf": {
+  "agaR": {
+   "tf": "agaR",
+   "n_peaks_native": 25,
+   "n_peaks_inducible": 45,
+   "n_native_samples": 1,
+   "curated_name": "AgaR",
+   "n_curated_sites": 11,
+   "motif_length": 20,
+   "n_modal": 11,
+   "n_matches": 212,
+   "gate_auroc_within": 0.773,
+   "n_occupied": 1,
+   "n_unoccupied": 204,
+   "occupancy_rate": 0.00472,
+   "occupancy_rate_clean": 0.00488,
+   "median_aff_occupied": 0.806,
+   "auroc_occ_vs_unocc_affinity": 0.951,
+   "conc_integrated": 3.92,
+   "schmidt_glycerol": 29.638861437336598,
+   "schmidt_glucose": 29.52288469651851,
+   "schmidt_lb": 53.412277404053036
+  },
+  "betI": {
+   "tf": "betI",
+   "n_peaks_native": 10,
+   "n_peaks_inducible": 53,
+   "n_native_samples": 2,
+   "curated_name": "BetI",
+   "n_curated_sites": 2,
+   "motif_length": 20,
+   "n_modal": 2,
+   "excluded": "curated sites < 10 or bad length (n=2, L=20)"
+  },
+  "cbl": {
+   "tf": "cbl",
+   "n_peaks_native": 6,
+   "n_peaks_inducible": 65,
+   "n_native_samples": 1,
+   "curated_name": "Cbl",
+   "n_curated_sites": 2,
+   "motif_length": 40,
+   "n_modal": 2,
+   "excluded": "curated sites < 10 or bad length (n=2, L=40)"
+  },
+  "dgoR": {
+   "tf": "dgoR",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 2,
+   "n_native_samples": 2,
+   "curated_name": "DgoR",
+   "n_curated_sites": 2,
+   "motif_length": 11,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=11)"
+  },
+  "dicA": {
+   "tf": "dicA",
+   "n_peaks_native": 31,
+   "n_peaks_inducible": 359,
+   "n_native_samples": 4,
+   "curated_name": "DicA",
+   "n_curated_sites": 2,
+   "motif_length": 20,
+   "n_modal": 2,
+   "excluded": "curated sites < 10 or bad length (n=2, L=20)"
+  },
+  "dinJ": {
+   "tf": "dinJ",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ebgR": {
+   "tf": "ebgR",
+   "n_peaks_native": 4,
+   "n_peaks_inducible": 2,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "gadW": {
+   "tf": "gadW",
+   "n_peaks_native": 11,
+   "n_peaks_inducible": 8,
+   "n_native_samples": 2,
+   "curated_name": "GadW",
+   "n_curated_sites": 52,
+   "motif_length": 20,
+   "n_modal": 48,
+   "n_matches": 79,
+   "gate_auroc_within": 0.923,
+   "n_occupied": 0,
+   "n_unoccupied": 75,
+   "occupancy_rate": 0.0,
+   "occupancy_rate_clean": 0.0,
+   "auroc_occ_vs_unocc_affinity": null,
+   "conc_integrated": 10.1
+  },
+  "galR": {
+   "tf": "galR",
+   "n_peaks_native": 4,
+   "n_peaks_inducible": 45,
+   "n_native_samples": 1,
+   "curated_name": "GalR",
+   "n_curated_sites": 18,
+   "motif_length": 16,
+   "n_modal": 18,
+   "n_matches": 287,
+   "gate_auroc_within": 0.848,
+   "n_occupied": 5,
+   "n_unoccupied": 277,
+   "occupancy_rate": 0.01742,
+   "occupancy_rate_clean": 0.01773,
+   "median_aff_occupied": 0.817,
+   "auroc_occ_vs_unocc_affinity": 0.654,
+   "conc_integrated": 2.15,
+   "schmidt_glycerol": 67.78646702,
+   "schmidt_glucose": 64.47884417,
+   "schmidt_lb": 97.09317935
+  },
+  "galS": {
+   "tf": "galS",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 89,
+   "n_native_samples": 1,
+   "curated_name": "GalS",
+   "n_curated_sites": 18,
+   "motif_length": 16,
+   "n_modal": 18,
+   "n_matches": 150,
+   "gate_auroc_within": 0.937,
+   "n_occupied": 2,
+   "n_unoccupied": 142,
+   "occupancy_rate": 0.01333,
+   "occupancy_rate_clean": 0.01389,
+   "median_aff_occupied": 0.826,
+   "auroc_occ_vs_unocc_affinity": 0.676,
+   "conc_integrated": 1.2,
+   "schmidt_glycerol": 0.007793146464753572,
+   "schmidt_glucose": 0.008515684571034873,
+   "schmidt_lb": 0.013154198864361314
+  },
+  "gcvR": {
+   "tf": "gcvR",
+   "n_peaks_native": 3,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "hipA": {
+   "tf": "hipA",
+   "n_peaks_native": 6,
+   "n_peaks_inducible": 59,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "kdgR": {
+   "tf": "kdgR",
+   "n_peaks_native": 25,
+   "n_peaks_inducible": 225,
+   "n_native_samples": 2,
+   "curated_name": "KdgR",
+   "n_curated_sites": 2,
+   "motif_length": 21,
+   "n_modal": 2,
+   "excluded": "curated sites < 10 or bad length (n=2, L=21)"
+  },
+  "lacI": {
+   "tf": "lacI",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 2,
+   "curated_name": "LacI",
+   "n_curated_sites": 3,
+   "motif_length": 21,
+   "n_modal": 3,
+   "excluded": "curated sites < 10 or bad length (n=3, L=21)"
+  },
+  "lexA": {
+   "tf": "lexA",
+   "n_peaks_native": 9,
+   "n_peaks_inducible": 53,
+   "n_native_samples": 1,
+   "curated_name": "LexA",
+   "n_curated_sites": 49,
+   "motif_length": 20,
+   "n_modal": 43,
+   "n_matches": 31,
+   "gate_auroc_within": 0.813,
+   "n_occupied": 9,
+   "n_unoccupied": 6,
+   "occupancy_rate": 0.29032,
+   "occupancy_rate_clean": 0.6,
+   "median_aff_occupied": 0.921,
+   "auroc_occ_vs_unocc_affinity": 0.944,
+   "conc_integrated": 91.6,
+   "schmidt_glycerol": 626.440353826463,
+   "schmidt_glucose": 559.834311977644,
+   "schmidt_lb": 1027.397068016296
+  },
+  "marA": {
+   "tf": "marA",
+   "n_peaks_native": 7,
+   "n_peaks_inducible": 187,
+   "n_native_samples": 1,
+   "curated_name": "MarA",
+   "n_curated_sites": 40,
+   "motif_length": 20,
+   "n_modal": 32,
+   "n_matches": 207,
+   "gate_auroc_within": 0.614,
+   "n_occupied": 4,
+   "n_unoccupied": 201,
+   "occupancy_rate": 0.01932,
+   "occupancy_rate_clean": 0.01951,
+   "median_aff_occupied": 0.712,
+   "auroc_occ_vs_unocc_affinity": 0.709,
+   "conc_integrated": 8.84
+  },
+  "metR": {
+   "tf": "metR",
+   "n_peaks_native": 37,
+   "n_peaks_inducible": 50,
+   "n_native_samples": 3,
+   "curated_name": "MetR",
+   "n_curated_sites": 11,
+   "motif_length": 15,
+   "n_modal": 11,
+   "n_matches": 214,
+   "gate_auroc_within": 0.953,
+   "n_occupied": 22,
+   "n_unoccupied": 192,
+   "occupancy_rate": 0.1028,
+   "occupancy_rate_clean": 0.1028,
+   "median_aff_occupied": 0.7,
+   "auroc_occ_vs_unocc_affinity": 0.621,
+   "conc_integrated": 8.8,
+   "schmidt_glycerol": 28.11566082874235,
+   "schmidt_glucose": 45.18466143760358,
+   "schmidt_lb": 38.07034084347053
+  },
+  "mhpR": {
+   "tf": "mhpR",
+   "n_peaks_native": 4,
+   "n_peaks_inducible": 20,
+   "n_native_samples": 2,
+   "curated_name": "MhpR",
+   "n_curated_sites": 1,
+   "motif_length": 15,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=15)"
+  },
+  "mlrA": {
+   "tf": "mlrA",
+   "n_peaks_native": 1,
+   "n_peaks_inducible": 5,
+   "n_native_samples": 1,
+   "curated_name": "MlrA",
+   "n_curated_sites": 5,
+   "motif_length": 34,
+   "n_modal": 5,
+   "excluded": "curated sites < 10 or bad length (n=5, L=34)"
+  },
+  "mngR": {
+   "tf": "mngR",
+   "n_peaks_native": 0,
+   "n_peaks_inducible": 36,
+   "n_native_samples": 2,
+   "curated_name": "MngR",
+   "n_curated_sites": 4,
+   "motif_length": 22,
+   "n_modal": 4,
+   "excluded": "curated sites < 10 or bad length (n=4, L=22)"
+  },
+  "modE": {
+   "tf": "modE",
+   "n_peaks_native": 20,
+   "n_peaks_inducible": 1,
+   "n_native_samples": 2,
+   "curated_name": "ModE",
+   "n_curated_sites": 8,
+   "motif_length": 24,
+   "n_modal": 8,
+   "excluded": "curated sites < 10 or bad length (n=8, L=24)"
+  },
+  "mraZ": {
+   "tf": "mraZ",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 409,
+   "n_native_samples": 2,
+   "curated_name": "MraZ",
+   "n_curated_sites": 6,
+   "motif_length": 5,
+   "n_modal": 6,
+   "excluded": "curated sites < 10 or bad length (n=6, L=5)"
+  },
+  "ompR": {
+   "tf": "ompR",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 17,
+   "n_native_samples": 1,
+   "curated_name": "OmpR",
+   "n_curated_sites": 58,
+   "motif_length": 20,
+   "n_modal": 58,
+   "n_matches": 308,
+   "gate_auroc_within": 0.754,
+   "n_occupied": 2,
+   "n_unoccupied": 299,
+   "occupancy_rate": 0.00649,
+   "occupancy_rate_clean": 0.00664,
+   "median_aff_occupied": 0.715,
+   "auroc_occ_vs_unocc_affinity": 0.784,
+   "conc_integrated": 513,
+   "schmidt_glycerol": 1057.5613864881877,
+   "schmidt_glucose": 827.863154146412,
+   "schmidt_lb": 1605.5997463589458
+  },
+  "paaX": {
+   "tf": "paaX",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 35,
+   "n_native_samples": 1,
+   "curated_name": "PaaX",
+   "n_curated_sites": 3,
+   "motif_length": 38,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=38)"
+  },
+  "pdhR": {
+   "tf": "pdhR",
+   "n_peaks_native": 437,
+   "n_peaks_inducible": 488,
+   "n_native_samples": 4,
+   "curated_name": "PdhR",
+   "n_curated_sites": 19,
+   "motif_length": 17,
+   "n_modal": 19,
+   "n_matches": 31,
+   "gate_auroc_within": 0.786,
+   "n_occupied": 16,
+   "n_unoccupied": 13,
+   "occupancy_rate": 0.51613,
+   "occupancy_rate_clean": 0.55172,
+   "median_aff_occupied": 0.7,
+   "auroc_occ_vs_unocc_affinity": 0.649,
+   "conc_integrated": 23.5,
+   "schmidt_glycerol": 48.021563211238885,
+   "schmidt_glucose": 102.34511050997912,
+   "schmidt_lb": 105.80624636565139
+  },
+  "pepA": {
+   "tf": "pepA",
+   "n_peaks_native": 3,
+   "n_peaks_inducible": 1,
+   "n_native_samples": 1,
+   "curated_name": "PepA",
+   "n_curated_sites": 3,
+   "motif_length": 27,
+   "n_modal": 3,
+   "excluded": "curated sites < 10 or bad length (n=3, L=27)"
+  },
+  "pspF": {
+   "tf": "pspF",
+   "n_peaks_native": 5,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 1,
+   "curated_name": "PspF",
+   "n_curated_sites": 1,
+   "motif_length": 17,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=17)"
+  },
+  "ulaR": {
+   "tf": "ulaR",
+   "n_peaks_native": 31,
+   "n_peaks_inducible": 212,
+   "n_native_samples": 1,
+   "curated_name": "UlaR",
+   "n_curated_sites": 4,
+   "motif_length": 20,
+   "n_modal": 4,
+   "excluded": "curated sites < 10 or bad length (n=4, L=20)"
+  },
+  "yafN": {
+   "tf": "yafN",
+   "n_peaks_native": 29,
+   "n_peaks_inducible": 511,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ycgE": {
+   "tf": "ycgE",
+   "n_peaks_native": 3,
+   "n_peaks_inducible": 6,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yciT": {
+   "tf": "yciT",
+   "n_peaks_native": 46,
+   "n_peaks_inducible": 218,
+   "n_native_samples": 2,
+   "curated_name": "YciT",
+   "n_curated_sites": 4,
+   "motif_length": 26,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=26)"
+  },
+  "ycjW": {
+   "tf": "ycjW",
+   "n_peaks_native": 10,
+   "n_peaks_inducible": 263,
+   "n_native_samples": 3,
+   "curated_name": "YcjW",
+   "n_curated_sites": 1,
+   "motif_length": 14,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=14)"
+  },
+  "ycjZ": {
+   "tf": "ycjZ",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 89,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ydcN": {
+   "tf": "ydcN",
+   "n_peaks_native": 1,
+   "n_peaks_inducible": 46,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ydfH": {
+   "tf": "ydfH",
+   "n_peaks_native": 3,
+   "n_peaks_inducible": 27,
+   "n_native_samples": 1,
+   "curated_name": "YdfH",
+   "n_curated_sites": 1,
+   "motif_length": 10,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=10)"
+  },
+  "ydjF": {
+   "tf": "ydjF",
+   "n_peaks_native": 10,
+   "n_peaks_inducible": 4,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yeaM": {
+   "tf": "yeaM",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 25,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yegW": {
+   "tf": "yegW",
+   "n_peaks_native": 1,
+   "n_peaks_inducible": 400,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yeiE": {
+   "tf": "yeiE",
+   "n_peaks_native": 250,
+   "n_peaks_inducible": 303,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yfeT": {
+   "tf": "yfeT",
+   "n_peaks_native": 15,
+   "n_peaks_inducible": 62,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yfhH": {
+   "tf": "yfhH",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 12,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yfiE": {
+   "tf": "yfiE",
+   "n_peaks_native": 1,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ygbI": {
+   "tf": "ygbI",
+   "n_peaks_native": 5,
+   "n_peaks_inducible": 2,
+   "n_native_samples": 2,
+   "curated_name": "YgbI",
+   "n_curated_sites": 1,
+   "motif_length": 31,
+   "n_modal": 1,
+   "excluded": "curated sites < 10 or bad length (n=1, L=31)"
+  },
+  "yheO": {
+   "tf": "yheO",
+   "n_peaks_native": 9,
+   "n_peaks_inducible": 3,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yhfR": {
+   "tf": "yhfR",
+   "n_peaks_native": 1,
+   "n_peaks_inducible": 307,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yihW": {
+   "tf": "yihW",
+   "n_peaks_native": 4,
+   "n_peaks_inducible": 49,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yijO": {
+   "tf": "yijO",
+   "n_peaks_native": 5,
+   "n_peaks_inducible": 19,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yjiR": {
+   "tf": "yjiR",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 459,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yncC": {
+   "tf": "yncC",
+   "n_peaks_native": 400,
+   "n_peaks_inducible": 162,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "yoeB": {
+   "tf": "yoeB",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 84,
+   "n_native_samples": 1,
+   "excluded": "no curated sites in TF-RISet"
+  },
+  "ytfH": {
+   "tf": "ytfH",
+   "n_peaks_native": 2,
+   "n_peaks_inducible": 101,
+   "n_native_samples": 2,
+   "excluded": "no curated sites in TF-RISet"
+  }
+ }
+}

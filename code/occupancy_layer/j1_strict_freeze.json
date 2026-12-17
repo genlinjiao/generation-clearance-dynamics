@@ -1,0 +1,49 @@
+{
+ "name": "同研究 J1 的 gate 定版与确认性重算（严格 gate 面板）",
+ "date": "2026-12-17",
+ "frozen_before": "确认性脚本 j1_strict_confirm.py 与任何复现脚本运行之前写入本文件。",
+ "honesty_note": "本冻结写于探索性读数之后（2026-12-17 的扩 PWM 一轮中已看到宽口径 13 因子面板 T1=0.355 与按旧口径『策展位点>=5』重筛的 8 因子面板 T1=0.671 的初步读数）。因此它不是盲预注册，只是把规则与判据一次性定死、防止边算边改口径，并给后续独立数据留同一把尺子。",
+ "question": "同一研究（Lally 2025, GSE268698）的体内 native 启动子 ChIP 占位率与独立来源的转录因子浓度之间是否正相关（T1）；被占位点的中位亲和力是否与浓度负相关（T2）；池化亲和力 AUROC 加上浓度项是否提升（T3）。",
+ "data": {
+  "occupancy": "Lally 2025 vivo_manifest.json + vivo_cache/ 的 native 启动子 ChIP 峰（filtered_regions.gff.gz，剔除原作者 68 个假象区间）。",
+  "affinity": "RegulonDB GALAGAN 源权重矩阵 galagan_wm/{tf}_WM.csv（4 碱基 x 25 位点，正=有利）。全基因组打分 fwd 与 revcomp 取较大，阈值 0.65 x smax，s01 = min(1, best/smax)。",
+  "concentration": "pax-db integrated（ppm），取自然对数。敏感度：Schmidt 2016 Table S6 copies/cell（Glucose / Glycerol / LB）。",
+  "curated_sites": "TF-RISet.txt 策展结合位点（j1_occupancy_vs_affinity.load_curated）；用于 gate 的位点内窗口为结合位点核心 +/-100 bp。",
+  "peak_window": "峰中心 +/-200 bp 内算被占；未被占 = 既不在峰窗口内也不在策展位点窗口内。"
+ },
+ "gate_frozen": {
+  "rule": [
+   "该 TF 在 TF-RISet 中有 >= 5 个策展位点（n_curated_sites >= 5）——防止 1-4 个位点撑起的脆弱 gate",
+   "gate_auroc_within >= 0.70（在阈值 0.65 x smax 的匹配位置上：落在策展位点窗口内 vs 窗口外的打分区分度）",
+   "10 <= n_matches <= 50000",
+   "conc_integrated 可得，occupancy_rate 有定义（native 峰非空且匹配位置非空）"
+  ],
+  "not_used": "不使用任何阈值扫描结果来决定入组（扫描只作描述）。",
+  "expected_note": "规则本身来自旧 gate 判据（位点内区分度 >= 0.70）加上旧的『策展位点 >= 5 个』入组纪律；规则先于本轮确认性脚本固定。"
+ },
+ "primary_tests": {
+  "T1": "Spearman(ln(conc_integrated), occupancy_rate) > 0；双侧 p < 0.05 判 PASS（同时报告单侧 p）。",
+  "T2": "Spearman(ln(conc_integrated), median_aff_occupied) < 0；双侧 p < 0.05 判 PASS（n_T2 >= 3 才评）。",
+  "T3": "池化 AUROC：把每个面板 TF 的被占位点 s01 与未被占位点 s01 分别池化，比较 AUROC(affinity) 与 AUROC(affinity + ln(conc)/10)；delta >= +0.05 判 PASS。",
+  "multiple_comparison_note": "T1 为主判据；T2 与 T3 为先验方向已定的次级判据，均按双侧 p 报告，不做多重校正（事先声明）。"
+ },
+ "robustness_frozen": {
+  "LOO": "逐 TF 剔除后重算 T1 rho / p，报告 min/max rho 与符号是否全正。",
+  "permutation": "面板内打乱 ln(conc) 标签 10000 次（seed 20261217），报告单侧与双侧置换 p。",
+  "threshold_sensitivity": "阈值 0.50/0.55/0.60/0.65/0.70/0.75 全部只作描述性扫描：每个阈值重算 gate 与面板（同一冻结规则）。",
+  "alt_concentration": "Schmidt 2016 copies/cell（Glucose、Glycerol、LB）作浓度来源的敏感度。"
+ },
+ "replication_frozen": {
+  "cross_condition": "同一 TF 的 Lally 诱导型启动子 ChIP 峰（inducible）替换 native 峰，占位率与中位亲和力重算，在冻结面板上重做 T1/T2——同研究跨条件（启动子构建/表达方式不同）。",
+  "cross_study": "尝试从 RegulonDB 非 GALAGAN 来源数据集（ISHIHAMA 等）获取面板 TF 的峰；若端点无数据则如实记录不可得。"
+ },
+ "what_would_count_as_negative": [
+  "冻结面板上 T1 rho <= 0 或双侧 p >= 0.05",
+  "LOO 中有符号翻转或 min rho 明显接近 0",
+  "置换 p 不显著",
+  "跨条件（inducible）复现方向相反"
+ ],
+ "outputs": [
+  "j1_strict_confirm_result.json（主结果）"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-17",
+ "question": "whether non-GALAGAN RegulonDB datasets provide ChIP peaks for strict-panel TFs (cross-study replication)",
+ "method": "RegulonDB GraphQL getAllPeaksOfDataset(limit 2) over all baumgart_catalog datasets whose objects match one of the 8 panel TFs and whose cd_source != GALAGAN; spot check getAllTFBindingOfDataset on RHTECOLIBSD00073/00301/00024",
+ "checked": [
+  {
+   "tf": "agaR",
+   "dataset": "RHTECOLIBSD00024",
+   "cd_source": "BAUMGART",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "lexA",
+   "dataset": "RHTECOLIBSD00073",
+   "cd_source": "BAUMGART",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "mraZ",
+   "dataset": "RHTECOLIBSD00087",
+   "cd_source": "BAUMGART",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "pdhR",
+   "dataset": "RHTECOLIBSD00100",
+   "cd_source": "BAUMGART",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "gadW",
+   "dataset": "RHTECOLIBSD00139",
+   "cd_source": "PALSSON",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "pdhR",
+   "dataset": "RHTECOLIBSD00178",
+   "cd_source": "PALSSON",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "galR",
+   "dataset": "RHTECOLIBSD00301",
+   "cd_source": "ISHIHAMA",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "pdhR",
+   "dataset": "RHTECOLIBSD00348",
+   "cd_source": "ISHIHAMA",
+   "getAllPeaksOfDataset": "empty"
+  },
+  {
+   "tf": "pdhR",
+   "dataset": "RHTECOLIBSD00349",
+   "cd_source": "ISHIHAMA",
+   "getAllPeaksOfDataset": "empty"
+  }
+ ],
+ "spot_tfbs_endpoint": "empty for RHTECOLIBSD00073/00301/00024",
+ "conclusion": "9 non-GALAGAN datasets (BAUMGART 4 / PALSSON 2 / ISHIHAMA 3) all return empty peak arrays; getAllTFBindingOfDataset also empty -> cross-study ChIP peaks not obtainable through this API"
+}
