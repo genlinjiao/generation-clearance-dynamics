@@ -1,0 +1,526 @@
+{
+ "title": "占位动力学 pilot：lexA 诱导时间序列（15/30/60 min）位点丢失与亲和力排序",
+ "date": "2026-12-17",
+ "freeze": "j1_lexa_timecourse_freeze.json",
+ "freeze_md5": "c7a1e0b5a9e17cd65a7f3d2773bd1045",
+ "data": {
+  "files": {
+   "15": {
+    "gsm": "GSM8296831",
+    "file": "GSM8296831_JG-0712_pBAD_lexA_Flag0_ara15mins_filtered_regions.gff.gz",
+    "n_peaks": 20
+   },
+   "30": {
+    "gsm": "GSM8296833",
+    "file": "GSM8296833_JG-0712_pBAD_lexA_Flag0_ara30mins_filtered_regions.gff.gz",
+    "n_peaks": 19
+   },
+   "60": {
+    "gsm": "GSM8296832",
+    "file": "GSM8296832_JG-0712_pBAD_lexA_Flag0_ara1hr_filtered_regions.gff.gz",
+    "n_peaks": 14
+   },
+   "native": {
+    "gsm": "GSM8296830",
+    "file": "GSM8296830_JG-0817_lexA-FLAG_M9glyGlcNac5_filtered_regions.gff.gz",
+    "n_peaks": 9
+   }
+  },
+  "wm": "galagan_wm/lexa_WM.csv",
+  "wm_len": 25,
+  "smax": 5.342
+ },
+ "primary_H1": {
+  "H1": "15min peaks not detected at 60min have lower affinity than retained ones",
+  "n_lost": 6,
+  "n_retained": 14,
+  "median_lost": 0.459,
+  "median_retained": 0.676,
+  "lost_scores": [
+   0.31,
+   0.36,
+   0.393,
+   0.526,
+   0.622,
+   0.65
+  ],
+  "retained_scores": [
+   0.529,
+   0.548,
+   0.595,
+   0.606,
+   0.607,
+   0.625,
+   0.661,
+   0.691,
+   0.692,
+   0.693,
+   0.699,
+   0.709,
+   0.751,
+   0.982
+  ],
+  "mwu_U": 11.0,
+  "mwu_p_one_sided": 0.00436016511867905,
+  "verdict": "SUPPORT"
+ },
+ "secondary": {
+  "per_condition": {
+   "15": {
+    "n": 20,
+    "median_score": 0.624,
+    "min_score": 0.31,
+    "max_score": 0.982
+   },
+   "30": {
+    "n": 19,
+    "median_score": 0.625,
+    "min_score": 0.393,
+    "max_score": 0.982
+   },
+   "60": {
+    "n": 14,
+    "median_score": 0.676,
+    "min_score": 0.529,
+    "max_score": 0.982
+   },
+   "native": {
+    "n": 9,
+    "median_score": 0.693,
+    "min_score": 0.595,
+    "max_score": 0.982
+   }
+  },
+  "pairwise_matched_counts_center_200bp": {
+   "15": {
+    "15": 20,
+    "30": 18,
+    "60": 14,
+    "native": 9
+   },
+   "30": {
+    "15": 18,
+    "30": 19,
+    "60": 14,
+    "native": 9
+   },
+   "60": {
+    "15": 14,
+    "30": 14,
+    "60": 14,
+    "native": 9
+   },
+   "native": {
+    "15": 9,
+    "30": 9,
+    "60": 9,
+    "native": 9
+   }
+  },
+  "15_to_30": {
+   "n_lost": 2,
+   "n_retained": 18,
+   "median_lost": 0.335,
+   "median_retained": 0.637,
+   "mwu_p_one_sided_less": null
+  },
+  "30_to_60": {
+   "n_lost": 5,
+   "n_retained": 14,
+   "median_lost": 0.526,
+   "median_retained": 0.676,
+   "mwu_p_one_sided_less": 0.012899896800825593
+  },
+  "new_peaks_vs_15": {
+   "30_not_in_15": 1,
+   "60_not_in_15": 0
+  },
+  "native_vs_15": {
+   "native_n": 9,
+   "native_matched_in_15": 9,
+   "native_median_score": 0.693
+  },
+  "peaks": {
+   "15": [
+    {
+     "start": 250758,
+     "end": 251005,
+     "center": 250881.5,
+     "score": 0.606
+    },
+    {
+     "start": 607553,
+     "end": 607750,
+     "center": 607651.5,
+     "score": 0.65
+    },
+    {
+     "start": 813352,
+     "end": 813552,
+     "center": 813452.0,
+     "score": 0.622
+    },
+    {
+     "start": 1020778,
+     "end": 1021118,
+     "center": 1020948.0,
+     "score": 0.625
+    },
+    {
+     "start": 1121342,
+     "end": 1121688,
+     "center": 1121515.0,
+     "score": 0.699
+    },
+    {
+     "start": 1226238,
+     "end": 1226447,
+     "center": 1226342.5,
+     "score": 0.393
+    },
+    {
+     "start": 1230579,
+     "end": 1230910,
+     "center": 1230744.5,
+     "score": 0.709
+    },
+    {
+     "start": 1809987,
+     "end": 1810351,
+     "center": 1810169.0,
+     "score": 0.548
+    },
+    {
+     "start": 1930621,
+     "end": 1930952,
+     "center": 1930786.5,
+     "score": 0.661
+    },
+    {
+     "start": 2081134,
+     "end": 2081442,
+     "center": 2081288.0,
+     "score": 0.751
+    },
+    {
+     "start": 2751457,
+     "end": 2752071,
+     "center": 2751764.0,
+     "score": 0.982
+    },
+    {
+     "start": 2823698,
+     "end": 2823994,
+     "center": 2823846.0,
+     "score": 0.595
+    },
+    {
+     "start": 2958901,
+     "end": 2959053,
+     "center": 2958977.0,
+     "score": 0.31
+    },
+    {
+     "start": 3647897,
+     "end": 3648089,
+     "center": 3647993.0,
+     "score": 0.607
+    },
+    {
+     "start": 3817554,
+     "end": 3817854,
+     "center": 3817704.0,
+     "score": 0.693
+    },
+    {
+     "start": 3853100,
+     "end": 3853521,
+     "center": 3853310.5,
+     "score": 0.692
+    },
+    {
+     "start": 3987173,
+     "end": 3987346,
+     "center": 3987259.5,
+     "score": 0.36
+    },
+    {
+     "start": 4017166,
+     "end": 4017406,
+     "center": 4017286.0,
+     "score": 0.691
+    },
+    {
+     "start": 4273878,
+     "end": 4274078,
+     "center": 4273978.0,
+     "score": 0.529
+    },
+    {
+     "start": 4579821,
+     "end": 4579997,
+     "center": 4579909.0,
+     "score": 0.526
+    }
+   ],
+   "30": [
+    {
+     "start": 250762,
+     "end": 250999,
+     "center": 250880.5,
+     "score": 0.606
+    },
+    {
+     "start": 607564,
+     "end": 607732,
+     "center": 607648.0,
+     "score": 0.65
+    },
+    {
+     "start": 813365,
+     "end": 813548,
+     "center": 813456.5,
+     "score": 0.622
+    },
+    {
+     "start": 1020798,
+     "end": 1021086,
+     "center": 1020942.0,
+     "score": 0.625
+    },
+    {
+     "start": 1121375,
+     "end": 1121662,
+     "center": 1121518.5,
+     "score": 0.699
+    },
+    {
+     "start": 1226261,
+     "end": 1226424,
+     "center": 1226342.5,
+     "score": 0.393
+    },
+    {
+     "start": 1230597,
+     "end": 1230890,
+     "center": 1230743.5,
+     "score": 0.709
+    },
+    {
+     "start": 1810011,
+     "end": 1810336,
+     "center": 1810173.5,
+     "score": 0.548
+    },
+    {
+     "start": 1930646,
+     "end": 1930927,
+     "center": 1930786.5,
+     "score": 0.661
+    },
+    {
+     "start": 2081154,
+     "end": 2081429,
+     "center": 2081291.5,
+     "score": 0.751
+    },
+    {
+     "start": 2751471,
+     "end": 2752047,
+     "center": 2751759.0,
+     "score": 0.982
+    },
+    {
+     "start": 2823719,
+     "end": 2823977,
+     "center": 2823848.0,
+     "score": 0.595
+    },
+    {
+     "start": 3415342,
+     "end": 3415492,
+     "center": 3415417.0,
+     "score": 0.399
+    },
+    {
+     "start": 3647911,
+     "end": 3648074,
+     "center": 3647992.5,
+     "score": 0.607
+    },
+    {
+     "start": 3817568,
+     "end": 3817832,
+     "center": 3817700.0,
+     "score": 0.693
+    },
+    {
+     "start": 3853119,
+     "end": 3853508,
+     "center": 3853313.5,
+     "score": 0.692
+    },
+    {
+     "start": 4017186,
+     "end": 4017388,
+     "center": 4017287.0,
+     "score": 0.691
+    },
+    {
+     "start": 4273878,
+     "end": 4274057,
+     "center": 4273967.5,
+     "score": 0.529
+    },
+    {
+     "start": 4579826,
+     "end": 4579987,
+     "center": 4579906.5,
+     "score": 0.526
+    }
+   ],
+   "60": [
+    {
+     "start": 250759,
+     "end": 250992,
+     "center": 250875.5,
+     "score": 0.606
+    },
+    {
+     "start": 1020840,
+     "end": 1021060,
+     "center": 1020950.0,
+     "score": 0.625
+    },
+    {
+     "start": 1121401,
+     "end": 1121632,
+     "center": 1121516.5,
+     "score": 0.699
+    },
+    {
+     "start": 1230619,
+     "end": 1230847,
+     "center": 1230733.0,
+     "score": 0.709
+    },
+    {
+     "start": 1810033,
+     "end": 1810318,
+     "center": 1810175.5,
+     "score": 0.548
+    },
+    {
+     "start": 1930678,
+     "end": 1930897,
+     "center": 1930787.5,
+     "score": 0.661
+    },
+    {
+     "start": 2081181,
+     "end": 2081396,
+     "center": 2081288.5,
+     "score": 0.751
+    },
+    {
+     "start": 2751476,
+     "end": 2752033,
+     "center": 2751754.5,
+     "score": 0.982
+    },
+    {
+     "start": 2823726,
+     "end": 2823971,
+     "center": 2823848.5,
+     "score": 0.595
+    },
+    {
+     "start": 3647914,
+     "end": 3648071,
+     "center": 3647992.5,
+     "score": 0.607
+    },
+    {
+     "start": 3817597,
+     "end": 3817806,
+     "center": 3817701.5,
+     "score": 0.693
+    },
+    {
+     "start": 3853123,
+     "end": 3853486,
+     "center": 3853304.5,
+     "score": 0.692
+    },
+    {
+     "start": 4017199,
+     "end": 4017374,
+     "center": 4017286.5,
+     "score": 0.691
+    },
+    {
+     "start": 4273888,
+     "end": 4274054,
+     "center": 4273971.0,
+     "score": 0.529
+    }
+   ],
+   "native": [
+    {
+     "start": 1020793,
+     "end": 1021086,
+     "center": 1020939.5,
+     "score": 0.625
+    },
+    {
+     "start": 1121427,
+     "end": 1121629,
+     "center": 1121528.0,
+     "score": 0.699
+    },
+    {
+     "start": 1230645,
+     "end": 1230826,
+     "center": 1230735.5,
+     "score": 0.709
+    },
+    {
+     "start": 2081152,
+     "end": 2081399,
+     "center": 2081275.5,
+     "score": 0.751
+    },
+    {
+     "start": 2751470,
+     "end": 2752014,
+     "center": 2751742.0,
+     "score": 0.982
+    },
+    {
+     "start": 2823708,
+     "end": 2823984,
+     "center": 2823846.0,
+     "score": 0.595
+    },
+    {
+     "start": 3817534,
+     "end": 3817860,
+     "center": 3817697.0,
+     "score": 0.693
+    },
+    {
+     "start": 3853176,
+     "end": 3853471,
+     "center": 3853323.5,
+     "score": 0.692
+    },
+    {
+     "start": 4017189,
+     "end": 4017358,
+     "center": 4017273.5,
+     "score": 0.691
+    }
+   ]
+  }
+ }
+}

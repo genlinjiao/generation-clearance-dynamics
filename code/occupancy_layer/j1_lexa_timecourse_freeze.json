@@ -1,0 +1,30 @@
+{
+  "name": "占位动力学 pilot：lexA 诱导时间序列（15/30/60 min）——位点丢失是否按亲和力排序",
+  "date": "2026-12-17",
+  "frozen_before": "脚本 j1_lexa_timecourse.py 运行之前写入本文件。",
+  "honesty_note": "本冻结写于对 lexA 峰集与评分分布的一轮查看之后（已看到 20→19→14 峰、丢失位点倾向低分）。不是盲预注册；写明口径是为了固定做法、便于审计。",
+  "question": "诱导后 lexA 被占位点在 15→30→60 min 间收缩（20→19→14 峰）；丢失的位点是否优先是低亲和力的位点（即亲和力强者保留更久）？",
+  "data": {
+    "source": "Lally 2025 GSE268698：lexA inducible ara15mins (GSM8296831, inducible 1)、ara30mins (GSM8296833, inducible 3)、ara1hr (GSM8296832, inducible 2)、lexA native (GSM8296830)",
+    "peaks": "vivo_cache/*.gff.gz 经 invitro_dose_test.load_gff 读取，剔除 invitro_dose_test.is_artifact 区间",
+    "affinity": "Galagan WM lexA（galagan_wm/lexa_WM.csv，L=25）；单峰评分 = 峰区间 ±50bp 内正/负链最大 WM 分数除以 smax（=sum_pos max_base），s01∈[0,1]",
+    "matching": "两峰中心距离 ≤200bp 视为同一位置"
+  },
+  "primary": {
+    "H1": "15min 存在但 60min 未再检出的位点（lost）比 15min 与 60min 都检出的位点（retained）亲和力低",
+    "test": "单侧 Mann-Whitney U（lost < retained，alternative='less'）",
+    "decision_rule": "SUPPORT if p < 0.05 且 n_lost >= 3 且 n_retained >= 3；否则 NOT-SUPPORTED（方向相反记 DIRECTION-OPPOSITE）。"
+  },
+  "secondary_descriptive": [
+    "15→30 下落 lost vs retained 的亲和力（同法）",
+    "30→60 下落 lost vs retained 的亲和力（同法）",
+    "三个时间点峰集的峰数、两两重叠（±200bp）与各自峰评分的分布（中位）",
+    "native 9 峰与 15min 的重叠；native 峰评分分布",
+    "各时间点峰集相对 15min 的新增位点数量"
+  ],
+  "caveats_prestated": [
+    "只有 1 个 TF（lexA）与 3 个时间点，每个时间点单样本（无重复）——峰集差异含 peak calling 噪声。",
+    "峰的检出高度本身就是亲和力加检测阈的函数：低亲和位点更弱、更易落出阈值，故 H1 若成立也分不开'真脱落'与'检出阈值效应'。本 pilot 仅检验'丢失是否按亲和力排序'这一形态，不做动力学参数估计。",
+    "亲和力代理是 Galagan WM（由 Lally 同批数据拟合）——仅作相对排序用。"
+  ]
+}
