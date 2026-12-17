@@ -1,0 +1,371 @@
+{
+ "title": "lexA 时间序列的表观衰减时间尺度（半衰期）估计",
+ "date": "2026-12-17",
+ "freeze": "j1_lexa_decay_freeze.json",
+ "freeze_md5": "0fa19f3cc0e8c5acecdf6fc0906e3f67",
+ "data": {
+  "tracks": {
+   "15": "/tmp/occ_corrected/tracks/lexA_15_0.npy",
+   "30": "/tmp/occ_corrected/tracks/lexA_30_0.npy",
+   "60": "/tmp/occ_corrected/tracks/lexA_60_0.npy",
+   "native": "/tmp/occ_corrected/tracks/lexA_native_0.npy"
+  },
+  "track_info": {
+   "15": {
+    "fq_reads": 1145157,
+    "mapped_reads": 938979,
+    "fragment_length": 66.0,
+    "half_shift": 33.0,
+    "scaling_per_million": true
+   },
+   "30": {
+    "fq_reads": 1044013,
+    "mapped_reads": 852791,
+    "fragment_length": 65.0,
+    "half_shift": 32.5,
+    "scaling_per_million": true
+   },
+   "60": {
+    "fq_reads": 989526,
+    "mapped_reads": 755150,
+    "fragment_length": 60.0,
+    "half_shift": 30.0,
+    "scaling_per_million": true
+   },
+   "native": {
+    "fq_reads": 314864,
+    "mapped_reads": 294432,
+    "fragment_length": 82.0,
+    "half_shift": 41.0,
+    "scaling_per_million": true
+   }
+  }
+ },
+ "primary_all20": {
+  "n": 20,
+  "median_k_per_min": 0.01813,
+  "median_t_half_min": 37.6,
+  "n_k_positive": 19,
+  "median_log10_resid30": 0.055,
+  "median_abs_log10_resid30": 0.0667,
+  "median_r2": 0.985,
+  "k_boot_ci95": [
+   0.01433,
+   0.02404
+  ],
+  "t_half_boot_ci95": [
+   28.37904,
+   48.22773
+  ],
+  "abs_resid30_boot_ci95": [
+   0.03514,
+   0.08885
+  ],
+  "single_exponential_adequacy": "acceptable"
+ },
+ "secondary": {
+  "retained": {
+   "n": 14,
+   "median_k_per_min": 0.02359,
+   "median_t_half_min": 29.4,
+   "n_k_positive": 14,
+   "median_log10_resid30": 0.0667,
+   "median_abs_log10_resid30": 0.0667,
+   "median_r2": 0.988,
+   "k_boot_ci95": [
+    0.01729,
+    0.02454
+   ],
+   "t_half_boot_ci95": [
+    28.24965,
+    40.09206
+   ],
+   "abs_resid30_boot_ci95": [
+    0.01759,
+    0.08663
+   ]
+  },
+  "lost": {
+   "n": 6,
+   "median_k_per_min": 0.01433,
+   "median_t_half_min": 48.2,
+   "n_k_positive": 5,
+   "median_log10_resid30": 0.0442,
+   "median_abs_log10_resid30": 0.0687,
+   "median_r2": 0.984,
+   "k_boot_ci95": [
+    0.00417,
+    0.01748
+   ],
+   "t_half_boot_ci95": [
+    37.56431,
+    79.93675
+   ],
+   "abs_resid30_boot_ci95": [
+    0.02715,
+    0.10859
+   ]
+  },
+  "mwu_k_retained_vs_lost": {
+   "U": 69.0,
+   "p_two_sided": 0.025644994840041277
+  },
+  "aggregate_geomean": {
+   "geomean_cov_15_30_60": [
+    192.75,
+    142.65,
+    84.84
+   ],
+   "k_per_min": 0.01811,
+   "t_half_min": 38.3,
+   "median_cov_15_30_60": [
+    159.22,
+    119.02,
+    78.13
+   ]
+  },
+  "native_median_cov": 54.34
+ },
+ "per_site": [
+  {
+   "center": 250881.5,
+   "class": "retained",
+   "cov15": 91.59,
+   "cov30": 105.54,
+   "cov60": 87.4,
+   "cov_native": 27.17,
+   "k_per_min": 0.00179,
+   "t_half": 387.3,
+   "r2": 0.174,
+   "log10_resid30": 0.072
+  },
+  {
+   "center": 607651.5,
+   "class": "lost",
+   "cov15": 92.65,
+   "cov30": 76.22,
+   "cov60": 41.05,
+   "cov_native": 37.36,
+   "k_per_min": 0.01845,
+   "t_half": 37.6,
+   "r2": 0.99,
+   "log10_resid30": 0.092
+  },
+  {
+   "center": 813452.0,
+   "class": "lost",
+   "cov15": 106.5,
+   "cov30": 91.46,
+   "cov60": 51.65,
+   "cov_native": 20.38,
+   "k_per_min": 0.01651,
+   "t_half": 42.0,
+   "r2": 0.982,
+   "log10_resid30": 0.091
+  },
+  {
+   "center": 1020948.0,
+   "class": "retained",
+   "cov15": 325.89,
+   "cov30": 187.62,
+   "cov60": 104.61,
+   "cov_native": 149.44,
+   "k_per_min": 0.02442,
+   "t_half": 28.4,
+   "r2": 0.97,
+   "log10_resid30": 0.007
+  },
+  {
+   "center": 1121515.0,
+   "class": "retained",
+   "cov15": 272.64,
+   "cov30": 185.27,
+   "cov60": 90.05,
+   "cov_native": 84.91,
+   "k_per_min": 0.02454,
+   "t_half": 28.2,
+   "r2": 1.0,
+   "log10_resid30": 0.073
+  },
+  {
+   "center": 1226342.5,
+   "class": "lost",
+   "cov15": 116.08,
+   "cov30": 92.64,
+   "cov60": 60.92,
+   "cov_native": 61.13,
+   "k_per_min": 0.01428,
+   "t_half": 48.5,
+   "r2": 1.0,
+   "log10_resid30": 0.042
+  },
+  {
+   "center": 1230744.5,
+   "class": "retained",
+   "cov15": 274.77,
+   "cov30": 189.96,
+   "cov60": 78.13,
+   "cov_native": 61.13,
+   "k_per_min": 0.02818,
+   "t_half": 24.6,
+   "r2": 0.998,
+   "log10_resid30": 0.113
+  },
+  {
+   "center": 1810169.0,
+   "class": "retained",
+   "cov15": 438.77,
+   "cov30": 345.92,
+   "cov60": 149.64,
+   "cov_native": 30.57,
+   "k_per_min": 0.02448,
+   "t_half": 28.3,
+   "r2": 0.985,
+   "log10_resid30": 0.13
+  },
+  {
+   "center": 1930786.5,
+   "class": "retained",
+   "cov15": 244.95,
+   "cov30": 188.79,
+   "cov60": 86.08,
+   "cov_native": 47.55,
+   "k_per_min": 0.02366,
+   "t_half": 29.3,
+   "r2": 0.992,
+   "log10_resid30": 0.114
+  },
+  {
+   "center": 2081288.0,
+   "class": "retained",
+   "cov15": 261.99,
+   "cov30": 151.27,
+   "cov60": 87.4,
+   "cov_native": 74.72,
+   "k_per_min": 0.02352,
+   "t_half": 29.5,
+   "r2": 0.964,
+   "log10_resid30": -0.0
+  },
+  {
+   "center": 2751764.0,
+   "class": "retained",
+   "cov15": 9223.85,
+   "cov30": 5235.75,
+   "cov60": 1994.31,
+   "cov_native": 387.19,
+   "k_per_min": 0.03377,
+   "t_half": 20.5,
+   "r2": 0.998,
+   "log10_resid30": 0.087
+  },
+  {
+   "center": 2823846.0,
+   "class": "retained",
+   "cov15": 195.96,
+   "cov30": 140.71,
+   "cov60": 88.72,
+   "cov_native": 91.7,
+   "k_per_min": 0.01729,
+   "t_half": 40.1,
+   "r2": 0.991,
+   "log10_resid30": 0.028
+  },
+  {
+   "center": 2958977.0,
+   "class": "lost",
+   "cov15": 74.55,
+   "cov30": 38.7,
+   "cov60": 35.75,
+   "cov_native": 27.17,
+   "k_per_min": 0.01437,
+   "t_half": 48.2,
+   "r2": 0.667,
+   "log10_resid30": -0.125
+  },
+  {
+   "center": 3647993.0,
+   "class": "retained",
+   "cov15": 85.2,
+   "cov30": 77.39,
+   "cov60": 50.32,
+   "cov_native": 40.76,
+   "k_per_min": 0.01208,
+   "t_half": 57.4,
+   "r2": 0.974,
+   "log10_resid30": 0.073
+  },
+  {
+   "center": 3817704.0,
+   "class": "retained",
+   "cov15": 208.74,
+   "cov30": 132.51,
+   "cov60": 78.13,
+   "cov_native": 176.61,
+   "k_per_min": 0.02123,
+   "t_half": 32.6,
+   "r2": 0.979,
+   "log10_resid30": 0.016
+  },
+  {
+   "center": 3853310.5,
+   "class": "retained",
+   "cov15": 432.38,
+   "cov30": 233.35,
+   "cov60": 129.78,
+   "cov_native": 105.29,
+   "k_per_min": 0.02572,
+   "t_half": 27.0,
+   "r2": 0.959,
+   "log10_resid30": -0.007
+  },
+  {
+   "center": 3987259.5,
+   "class": "lost",
+   "cov15": 56.44,
+   "cov30": 55.11,
+   "cov60": 56.94,
+   "cov_native": 23.77,
+   "k_per_min": -0.00032,
+   "t_half": null,
+   "r2": 0.192,
+   "log10_resid30": -0.012
+  },
+  {
+   "center": 4017286.0,
+   "class": "retained",
+   "cov15": 122.47,
+   "cov30": 105.54,
+   "cov60": 72.83,
+   "cov_native": 71.32,
+   "k_per_min": 0.01167,
+   "t_half": 59.4,
+   "r2": 0.997,
+   "log10_resid30": 0.048
+  },
+  {
+   "center": 4273978.0,
+   "class": "retained",
+   "cov15": 100.11,
+   "cov30": 77.39,
+   "cov60": 45.02,
+   "cov_native": 27.17,
+   "k_per_min": 0.0178,
+   "t_half": 38.9,
+   "r2": 1.0,
+   "log10_resid30": 0.062
+  },
+  {
+   "center": 4579909.0,
+   "class": "lost",
+   "cov15": 96.91,
+   "cov30": 89.12,
+   "cov60": 66.21,
+   "cov_native": 16.98,
+   "k_per_min": 0.00867,
+   "t_half": 79.9,
+   "r2": 0.985,
+   "log10_resid30": 0.046
+  }
+ ]
+}
