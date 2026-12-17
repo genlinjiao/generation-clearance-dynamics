@@ -1,0 +1,42 @@
+{
+ "name": "占位层 J1 面板定义敏感性 / 选择偏倚审计",
+ "date": "2026-12-17",
+ "frozen_before": "脚本 j1_panel_audit.py 运行之前写入。",
+ "honesty_note": "本冻结写于若干探索性读数之后（已知 strict 8 TF T1=0.671；宽面板 matches>=10 n=16 T1≈0.35；PRODORIC all-13 n=12 T1≈0.06）。不是盲预注册；目的是把审计口径与判定规则一次定死，防止边看边改。",
+ "question": "占位层 J1 的 T1（占位率 × ln 浓度正相关）是不是由面板定义（gate 截断、策展位点数门槛、亲和力代理）选择出来的？宽面板（不设 gate）是否支持 T1？",
+ "panels": {
+  "galagan_all_defined": "j1_strict_confirm_result.json per_tf_flat_065 中 gate 非空、conc 可得、occupancy_rate 可得的全部 TF（不设 matches 下限、不设 gate 阈值）",
+  "galagan_matches_ge10": "galagan_all_defined 且 n_matches >= 10",
+  "galagan_gate_ge070": "galagan_all_defined 且 gate >= 0.70 且 10 <= n_matches <= 50000（即补13 的宽松 13 因子面板）",
+  "galagan_curated_ge5": "per_tf_flat_065 中 n_curated_sites >= 5 且 conc/rate 可得（不设 gate）",
+  "strict_panel8": "j1_strict_confirm_result.json 的冻结 panel（8 个 TF）",
+  "prodoric_all": "Lally vivo_manifest 的 51 TF ∩ PRODORIC E. coli 矩阵（13 个）中 conc/rate 可得者（重新按 j1_indep_proxy 同口径打分）",
+  "prodoric_strict6": "strict_panel8 ∩ PRODORIC 覆盖（6 个 TF）",
+  "tfriset_all9": "j1_lally_same_study_result.json per_tf 中 occupancy_rate 可得的全部 TF（9 个）",
+  "tfriset_gate8": "j1_lally_same_study_result.json 的 gate_panel（8 个 TF）",
+  "tfriset_strict7": "strict_panel8 ∩ TF-RISet PWM 覆盖（7 个 TF）"
+ },
+ "tests": {
+  "T1": "Spearman(ln(conc_integrated), occupancy_rate)：rho 与双侧 p；同时报告单侧 p 方向。",
+  "T2": "Spearman(ln(conc_integrated), median_aff_occupied)（n>=3 才评）。",
+  "primary_broad_panels": ["galagan_all_defined", "galagan_matches_ge10"]
+ },
+ "diagnostics": {
+  "funnel": "由宽到严逐步加条件：galagan_all_defined -> +matches>=10 -> +gate>=0.70 -> +curated>=5 (= strict_panel8)，逐步看 T1 的漂移。",
+  "gate_selection_bias": [
+   "Spearman(gate, occupancy_rate) 与 Spearman(gate, ln(conc))，在 galagan_all_defined 与 galagan_matches_ge10 上",
+   "偏相关：在 galagan_matches_ge10 上，Spearman(ln conc, occupancy_rate | gate)（秩残差 Pearson）；同时报告 | curated 计数 与 | 两者",
+   "分层：gate>=0.70 vs gate<0.70 的 T1；curated>=5 vs curated<5 的 T1"
+  ],
+  "subset_resampling": "从 galagan_matches_ge10 (n=16) 的 16 个 TF 中枚举所有 C(16,8)=12870 个 8 TF 子集，算 T1 rho 的分布；报告: rho 中位/5-95% 分位、rho>=0.671 的比例、双侧 p<0.05 的比例、以及 strict 面板该值处的百分位。同样对 galagan_gate_ge070 (13 选 8=1287) 做。",
+  "leave_one_out_strict": "strict_panel8 逐个剔除后的 T1 rho 范围"
+ },
+ "verdict_rule_frozen": [
+  "ROBUST-POSITIVE: 两个宽面板 (galagan_all_defined, galagan_matches_ge10) 都 rho>0 且至少一个双侧 p<0.05。",
+  "PANEL-DEPENDENT: 两个宽面板双侧 p 都 >=0.05，但至少一个受限面板 (galagan_gate_ge070, strict_panel8, prodoric_all, prodoric_strict6, tfriset_all9, tfriset_gate8, tfriset_strict7) rho>0 且双侧 p<0.05。",
+  "WEAK-DIRECTIONAL: 宽面板双侧 p>=0.05 且所有受限面板双侧 p>=0.05，且所有面板 rho>0。",
+  "NULL-OR-NEGATIVE: 宽面板 rho<=0 或各面板间符号冲突（有 rho<=0）。",
+  "按以上顺序判定，先满足者为准。"
+ ],
+ "outputs": ["j1_panel_audit_result.json"]
+}
