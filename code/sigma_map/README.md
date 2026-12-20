@@ -41,7 +41,7 @@ python3 sigma_family2_lambda_panorama.py
 python3 sigma_family2_betula.py
 ```
 
-依赖：Python 3.9+；numpy；scipy 可选；rdata 或 openpyxl（读 GBOTB 树/性状表；
+依赖：Python 3.9+；numpy；scipy 可选；纯本地重分析示例仅需 numpy。属级盲评示例完整依赖闭包（2026-12-20 彩排实测）：`pip install openpyxl rdata PyMuPDF`——openpyxl=phase_a_phenotype 性状表；rdata=GBOTB 树；PyMuPDF=FOC pdf 文本提取。
 
 ## 数据边界（如实记录）
 
