@@ -1,0 +1,168 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检4 真盲评第三属（Rubus 悬钩子属 vs 检前冻结预测）",
+ "n_sample": 28,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "aggregate",
+    "drupelet"
+   ],
+   "hit": false
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=19.8958（2 态）",
+   "hit": true
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=11.4843（5 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "white_noise（α=251 触顶）",
+   "hit": true
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": "white_noise（α=100 触顶）",
+   "hit": true
+  }
+ },
+ "n_hit": 4,
+ "blind_verdict": "真盲评通过（命中 ≥4/5）",
+ "fits": {
+  "logH": {
+   "n": 19,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.823165376889893,
+    "aic": 15.646330753779786,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -3.5102113612765464,
+    "aic": 13.020422722553093,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -3.5102113612765464,
+    "aic": 13.020422722553093,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.0,
+   "range_dex": 1.3679767852945943
+  },
+  "logL": {
+   "n": 28,
+   "BM": {
+    "model": "BM",
+    "loglik": -25.8751227711286,
+    "aic": 55.7502455422572,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.979855070230439,
+    "aic": 0.04028985953912212,
+    "k": 3,
+    "alpha": 251.18864315095823
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.95125629134413,
+    "aic": 0.09748741731173993,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 251.18864315095823,
+   "lambda_hat": 0.0,
+   "range_dex": 1.1760912590556813
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "subshrub"
+   ],
+   "counts": {
+    "shrub": 27,
+    "subshrub": 1
+   },
+   "mk1_q": 19.8958,
+   "mk1_ll": -19.408,
+   "n": 28
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 10,
+    "ovate": 1,
+    "oblong": 2,
+    "lanceolate": 3,
+    "obovate": 1
+   },
+   "mk1_q": 11.4843,
+   "mk1_ll": -27.36,
+   "n": 17
+  },
+  "fruit": {
+   "states": [
+    "aggregate",
+    "drupelet"
+   ],
+   "counts": {
+    "aggregate": 27,
+    "drupelet": 1
+   },
+   "mk1_q": 19.8958,
+   "mk1_ll": -19.408,
+   "n": 28
+  }
+ },
+ "species": [
+  "alexeterius",
+  "amphidasys",
+  "assamensis",
+  "biflorus",
+  "caesius",
+  "cochinchinensis",
+  "columellaris",
+  "crataegifolius",
+  "ellipticus",
+  "hirsutus",
+  "idaeus",
+  "innominatus",
+  "irenaeus",
+  "lambertianus",
+  "lasiostylus",
+  "macilentus",
+  "parvifolius",
+  "pectinarioides",
+  "pentagonus",
+  "phoenicolasius",
+  "pluribracteatus",
+  "pungens",
+  "reflexus",
+  "rosifolius",
+  "swinhoei",
+  "tephrodes",
+  "treutleri",
+  "tricolor"
+ ]
+}

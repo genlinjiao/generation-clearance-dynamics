@@ -1,0 +1,164 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检17 真盲评第十七属 Primula 报春花属",
+ "n_blocks": 300,
+ "n_capsule": 299,
+ "habit_all": {
+  "perennial": 295
+ },
+ "n_sample": 30,
+ "species": [
+  "agleniana",
+  "amethystina",
+  "aurantiaca",
+  "bella",
+  "blinii",
+  "bulleyana",
+  "calliantha",
+  "celsiiformis",
+  "chrysochlora",
+  "cockburniana",
+  "denticulata",
+  "duclouxii",
+  "faberi",
+  "filchnerae",
+  "forrestii",
+  "helodoxa",
+  "ioessa",
+  "kweichouensis",
+  "malacoides",
+  "maximowiczii",
+  "membranifolia",
+  "mollis",
+  "nivalis",
+  "oreodoxa",
+  "partschiana",
+  "polyneura",
+  "primulina",
+  "pulverulenta",
+  "reticulata",
+  "rupestris"
+ ],
+ "fits": {
+  "logL": {
+   "n": 23,
+   "BM": {
+    "model": "BM",
+    "loglik": -9.393658486437953,
+    "aic": 22.787316972875907,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.701511921002286,
+    "aic": 7.403023842004572,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.6388002945654883,
+    "aic": 7.2776005891309765,
+    "k": 3,
+    "lam": 0.06
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.06,
+   "range_dex": 0.9208187539523751
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 1,
+    "oblong": 3,
+    "ovate": 4,
+    "obovate": 1
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -12.477,
+   "n": 9
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（报春花科蒴果共衍征，299/300 显式——宪章可判性系列新高；唯一缺省种如实记录不默认赋值）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 perennial（生活型宪章化——检13 先例）",
+   "generic_pred": "单态：perennial herb（报春花属全多年生莲座状草本——检13 Dioscorea 单态宪章化先例；若意外多态如实判失配）",
+   "calibrated_pred": "单态：perennial herb（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1825（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（ovate/elliptic/oblong/rounded/obovate 报春叶形词表基生叶多样命中）",
+   "calibrated_pred": "剧目：3-5 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "剧目：OU/BM（基生叶长属内连续变异，报春花叶 2-30cm 谱宽）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "n<8 悬置（报春花属高度描述稀少——冻结预登记）",
+   "generic_pred": "悬置：n<8 跳过（预检 height 全局 11——抽样后大概率 n<8，冻结预登记）",
+   "calibrated_pred": "悬置（与 generic 一致——非分歧点）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（报春花科蒴果共衍征，299/300 显式——宪章可判性系列新高；唯一缺省种如实记录不默认赋值）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial herb（报春花属全多年生莲座状草本——检13 Dioscorea 单态宪章化先例；若意外多态如实判失配）",
+   "calibrated": "单态：perennial herb（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/elliptic/oblong/rounded/obovate 报春叶形词表基生叶多样命中）",
+   "calibrated": "剧目：3-5 态（趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（基生叶长属内连续变异，报春花叶 2-30cm 谱宽）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "悬置：n<8 跳过（预检 height 全局 11——抽样后大概率 n<8，冻结预登记）",
+   "calibrated": "悬置（与 generic 一致——非分歧点）"
+  }
+ }
+}

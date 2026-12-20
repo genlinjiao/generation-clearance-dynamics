@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检227 真盲评第227属 Alstonia 鸡骨常山属（APOCYNACEAE follicle 链第2属——Wrightia 后科内对照链第2属）",
+ "n_blocks": 8,
+ "n_explicit": 8,
+ "n_sample": 2,
+ "species": [
+  "scholaris",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 2,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 1,
+    "shrub": 1
+   },
+   "mk1_q": 0.0,
+   "mk1_ll": -1.386,
+   "n": 2
+  },
+  "leaf_shape": {
+   "states": [
+    "obovate"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 follicle（宪章）",
+   "generic_pred": "follicle 单态宪章（鸡骨常山属蓇葖果——follicle 链科内第2属）",
+   "calibrated_pred": "follicle 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'tree': 1, 'shrub': 1} dom=0.50",
+   "generic_pred": "两态或以上剧目（鸡骨常山属乔木灌木混合——状态数下界）",
+   "calibrated_pred": "2-3 态剧目带内（dom≤0.7 剧目分支）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "单态 ['obovate']（叶形宪章化——检38 Carex linear 同目同词对照，dom=2/2）",
+   "generic_pred": "宪章化候选（判定池单态 obovate dom=2/2——检205 口径）",
+   "calibrated_pred": "单态宪章化（dom≥0.8）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "follicle 单态宪章（鸡骨常山属蓇葖果——follicle 链科内第2属）",
+   "calibrated": "follicle 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "两态或以上剧目（鸡骨常山属乔木灌木混合——状态数下界）",
+   "calibrated": "2-3 态剧目带内（dom≤0.7 剧目分支）"
+  },
+  "leaf_shape": {
+   "generic": "宪章化候选（判定池单态 obovate dom=2/2——检205 口径）",
+   "calibrated": "单态宪章化（dom≥0.8）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

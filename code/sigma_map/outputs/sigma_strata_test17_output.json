@@ -1,0 +1,156 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检17 PI 高串联构成分解（0.295 的定性）",
+ "n_species": 105,
+ "n_tandem": 31,
+ "tandem_species": {
+  "lupinus_angustifolius": 3,
+  "brachypodium_distachyon": 3,
+  "corymbia_citriodora": 3,
+  "corylus_avellana": 3,
+  "cannabis_sativa_female": 2,
+  "beta_vulgaris": 2,
+  "aegilops_umbellulata": 2,
+  "lactuca_sativa_gca002870075v4gb": 2,
+  "lolium_perenne": 2,
+  "oryza_longistaminata": 2,
+  "ipomoea_triloba": 2,
+  "oryza_sativa": 2,
+  "oryza_meridionalis": 2,
+  "oryza_indica": 2,
+  "oryza_glaberrima": 2,
+  "solanum_lycopersicum_gca000188115v5cm": 2,
+  "citrus_clementina": 2,
+  "asparagus_officinalis": 2,
+  "nicotiana_attenuata": 2,
+  "aegilops_tauschii": 2,
+  "secale_cereale": 2,
+  "oryza_nivara": 2,
+  "quercus_lobata": 2,
+  "rosa_chinensis": 2,
+  "oryza_brachyantha": 2,
+  "kalanchoe_fedtschenkoi": 2,
+  "hordeum_vulgare": 2,
+  "oryza_barthii": 2,
+  "eucalyptus_grandis": 2,
+  "oryza_rufipogon": 2,
+  "capsicum_annuum": 2
+ },
+ "families": {
+  "Poaceae": 15,
+  "other": 8,
+  "Solanaceae": 3,
+  "Fabaceae": 1,
+  "Asteraceae": 1,
+  "Convolvulaceae": 1,
+  "Fagales": 1,
+  "Rosaceae": 1
+ },
+ "n_families": 8,
+ "solanaceae_members": [
+  "solanum_lycopersicum_gca000188115v5cm",
+  "nicotiana_attenuata",
+  "capsicum_annuum"
+ ],
+ "misclassified": [],
+ "spot_checks": {
+  "lupinus_angustifolius": {
+   "copies": 3,
+   "n_distinct_loci": 3,
+   "ids": [
+    "TanjilG_19933",
+    "TanjilG_11754",
+    "TanjilG_11756"
+   ],
+   "authentic": true
+  },
+  "brachypodium_distachyon": {
+   "copies": 3,
+   "n_distinct_loci": 3,
+   "ids": [
+    "BRADI_2g31084v3",
+    "BRADI_2g57000v3",
+    "BRADI_2g24940v3"
+   ],
+   "authentic": true
+  },
+  "corymbia_citriodora": {
+   "copies": 3,
+   "n_distinct_loci": 3,
+   "ids": [
+    "gene-BT93_J1659",
+    "gene-BT93_J1660",
+    "gene-BT93_D0052"
+   ],
+   "authentic": true
+  }
+ },
+ "judged": {
+  "lineage_clustering": {
+   "prediction": "科数≤6",
+   "observed": {
+    "Poaceae": 15,
+    "other": 8,
+    "Solanaceae": 3,
+    "Fabaceae": 1,
+    "Asteraceae": 1,
+    "Convolvulaceae": 1,
+    "Fagales": 1,
+    "Rosaceae": 1
+   },
+   "hit": false
+  },
+  "solanaceae_overlap": {
+   "prediction": "茄科≥2 物种出现在串联桶",
+   "observed": [
+    "solanum_lycopersicum_gca000188115v5cm",
+    "nicotiana_attenuata",
+    "capsicum_annuum"
+   ],
+   "hit": true
+  },
+  "locus_authenticity": {
+   "prediction": "抽验物种均不同座位",
+   "observed": {
+    "lupinus_angustifolius": {
+     "copies": 3,
+     "n_distinct_loci": 3,
+     "ids": [
+      "TanjilG_19933",
+      "TanjilG_11754",
+      "TanjilG_11756"
+     ],
+     "authentic": true
+    },
+    "brachypodium_distachyon": {
+     "copies": 3,
+     "n_distinct_loci": 3,
+     "ids": [
+      "BRADI_2g31084v3",
+      "BRADI_2g57000v3",
+      "BRADI_2g24940v3"
+     ],
+     "authentic": true
+    },
+    "corymbia_citriodora": {
+     "copies": 3,
+     "n_distinct_loci": 3,
+     "ids": [
+      "gene-BT93_J1659",
+      "gene-BT93_J1660",
+      "gene-BT93_D0052"
+     ],
+     "authentic": true
+    }
+   },
+   "hit": true
+  },
+  "bucket_cleanliness": {
+   "prediction": "无≤35 误归",
+   "observed": [],
+   "hit": true
+  }
+ },
+ "n_hit": 3,
+ "verdict": "PASS-decomposed"
+}

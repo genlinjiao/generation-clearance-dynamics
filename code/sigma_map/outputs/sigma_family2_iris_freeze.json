@@ -1,0 +1,48 @@
+{
+  "test": "sigma_family2_iris",
+  "genus": "Iris",
+  "family": "IRIDACEAE (首属, 第51科)",
+  "date": "2026-10-19",
+  "note": "检88 真盲评——capsule 宪章跨科第七科 + 叶形词族归并宪章化候选",
+  "precheck": {
+    "blocks": 58,
+    "capsule_explicit": "54/58 (93%)",
+    "explicit_on_tree": "44/54 (81%)",
+    "all_on_tree": "45/58 (78%)",
+    "habit_explicit": "0/58 —— 属级多年生草本 autapomorphy 不在种级重复",
+    "shape_explicit": 54,
+    "leaf_cm": 40,
+    "height_stems_cm": 21
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（鸢尾科蒴果共衍征，跨科第七科）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "跳过（属级多年生草本 autapomorphy 不在种级重复——检59/62 先例）",
+      "calibrated": "跳过",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "单态 linear 宪章化候选（词族归并 linear|ensiform|sword-shaped|falcate→linear，检42 藤本词族归并先例）",
+      "divergent": true
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Flowering stems cm 口径——第七种高度口径）",
+      "calibrated": "同（Flowering stems cm 口径）"
+    }
+  },
+  "risk_register": [
+    "生活型显式词 0——双集跳过而非默认赋值（检59 山姜属/检62 姜属口径）",
+    "叶形词族归并预登记（检42 藤本词族归并先例）——sword-shaped/falcate/ensiform 并入 linear",
+    "高度口径 Flowering stems A–B cm 为 cm tall/Stems/Culms/Plants 之外的新变体（第七种口径）",
+    "叶长口径 linear, A–B cm × C–D mm 异单位分维——取首个 cm 区间"
+  ]
+}

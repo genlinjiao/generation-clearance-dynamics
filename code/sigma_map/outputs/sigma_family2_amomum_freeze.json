@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检61 真盲评第六十一属 Amomum 豆蔻属（ZINGIBERACEAE 第二属科内对照）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Amomum",
+    "family": "ZINGIBERACEAE（姜科第二属——capsule 宪章科内第二属验证，同 Rosaceae 苹果组多属链模式）",
+    "pdf": "ZINGIBERACEAE.published.pdf",
+    "n_species_blocks": 39,
+    "fruit_explicit": "Capsule 大写词显式 32/39（82%——姜科蒴果共衍征科内复现）",
+    "gbottb_tips": "25 amomum tips",
+    "explicit_pool_on_tree_intersection": 25,
+    "key_format_findings": [
+      "生活型：属级草本 autapomorphy 不在种级重复（同 Alpinia——'Plants 1–3 m tall' 开头）——habit 双集跳过预登记（检38/56/59/60 先例第五例）",
+      "m tall 12/39（'Plants X–Y m tall' 区间格式——logH 可判预计，与检59 Alpinia 的 m tall 1/51 格式差异为属间差异）",
+      "leaf shape 38/39 可判（lanceolate/elliptic/oblong 候选态）",
+      "候选筛选史：Zingiber 42 块交 10/Curcuma 12 块交 10 均次优；Amomum 池最大（39 块交 25）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果姜科共衍征科内复现——Capsule 大写词种级显式）",
+      "calibrated": "单态 capsule（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级草本 autapomorphy 不在种级重复——检38/56/59/60 先例第五例）",
+      "calibrated": "跳过（同 generic）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（姜科叶片 lanceolate/elliptic/oblong 候选态）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 38 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "可判预计（m tall 12——Plants X–Y m tall 区间格式）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 39∩GBOTB 交 25 抽样 25；fruit_type 宪章判定 Capsule 大写显式口径；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 capsule；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

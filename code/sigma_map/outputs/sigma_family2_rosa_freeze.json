@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检33 真盲评第卅三属 Rosa 蔷薇属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：97 种块（大属）、hip 显式 95/97（98% 宪章可判——蔷薇果 hip 为蔷薇亚科 autapomorphy）、Shrubs 94/97 起头（全灌木单态实锤+climbing 23 攀援灌木）、height 67/97、leaf 95、上树 59/97（61% 池充足）。**ROSACEAE 第 9 属——蔷薇果为科内第 7 果型**（瘦果/梨果/聚合瘦果/瞢荚果/核果/蔷薇果）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：hip 单态（蔷薇科蔷薇果共衍征；95 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：hip 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：shrub（预检 94/97 起头实锤——全灌木属级共衍征，含攀援灌木 23 种；检22 Populus 全乔木对照的生活型四谱乔木灌木互补位）",
+      "calibrated": "单态：shrub（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（蔷薇叶形多样——ovate/elliptic/oblong/lanceolate）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（小叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 67 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

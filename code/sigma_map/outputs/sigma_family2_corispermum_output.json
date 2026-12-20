@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检231 真盲评第231属 Corispermum 虫实属（CHENOPODIACEAE utricle 链首属——utricle 目录行第三科候选+检81 Salsola seed 后同科属间果型分化对照）",
+ "n_blocks": 27,
+ "n_explicit": 27,
+ "n_sample": 20,
+ "species": [
+  "candelabrum",
+  "chinganicum",
+  "confertum",
+  "declinatum",
+  "dilutum",
+  "elongatum",
+  "heptapotamicum",
+  "lehmannianum",
+  "lepidocarpum",
+  "macrocarpum",
+  "mongolicum",
+  "orientale",
+  "pamiricum",
+  "patelliforme",
+  "platypterum",
+  "puberulum",
+  "stauntonii",
+  "stenolepis",
+  "tibeticum",
+  "tylocarpum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 19,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.592553262939557,
+    "aic": 17.185106525879114,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.355212486372203,
+    "aic": -8.710424972744406,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.469895688709684,
+    "aic": -8.939791377419368,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6020599913279624
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "utricle"
+   ],
+   "n": 20,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong"
+   ],
+   "counts": {
+    "linear": 18,
+    "oblong": 1,
+    "elliptic": 1
+   },
+   "mk1_q": 2.7183,
+   "mk1_ll": -21.972,
+   "n": 20
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 utricle（宪章）",
+   "generic_pred": "utricle 单态宪章（虫实属胞果——utricle 目录行第三科候选）",
+   "calibrated_pred": "utricle 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "判定实测待定（预检窗口 0/20）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=2.7183（3 态 ['elliptic', 'linear', 'oblong']）",
+   "generic_pred": "悬置候选（预检 1 态 n<8——判定按实测）",
+   "calibrated_pred": "悬置候选（同上）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "可判候选（株高预检 23——判定按实测具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "utricle 单态宪章（虫实属胞果——utricle 目录行第三科候选）",
+   "calibrated": "utricle 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/20）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "悬置候选（预检 1 态 n<8——判定按实测）",
+   "calibrated": "悬置候选（同上）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 0）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 23——判定按实测具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

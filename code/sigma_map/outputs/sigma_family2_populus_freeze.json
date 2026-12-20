@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检22 真盲评第廿二属 Populus 杨属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：62 种块、capsule 显式 59/62（95%）、Trees 62/62 全乔木单态最强实锤、height 58、leaf 55、上树 24/62（39%——抽样 24 全取，n 小于惯例 30 如实）。**SALICACEAE 第二属**：与 Salix 柳属（检4，logL/logH 双 white_noise α 触顶——杂交/多倍体/无融合生殖三重繁殖系统）形成科内生活型与演化速率对照。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（杨柳科蒴果共衍征；59 显式种判定池——检19/检21 只用显式种策略沿用，3 缺省如实不判定）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：tree（62/62 实锤——全乔木属级共衍征；检14 Betula 两态否证与检4 Pyrus 全乔木成立的两向对照后，杨属预测全乔木成立）",
+      "calibrated": "单态：tree（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（杨叶 ovate/ovate-orbicular/reniform/deltoid 变异带）",
+      "calibrated": "剧目：3-4 态（趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM",
+      "calibrated": "white_noise（**分歧点预登记**：杨属杂交频繁类 Salix——若 white_noise 则与 Salix 科内一致；若 OU/BM 则杨属种间界限比柳属清晰）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM",
+      "calibrated": "white_noise（**分歧点预登记**：同 logL——杂交系预期）"
+    }
+  }
+}

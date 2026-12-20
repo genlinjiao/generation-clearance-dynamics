@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检119 真盲评第119属 Oberonia 鸢尾兰属（ORCHIDACEAE 第三属——兰科属间判定力谱系第 3 例）",
+ "n_blocks": 33,
+ "n_explicit": 19,
+ "n_sample": 16,
+ "species": [
+  "acaulis",
+  "caulescens",
+  "cavaleriei",
+  "ensiformis",
+  "falconeri",
+  "gammiei",
+  "integerrima",
+  "jenkinsiana",
+  "latipetala",
+  "mannii",
+  "menghaiensis",
+  "menglaensis",
+  "mucronata",
+  "pachyrachis",
+  "rufilabris",
+  "segawae"
+ ],
+ "fits": {
+  "logL": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logH": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 16,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "epiphyte"
+   ],
+   "n": 16,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "linear"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule 显式池判定（只判显式种不默认赋值——检19/21 策略）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['epiphyte']（dom=1.00，例外 0）",
+   "generic_pred": "状态数下界：≥2 态多态即命中（epiphyte/lithophyte 2 态候选）",
+   "calibrated_pred": "宪章化 epiphyte 主导（dom≥0.8 且例外≤4——附生属级主态）",
+   "generic_hit": false,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 5 可判）",
+   "generic_pred": "≥2 态命中（兰科窄谱 2-4 态候选）",
+   "calibrated_pred": "2-4 态带内命中",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评失配（generic 1/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule 显式池判定（只判显式种不默认赋值——检19/21 策略）",
+   "calibrated": "单态 capsule",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（epiphyte/lithophyte 2 态候选）",
+   "calibrated": "宪章化 epiphyte 主导（dom≥0.8 且例外≤4——附生属级主态）",
+   "divergent": false
+  },
+  "leaf_shape": {
+   "generic": "≥2 态命中（兰科窄谱 2-4 态候选）",
+   "calibrated": "2-4 态带内命中"
+  },
+  "logL": {
+   "generic": "可判充足（leaf_cm 27——四模型判定可跑）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（附生草本无株高惯例——检29/42 先例）",
+   "calibrated": "同"
+  }
+ }
+}

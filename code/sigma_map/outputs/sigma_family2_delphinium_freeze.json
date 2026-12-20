@@ -1,0 +1,59 @@
+{
+ "test_no": 251,
+ "genus": "Delphinium",
+ "family": "RANUNCULACEAE (follicle 链科内纵深第 5 属——Aconitum/Trollius/Aquilegia/Dichocarpum 之后；与检 249 Adonis achene 链同科果型属间对照)",
+ "lineage": "族2检251 真盲评第251属 Delphinium 翠雀属——批量上树预检排序第二名（_scan250b score 76：pool 43 判定池系列前列+logH 大样本候选 88%）+毛茛科 follicle 链科内纵深+同科两果型属间对照（achene 链 5 属检249 Adonis 后 vs follicle 链 4 属）+检索表路径 follicle 分支佐证。冻结先行。",
+ "date": "2026-12-10",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 178,
+  "follicle_explicit": "0/178 = 0%（种级果型词全默认——follicle 种级不写，检8/10/24/42/55/57/65/71/250 默认先例链）",
+  "default_path": "follicle 属级默认（检索表路径 follicle 分支佐证）",
+  "evidence_chain": [
+   "检索表路径：1b ovary several-many ovules; fruit a follicle → 17a zygomorphic → 18b spurred → 19a carpels 3-5(-7) → 11. Delphinium（嵌套路径落在 follicle 分支——检250 Ribes 检索表自征同层级佐证的嵌套形态）",
+   "姊妹群属描述：Consolida（Delphinium sect. Consolida）属描述 Follicle narrowly oblong reticulate",
+   "科描述：Fruit follicles or achenes（毛茛科两果型——属间分化结构基础）",
+   "科内 follicle 链 4 先例属：Aconitum 检19/Trollius 检190/Aquilegia 检192/Dichocarpum 检194",
+   "种级核查：KW 显式 0/178 零干裂果词混入——零误配（检250 Ribes 同款核查流程）"
+  ],
+  "intree": 160,
+  "pool": 43,
+  "pool_cov": {
+   "habit": 0.05,
+   "height_m": 0.88,
+   "leaf_cm": 0.02,
+   "leaf_shape": 0.81
+  },
+  "pool_habit_states": 1,
+  "pool_shape_states": 1,
+  "pool_note": "判定池 43 上树全取（默认全池门——显式池门会压缩为 0 检119 Oberonia 先例）；logH 大样本候选（43×0.88≈38——判定力强样本）；shape 预检单态（s_st=1 81%——叶形宪章化候选检38 Carex 口径）；habit 预检 5%（毛茛科属级草本自征种级不写先例检190/198）；logL 预检 2% 悬置预期"
+ },
+ "predictions_generic": {
+  "fruit_type": "follicle 单态宪章（翠雀属蓇葖果——检索表 follicle 分支路径佐证默认全池；判定池零混型即命中）",
+  "habit": "悬置候选（预检 5%——毛茛科属级草本自征种级不写先例检190/198；判定按实测）",
+  "leaf_shape": "单态宪章化候选（预检单态 81%——检38 Carex linear 同目同词对照口径；判定按实测）",
+  "logL": "悬置预期（叶长预检 2%<8）",
+  "logH": "可判强样本候选（预检 88% 判定池约 38——大样本连续拟合；具体模型不预登记，判定按实测）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "follicle 主导 ≥80%（默认路径全池）",
+  "habit": "判定实测待定（预检 5%）",
+  "leaf_shape": "单态宪章化（dom≥0.8 纯态）",
+  "logL": "悬置预期",
+  "logH": "可判候选（具体模型按实测）"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 follicle（显式词优先，无显式 follicle 默认）纯态宪章——单态即命中（默认全池门非显式池门）。",
+  "habit": "判定窗口实测口径判定（预检 5% 悬置候选——判定按实测）。",
+  "leaf_shape": "判定窗口实测口径判定——单态分支走宪章化判据（检38 口径 dom≥0.8 且例外≤4）；多态分支走剧目门槛（≥3 态）。",
+  "logL": "叶长预检 2%<8——悬置预登记（判定窗口实测若 ≥8 照判）。",
+  "logH": "判定窗口实测口径判定（株高预检 88% 可判强样本——具体模型不预登记）。"
+ },
+ "risks_registered": [
+  "follicle 显式 0/178 全默认——佐证已核对（检索表路径 follicle 分支+姊妹群 Consolida 属描述+科内 4 先例属+零干裂果词混入）——默认路径成立",
+  "判定池 logL 悬置预登记兑现候选（预检 2%<8）",
+  "shape 预检单态（s_st=1）——判定池实测可能多态（全库宽谱对抽样窄谱先例检45/46——宪章化候选待判定裁决）",
+  "logH 大样本候选（约 38 可判）——判定力强样本连续拟合读数（守恒/白噪/定向三档均可能——具体模型不预登记）",
+  "与检 249 Adonis 同科属间对照：achene 链 5 属 vs follicle 链 4 属（+本检第 5 属）——毛茛科两果型属间分化对照候选（检192 已记录结构，本检纵深）"
+ ]
+}

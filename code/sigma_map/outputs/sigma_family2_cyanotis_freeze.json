@@ -1,0 +1,47 @@
+{
+  "test_no": 223,
+  "genus": "Cyanotis",
+  "family": "COMMELINACEAE (3rd genus — capsule chain intra-family continuation)",
+  "lineage": "族2检223 真盲评第223属 Cyanotis 蓝耳草属——鸭跖草科第3属（capsule 链科内对照链第3属）+capsule 100% 满格+herb 5/5 全满格+linear 同科双属宪章化候选（检222 Murdannia linear 后同科第二次复现）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 5,
+    "capsule_explicit": "5/5 = 100% 满格（纪录级）",
+    "habit_precheck": "herb 5/5 全满格单态（草本主态宪章化最强样本之一）",
+    "shape_precheck_full": {"linear": 4, "oblong": 1},
+    "shape_pool_precheck": {"linear": 1, "oblong": 1},
+    "shape_pool_states": 2,
+    "height_judgeable": 0,
+    "leaf_judgeable": 2,
+    "tree_pool": 2,
+    "pool_note": "判定门之下极弱档（检190/222 先例链）；判定池 logL n=0<8 悬置、logH n=0<8 悬置——双悬置预期（鸭跖草科草本无高度惯例）"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（鸭跖草科蒴果共衍征——科内第3属）",
+    "habit": "草本单态宪章化（蓝耳草属全草本 5/5）",
+    "leaf_shape": "预检全库 linear 主导 0.80 恰踩宪章化线——判定池两态各 1 预期泛化失配（≥3 门槛不过）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内——判定池两态不足 3 态预期校准失配（双集失配候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；判定池两态各 1——泛化 ≥3 失配+校准 3-6 失配预期双集失配（预检全库 linear 主导 0.80 的宪章化口径在判定池不适用——抽样差异如实）。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（鸭跖草科草本无高度惯例）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=0 双悬置预登记兑现（鸭跖草科草本无高度惯例）",
+    "判定池 habit herb 全满格——草本主态宪章化候选（检202 口径）",
+    "判定池 leaf_shape 两态各 1——双集失配候选（预检全库 linear 主导 0.80 抽样缩至判定池 1/1）",
+    "同科同 PDF COMMELINACEAE.published.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

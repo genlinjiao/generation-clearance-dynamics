@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检42 真盲评第四十二属 Thladiantha 赤瓟属（CUCURBITACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Thladiantha",
+    "family": "CUCURBITACEAE（葫芦科首属——新科跨科验证）",
+    "pdf": "Cucurbitaceae.pdf",
+    "n_blocks": 23,
+    "fruit_desc": "22/23 fruit 形描述（Fruit orange-yellow, ovoid-oblong——无果型类别词，baccate 浆果属级 autapomorphy 默认赋值，检8/检10 先例）",
+    "gbottb_thladiantha_tips": 16,
+    "explicit_pool_on_tree_intersection": 16,
+    "key_format_findings": [
+      "生活型：攀援草质藤本词形变体——Vines, climbing, herbaceous（6）/Herbs, scandent（scandent=攀援）/herbs 变体；climbing|vine 显式 17/23——词族归并口径（vine|climbing|scandent 任一命中=vine）",
+      "叶 blade 双维格式 19 处（宽×长）——检41 双维口径直接可用",
+      "叶形首现近单态：ovate 19/lanceolate 3——宪章化候选（carex 同款）",
+      "高度不写（攀援草本）——logH 悬置（检29 Ipomoea 同款）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 baccate（浆果属级 autapomorphy 默认赋值，检8 Ficus/检10 Schefflera 先例；fruit 形描述 22/23 显式为结构佐证）",
+      "calibrated": "单态 baccate（同 generic，双集趋同——葫芦科 Thladiantha 浆果教科书级）"
+    },
+    "habit": {
+      "generic": "单态 vine 宪章化（攀援草质藤本属级 autapomorphy——词族 vine|climbing|scandent 归并，检13 Dioscorea/检29 Ipomoea 先例）",
+      "calibrated": "两态剧目（vine/herb 分开计——若 FOC 的 herbs 单现块为非攀援草本）",
+      "divergence_note": "双集分歧点：generic 词族归并单态 vs calibrated vine/herb 分计两态——数据裁决"
+    },
+    "leaf_shape": {
+      "generic": "单态宪章化（ovate 主导 19:3 预检提示——carex 同款叶形宪章化候选）",
+      "calibrated": "两态（ovate 主导+lanceolate 次态）",
+      "divergence_note": "双集分歧点：generic 单态 vs calibrated 两态——数据裁决"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（双维口径取长）",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "数据不可判悬置（攀援草本不写高度）",
+      "calibrated": "数据不可判悬置（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池（fruit 形描述 22）∩上树 16 全取；habit 词族归并口径；logL 双维取长；logH 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 baccate（默认赋值+fruit 显式佐证）；命中=全部样本同一果型",
+    "habit": "generic 命中=词族归并后单态 vine；calibrated 命中=vine/herb 两态剧目；n<8 悬置",
+    "leaf_shape": "generic 命中=单态 ovate；calibrated 命中=两态（ovate+lanceolate）；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "悬置（不可判不计 n_ev）"
+  }
+}

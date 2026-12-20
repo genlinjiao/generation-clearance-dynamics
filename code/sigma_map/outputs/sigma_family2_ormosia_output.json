@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检217 真盲评第217属 Ormosia 红豆属（FABACEAE legume 链第12属——科内对照链第十二属）",
+ "n_blocks": 37,
+ "n_explicit": 37,
+ "n_sample": 6,
+ "species": [
+  "fordiana",
+  "formosana",
+  "glaberrima",
+  "henryi",
+  "hosiei",
+  "semicastrata"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 6,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "n": 6,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 1,
+    "oblong": 1,
+    "elliptic": 1,
+    "ovate": 1
+   },
+   "mk1_q": 5.7538,
+   "mk1_ll": -5.545,
+   "n": 4
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第12属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['tree']（主态宪章化——检13/116/196 口径任意主态扩展，dom=6/6）",
+   "generic_pred": "两态或以上剧目（红豆属乔木灌木混合——状态数下界）",
+   "calibrated_pred": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.83 预期命中）或 2-3 态剧目带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=5.7538（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 4 态 oblong/obovate/elliptic/ovate 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 4 态带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第12属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "两态或以上剧目（红豆属乔木灌木混合——状态数下界）",
+   "calibrated": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.83 预期命中）或 2-3 态剧目带内"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 4 态 oblong/obovate/elliptic/ovate 预期）",
+   "calibrated": "3-6 态带内（判定池 4 态带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=3<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

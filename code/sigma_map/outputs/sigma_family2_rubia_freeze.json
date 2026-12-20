@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检43 真盲评第四十三属 Rubia 茜草属（RUBIACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Rubia",
+    "family": "RUBIACEAE（茜草科首属——新科跨科验证）",
+    "pdf": "Rubiaceae.pdf",
+    "n_blocks": 38,
+    "mericarp_explicit": "36/38（95% 结构显式；mericarp berry 类别 5 处——茜草属果实=分果浆果质，berry 属性默认+mericarp 佐证，检42 同款）",
+    "gbottb_rubia_tips": 25,
+    "explicit_pool_on_tree_intersection": 19,
+    "key_format_findings": [
+      "生活型：Climbers and vines, herbaceous, perennial（攀援词尾置 perennial）——vine_climber 12/perennial 18/subshrub 1，全属攀援多年生草本单态语义，词形两写",
+      "叶描述：分号后独立 blade 词（sessile; blade drying membranous, lanceolate-ovate to lanceolate）——blade 段口径（非 leaf blade 连写）",
+      "blade 叶形 4 态：lanceolate 19 主导/ovate 11/linear 5/elliptic 1——剧目候选",
+      "blade 双维 cm 26（含括号变体 (2–)4–5 × 0.5–）——logL 可判",
+      "height 4/38 过低——logH 悬置",
+      "候选筛选史：Galium 果词口径不合/Achyranthes 3 块/Trigonotis 交 3 均次优"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry（分果浆果质：mericarp 结构显式 36/38 佐证+berry 属性默认，检42 baccate 同款）",
+      "calibrated": "单态 berry（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 perennial 宪章化+少数例外（≤4 subshrub——检19/检34 形态；全属攀援多年生草本单态语义，climbing 为攀援习性行为特征不计独立态）",
+      "calibrated": "单态 perennial 宪章化+少数例外（同 generic，双集趋同——检40 判据范围教训：写宪章化+例外容差而非精确集合）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（blade 4 态预检：lanceolate 19 主导）",
+      "calibrated": "两态（lanceolate+ovate 主导对——linear/elliptic 长尾不计）",
+      "divergence_note": "双集分歧点：generic ≥3 态 vs calibrated 两态——数据裁决"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（blade 双维取长，括号变体）",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "数据不可判悬置（height 4/38 过低）",
+      "calibrated": "数据不可判悬置（同 generic）"
+    }
+  },
+  "sampling_plan": "显式池（mericarp 36）∩上树 19 全取（小于惯例 30 如实标注）；habit perennial 优先归并口径；blade 段叶形+双维取长；logH 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 berry（默认+mericarp 佐证）；命中=全部样本同一果型",
+    "habit": "generic/calibrated 命中=perennial 主导且非 perennial 例数 ≤4（宪章化+少数例外）；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=恰两态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "悬置（不可判不计 n_ev）"
+  }
+}

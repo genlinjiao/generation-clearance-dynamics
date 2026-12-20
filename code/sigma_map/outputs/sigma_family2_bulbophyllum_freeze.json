@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_bulbophyllum",
+  "genus": "Bulbophyllum",
+  "family": "ORCHIDACEAE (兰科首属, 第 60 科; 蒴果属级 autapomorphy——种级显式仅 4%)",
+  "date": "2026-11-30",
+  "note": "检107 真盲评——兰科首属：石豆兰属 103 种块。候选对比：Elatostema 上树 7 太低放弃。fruit 走属级 autapomorphy 默认赋值（检8/10/24/42/55/57/65/78 先例链——兰科蒴果共衍征，种级显式 4% 判定力弱如实声明）。habit 词表扩展 epiphyte（附生草本——检10 第三态条款先例的兰科版）。株高悬置预期（附生草本无 cm/m tall 惯例）。",
+  "precheck": {
+    "blocks": 103,
+    "capsule_explicit": "4/103 (4%——属级 autapomorphy 默认赋值)",
+    "on_tree": "20（显式池=全池默认后 103→上树 20）",
+    "habit": "76/103（epiphyte/herbs 词表扩展后）",
+    "leaf_shape": "60 可判 4 态（elliptic/lanceolate/oblong/ovate）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（兰科蒴果共衍征属级默认——判定力弱如实声明）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（epiphyte 词表扩展后）",
+      "calibrated": "epiphyte 主导剧目或宪章化（石豆兰属附生/石生草本混合）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（兰科叶形窄谱预期——预检 4 态）",
+      "calibrated": "2-4 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n 边缘（兰叶尺寸 cm 口径待抽样）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（附生草本无高度惯例——冻结预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "fruit 属级默认赋值——判定力弱如实声明（默认后必然单态，不构成独立证据）",
+    "epiphyte 词表扩展首例——兰科附生惯用语（epiphytic/lithophytic）",
+    "上树 20 低于惯例 30——连续性状 n 边缘"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Cornus 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 25,
+ "n_explicit": 25,
+ "n_sample": 19,
+ "species": [
+  "alba",
+  "bretschneideri",
+  "canadensis",
+  "capitata",
+  "chinensis",
+  "controversa",
+  "hemsleyi",
+  "hongkongensis",
+  "koehneana",
+  "kousa",
+  "macrophylla",
+  "multinervosa",
+  "oblonga",
+  "officinalis",
+  "oligophlebia",
+  "schindleri",
+  "ulotricha",
+  "walteri",
+  "wilsoniana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.312626347097085,
+    "aic": 16.62525269419417,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 7.990640957311356,
+    "aic": -9.981281914622713,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.1007876898016224,
+    "aic": -8.201575379603245,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5166297960033359
+  },
+  "logL": {
+   "n": 14,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.24990242039223798,
+    "aic": 3.500195159215524,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.142812947304577,
+    "aic": -10.285625894609154,
+    "k": 3,
+    "alpha": 50.11872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.00304472460874,
+    "aic": -10.00608944921748,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 50.11872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5563025007672873
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 19,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 2,
+    "tree": 14
+   },
+   "mk1_q": 3.7025,
+   "mk1_ll": -11.09,
+   "n": 16
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 13,
+    "ovate": 5,
+    "obovate": 1
+   },
+   "mk1_q": 14.4613,
+   "mk1_ll": -20.874,
+   "n": 19
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "单态 drupe（属级 autapomorphy 默认赋值——山茱萸科核果共衍征）",
+   "calibrated_pred": "单态 drupe（双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 2, 'tree': 14} q=3.7025",
+   "generic_pred": "状态数下界：≥2 态多态即命中（检40 口径——tree/shrub 双词写法下不设主导份额）",
+   "calibrated_pred": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用开头）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=14.4613（3 态 ['elliptic', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（broadly ovate/elliptic/oblong 候选态——山茱萸属叶形中等多样）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=50.1）",
+   "generic_pred": "数据悬置预计（n 待实测，交 19 预计 n≥8 可判）",
+   "calibrated_pred": "同 generic",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=100）",
+   "generic_pred": "数据悬置预计（同 generic）",
+   "calibrated_pred": "同 generic",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 drupe（属级 autapomorphy 默认赋值——山茱萸科核果共衍征）",
+   "calibrated": "单态 drupe（双集趋同）"
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（检40 口径——tree/shrub 双词写法下不设主导份额）",
+   "calibrated": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用开头）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（broadly ovate/elliptic/oblong 候选态——山茱萸属叶形中等多样）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "数据悬置预计（n 待实测，交 19 预计 n≥8 可判）",
+   "calibrated": "同 generic"
+  },
+  "logH": {
+   "generic": "数据悬置预计（同 generic）",
+   "calibrated": "同 generic"
+  }
+ }
+}

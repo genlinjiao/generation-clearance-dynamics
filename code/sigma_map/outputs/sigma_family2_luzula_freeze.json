@@ -1,0 +1,47 @@
+{
+  "test_no": 205,
+  "genus": "Luzula",
+  "family": "JUNCACEAE (2nd genus — capsule chain intra-family counterpart to Juncus)",
+  "lineage": "族2检205 真盲评第205属 Luzula 地杨梅属——灯心草科第2属（Juncus 灯心草属后科内对照链第二属）+capsule 100% 满格+叶形单态 linear 宪章化候选（检38 Carex 同目同词对照）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 16,
+    "capsule_explicit": "16/16 = 100% 满格",
+    "habit_precheck": "0 可判（灯心草科种级不写生活型——属级 autapomorphy 悬置先例链，检38 Carex 同目近缘先例）",
+    "shape_precheck_full": {"linear": 10, "lanceolate": 3},
+    "shape_pool_precheck": {"linear": 4},
+    "shape_pool_states": 1,
+    "height_judgeable": 16,
+    "leaf_judgeable": 0,
+    "tree_pool": 6,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 logL 0<8 悬置、logH 6<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（灯心草科蒴果共衍征——科内第2属）",
+    "habit": "悬置预期（种级不写生活型——属级特征不在种级重复）",
+    "leaf_shape": "宪章化候选（判定池单态 linear dom=4/4——与检38 Carex linear 同目同词对照，叶形宪章化词表复现）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=6<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "悬置预期",
+    "leaf_shape": "单态宪章化（dom≥0.8）或 3-6 态带内——判定池单态 linear 为宪章化预期",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "判定池可判 0→悬置（属级 autapomorphy 悬置先例链——检38 Carex 同目先例）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法；单态宪章化双集命中（检202 任意主态口径+检38 叶形宪章化口径）；n=6 弱档照判。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=6<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "上树池 6 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "判定池 leaf_shape 单态 linear（4/4）——宪章化候选预检兑现（与检38 Carex linear 同莎草目近缘科同词对照）",
+    "logL 判定池 n=0——叶尺寸提取域差异先例链（检125/150/204 提取域口径差异）",
+    "habit 判定池 0 可判——属级 autapomorphy 悬置先例链第12例候选"
+  ]
+}

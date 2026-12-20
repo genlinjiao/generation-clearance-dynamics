@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_tricyrtis",
+  "genus": "Tricyrtis",
+  "family": "LILIACEAE 首属（第 52 科候选）——capsule 目录行百合科首属（跨科链第 10 科候选）+单子叶植物第五属",
+  "date": "2026-12-01",
+  "note": "检171 真盲评——油点草属。第五档扫描选型（9 块 capsule 100% 满格+新科候选）。**capsule 单态候选**（百合科油点草亚科蒴果共衍征——capsule 目录行百合科首属：十字花/姜/马兜铃/苏铁/杜鹃/大戟/桃金娘/马钱/金缕梅九科后跨科链第 10 科候选）+**单子叶植物第五属**（Alpinia 检59/Amomum 检61/Zingiber 检62 姜科三属+检61 口径后第四科第 52 科）。预检：9 真块（macropoda/pilosa/formosana/lasiocarpa/ovatifolia/stolonifera/suzukii/viridula/latifolia）、capsule 显式 9/9=100% 满格、shape 9/9、height_cm 6/9（cm 口径检83/86 先例——连续拟合 n<8 悬置预期）、habit 0（属级 'Herbs perennial' autapomorphy 悬置预期——检38/56/59/60/82/169 先例链第九例）、**上树池 5（Mk 照判先例链）**。派生五条纪律（cuscuta 派生——LILIACEAE.published.pdf 换装+CAPSULE_KW 恢复）。",
+  "precheck": {
+    "blocks": "9 真块",
+    "on_tree_pool": "5（Mk 照判先例链——检116/160/162/163/164/165/167/168 先例）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 100% 满格 ③上树池 5 ✓ ④shape 9/9 可判 ✓ ⑤habit 0+height_cm 6（n<8 悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（百合科蒴果共衍征——capsule 目录行百合科首属跨科链第 10 科候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级 'Herbs perennial' autapomorphy 不在种级重复——检38/56/59/60/82/169 先例链第九例）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（9/9 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（height_cm 6<8——连续拟合判定下限）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 目录行百合科首属跨科链第 10 科候选（第 52 科）",
+    "单子叶植物第五属（姜科三属后第四科）",
+    "habit 属级 autapomorphy 悬置预期第九例",
+    "上树池 5 n<8——Mk 照判（检116+先例链）、连续拟合悬置"
+  ]
+}

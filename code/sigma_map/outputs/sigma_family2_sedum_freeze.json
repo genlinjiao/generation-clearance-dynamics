@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2盲评检31 Sedum 景天属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：122 种块（大属）、fruit（capsule/follicle）显式 89/122（73%）、perennial 60、height 仅 2/122（logH 悬置预登记——景天草本不写高度）、上树 22/122（18% 偏低但 ≥8 最低线满足）。**CRASSULACEAE 首属（新科）**——景天科为 CAM 代谢代表科（检7 族6 CAM 失配的关联科——跨族关联价值）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：follicle 单态（景天科瞢荚果共衍征；89 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial（预检 60/122 perennial 主导；景天属多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+      "calibrated": "单态：perennial（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（景天叶形多样——linear/ovate/oblong/spatulate）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "悬置预期（height 2/122——景天草本不写高度，n<8 预登记）",
+      "calibrated": "悬置预期（与 generic 一致）"
+    }
+  }
+}

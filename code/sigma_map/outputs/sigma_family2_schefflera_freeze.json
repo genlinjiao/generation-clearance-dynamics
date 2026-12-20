@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-12",
+  "test": "族2检10 真盲评第十一属 Schefflera 鹅掌柴属（检前冻结预测）",
+  "note": "半盲冻结：属选型与可判性预检（检6 教训程序）先于本冻结完成——已如实记录预检信息（35 种块、fruit 提及 33/35、Trees 20/Shrubs 10 起头并存、m tall 可提 32/35）；预测内容在结果提取（性状逐种赋值）之前冻结。五性状双集趋同设计（检7 Quercus 先例：趋同预测属的命中完全由数据决定）。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：berry 单态（五加科浆果共衍征，FOC 种级描述 Fruit globose/ovoid 等，属内零例外）",
+      "calibrated": "宪章：berry 单态（预检 33/35 种块提及 fruit——两集趋同，非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：tree/shrub 两态并存 Mk1 q≥5（属内生活型变异通用论证）",
+      "calibrated": "剧目：tree/shrub 两态并存（预检 20/10 并存——趋同；附加预登记：若种级见 epiphytic/liana 描述按第三态计入）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（elliptic/ovate/oblong/lanceolate 词表在小叶描述多样命中）",
+      "calibrated": "剧目：3-5 态（掌状复叶小叶描述词表在鹅掌柴属多样——趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（小叶长属内连续变异）",
+      "calibrated": "剧目：OU（小叶长随叶序数与生境变异，定向选择可检验）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（树高属内变异，2-30m 谱）",
+      "calibrated": "剧目：OU（鹅掌柴属树高谱宽——乔木/灌木两态对应两高度档）"
+    }
+  }
+}

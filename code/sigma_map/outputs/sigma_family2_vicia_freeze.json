@@ -1,0 +1,46 @@
+{
+  "test_no": 229,
+  "genus": "Vicia",
+  "family": "FABACEAE (legume chain 15th genus candidate — intra-family depth after oxytropis-caragana-lespedeza-indigofera-crotalaria-dalbergia-bauhinia-senna-albizia-derris-ormosia-callerya-millettia run)",
+  "lineage": "族2检229 真盲评第229属 Vicia 野豌豆属——豆科 legume 链科内纵深（检207-219 豆科批量后 legume 目录行第15属候选）+判定力最强样本 40/40 满格上树23",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 40,
+    "legume_explicit": "40/40 = 100% 满格（纪录级）",
+    "intree": 23,
+    "pool": 23,
+    "pool_shape": {"linear": 12, "oblong": 5, "elliptic": 3, "lanceolate": 2, "ovate": 1},
+    "pool_habit": "提取 0/23——豆科缠绕草本属级 autapomorphy 候选（检38/56/59/60/228 先例链第六例候选）——预期双集跳过",
+    "leaf_len_pre": 1,
+    "height_pre": 33,
+    "pool_note": "两通道预检（检228 教训生效）：logL 悬置预期（叶长 n=1<8）、logH 可判预期（株高 n=33）；叶形 5 态均匀多态（dom=0.52 均匀分布谱检209/227 谱系）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（野豌豆属荚果——legume 链科内纵深第15属候选）",
+    "habit": "跳过预期（属级攀援草本 autapomorphy——缠绕草本属级描述惯例）",
+    "leaf_shape": "剧目 ≥3 态（判定池 5 态均匀多态 dom=0.52）",
+    "logL": "悬置预期（叶长 n=1<8）",
+    "logH": "可判（株高 n=33 预检——OU/BM/white_noise 判定待实测）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "跳过预期（同上）",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内）",
+    "logL": "悬置预期",
+    "logH": "可判（具体模型悬置不预登记——豆科草本株高模式谱待实测补充）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "提取 0/23 属级 autapomorphy 双集跳过（先例链第六例候选）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内 dom≤0.7 双分支判定（检65/209 口径）。",
+    "logL": "叶长 n=1<8 悬置预登记。",
+    "logH": "株高可判（n=33 预检）——模型判定按数据执行，具体命中不预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=1<8 悬置预登记兑现",
+    "判定池 logH n=33 可判——具体模型不预登记按数据执行",
+    "habit 提取 0/23 属级攀援草本 autapomorphy——先例链第六例候选",
+    "legume 40/40 满格纪录级——豆科 legume 链科内纵深第15属候选确认"
+  ]
+}

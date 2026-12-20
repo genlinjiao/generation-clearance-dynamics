@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检221 真盲评第221属 Commelina 鸭跖草属（COMMELINACEAE 首属——capsule 链新科第11科跨科验证）",
+ "n_blocks": 8,
+ "n_explicit": 8,
+ "n_sample": 4,
+ "species": [
+  "benghalensis",
+  "communis",
+  "diffusa",
+  "paludosa"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "lanceolate",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 1,
+    "lanceolate": 3
+   },
+   "mk1_q": 3.3612,
+   "mk1_ll": -2.773,
+   "n": 4
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 capsule（宪章）",
+   "generic_pred": "capsule 单态宪章（鸭跖草科蒴果共衍征——capsule 链新科第 11 科）",
+   "calibrated_pred": "capsule 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['herb']（主态宪章化——检13/116/196 口径任意主态扩展，dom=4/4）",
+   "generic_pred": "草本单态宪章化（鸭跖草属全草本 8/8）",
+   "calibrated_pred": "草本单态宪章化（dom≥0.8 且例外≤4）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=3.3612（2 态 ['lanceolate', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（预检全谱 3 态 lanceolate/ovate/elliptic——判定池两态收窄为失配预期真实窄谱候选）",
+   "calibrated_pred": "3-6 态带内——判定池两态收窄则双集失配（真实窄谱第八+例候选检179/181/186/191/195/198/203 先例）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/3",
+ "calibrated_score": "2/3",
+ "verdict": "真盲评失配（generic 2/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "capsule 单态宪章（鸭跖草科蒴果共衍征——capsule 链新科第 11 科）",
+   "calibrated": "capsule 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "草本单态宪章化（鸭跖草属全草本 8/8）",
+   "calibrated": "草本单态宪章化（dom≥0.8 且例外≤4）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（预检全谱 3 态 lanceolate/ovate/elliptic——判定池两态收窄为失配预期真实窄谱候选）",
+   "calibrated": "3-6 态带内——判定池两态收窄则双集失配（真实窄谱第八+例候选检179/181/186/191/195/198/203 先例）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=4<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检219 真盲评第219属 Millettia（FABACEAE legume 链第14属——科内对照链第十四属）",
+ "n_blocks": 18,
+ "n_explicit": 18,
+ "n_sample": 5,
+ "species": [
+  "leptobotrya",
+  "leucantha",
+  "pachycarpa",
+  "pachyloba",
+  "pulchra"
+ ],
+ "fits": {
+  "logH": {
+   "n": 3,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 5,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "liana",
+    "tree"
+   ],
+   "counts": {
+    "tree": 3,
+    "liana": 2
+   },
+   "mk1_q": 5.6937,
+   "mk1_ll": -3.466,
+   "n": 5
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong"
+   ],
+   "counts": {
+    "oblong": 1,
+    "lanceolate": 2,
+    "elliptic": 2
+   },
+   "mk1_q": 3.4903,
+   "mk1_ll": -5.493,
+   "n": 5
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第14属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['liana', 'tree'] 计 {'tree': 3, 'liana': 2} dom=0.60",
+   "generic_pred": "3 态或以上剧目（判定池 tree/liana/shrub 3 态均匀——状态数下界）",
+   "calibrated_pred": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.40 均匀候选检209 口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=3.4903（3 态 ['elliptic', 'lanceolate', 'oblong']）",
+   "generic_pred": "3 态或以上剧目（判定池 3 态 lanceolate/elliptic/oblong 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 3 态带内下限候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第14属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "3 态或以上剧目（判定池 tree/liana/shrub 3 态均匀——状态数下界）",
+   "calibrated": "2-3 态剧目带内（dom≤0.7 剧目分支——判定池 dom=0.40 均匀候选检209 口径）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 3 态 lanceolate/elliptic/oblong 预期）",
+   "calibrated": "3-6 态带内（判定池 3 态带内下限候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=5<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=3<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

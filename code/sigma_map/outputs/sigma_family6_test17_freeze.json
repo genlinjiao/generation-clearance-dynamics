@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-30",
+  "test": "族6检17 J5 分层设计改进——三档同档比较+连续偏相关，补全长度稳健性（纯本地重分析，检前冻结）",
+  "note": "检16 J5 空组根因：长度与层级非独立（终端层 10 基因全部短蛋白），中位二分使长组内终端层 n=0。检17 两法改进：(1) 三档（短<350/中 350-500/长>500）**同档内比较**——组织者 dom 中位 vs 同档非组织者中位（比较对象随档适配，不再要求每档都有终端层）；(2) 连续偏相关——Spearman 秩变换+Frisch-Waugh 残差化控制长度后的层级偏相关。方向预测基于检15/16 既有格局外推（组织者热点基因与长度无全局耦合）。",
+  "pre_registered": {
+    "J1_band_feasible": {
+      "prediction": "三档各自有组织者样本（短档 WUS/中档 SPCH+KAN1+BP/长档 PHB+PHV+REV）且同档比较可执行",
+      "rationale": "检16 数据的结构性事实"
+    },
+    "J2_same_band_direction": {
+      "prediction": "三档内组织者 dom 中位 > 同档非组织者 dom 中位（三档全部成立）",
+      "rationale": "检15 层级单调在控制长度后维持——组织者热点（SPCH 3.46/KAN1 2.47/PHB 2.22/REV 2.04）在各自档内均高于同档邻居"
+    },
+    "J3_partial_correlation": {
+      "prediction": "控制长度后层级偏相关 ρ_partial>0 且 p<0.01——层级判别力对长度修正稳健",
+      "rationale": "长度与 dom 全局 ρ 仅 0.144 不显著（检16 J4），控制后层级 ρ 应接近 0.621"
+    },
+    "J4_attenuation": {
+      "prediction": "偏相关相对衰减 |ρ_partial−ρ_raw|/ρ_raw < 30%（ρ_raw=0.621）",
+      "rationale": "长度非主变量（检16 J4）→控制后不应大幅衰减"
+    },
+    "J5_residual_extremes": {
+      "prediction": "控制长度后 dom 残差 top5 含 ≥2 个组织者热点基因（SPCH/KAN1/PHB/REV/LFY/BP 集合）；WUS 残差绝对值 <1×残差标准差（近零——WUS 均匀性被长度解释，反例闭合）",
+      "rationale": "热点非长度伪影+WUS 反例的残差级闭合"
+    }
+  },
+  "verdict_rule": "5 判定 ≥4 hit → PASS；3 → PARTIAL；≤2 → FAIL"
+}

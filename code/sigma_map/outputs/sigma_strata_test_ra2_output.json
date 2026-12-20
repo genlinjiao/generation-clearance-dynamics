@@ -1,0 +1,94 @@
+{
+ "sampling_density": {
+  "note": "归一口径=每带 tandem 对数 / 该带 tandem 物种数（pairs per sampled species）",
+  "per_band": {
+   "Poaceae": {
+    "pairs": 1054,
+    "tandem_species": 18,
+    "pairs_per_species": 58.6
+   },
+   "other": {
+    "pairs": 346,
+    "tandem_species": 22,
+    "pairs_per_species": 15.7
+   },
+   "Solanaceae": {
+    "pairs": 109,
+    "tandem_species": 4,
+    "pairs_per_species": 27.2
+   },
+   "Fabaceae": {
+    "pairs": 75,
+    "tandem_species": 1,
+    "pairs_per_species": 75.0
+   },
+   "Cucurbitaceae": {
+    "pairs": 44,
+    "tandem_species": 3,
+    "pairs_per_species": 14.7
+   },
+   "Convolvulaceae": {
+    "pairs": 42,
+    "tandem_species": 1,
+    "pairs_per_species": 42.0
+   },
+   "Fagales": {
+    "pairs": 29,
+    "tandem_species": 3,
+    "pairs_per_species": 9.7
+   },
+   "Asteraceae": {
+    "pairs": 25,
+    "tandem_species": 1,
+    "pairs_per_species": 25.0
+   },
+   "Rosaceae": {
+    "pairs": 11,
+    "tandem_species": 2,
+    "pairs_per_species": 5.5
+   }
+  },
+  "top4_by_density": [
+   "Fabaceae",
+   "Poaceae",
+   "Convolvulaceae",
+   "Solanaceae"
+  ],
+  "top4_share_by_pairs": 0.738,
+  "interpretation": "归一后（pairs/species）排名前列的 band 与按原始对数排名的前四带对比——若归一排名与原始排名高度重叠，则集中度主要非采样深度驱动"
+ },
+ "spread_by_k": {
+  "note": "extreme-order statistic 膨胀检验：E[range] 随 k 增大系统性膨胀（正态近似 ∝ σ·2√(ln k·2/π)）——若观测 spread 随 k 平稳则膨胀偏差有限",
+  "per_k": {
+   "k=2": {
+    "n": 935,
+    "median_spread": 2.13,
+    "p90_spread": 11.89
+   },
+   "k=3": {
+    "n": 365,
+    "median_spread": 4.49,
+    "p90_spread": 18.82
+   },
+   "k=4": {
+    "n": 229,
+    "median_spread": 4.78,
+    "p90_spread": 22.19
+   },
+   "k=5": {
+    "n": 96,
+    "median_spread": 9.6,
+    "p90_spread": 21.61
+   },
+   "k=6": {
+    "n": 214,
+    "median_spread": 14.8,
+    "p90_spread": 34.71
+   }
+  },
+  "mwu_small_vs_large": {
+   "p": 0.0,
+   "interpretation": "spread 随 k 显著膨胀（p<0.05）→ extreme-order 偏差实在，需在解读中按 k 分层"
+  }
+ }
+}

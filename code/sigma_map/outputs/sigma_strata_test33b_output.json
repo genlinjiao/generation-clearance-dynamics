@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-09",
+ "test": "族1检33b 属级聚合敏感性（伪重复质疑回应）",
+ "n_pairs": 991,
+ "species_level": {
+  "top4_share": 0.871,
+  "band_totals": {
+   "Poaceae": 347,
+   "Fabaceae": 249,
+   "other": 218,
+   "Solanaceae": 49,
+   "non-eudicot": 30,
+   "Juglandaceae": 28,
+   "Asteraceae": 24,
+   "Salicaceae": 20,
+   "Apiaceae": 16,
+   "Fagales": 5,
+   "Brassicaceae": 3,
+   "Amborellales": 2
+  },
+  "band_widths": {
+   "other": 37,
+   "Salicaceae": 20,
+   "Fabaceae": 33,
+   "Solanaceae": 19,
+   "Juglandaceae": 28,
+   "Apiaceae": 16,
+   "non-eudicot": 17,
+   "Poaceae": 26,
+   "Amborellales": 2,
+   "Asteraceae": 17,
+   "Brassicaceae": 3,
+   "Fagales": 5
+  }
+ },
+ "genus_level": {
+  "top4_share": 0.82,
+  "band_totals": {
+   "other": 211,
+   "Fabaceae": 181,
+   "Poaceae": 151,
+   "Solanaceae": 42,
+   "non-eudicot": 30,
+   "Juglandaceae": 28,
+   "Asteraceae": 24,
+   "Salicaceae": 20,
+   "Apiaceae": 16,
+   "Fagales": 5,
+   "Brassicaceae": 3,
+   "Amborellales": 2
+  },
+  "band_widths": {
+   "other": 37,
+   "Salicaceae": 20,
+   "Fabaceae": 33,
+   "Solanaceae": 19,
+   "Juglandaceae": 28,
+   "Apiaceae": 16,
+   "non-eudicot": 17,
+   "Poaceae": 26,
+   "Amborellales": 2,
+   "Asteraceae": 17,
+   "Brassicaceae": 3,
+   "Fagales": 5
+  }
+ },
+ "poaceae_genus_decomposition": {
+  "genera": [
+   [
+    "oryza",
+    24
+   ],
+   [
+    "lolium",
+    20
+   ],
+   [
+    "brachypodium",
+    19
+   ],
+   [
+    "leersia",
+    19
+   ],
+   [
+    "secale",
+    19
+   ],
+   [
+    "hordeum",
+    18
+   ],
+   [
+    "aegilops",
+    17
+   ],
+   [
+    "triticum",
+    15
+   ]
+  ],
+  "oryza_note": "稻属在属级口径贡献 1 个观察/家族"
+ },
+ "judged": {
+  "concentration_survives": {
+   "prediction": "属级聚合下前四带集中度份额≥0.5",
+   "observed": "属级 top-4 份额 = 0.820（种级基线 0.871）",
+   "hit": true
+  }
+ },
+ "verdict": "PASS-genus-aggregation",
+ "frozen": "本文件于分析运行之前写入并提交。",
+ "note": "属=独立串联事件枝的最保守代理；属级口径仍可能合并独立事件，属集中度下限的再下界"
+}

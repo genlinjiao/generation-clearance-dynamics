@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_cuscuta",
+  "genus": "Cuscuta",
+  "family": "CONVOLVULACEAE 第二属——capsule 链科内对照链第二属（检29 Ipomoea 后）+叶退化天然不可判第二例候选（检78 Ephedra 后）",
+  "date": "2026-12-01",
+  "note": "检169 真盲评——菟丝子属。第五档扫描选型（11 块 capsule 91%+上树池 8 达标+寄生属判定力特殊样本）。**capsule 单态候选**（旋花科菟丝子亚科蒴果——检29 Ipomoea capsule 宪章后科内对照链第二属）。**叶退化天然不可判第二例候选**（属级描述确认：'Leaves reduced to minute scales'——寄生草本叶退化鳞片状，检78 Ephedra 叶退化生物学下界同款：leaf_shape/logL 天然不可判非提取口径问题）。预检：11 真块（australis/campestris/chinensis/japonica/lupuliformis/monogyna/reflexa/gigantea/macrolepis/europaea/approximata）、capsule 显式 10/11=91%、**上树池 8（判定门达标）**、habit 属级 'Herbs parasitic' autapomorphy 悬置预期（检38/56/59/60/82 先例链）、stem 描述 11/11。派生五条纪律（alnus 派生——Convolvulaceae.published.pdf 换装+CAPSULE_KW）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "8（判定门达标）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 91% ③上树池 8 ✓ ④叶退化天然不可判预期（shape 0 可判——leaf blade 词零命中）⑤habit 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（旋花科菟丝子亚科蒴果共衍征——检29 Ipomoea capsule 宪章后科内对照链第二属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级 'Herbs parasitic' autapomorphy 不在种级重复——检38/56/59/60/82 先例链第八例）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "天然不可判候选第二例（叶退化 minute scales——检78 Ephedra 首例后生物学下界同款；非提取口径问题而是生物学本身缺失）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "天然不可判（叶退化无叶长口径——检78 同款）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（寄生草本无株高描述——检29 Ipomoea 同款）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第二属（检29 Ipomoea 后旋花科科内对照）",
+    "叶退化天然不可判第二例（检78 Ephedra 后生物学下界同款）",
+    "寄生属判定力特殊样本（茎/吸器特征替代叶形态特征——寄生生活型形态学极简）",
+    "上树池 8 判定门达标——离散 Mk 可判、连续拟合视提取数"
+  ]
+}

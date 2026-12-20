@@ -1,0 +1,148 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检17 J5 分层设计改进——三档同档比较+连续偏相关",
+ "band_tests": {
+  "短<350": {
+   "organizer_median": 0.971,
+   "other_median": 1.138,
+   "direction_ok": false
+  },
+  "长>500": {
+   "organizer_median": 2.043,
+   "other_median": 1.186,
+   "direction_ok": true
+  },
+  "中350-500": {
+   "organizer_median": 2.47,
+   "other_median": 1.271,
+   "direction_ok": true
+  }
+ },
+ "org_in_band": {
+  "短<350": [
+   "WUS"
+  ],
+  "长>500": [
+   "PHV",
+   "PHB",
+   "REV"
+  ],
+  "中350-500": [
+   "BP",
+   "KAN1",
+   "SPCH"
+  ]
+ },
+ "partial": {
+  "rho_partial": 0.245,
+  "pearson_p": 0.17,
+  "rho_raw": 0.621,
+  "attenuation": 0.605
+ },
+ "residuals": {
+  "top5": [
+   [
+    "SPCH",
+    12.7
+   ],
+   [
+    "SEP3",
+    10.2
+   ],
+   [
+    "KAN1",
+    10.0
+   ],
+   [
+    "AG",
+    7.7
+   ],
+   [
+    "LFY",
+    6.9
+   ]
+  ],
+  "wus_resid": -5.6,
+  "wus_sigma": 0.83,
+  "resid_sd": 6.7
+ },
+ "judged": {
+  "J1_band_feasible": {
+   "pred": "三档各自有组织者样本（短档 WUS/中档 SPCH+KAN1+BP/长档 PHB+PHV+REV）且同档比较可执行",
+   "observed": {
+    "短<350": 1,
+    "长>500": 3,
+    "中350-500": 3
+   },
+   "hit": true
+  },
+  "J2_same_band": {
+   "pred": "三档内组织者 dom 中位 > 同档非组织者 dom 中位（三档全部成立）",
+   "observed": {
+    "短<350": {
+     "organizer_median": 0.971,
+     "other_median": 1.138,
+     "direction_ok": false
+    },
+    "长>500": {
+     "organizer_median": 2.043,
+     "other_median": 1.186,
+     "direction_ok": true
+    },
+    "中350-500": {
+     "organizer_median": 2.47,
+     "other_median": 1.271,
+     "direction_ok": true
+    }
+   },
+   "hit": false
+  },
+  "J3_partial_corr": {
+   "pred": "控制长度后层级偏相关 ρ_partial>0 且 p<0.01——层级判别力对长度修正稳健",
+   "observed": {
+    "rho_partial": 0.245,
+    "p": 0.17
+   },
+   "hit": false
+  },
+  "J4_attenuation": {
+   "pred": "偏相关相对衰减 |ρ_partial−ρ_raw|/ρ_raw < 30%（ρ_raw=0.621）",
+   "observed": {
+    "att_pct": 60.5
+   },
+   "hit": false
+  },
+  "J5_residuals": {
+   "pred": "控制长度后 dom 残差 top5 含 ≥2 个组织者热点基因（SPCH/KAN1/PHB/REV/LFY/BP 集合）；WUS 残差绝对值 <1×残差标准差（近零——WUS 均匀性被长度解释，反例闭合）",
+   "observed": {
+    "top5": [
+     [
+      "SPCH",
+      12.7
+     ],
+     [
+      "SEP3",
+      10.2
+     ],
+     [
+      "KAN1",
+      10.0
+     ],
+     [
+      "AG",
+      7.7
+     ],
+     [
+      "LFY",
+      6.9
+     ]
+    ],
+    "n_hot": 3,
+    "wus_sigma": 0.83
+   },
+   "hit": true
+  }
+ },
+ "verdict": "FAIL (2/5)",
+ "n_hit": 2
+}

@@ -1,0 +1,59 @@
+{
+ "test_no": 256,
+ "genus": "Allium",
+ "family": "LILIACEAE (capsule 链科内第 4 属——检171 Tricyrtis/检175 Tulipa/检252 Paris 之后；广义百合科蒴果侧纵深)",
+ "lineage": "族2检256 真盲评第256属 Allium 葱属——排序顺延（_scan250b score 35：上树 198 系列最大属级池+判定池 61）+LILIACEAE capsule 链第 4 属+检索表 umbel+spathe autapomorphy 佐证+末块截断 fourth application+可判性收窄样本（fruit+shape 两性状可判）。冻结先行。",
+ "date": "2026-12-12",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 138,
+  "fruit_explicit": "KW 全块显式 0/138——唯一 capsule 命中来自末块吞并的 Milula 属描述段（截断后消除）；种级零果型词",
+  "block_boundary_pollution": "末块 monanthum 吞并文件尾 337,592 字符——下一属 Milula @2374（本块真实内容仅前 2374 字符）——末块截断修正 fourth application",
+  "default_path": "capsule 属级默认（葱属蒴果=科共识级；检171/175/252 蒴果侧先例链）",
+  "evidence_chain": [
+   "检索表路径 7a「Inflorescence an umbel, at first wholly enveloped by a scarious spathe」→ Allium（伞形花序+膜质总苞——葱属定义检索特征，属级 autapomorphy）",
+   "科内果实结构：广义百合科两果型属间分化已由检252/254 双侧确立（蒴果属 Paris/Tulipa/Tricyrtis vs 浆果属 Maianthemum/Smilax）——Allium 蒴果属第 4 属",
+   "种级核查：KW 显式 0/138 零污染（monanthum 末块 Milula 命中截断后消除）",
+   "判定池口径：上树 198 系列最大属级池，判定池 61（默认全池∩上树）"
+  ],
+  "intree": 198,
+  "pool": 61,
+  "pool_cov": {
+   "habit": 0.00,
+   "height_m": 0.00,
+   "leaf_cm": 0.07,
+   "leaf_shape": 0.51
+  },
+  "pool_habit_states": 0,
+  "pool_shape_states": 4,
+  "pool_note": "判定池 61（默认全池∩上树）；**可判性收窄样本**：fruit+shape 两性状可判（hab/hgt/lf 全低——葱属鳞茎草本属级自征+种级不写株高与叶尺寸；检29/41/52/62 可判全命中同格）；shape 预检 4 态 51%（判定池约 31 可判大样本剧目候选）"
+ },
+ "predictions_generic": {
+  "fruit_type": "capsule 单态宪章（葱属蒴果——科共识级默认全池；判定池零异态即命中）",
+  "habit": "悬置预期（预检 0%——属级鳞茎草本自征）",
+  "leaf_shape": "剧目候选（预检 4 态——≥3 态门槛；3-6 带内；判定按实测）",
+  "logL": "悬置预期（叶长预检 7%<8）",
+  "logH": "悬置预期（株高预检 0%<8）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "capsule 主导 ≥80%（默认全池）",
+  "habit": "判定实测待定（预检 0%）",
+  "leaf_shape": "3-6 态剧目带内（检65/66 制度化口径）",
+  "logL": "悬置预期",
+  "logH": "悬置预期"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 capsule（KW 全块显式优先零显式→capsule 默认）纯态宪章——单态即命中（末块截断后零异态混入）。",
+  "habit": "判定窗口实测口径判定（预检 0% 悬置预期）。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（3-6 带内按检65/66 制度化口径）。",
+  "logL": "叶长预检 7%<8——悬置预登记（判定窗口实测若 ≥8 照判）。",
+  "logH": "株高预检 0%<8——悬置预登记（判定窗口实测若 ≥8 照判）。"
+ },
+ "risks_registered": [
+  "可判性收窄样本（fruit+shape 两性状）——可判全命中与多性状全命中同格（检29/41/52/62 先例链）",
+  "判定池 logL 悬置预登记兑现候选（预检 7%<8 边缘——判定窗口实测可能达 8 照判）",
+  "shape 4 态预检——判定池实测可能收窄（收窄先例检45/46/197）",
+  "末块截断 fourth application——管线修正复用性第四验证",
+  "葱属经济植物读数——世界重要蔬菜属的宪章-剧目判定结构（非特异属）"
+ ]
+}

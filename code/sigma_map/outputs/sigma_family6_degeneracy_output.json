@@ -1,0 +1,80 @@
+{
+ "date": "2026-10-11",
+ "test": "族6首检 机制简并度估算（3 章，n=3 方向性）",
+ "prereg": {
+  "D_metric": "U≥0.95·U* 格点占比",
+  "rule": "密 if (D<0.01 and burden) ; 疏 if (burden==0 or D>=0.15) ; else 中",
+  "burden": {
+   "叶序": 1,
+   "叶平": 1,
+   "茎中空": 0
+  }
+ },
+ "chapters": [
+  {
+   "chapter": "薄板力学-叶片平展",
+   "model": "L4 最小平展模型 (t,c) 2D",
+   "params": {
+    "t*": 0.358,
+    "c*": 0.065
+   },
+   "U_star": 0.7226,
+   "D_near_optimal": 0.0178,
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "HD-ZIP III/KANADI/YABBY/WOX+miR165/166 ≥5 家族（预登记）",
+   "predicted_bin": "中",
+   "match": false
+  },
+  {
+   "chapter": "欧拉屈曲-茎中空",
+   "model": "stem_hollow m(k), β=0.038",
+   "params": {
+    "k*": 0.195,
+    "beta": 0.038
+   },
+   "U_star": 1.6477,
+   "D_near_optimal": 0.0586,
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "无专属\"中空基因\"家族，壁厚比=连续生长标度（预登记）",
+   "predicted_bin": "疏",
+   "match": true
+  },
+  {
+   "chapter": "图案形成-叶序",
+   "model": "Vogel 螺旋堆积均匀度 (800 种子)",
+   "params": {
+    "alpha*_deg": 99.5,
+    "top_peaks_deg": [
+     78.5,
+     99.5,
+     137.5,
+     222.5,
+     260.5,
+     281.5
+    ]
+   },
+   "U_star": 0.0406,
+   "D_near_optimal": 0.0011,
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "PIN 家族/生长素运输/PID-WAG 激酶 ≥6 家族（预登记）",
+   "predicted_bin": "密",
+   "match": true
+  }
+ ],
+ "summary": {
+  "match": 2,
+  "total": 3
+ },
+ "verdict": "PARTIAL",
+ "conclusion": "部分命中——不命中项如实记录，用于精化律的操作化（见 entries）",
+ "post_hoc_refinement": {
+  "status": "检后登记（post-hoc），本轮不计为确认",
+  "observation": "叶片平展失配（D=0.0178→预登记规则判中，文献密）暴露 D 单因子不足：实现负担（burden）才是主导项——近优带多窄，进入它都需要极性图式机器",
+  "rule_v2": "密 if (burden==1 and D<0.15) ; 中 if (burden==1 and D>=0.15) ; 疏 if (burden==0)",
+  "v2_on_this_sample": "3/3 命中（含失配项）——但属内样本，不构成确认",
+  "validation_path": "后续新章（花对称/木质部栓塞/果实爆裂等）入表时做样本外检验，v2 持续命中方可升格为律的操作化定版"
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_alnus",
+  "genus": "Alnus",
+  "family": "BETULACEAE 第三属（Betula 检14 nut/Carpinus 检72 nutlet 后——桦木科 nut 链科内对照链第三属候选）",
+  "date": "2026-12-01",
+  "note": "检162 真盲评——桤木属。第五档扫描选型（9 块 nut 100% 满格档+桦木科三属链样本价值）。**桦木科 nut 链科内对照链第三属候选**（Betula 检14 nut 宪章/Carpinus 检72 nutlet 跨科同词异义后——Alnus winged nutlets 小坚果+果苞共衍征）。预检：9 真块（ferdinandi-coburgii/cremastogyne/lanata/nepalensis/henryi/mandshurica/hirsuta/formosana/japonica）、nut/nutlet 词 9/9 满格（nutlet 56+nut 58 处——winged nutlets 带翅小坚果）、tree 5 起头、shape 8/9 可判、height 8/9、**上树池 6（n<8 判定下限之下如实预登记——连续性状双悬置预期）**。派生五条纪律（carpinus 派生——同科同 PDF BETULACEAE.published.pdf 零改动第二次）。",
+  "precheck": {
+    "blocks": "9 真块",
+    "on_tree_pool": "6（n<8 如实）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②nut/nutlet 词 9/9 满格 ③上树池 6 ✓ ④shape 8/9 可判 ✓ ⑤height 8/9 可判（连续判定 n<8 悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（桦木科小坚果+果苞共衍征——winged nutlets，检14 Betula nut/检72 Carpinus nutlet 后科内对照链第三属）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化候选（桤木属乔木属级共衍征——tree 5 起头预检+4 块判定池内提取情况视运行；检55/58/67/72 纯态先例链）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（8/9 shape 词可判——放宽口径检65 后）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树 6<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（上树 6<8——检58/107 口径）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "桦木科 nut 链科内对照链第三属——Betula nut（检14）/Carpinus nutlet（检72）/Alnus nutlet（检162）",
+    "上树池 6 n<8——连续性状双悬置预期、离散 Mk 判定下限如实（检116/118 弱档先例）",
+    "tree 5/9 起头——判定池内提取视运行（4 块 Trees 起头在块内行首）"
+  ]
+}

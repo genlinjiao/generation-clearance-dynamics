@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_calligonum",
+  "genus": "Calligonum",
+  "family": "POLYGONACEAE 第四属（Polygonum 检39/Atraphaxis 检135/Fagopyrum 检145 后——蓼科四属对照完成候选）",
+  "date": "2026-12-01",
+  "note": "检154 真盲评——沙拐枣属（荒漠灌木）。三性状扫描选型（蓼科四属对照完成候选+habit/shape 边缘悬置预期——单性状判定毕业候选第 16 例）。上树池门控变体标准（检120 首例延续）。派生五条纪律（同科同 PDF 零改动）。",
+  "precheck": {
+    "blocks": "23 真块",
+    "on_tree_pool": "9 种",
+    "fifth_check_upgraded": "上树池 9：fruit achenes 9/9=100% 满格 | habit shrubs 5 可判（n<8 边缘悬置预期）| shape linear 5 可判（n<8 边缘悬置预期）| leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（沙拐枣属瘦果共衍征——蓼科 achene 科内第四属确认候选，四属对照完成）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（5<8 边缘）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（5<8 边缘）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152/153 口径）",
+  "risk_register": [
+    "蓼科四属对照完成候选——achene 系科内四属（Polygonum/Atraphaxis/Fagopyrum/Calligonum）",
+    "单性状判定毕业第 16 例候选",
+    "9 池 n≥8 下限——Mk 判定达下限如实"
+  ]
+}

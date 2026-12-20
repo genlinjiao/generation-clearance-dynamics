@@ -1,0 +1,134 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检4 真盲评第三属（Salix 柳属 vs 检前冻结预测）",
+ "n_sample": 29,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "capsule"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=22.0981（2 态）",
+   "hit": true
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=21.0678（3 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "white_noise（α=1e+03 触顶）",
+   "hit": true
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  }
+ },
+ "n_hit": 4,
+ "blind_verdict": "真盲评通过（命中 ≥4/5）",
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 21,
+   "BM": {
+    "model": "BM",
+    "loglik": -19.17823185026895,
+    "aic": 42.3564637005379,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.5140154531892946,
+    "aic": 2.9719690936214107,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.000578895912305,
+    "aic": 1.9988422081753896,
+    "k": 3,
+    "lam": 0.13
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.13,
+   "range_dex": 1.0
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 16,
+    "shrub": 13
+   },
+   "mk1_q": 22.0981,
+   "mk1_ll": -20.101,
+   "n": 29
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong"
+   ],
+   "counts": {
+    "oblong": 7,
+    "lanceolate": 2,
+    "elliptic": 20
+   },
+   "mk1_q": 21.0678,
+   "mk1_ll": -31.86,
+   "n": 29
+  },
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "araeostachya",
+  "babylonica",
+  "berberifolia",
+  "caprea",
+  "chaenomeloides",
+  "chienii",
+  "chikungensis",
+  "clathrata",
+  "gilashanica",
+  "glauca",
+  "gracilistyla",
+  "hastata",
+  "humaensis",
+  "integra",
+  "kangensis",
+  "lindleyana",
+  "magnifica",
+  "nankingensis",
+  "paraplesia",
+  "pentandra",
+  "pyrolifolia",
+  "qinghaiensis",
+  "raddeana",
+  "sclerophylla",
+  "sphaeronymphoides",
+  "taraikensis",
+  "vestita",
+  "weixiensis",
+  "wilsonii"
+ ]
+}

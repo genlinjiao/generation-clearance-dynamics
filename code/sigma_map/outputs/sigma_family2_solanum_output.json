@@ -1,0 +1,207 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检18 真盲评第十八属 Solanum 茄属",
+ "n_blocks": 41,
+ "n_berry": 40,
+ "habit_all": {
+  "herb": 21,
+  "shrub": 15,
+  "vine": 4,
+  "tree": 1
+ },
+ "n_sample": 27,
+ "species": [
+  "aculeatissimum",
+  "aethiopicum",
+  "americanum",
+  "angustifolium",
+  "barbisetum",
+  "capsicoides",
+  "chrysotrichum",
+  "deflexicarpum",
+  "diphyllum",
+  "dulcamara",
+  "laciniatum",
+  "lasiocarpum",
+  "lyratum",
+  "mammosum",
+  "melongena",
+  "nienkui",
+  "procumbens",
+  "pseudocapsicum",
+  "scabrum",
+  "seaforthianum",
+  "sisymbriifolium",
+  "torvum",
+  "undatum",
+  "viarum",
+  "violaceum",
+  "virginianum",
+  "wrightii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 9,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.849982043709618,
+    "aic": 0.3000359125807641,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 3.821280593331137,
+    "aic": -1.6425611866622738,
+    "k": 3,
+    "alpha": 63.09573444801943
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.8212805933311387,
+    "aic": -1.6425611866622774,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 63.09573444801943,
+   "lambda_hat": 0.0,
+   "range_dex": 0.4648867983026508
+  },
+  "logL": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.9395396269910172,
+    "aic": 2.1209207460179655,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.6874690943881916,
+    "aic": 2.625061811223617,
+    "k": 3,
+    "alpha": 12.589254117941687
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.6862874166185726,
+    "aic": 2.6274251667628548,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 12.589254117941687,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9330532103693867
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub",
+    "tree",
+    "vine"
+   ],
+   "counts": {
+    "herb": 14,
+    "shrub": 9,
+    "vine": 3,
+    "tree": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -37.43,
+   "n": 27
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 20,
+    "elliptic": 2,
+    "oblong": 2,
+    "cordate": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -34.657,
+   "n": 25
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['berry']",
+   "generic_pred": "宪章：berry 单态（茄科浆果共衍征，40/41 显式；唯一缺省种如实计不可判——显式率足够不默认赋值，检17 Primula 先例）",
+   "calibrated_pred": "宪章：berry 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=7.3891（4 态 ['herb', 'shrub', 'tree', 'vine']，主导份额 0.52）",
+   "dual_criterion": {
+    "strict": true,
+    "loose": true
+   },
+   "generic_pred": "剧目：≥2 态并存（herb/shrub 双主态——预检 23/26 实锤；vine 少数第三态）",
+   "calibrated_pred": "剧目：2-3 态细分（annual/perennial herb/erect shrub——趋同多态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3891（4 态 ['cordate', 'elliptic', 'oblong', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（ovate/elliptic/lyrate/pinnatifid/lanceolate 茄叶词表多样命中——lyrate 琴状为茄科特征词入表）",
+   "calibrated_pred": "剧目：3-5 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异，预检 24 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "剧目：OU/BM（株高 0.3-3m 谱，预检 26 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：berry 单态（茄科浆果共衍征，40/41 显式；唯一缺省种如实计不可判——显式率足够不默认赋值，检17 Primula 先例）",
+   "calibrated": "宪章：berry 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：≥2 态并存（herb/shrub 双主态——预检 23/26 实锤；vine 少数第三态）",
+   "calibrated": "剧目：2-3 态细分（annual/perennial herb/erect shrub——趋同多态）",
+   "dual_criterion_registered": "族2检12 藤本双判据第三例检验：判定按检12 原文（细分 ≥3 态+主导态份额≤0.7）与放宽读法（两主态并存+主导份额≤0.7）双录——注意 herb/shrub 份额接近（23 vs 26）大概率双过"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/elliptic/lyrate/pinnatifid/lanceolate 茄叶词表多样命中——lyrate 琴状为茄科特征词入表）",
+   "calibrated": "剧目：3-5 态（趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异，预检 24 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高 0.3-3m 谱，预检 26 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  }
+ }
+}

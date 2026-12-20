@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检210 真盲评第210属 Indigofera 木蓝属（FABACEAE legume 链第5属——科内对照链第五属）",
+ "n_blocks": 79,
+ "n_explicit": 71,
+ "n_sample": 14,
+ "species": [
+  "amblyantha",
+  "caloneura",
+  "cordifolia",
+  "dosua",
+  "hebepetala",
+  "heterantha",
+  "kirilowii",
+  "pendula",
+  "suffruticosa",
+  "tinctoria",
+  "trifoliata",
+  "venulosa",
+  "wightii",
+  "zollingeriana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": -13.163265521670262,
+    "aic": 30.326531043340523,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -7.153267897870368,
+    "aic": 20.306535795740736,
+    "k": 3,
+    "alpha": 501.18723362727246
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -7.15326789787037,
+    "aic": 20.30653579574074,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 501.18723362727246,
+   "lambda_hat": 0.0,
+   "range_dex": 1.3010299956639813
+  },
+  "logL": {
+   "n": 5,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 14,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 9,
+    "herb": 2,
+    "tree": 1
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -13.183,
+   "n": 12
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 3,
+    "oblong": 3,
+    "elliptic": 4,
+    "ovate": 4
+   },
+   "mk1_q": 12.197,
+   "mk1_ll": -19.408,
+   "n": 14
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第5属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "3 态 ['herb', 'shrub', 'tree'] 计 {'shrub': 9, 'herb': 2, 'tree': 1} dom=0.75",
+   "generic_pred": "两态或以上剧目（判定池 shrub/herb 混合——状态数下界）",
+   "calibrated_pred": "shrub 主导宪章化（dom≥0.8 且例外≤4）或 2-3 态剧目",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.197（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 4 态 elliptic/ovate/obovate/oblong 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 4 态带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "white_noise（α=501）",
+   "generic_pred": "悬置预期（判定池 n=6<8）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第5属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "两态或以上剧目（判定池 shrub/herb 混合——状态数下界）",
+   "calibrated": "shrub 主导宪章化（dom≥0.8 且例外≤4）或 2-3 态剧目"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 4 态 elliptic/ovate/obovate/oblong 预期）",
+   "calibrated": "3-6 态带内（判定池 4 态带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=7<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=6<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

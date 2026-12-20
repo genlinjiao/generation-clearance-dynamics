@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_dianthus",
+  "genus": "Dianthus",
+  "family": "CARYOPHYLLACEAE 第三属——capsule 链科内对照链第三属（检9 Silene capsule 宪章 94%/检86 Stellaria capsule 宪章 93% 后石竹科第三属）+判定门达标（capsule 94%+上树池 8）",
+  "date": "2026-12-01",
+  "note": "检191 真盲评——石竹属。判定力最强样本回扫选型（16 块 capsule 94%+上树池 8 判定门达标双达标）。**capsule 单态候选**（石竹科石竹族蒴果共衍征——检9 Silene capsule 宪章/检86 Stellaria capsule 宪章后科内对照链第三属，capsule 目录行石竹科三属链完成候选）。预检：16 真块、capsule 显式 15/16=94%、**上树池 8（判定门 n≥8 达标——连续拟合可判）**。派生五条纪律（petrocosmea 派生——Caryophyllaceae.pdf 换装+属名换装）。",
+  "precheck": {
+    "blocks": "16 真块",
+    "on_tree_pool": "8（判定门 n≥8 达标——连续拟合可判）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 94%（判定池视显式）③上树池 8 ✓ ④shape 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（石竹科蒴果共衍征——检9 Silene/检86 Stellaria 后石竹科科内对照链第三属，capsule 目录行石竹科三属链完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 8 判定门达标——连续拟合可判）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（草本株高口径视提取——上树池 8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链石竹科科内对照链第三属（检9 Silene/检86 Stellaria/检193 Dianthus 三属链完成候选）",
+    "capsule 显式 94%（宪章可判性强）",
+    "上树池 8 判定门达标——连续拟合可判（检166/179/189 判定力强样本先例）"
+  ]
+}

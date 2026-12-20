@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_elsholtzia",
+  "genus": "Elsholtzia",
+  "family": "LAMIACEAE 第三属（Salvia 检40/Isodon 检108 后——nutlet 系科内对照首例+唇形科属间对照完成三属）",
+  "date": "2026-12-01",
+  "note": "检123 真盲评——香薷属。三候选预检选型（Elsholtzia nutlet 13/13 满格+nutlet 科内对照首例 vs Hydrangea capsule 13 池虎耳草科第三属候选留池）。上树池门控变体标准（检120 首例延续）。预检：habit 3 态候选（herb 5+subshrub 3+shrub 2——dom 0.5 多态剧目候选）、shape 4 态零星（各 1——dom 0.25 低主导）、leaf_seg 0/height 2 悬置预期。",
+  "precheck": {
+    "blocks": "30 真块",
+    "on_tree_pool": "13 种",
+    "fifth_check_upgraded": "上树池 13：fruit nutlets 13/13=100% 满格 | habit 10（herb 5+subshrub 3+shrub 2）| shape 4 态零星各 1 | leaf_seg 0 | height 2"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（唇形科小坚果共衍征——科内对照首例：Salvia 检40 后）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（3 态候选 herb/subshrub/shrub）",
+      "calibrated": "多态剧目 dom≤0.7 命中或宪章化 dom≥0.8（3 态低主导 0.5 候选——剧目分支）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（4 态零星候选）",
+      "calibrated": "2-4 态带内命中",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（叶段口径 0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（2<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122 口径）",
+  "risk_register": [
+    "nutlet 系科内对照首例——唇形科 Salvia/Elsholtzia 双属确认（nutlet 目录行的第一个科内对照）",
+    "唇形科三属对照完成（Salvia/Isodon/Elsholtzia）——nutlet 满格三连",
+    "habit 3 态 dom 0.5 多态剧目候选 vs 宪章化——判据分支选择（veronica 模板多态剧目分支 dom≤0.7）"
+  ]
+}

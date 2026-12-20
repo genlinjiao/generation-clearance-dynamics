@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_cyclobalanopsis",
+  "genus": "Cyclobalanopsis",
+  "family": "FAGACEAE (壳斗科第四属——Quercus/Castanopsis/Lithocarpus 后科内对照完整化; 上树经 quercus_ 前缀映射——属异名上树适配首例: GBOTB cyclobalanopsis tips 0, 系统处理并入 Quercus sect. Cyclobalanopsis)",
+  "date": "2026-11-30",
+  "note": "检106 真盲评——壳斗科科内四属对照完整化（检7 Quercus/检67 Castanopsis/检105 Lithocarpus/本检）。冻结先行双预测集。上树 12/69=17%（quercus_ 前缀映射首例，如实声明）——连续性状 n 边缘。nut 98% 显式同壳斗科惯例。",
+  "precheck": {
+    "blocks": 69,
+    "nut_explicit": "98% 同壳斗科惯例（预检粗扫）",
+    "on_tree": "12/69 (17%, quercus_ 前缀映射——FOC epithet 与 GBOTB quercus tips epithet 交集)",
+    "height/leaf": "leaf blade 口径同壳斗科（ Trees to X m tall + leaf blade elliptic）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nut（壳斗科坚果共衍征——nut 链壳斗科内第三属）",
+      "calibrated": "单态 nut",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中",
+      "calibrated": "单态 tree 宪章化（常绿乔木属——检67 Castanopsis/检105 Lithocarpus 纯态先例）——预期命中",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（上树 12 内边缘——如实声明）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n<8 悬置风险（检105 同款——如实声明）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "上树 12（quercus_ 前缀映射首例）——FOC Cyclobalanopsis 独立属 vs GBOTB 并入 Quercus 的系统处理差异，映射匹配如实声明",
+    "连续性状 n 边缘（上树 12 内 logL/logH 可能 <8 悬置）——悬置优于强判（检48/52 先例）",
+    "壳斗科科内四属对照完整化：Quercus（logL conserved λ=1.00）/Castanopsis（logL OU）/Lithocarpus（logL conserved）/本检——科内属间模式分离对照网完成"
+  ]
+}

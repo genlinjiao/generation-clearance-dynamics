@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检233 真盲评第233属 Lasianthus 香港楠属（RUBIACEAE pyrene 链首属——pyrene 目录行首属候选+茜草科三链属间分化候选）",
+ "n_blocks": 33,
+ "n_explicit": 32,
+ "n_sample": 14,
+ "species": [
+  "attenuatus",
+  "chinensis",
+  "chrysoneurus",
+  "curtisii",
+  "fordii",
+  "formosensis",
+  "hirsutus",
+  "hookeri",
+  "japonicus",
+  "lancifolius",
+  "rhinocerotis",
+  "sikkimensis",
+  "trichophlebus",
+  "verticillatus"
+ ],
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": 9.049254224294017,
+    "aic": -14.098508448588035,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 12.61074447302099,
+    "aic": -19.22148894604198,
+    "k": 3,
+    "alpha": 63.09573444801943
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 12.610744461982499,
+    "aic": -19.221488923964998,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 63.09573444801943,
+   "lambda_hat": 0.0,
+   "range_dex": 0.22184874961635637
+  },
+  "logL": {
+   "n": 14,
+   "BM": {
+    "model": "BM",
+    "loglik": 8.30741902118384,
+    "aic": -12.61483804236768,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 10.899596096846487,
+    "aic": -15.799192193692974,
+    "k": 3,
+    "alpha": 3.981071705534973
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 10.593052653838335,
+    "aic": -15.18610530767667,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 3.981071705534973,
+   "lambda_hat": 0.0,
+   "range_dex": 0.39794000867203766
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "pyrene"
+   ],
+   "n": 14,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 14,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "oblong": 8,
+    "elliptic": 2,
+    "ovate": 2,
+    "lanceolate": 2
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -19.408,
+   "n": 14
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 pyrene（宪章）",
+   "generic_pred": "pyrene 单态宪章（香港楠属核果粒——pyrene 目录行首属候选）",
+   "calibrated_pred": "pyrene 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（主态宪章化——检13/116/196 口径任意主态扩展，dom=14/14）",
+   "generic_pred": "判定实测待定（预检窗口 0/14）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3891（4 态 ['elliptic', 'lanceolate', 'oblong', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态候选（预检 4 态 oblong 主导 dom=0.57——判定按实测）",
+   "calibrated_pred": "3-6 态带内（dom≤0.7 剧目带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=3.98）",
+   "generic_pred": "悬置预期（叶长预检 1<8）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=63.1）",
+   "generic_pred": "可判候选（株高预检 30——判定按实测具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "pyrene 单态宪章（香港楠属核果粒——pyrene 目录行首属候选）",
+   "calibrated": "pyrene 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/14）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态候选（预检 4 态 oblong 主导 dom=0.57——判定按实测）",
+   "calibrated": "3-6 态带内（dom≤0.7 剧目带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 30——判定按实测具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

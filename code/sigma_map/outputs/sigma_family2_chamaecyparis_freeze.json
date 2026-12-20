@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_chamaecyparis",
+  "genus": "Chamaecyparis",
+  "family": "CUPRESSACEAE 第三属——柏科三属链完成候选（Juniperus 检24/Cupressus 检161 后 cone 宪章科内对照链第三属）+可判性收窄第 10 例候选",
+  "date": "2026-12-01",
+  "note": "检167 真盲评——扁柏属。第五档扫描选型（5 块弱档+柏科三属链完成样本价值）。**cone 单态候选**（柏科球果共衍征——检161 Cupressus 9/9 先例链科内对照链第三属）。预检：5 真块全上树（thyoides/lawsoniana/pisifera/formosensis/obtusa——满池）、cone 显式 5/5=100% 满格、tree 4/5 起头、scale 2/5（鳞叶 n<8 悬置预期）、height 4/5（连续拟合 n<8 悬置预期）。**可判性收窄第 10 例候选**（单性状判定毕业候选第 19 例——检41/44/48/52/62/71/81/115/116 先例链）。派生五条纪律（cupressus 派生——同科同 PDF CUPRESSACEAE.published.pdf 零改动路径）。",
+  "precheck": {
+    "blocks": "5 真块全上树（满池）",
+    "on_tree_pool": "5/5",
+    "fifth_check": "五检查通过：①块切割 ✓ ②cone 显式 100% 满格 ③上树池 5/5 ✓ ④tree 4/5 起头可判（判定池视运行）⑤scale 2/5+height 4/5（n<8 悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cone（柏科球果共衍征——检161 Cupressus 先例链科内对照链第三属；cone 宪章跨科链柏科三属链完成候选）",
+      "calibrated": "单态 cone",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（tree 4/5 起头——单态 tree 宪章化候选或两态；检161 Cupressus 两态 dom=0.89 先例链对照）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_form": {
+      "generic": "悬置预期（scale 2/5 n<8——鳞叶描述稀疏；检161 Cupressus 单态 scale 失配先例）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（height 4<8——连续拟合判定下限）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "柏科三属链完成候选——Juniperus 检24（cone/berry 23/23）/Cupressus 检161（9/9）/Chamaecyparis 检167（5/5）三属 cone 显式满格三连",
+    "可判性收窄第 10 例候选——单性状判定毕业第 19 例候选",
+    "5 池 n=5 判定下限之下——Mk 照判（检116/160/162/163/164/165 先例）、连续拟合悬置"
+  ]
+}

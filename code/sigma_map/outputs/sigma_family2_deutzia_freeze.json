@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_deutzia",
+  "genus": "Deutzia",
+  "family": "HYDRANGEACEAE (绣球花科首属, 第 58 科; 蒴果 100% 显式)",
+  "date": "2026-10-19",
+  "note": "检103 真盲评——绣球花科首属；capsule 50/50 满格显式；生活型单态灌木（43/43）——分歧点校准胜第二候选",
+  "precheck": {
+    "blocks": 50,
+    "capsule_explicit": "50/50 (100%)",
+    "on_tree": "43/50 (86%——本系列覆盖最佳)",
+    "habit": "shrub 43（单态，零例外）",
+    "height": 20,
+    "leaf_cm": 30,
+    "shape": "ovate 33 / lanceolate 4 / elliptic 2 / oblong 2 / obovate 1（5 态，n=42）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（绣球花科蒴果共衍征，科内首属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）——预检单态，预期失配",
+      "calibrated": "单态灌木宪章化（dom 1.0、例外 0——溲疏属灌木）——预期命中",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检 30）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（预检 20）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "生活型预检单态（43/43）——generic 模板预期失配、calibrated 宪章化预期命中，分歧点校准胜的第二候选（检101 大青属之后）",
+    "蒴果 100% 显式率为系列最高档（与检13/检20/检24/检27/检28/检82 并列）",
+    "上树覆盖 86%——本系列覆盖最佳，连续性状功效充足"
+  ]
+}

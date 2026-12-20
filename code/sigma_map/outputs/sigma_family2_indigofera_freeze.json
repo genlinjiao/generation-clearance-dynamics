@@ -1,0 +1,47 @@
+{
+  "test_no": 210,
+  "genus": "Indigofera",
+  "family": "FABACEAE (legume chain 5th genus — intra-family chain continuation)",
+  "lineage": "族2检210 真盲评第210属 Indigofera 木蓝属——豆科 legume 链第5属（科内对照链第五属）+判定力强样本（上树14）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 79,
+    "legume_explicit": "71/79 (89%)",
+    "habit_precheck": "4 态 shrub 60/herb 11/subshrub 3（判定池 shrub 10/herb 2 dom=0.83——宪章化例外容差+状态数下界双轨命中候选判据边界双命中第六例候选）",
+    "shape_precheck_full": {"elliptic": 30, "oblong": 22, "ovate": 12, "obovate": 11, "linear": 2, "lanceolate": 2},
+    "shape_pool_precheck": {"elliptic": 4, "ovate": 4, "obovate": 3, "oblong": 3},
+    "shape_pool_states": 4,
+    "height_judgeable": 25,
+    "leaf_judgeable": 54,
+    "tree_pool": 14,
+    "pool_note": "判定力强样本上树14；判定池 logL n=7<8 悬置、logH n=6<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第5属）",
+    "habit": "两态或以上剧目（判定池 shrub/herb 混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 4 态 elliptic/ovate/obovate/oblong 预期）",
+    "logL": "悬置预期（判定池 n=7<8）",
+    "logH": "悬置预期（判定池 n=6<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "shrub 主导宪章化（dom≥0.8 且例外≤4）或 2-3 态剧目",
+    "leaf_shape": "3-6 态带内（判定池 4 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化例外容差（dom≥0.8 且例外≤4）双轨判定（检209 口径含剧目带内分支）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=14 池判定力强；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=7<8 悬置预登记。",
+    "logH": "判定池 n=6<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=7/logH n=6 双悬置预登记兑现（边缘样本量如实）",
+    "判定池 habit 2 态 dom=0.83——判据边界双命中第六例候选（预检兑现预期）",
+    "判定池 leaf_shape 4 态——q 拟合风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

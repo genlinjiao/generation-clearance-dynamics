@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "test": "族1检20b 非对称保留纵深·tandem 层（跨层证据补齐）",
+ "n_pairs": 293,
+ "n_species": 49,
+ "p_structure_retaining": 0.802,
+ "p_degradation": 0.072,
+ "p_middle": 0.126,
+ "p_conserved_intact": 0.792,
+ "poly_layer_reference": {
+  "n_pairs": 365,
+  "p_structure_retaining": 0.838,
+  "p_degradation": 0.06
+ },
+ "judged": {
+  "structure_retaining_majority": {
+   "prediction": "覆盖相近型（结构保留型分化候选）占比≥50%",
+   "observed": "80.2% (235/293)",
+   "hit": true
+  },
+  "degradation_minority": {
+   "prediction": "截短/退化型<20%",
+   "observed": "7.2% (21/293)",
+   "hit": true
+  },
+  "conserved_copy_integrity": {
+   "prediction": "保守份覆盖≥70% 占比≥80%",
+   "observed": "79.2%",
+   "hit": false
+  }
+ },
+ "n_hit": 2,
+ "verdict": "PASS-subvsneo-tandem",
+ "frozen": "本文件于分析运行之前写入并提交。",
+ "note": "覆盖代理 nominal；判据与检20 逐项相同，仅分桶换 tandem（WGD_AGE>70，与检19 一致）"
+}

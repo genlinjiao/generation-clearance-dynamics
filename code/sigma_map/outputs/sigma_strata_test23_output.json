@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检23 非对称保留速率量化+10分箱域映射细化",
+ "n_pairs": 1633,
+ "median_perc_conserved": 57.02,
+ "median_perc_diverged": 49.28,
+ "median_gap": 3.53,
+ "p_decile_monotonic": 0.552,
+ "mads_domain_mean": 0.528,
+ "mads_cterm_mean": 0.6266,
+ "judged": {
+  "rate_gap": {
+   "prediction": "保守份中位-分歧份中位≥5pp",
+   "observed": "57.02 vs 49.28 (gap=7.74)",
+   "hit": true
+  },
+  "decile_monotonic": {
+   "prediction": "10箱曲线近单调（N低C高）≥60% 对",
+   "observed": "55.2%",
+   "hit": false
+  },
+  "mads_domain_flat": {
+   "prediction": "MADS 族 0-40% 密度 < 60-100% ×0.7",
+   "observed": "domain=0.528 C-term=0.627",
+   "hit": false
+  }
+ },
+ "verdict": "PARTIAL 1/3"
+}

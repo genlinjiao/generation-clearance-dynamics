@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_euphrasia",
+  "genus": "Euphrasia",
+  "family": "SCROPHULARIACEAE 第三属——capsule 链科内对照链第三属（检111 Veronica/检185 Scrophularia 后玄参科三属链完成候选）+判定力强样本（11 块 capsule 91%+上树池 6）",
+  "date": "2026-12-01",
+  "note": "检193 真盲评——小米草属。第七档深化扫描选型（11 块 capsule 91%+上树池 6）。**capsule 单态候选**（玄参科小米草族蒴果共衍征——检111 Veronica capsule 宪章 94%/检185 Scrophularia capsule 宪章 86% 后科内对照链第三属，capsule 目录行玄参科三属链完成候选）。预检：11 真块（pectinata/regelii/hirtella/transmorrisonensis/tarokoana/nankotaizanensis 等）、capsule 显式 10/11=91%、**上树池 6（Mk 照判先例链——检184/187 6 池先例同款）**。派生五条纪律（scrophularia 派生——同科同 PDF SCROPHULARIACEAE.published.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "6（Mk 照判先例链——检184/187 6 池先例同款）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 91%（判定池视显式）③上树池 6 ✓ ④shape 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（玄参科蒴果共衍征——检111 Veronica/检185 Scrophularia 后科内对照链第三属，capsule 目录行玄参科三属链完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级草本 autapomorphy 不在种级重复——检111 同科先例链延续）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 6<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链玄参科科内对照链第三属（检111/185/193 玄参科三属链完成候选）",
+    "上树池 6 n<8——Mk 照判（检160/162-165/167/168/184/187 先例）、连续拟合悬置"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-10-12",
+ "test": "族6检8 域边界类型扩展（6 新章）",
+ "new_chapters": [
+  {
+   "chapter": "花粉各向异性窗口（ viability 窗口）",
+   "model": "U(a)=exp(−((a−3)/1.5)²)",
+   "domain": "physical",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "花粉壁发育基因名册（预登记）",
+   "D": 0.1233,
+   "optimum": {
+    "x*": 3.0
+   },
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "球面拓扑缺陷（Hairy ball）",
+   "model": "U(n)=exp(−((n−12)/5)²)",
+   "domain": "physical",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "拓扑锁定=低逆转承诺（预登记）",
+   "D": 0.0467,
+   "optimum": {
+    "x*": 11.98
+   },
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "气孔开合力学（膨压-开度权衡）",
+   "model": "U(t)=t(1−t)×4",
+   "domain": "physical",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "膨压物理=通用气动力学（预登记）",
+   "D": 0.25,
+   "optimum": {
+    "x*": 0.5
+   },
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "后熟动力学（ABA 衰减单调）",
+   "model": "U(t)=exp(−t/4)",
+   "domain": "physical",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "NCED/ABI3/VP1 名册密集（预登记）",
+   "D": 0.02,
+   "optimum": {
+    "x*": 0.0
+   },
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "果实风味博弈（糖酸比最适）",
+   "model": "U(s)=exp(−((s−0.65)/0.2)²)",
+   "domain": "market",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "散播者驱动 interior 峰（预登记）",
+   "D": 0.1133,
+   "optimum": {
+    "x*": 0.65
+   },
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "森林水力生态位（种间分层）",
+   "model": "U(d)=4d(1−d)+0.3",
+   "domain": "market",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "生态位分离=生态定价（预登记）",
+   "D": 0.32,
+   "optimum": {
+    "x*": 0.5
+   },
+   "v2_predicted": "疏",
+   "match": true
+  }
+ ],
+ "density_map_total": 34,
+ "domain_taxonomy": {
+  "physical": "物理最优型→D 适用",
+  "market": "市场/均衡型→D 不适用（生态定价≠物理最优）",
+  "record": "记录型→D 不适用（非适应度参数）",
+  "game": "共演化博弈型→ν-景观（域外）"
+ },
+ "summary": {
+  "new_match": 6,
+  "new_total": 6
+ },
+ "verdict": "PASS-out-of-sample-r4（域内全命中）"
+}

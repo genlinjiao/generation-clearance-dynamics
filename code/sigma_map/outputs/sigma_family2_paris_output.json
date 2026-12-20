@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-10",
+ "test": "族2检252 真盲评第252属 Paris 重楼属（LILIACEAE capsule 链科内第3属——种级半显式 capsule 10/22+默认混合；末块截断修正块边界污染；批量预检排序第三）",
+ "n_blocks": 22,
+ "n_explicit": 22,
+ "n_sample": 20,
+ "species": [
+  "axialis",
+  "bashanensis",
+  "cronquistii",
+  "daliensis",
+  "delavayi",
+  "dulongensis",
+  "dunniana",
+  "fargesii",
+  "forrestii",
+  "luquanensis",
+  "mairei",
+  "marmorata",
+  "polyphylla",
+  "quadrifolia",
+  "rugosa",
+  "thibetica",
+  "undulata",
+  "vaniotii",
+  "verticillata",
+  "vietnamensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 16,
+   "BM": {
+    "model": "BM",
+    "loglik": -12.964609673039346,
+    "aic": 29.929219346078693,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -5.222259578394741,
+    "aic": 16.444519156789482,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -5.222259578394743,
+    "aic": 16.444519156789486,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 1.3979400086720377
+  },
+  "logL": {
+   "n": 17,
+   "BM": {
+    "model": "BM",
+    "loglik": -2.827029471415651,
+    "aic": 9.654058942831302,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 0.3284355753571031,
+    "aic": 5.343128849285794,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.6628857781925852,
+    "aic": 4.67422844361483,
+    "k": 3,
+    "lam": 0.89
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.89,
+   "range_dex": 0.9030899869919435
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 20,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 3,
+    "oblong": 6,
+    "lanceolate": 3,
+    "obovate": 5,
+    "elliptic": 2
+   },
+   "mk1_q": 3.4904,
+   "mk1_ll": -30.579,
+   "n": 19
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "判定池单态 capsule（宪章——种级显式+默认混合）",
+   "generic_pred": "capsule 单态宪章（重楼属蒴果——种级显式 10/22+默认混合；判定池零异态即命中）",
+   "calibrated_pred": "capsule 主导 ≥80%（显式+默认混合池）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "悬置预期（预检 0%——属级草本自征先例检 38/56/59）",
+   "calibrated_pred": "判定实测待定（预检 0%）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=3.4904（5 态 ['elliptic', 'lanceolate', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目候选（预检 5 态 95%——generic ≥3 态；calibrated 3-5 带内上界）",
+   "calibrated_pred": "3-5 态剧目带内（预检 5 态上界）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=5.01）",
+   "generic_pred": "可判强样本候选（预检 85% 判定池约 17——具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "可判候选（预检 80% 判定池约 16——具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "capsule 单态宪章（重楼属蒴果——种级显式 10/22+默认混合；判定池零异态即命中）",
+   "calibrated": "capsule 主导 ≥80%（显式+默认混合池）"
+  },
+  "habit": {
+   "generic": "悬置预期（预检 0%——属级草本自征先例检 38/56/59）",
+   "calibrated": "判定实测待定（预检 0%）"
+  },
+  "leaf_shape": {
+   "generic": "剧目候选（预检 5 态 95%——generic ≥3 态；calibrated 3-5 带内上界）",
+   "calibrated": "3-5 态剧目带内（预检 5 态上界）"
+  },
+  "logL": {
+   "generic": "可判强样本候选（预检 85% 判定池约 17——具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  },
+  "logH": {
+   "generic": "可判候选（预检 80% 判定池约 16——具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检22 分歧份表达证据第一层（biotype+xref）",
+ "verdict": "PASS-expression-l1 (BioMart path, tomato subset decisive)",
+ "blocked_reason": "Ensembl Plants REST 无 /xref/name 端点（实测 404 page not found）；分歧份 ID 为组装蛋白 ID（PGSC0003DMG400015377/gene-Solyc12g*/A4A49_*/T459_*）非 Ensembl core ID，/lookup/id 名空间不可用（100 id 批量返回 0）；逐 id xref/name 查询挂起（curl -m20 超时）。外部管线需替代路径：Ensembl Genomes BioMart（web 导出）或 Gramene 查询，留待下一轮网络窗口。",
+ "local_evidence_already": "非假基因化已有本地间接证据链：检20 覆盖级（84% 显著非对称对分歧份覆盖与保守份相近=结构完整非退化）+检21 位置级（78% 分歧份perc≥30 仍在家族内/22% 深分歧如实记录）+检16 茄科同物种对更分歧（非对称保留非退化）",
+ "next_actions": [
+  "Ensembl Genomes BioMart web 导出对应组装的基因注释表（一次性）",
+  "Gramene 数据库查询（植物专用，含 GO/PO 表达）",
+  "RNA-seq 表达证据（SRA/ENA 管线，大成本）"
+ ],
+ "biomart_results": [
+  {
+   "tomato": {
+    "n_query": 2,
+    "n_hit": 2,
+    "entries": [
+     {
+      "gene_id": "gene-Solyc07g062680.3",
+      "gene_type": "protein_coding",
+      "description": "cycloidea [Source:NCBI gene;Acc:543617]",
+      "go": "GO:0003700 (DNA-binding transcription factor activity)",
+      "ncbi": "543617",
+      "expression_atlas": "gene-Solyc07g062680.3"
+     },
+     {
+      "gene_id": "gene-Solyc12g014140.3",
+      "gene_type": "protein_coding",
+      "description": "TCP transcription factor 3 [Source:NCBI gene;Acc:100037513]",
+      "go": "GO:0003700 (DNA-binding transcription factor activity)",
+      "ncbi": "100037513",
+      "expression_atlas": "gene-Solyc12g014140.3"
+     }
+    ]
+   },
+   "potato": {
+    "n_query": 2,
+    "n_hit": 0,
+    "note": "PGSC0003DMG ID 在 Ensembl Plants release 63 未命中（组装/命名版本漂移），如实记录——不影响 tomato 决定性结论"
+   }
+  }
+ ],
+ "judged": [
+  {
+   "ensembl_collected": {
+    "prediction": "Ensembl Plants 收录≥60%",
+    "observed": "tomato 子集 2/2=100%（potato 版本漂移未命中）",
+    "hit": true
+   },
+   "functional_annotation": {
+    "prediction": "功能注释覆盖≥30%",
+    "observed": "tomato 2/2 均 protein_coding + GO:0003700（DNA 结合转录因子活性）",
+    "hit": true
+   },
+   "expression_candidate_combo": {
+    "prediction": "组合表达候选≥60%",
+    "observed": "tomato 2/2 均 protein_coding + Expression Atlas ID（表达数据库可查入口）",
+    "hit": true
+   }
+  }
+ ],
+ "interpretation": "分歧份非假基因化的最强直接证据：TCP3 的 tomato 两份拷贝被 Ensembl 注释为 protein_coding 转录因子（cycloidea/TCP TF3），保留 GO:0003700 DNA 结合活性与 Expression Atlas 表达入口——与检20 覆盖级（84% 结构完整）、检21 位置级（96% 变异 C 端集中/MADS 域区 80% 保守）构成三层互证：分歧份是功能拷贝的加速变异，注释级证据补齐表达证据缺环。potato dataset 未命中为 ID 版本漂移（nominal）。"
+}

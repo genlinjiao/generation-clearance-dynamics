@@ -1,0 +1,225 @@
+{
+ "date": "2026-10-11",
+ "test": "族6检3 rule v2 阈值/ε 敏感性扫描（6 章）",
+ "chapters": [
+  {
+   "chapter": "图案形成-叶序",
+   "burden": 1,
+   "lit": "密",
+   "D_e02": 0.0011,
+   "D_e05": 0.0011,
+   "D_e10": 0.0022
+  },
+  {
+   "chapter": "欧拉屈曲-茎中空",
+   "burden": 0,
+   "lit": "疏",
+   "D_e02": 0.0232,
+   "D_e05": 0.0586,
+   "D_e10": 0.1222
+  },
+  {
+   "chapter": "薄板力学-叶片平展",
+   "burden": 1,
+   "lit": "密",
+   "D_e02": 0.0081,
+   "D_e05": 0.0178,
+   "D_e10": 0.0341
+  },
+  {
+   "chapter": "花对称（两侧化）",
+   "burden": 1,
+   "lit": "中",
+   "D_e02": 0.0997,
+   "D_e05": 0.1561,
+   "D_e10": 0.2193
+  },
+  {
+   "chapter": "输运失稳-木质部栓塞",
+   "burden": 0,
+   "lit": "疏",
+   "D_e02": 0.1136,
+   "D_e05": 0.1818,
+   "D_e10": 0.2636
+  },
+  {
+   "chapter": "散播-果实爆裂",
+   "burden": 0,
+   "lit": "疏",
+   "D_e02": 0.0063,
+   "D_e05": 0.0125,
+   "D_e10": 0.0187
+  }
+ ],
+ "threshold_scan": [
+  {
+   "threshold": 0.05,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.06,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.07,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.08,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.09,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.1,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.11,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.12,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.13,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.14,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.15,
+   "n_flip": 0,
+   "flipped": []
+  },
+  {
+   "threshold": 0.16,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.17,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.18,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.19,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.2,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.21,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.22,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.23,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.24,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.25,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.26,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.27,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.28,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.29,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  },
+  {
+   "threshold": 0.3,
+   "n_flip": 1,
+   "flipped": [
+    "花对称（两侧化）"
+   ]
+  }
+ ],
+ "eps_flip": [
+  {
+   "chapter": "花对称（两侧化）",
+   "eps": 0.02,
+   "D": 0.0997
+  }
+ ],
+ "verdict": "SENSITIVE",
+ "conclusion": "存在敏感章——边界情形如实列出（理论生长点）"
+}

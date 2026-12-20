@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检191 真盲评第191属 Dianthus 石竹属（CARYOPHYLLACEAE 第三属——capsule 链石竹科科内对照链第三属）",
+ "n_blocks": 16,
+ "n_explicit": 15,
+ "n_sample": 8,
+ "species": [
+  "barbatus",
+  "chinensis",
+  "longicalyx",
+  "orientalis",
+  "pygmaeus",
+  "repens",
+  "superbus",
+  "turkestanicus"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 8,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "lanceolate",
+    "linear"
+   ],
+   "counts": {
+    "lanceolate": 1,
+    "linear": 6
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -4.852,
+   "n": 7
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（石竹科蒴果共衍征——检9 Silene/检86 Stellaria 后石竹科科内对照链第三属，capsule 目录行石竹科三属链完成候选）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判——属级 autapomorphy 不在种级重复）",
+   "generic_pred": "判定池视运行（草本生活型 perennial 提取候选）",
+   "calibrated_pred": "同",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=20.0855（2 态 ['lanceolate', 'linear']）",
+   "generic_pred": "3-6 态剧目候选（判定池视提取——放宽口径）",
+   "calibrated_pred": "3-6 带内",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/2",
+ "calibrated_score": "1/2",
+ "verdict": "真盲评失配（generic 1/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（石竹科蒴果共衍征——检9 Silene/检86 Stellaria 后石竹科科内对照链第三属，capsule 目录行石竹科三属链完成候选）",
+   "calibrated": "单态 capsule",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+   "calibrated": "同",
+   "divergent": true
+  },
+  "leaf_shape": {
+   "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+   "calibrated": "3-6 带内",
+   "divergent": false
+  },
+  "logL": {
+   "generic": "可判候选（上树池 8 判定门达标——连续拟合可判）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判候选（草本株高口径视提取——上树池 8）",
+   "calibrated": "同"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检13 真盲评第十四属 Dioscorea 薯蓣属——藤本属样本外（双判据负适用域检验）",
+  "note": "半盲冻结：预检（检6 教训程序）先于预测——已如实记录：53 块、fruit 显式 53/53、vine 描述 53/53（twining 全员，woody 0）、leaf 37、height 0。三候选属（Dioscorea/Vitis/Tetrastigma）预检均为全藤本单态——检13 性质=双判据适用域负域样本外（单态藤本属→生活型宪章化，双判据不触发域确认）。缠绕方向（左旋/右旋）为薯蓣科种级稳定特征，本检仅作描述层记录不判定（防检验设计膨胀）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（薯蓣科三翅蒴果共衍征，53/53 显式可判——史上最强宪章可判性）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点；浆果型种如有如实记录为反例候选）"
+    },
+    "habit": {
+      "generic": "单态：vine（全属草质藤本——预检 vine 53/53、woody 0；判定语义=生活型宪章化，双判据不触发域样本外确认）",
+      "calibrated": "单态：vine（与 generic 一致——趋同；两集均预测单态而非剧目）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/cordate/sagittate/triangular 词表在薯蓣叶形多样命中，首现词口径）",
+      "calibrated": "剧目：3-5 态（趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异，预检 37 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "悬置：n<8 跳过（预检 height 0——藤本属无高度描述惯例）",
+      "calibrated": "悬置（与 generic 一致——非分歧点）"
+    }
+  }
+}

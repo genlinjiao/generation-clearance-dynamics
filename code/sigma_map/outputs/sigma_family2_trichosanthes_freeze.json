@@ -1,0 +1,29 @@
+{
+  "test": "sigma_family2_trichosanthes",
+  "genus": "Trichosanthes",
+  "family": "CUCURBITACEAE (第二属, 科内对照: Thladiantha/Trichosanthes)",
+  "date": "2026-10-17",
+  "note": "检73 真盲评——瓠果 pepo 宪章候选（新果型第 15 型）+藤本单态",
+  "precheck": {
+    "blocks": 33,
+    "fruit_desc": "38 处（fruit 形描述，无标准宪章词——属级默认先例适用）",
+    "tall": 0,
+    "shape": 24
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 pepo（瓠果葫芦科共衍征属级默认——新果型第 15 型候选）",
+      "calibrated": "单态 pepo"
+    },
+    "habit": {
+      "generic": "单态 vine 宪章化候选（词族 vine|climbing|scandent 归并检42 口径）",
+      "calibrated": "单态 vine"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "双集悬置预登记（tall 0 藤本不写高度——检29/42/59 先例）", "calibrated": "同"}
+  }
+}

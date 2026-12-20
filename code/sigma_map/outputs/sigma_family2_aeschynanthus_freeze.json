@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_aeschynanthus",
+  "genus": "Aeschynanthus",
+  "family": "GESNERIACEAE 第六属——capsule 链科内对照链第六属（检41/147/179/180/181 五属链后苦苣苔科六属链完成候选：capsule 目录行链内最长将扩至六属）",
+  "date": "2026-12-01",
+  "note": "检183 真盲评——芒毛苣苔属。判定力强样本回扫选型（33 块 capsule 79%+上树池 5）。**capsule 单态候选**（苦苣苔科芒毛苣苔族蒴果共衍征——检41/147/179/180/181 五属链后科内对照链第六属，capsule 目录行链内最长将扩至六属）。预检：33 真块、capsule 显式 26/33=79%、shape 33/33 可判、epiphytic 词种级 0（附生攀援灌木属级 autapomorphy 悬置预期）、**上树池 5（acuminatus/bracteatus/lancilimbus/andersonii/buxifolius——Mk 照判先例链检29/120/121/122/128/129/182 5 池先例）**。派生五条纪律（didymocarpus 派生——同科同 PDF GESNERIACEAE.published.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "33 真块",
+    "on_tree_pool": "5（Mk 照判先例链）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 79%（判定池视显式）③上树池 5 ✓ ④shape 33/33 可判 ✓ ⑤epiphytic 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——检41/147/179/180/181 五属链后科内对照链第六属，capsule 目录行链内最长扩至六属候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（附生攀援灌木属级 autapomorphy 不在种级重复——epiphytic 词种级 0；检38/56/59/60/82/169/171/179/181 先例链延续）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（33/33 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 5<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（附生攀援灌木株高口径 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第六属（检41/147/179/180/181/183 苦苣苔科六属链完成候选：capsule 目录行链内最长扩至六属）",
+    "上树池 5 n<8——Mk 照判（检29/120/121/122/128/129/182 先例）、连续拟合悬置"
+  ]
+}

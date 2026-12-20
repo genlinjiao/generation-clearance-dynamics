@@ -1,0 +1,197 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检47 真盲评第四十七属 Pilea 冷水花属（URTICACEAE 首属）",
+ "n_blocks": 74,
+ "n_explicit": 64,
+ "n_sample": 26,
+ "species": [
+  "angulata",
+  "anisophylla",
+  "basicordata",
+  "cadierei",
+  "cavaleriei",
+  "dolichocarpa",
+  "elegantissima",
+  "insolens",
+  "longicaulis",
+  "longipedunculata",
+  "microphylla",
+  "myriantha",
+  "notata",
+  "oxyodon",
+  "peltata",
+  "peperomioides",
+  "peploides",
+  "plataniflora",
+  "pseudonotata",
+  "pumila",
+  "racemosa",
+  "receptacularis",
+  "rotundinucula",
+  "sinofasciata",
+  "swinglei",
+  "ternifolia"
+ ],
+ "fits": {
+  "logH": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": -8.011769042020415,
+    "aic": 20.02353808404083,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -2.1532639319037656,
+    "aic": 10.306527863807531,
+    "k": 3,
+    "alpha": 63.09573444801943
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -2.15327220243433,
+    "aic": 10.30654440486866,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 63.09573444801943,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9516953204254449
+  },
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": -8.487784822846756,
+    "aic": 20.97556964569351,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -6.682994139404389,
+    "aic": 19.36598827880878,
+    "k": 3,
+    "alpha": 7.943282347242821
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -6.689791877210892,
+    "aic": 19.379583754421784,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 7.943282347242821,
+   "lambda_hat": 0.0,
+   "range_dex": 1.8750612633917
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "n": 26,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 18,
+    "annual": 2
+   },
+   "mk1_q": 5.7546,
+   "mk1_ll": -13.863,
+   "n": 20
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 11,
+    "oblong": 2,
+    "obovate": 2,
+    "elliptic": 5,
+    "lanceolate": 1,
+    "linear": 1
+   },
+   "mk1_q": 3.4903,
+   "mk1_ll": -39.419,
+   "n": 22
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "单态 achene（瘦果荨麻科共衍征，achene 显式 86%）",
+   "calibrated_pred": "单态 achene（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "两态 ['annual', 'perennial'] 计 {'perennial': 18, 'annual': 2} q=5.7546",
+   "generic_pred": "单态 perennial 宪章化+少数例外（annual 4 例——检19/检34 宪章化加少数例外口径，93% 主导）",
+   "calibrated_pred": "两态剧目（annual/perennial——检40 状态数下界口径：annual 4 为真实第二态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=3.4903（6 态 ['elliptic', 'lanceolate', 'linear', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（blade 首现 5 态预检）",
+   "calibrated_pred": "3-5 态带内（双集趋同命中预期）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "OU/BM 剧目",
+   "calibrated_pred": "OU 剧目（叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=63.1）",
+   "generic_pred": "OU/BM 剧目（cm tall 48/74=65% 可判）",
+   "calibrated_pred": "OU 剧目（草本高度定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 achene（瘦果荨麻科共衍征，achene 显式 86%）",
+   "calibrated": "单态 achene（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "单态 perennial 宪章化+少数例外（annual 4 例——检19/检34 宪章化加少数例外口径，93% 主导）",
+   "calibrated": "两态剧目（annual/perennial——检40 状态数下界口径：annual 4 为真实第二态）",
+   "divergence_note": "双集分歧点：generic 宪章化+例外容差 vs calibrated 两态下界——annual 4 例是否足以构成第二态，数据裁决"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（blade 首现 5 态预检）",
+   "calibrated": "3-5 态带内（双集趋同命中预期）"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（cm tall 48/74=65% 可判）",
+   "calibrated": "OU 剧目（草本高度定向选择）"
+  }
+ }
+}

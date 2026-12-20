@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_hoya",
+  "genus": "Hoya",
+  "family": "ASCLEPIADACEAE 第二属——follicle 链科内对照链第二属（检16 Cynanchum follicle 宪章后）+附生生活型判定候选",
+  "date": "2026-12-01",
+  "note": "检170 真盲评——球兰属。第五档扫描选型（27 块大属档+上树池 9 判定门达标）。**follicle 单态候选**（萝藦科蓇葖果共衍征——检16 Cynanchum follicle 宪章 39 显式后科内对照链第二属）。**附生生活型判定候选**（epiphytic 18/27 高频——攀援附生灌木混合生活型谱，检112 Dendrobium epiphyte 宪章化 dom=0.96 先例链对照）。预检：27 真块、follicle 显式 10/27=37%（果型词部分显式——fruit 泛词口径待检）、epiphytic 18/27、shape 23/27、**上树池 9（判定门达标）**。派生五条纪律（cuscuta 派生——Asclepiadaceae.published.pdf 换装+FOLLICLE_KW 换装）。",
+  "precheck": {
+    "blocks": "27 真块",
+    "on_tree_pool": "9（判定门达标）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②follicle 显式 37%（fruit 泛词口径待检）③上树池 9 ✓ ④epiphytic 18/27+shape 23/27 可判 ✓ ⑤连续性状视提取"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（萝藦科蓇葖果共衍征——检16 Cynanchum follicle 宪章后科内对照链第二属）",
+      "calibrated": "单态 follicle",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（epiphytic 18/27 高频——攀援/附生/灌木混合生活型谱候选；检112 Dendrobium epiphyte 宪章化先例链对照）",
+      "calibrated": "宪章化候选（dom≥0.8 例外≤4 或主态判定池数据裁决）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（23/27 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（附生攀援植物株高口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "follicle 链科内对照链第二属（检16 Cynanchum 后萝藦科科内对照）",
+    "附生生活型判定候选（epiphytic 18/27——检112 Dendrobium epiphyte 宪章化先例链对照）",
+    "上树池 9 判定门达标——离散 Mk 可判、连续拟合视提取数",
+    "fruit 泛词口径待检（follicle 37% 可能低估——fruit 段泛词显式另计）"
+  ]
+}

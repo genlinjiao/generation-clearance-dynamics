@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-12",
+  "test": "族2检6 真盲评第七属 Lonicera 忍冬属——双预测集对照（检5 Camellia 设计延续）",
+  "freeze_note": "本文件于 Caprifoliaceae.pdf 任何 Lonicera 提取之前写入并提交（git 时间戳证据链）",
+  "semi_blind_declaration": "评估者知道属级公共知识（忍冬=直立或攀援灌木、浆果、卵形叶、花成对腋生为属级独有特征）；真盲成分=属内种级模式——哪些种攀援/直立、叶长分布形状、树高分布",
+  "genus": "lonicera",
+  "family_pdf": "Caprifoliaceae.pdf",
+  "n_species_foc": 57,
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章（浆果 berry 单态——忍冬属共衍征）",
+      "calibrated": "宪章（浆果，红/黑/蓝色变异为色彩非果型）",
+      "hit_rule": "命中=单态 berry"
+    },
+    "habit": {
+      "generic": "剧目（直立灌木/攀援藤本两态并存，高转移率）",
+      "calibrated": "结构化剧目（攀援种集中于 Caprifolium 组聚簇——Mk 转移率中等但分布非随机）",
+      "hit_rule": "generic 命中=q≥5；calibrated 命中=q≥5 或两态聚簇",
+      "note": "两集在'聚簇与否'上分歧"
+    },
+    "leaf_shape": {
+      "generic": "剧目（卵形/椭圆跨种变异）",
+      "calibrated": "剧目（属内叶形均匀卵形为主，但仍有变异）",
+      "hit_rule": "命中=多态高转移"
+    },
+    "logL": {
+      "generic": "剧目（OU/BM 非守恒）",
+      "calibrated": "剧目",
+      "hit_rule": "命中=λ<0.9 或 OU 胜"
+    },
+    "logH": {
+      "generic": "异质（矮灌木到攀援藤本宽分布）",
+      "calibrated": "守恒风险提示（攀援种与直立种体量分层可能由单次性状转移主导——λ 可能高）",
+      "hit_rule": "generic 命中=λ<0.9 或 BM/OU 宽分布；两集在 λ 高低上分歧"
+    }
+  },
+  "verdict_rule": "每性状分别判 generic_hit/calibrated_hit；双集分歧性状的胜负计入元教训（校准 vs 通用的第二场对照——检5 Camellia 校准败于通用，本场换属复测）"
+}

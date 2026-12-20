@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检63 真盲评第六十三属 Rhodiola 红景天属（CRASSULACEAE 第二属科内对照）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Rhodiola",
+    "family": "CRASSULACEAE（景天科第二属——follicle 宪章科内第二属验证，Sedum 检31 后科内对照）",
+    "pdf": "CRASSULACEAE.pdf",
+    "n_species_blocks": 55,
+    "fruit_explicit": "follicle 显式 33/55（60%——蓇葖果景天科共衍征科内复现）",
+    "gbottb_tips": "43 rhodiola tips",
+    "explicit_pool_on_tree_intersection": 43,
+    "key_format_findings": [
+      "生活型：种级开头 'Plants X–Y cm tall'——属级多年生草本 autapomorphy 不在种级重复（检38/56/59/60/61 先例第六例延续）——habit 双集跳过预登记",
+      "高度 cm tall 口径（4/55 m tall）——logH 双集悬置预登记（cm 口径非现役管线）",
+      "leaf shape 18/55 可判（ovate/elliptic/oblong/lanceolate/obovate 候选态）",
+      "候选筛选史：Artemisia 186 块交 70（ASTERACEAE 第二属）/Ligularia 123 块交 49 均强候选，Rhodiola 景天科科内对照优先（Sedum 检31 先例链）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（蓇葖果景天科共衍征科内复现——follicle 显式判定池）",
+      "calibrated": "单态 follicle（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级多年生草本 autapomorphy 不在种级重复——先例第六例延续）",
+      "calibrated": "跳过（同 generic）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（景天科叶片 lanceolate/elliptic/oblong/ovate 候选态）",
+      "calibrated": "3-5 态带内（检61 后带宽先验偏窄已记录——照常预登记）"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 18 边缘充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "双集悬置预登记（cm tall 口径非现役管线）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 55∩GBOTB 交 43 抽样 30；fruit_type 宪章判定 follicle 显式口径；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5；logL n≥8 判定；logH 双集悬置（冻结预登记）",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 follicle；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "跳过（冻结预登记——高度格式不符）"
+  }
+}

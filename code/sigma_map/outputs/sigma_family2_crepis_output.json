@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检247 真盲评第247属 Crepis 还阳参属（ASTERACEAE achene 链科内纵深——achene 目录行继续）",
+ "n_blocks": 18,
+ "n_explicit": 18,
+ "n_sample": 7,
+ "species": [
+  "chrysantha",
+  "crocea",
+  "darvazica",
+  "multicaulis",
+  "oreades",
+  "sibirica",
+  "tectorum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 6,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "n": 7,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb"
+   ],
+   "n": 7,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong"
+   ],
+   "counts": {
+    "elliptic": 5,
+    "oblong": 1,
+    "linear": 1
+   },
+   "mk1_q": 15.6462,
+   "mk1_ll": -7.69,
+   "n": 7
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 achene（宪章）",
+   "generic_pred": "achene 单态宪章（还阳参属瘦果——achene 链科内纵深）",
+   "calibrated_pred": "achene 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['herb']（主态宪章化——检13/116/196 口径任意主态扩展，dom=7/7）",
+   "generic_pred": "判定实测待定（预检窗口 0/7）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=15.6462（3 态 ['elliptic', 'linear', 'oblong']）",
+   "generic_pred": "悬置候选（预检 1 态 n<8——判定按实测）",
+   "calibrated_pred": "悬置候选（同上）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "achene 单态宪章（还阳参属瘦果——achene 链科内纵深）",
+   "calibrated": "achene 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/7）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "悬置候选（预检 1 态 n<8——判定按实测）",
+   "calibrated": "悬置候选（同上）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判候选（株高预检 15——判定按实测具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

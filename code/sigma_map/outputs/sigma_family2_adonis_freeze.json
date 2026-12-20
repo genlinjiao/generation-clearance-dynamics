@@ -1,0 +1,46 @@
+{
+  "test_no": 249,
+  "genus": "Adonis",
+  "family": "RANUNCULACEAE (achene chain intra-family depth)",
+  "lineage": "族2检249 真盲评第249属 Adonis 侧金盏花属——RANUNCULACEAE achene 链科内纵深（achene 目录行继续检198 Pulsatilla 后）+判定力样本 8/10 显式 80% 上树7 弱档照判先例链",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 10,
+    "achene_explicit": "8/10 = 80%",
+    "intree": 7,
+    "pool": 5,
+    "pool_shape_pre": {"ovate": 1, "oblong": 1, "linear": 1, "none": 2},
+    "pool_habit_pre": "提取 0/5（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 7,
+    "pool_note": "pool 5 判定门之下弱档 Mk 照判先例链（检190/216-223）；shape 悬置候选（n 极弱）；logH 可判候选（预检 7 边缘判定按实测）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "achene 单态宪章（侧金盏花属瘦果——achene 链科内纵深）",
+    "habit": "判定实测待定（预检窗口 0/5）",
+    "leaf_shape": "悬置候选（预检 3 态 n 极弱——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "可判候选（株高预检 7 边缘——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "achene 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "悬置候选（同上）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 achene 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "判定窗口实测口径判定（预检 3 态 n 极弱悬置候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 7 边缘可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 1<8——检230/233/238 正则过严教训风险在案）",
+    "achene 8/10 显式 80%——achene 链科内纵深确认候选",
+    "pool 5 判定门之下弱档 Mk 照判先例链（检190/216-223）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

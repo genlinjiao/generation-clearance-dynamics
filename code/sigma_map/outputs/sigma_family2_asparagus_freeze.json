@@ -1,0 +1,46 @@
+{
+  "test_no": 235,
+  "genus": "Asparagus",
+  "family": "LILIACEAE (berry chain 1st genus of family — berry directory-row monocot 1st candidate; leaf-degeneracy natural-unknowable candidate per test78 Ephedra precedent)",
+  "lineage": "族2检235 真盲评第235属 Asparagus 天门冬属——LILIACEAE berry 链首属（berry 目录行单子叶首例候选）+叶退化天然不可判候选（检78 Ephedra 叶退化鳞片先例——天门冬属叶状枝同款）+判定力样本 26/31 显式上树10",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 31,
+    "berry_explicit": "26/31 = 84%",
+    "intree": 10,
+    "pool": 9,
+    "pool_shape_pre": "提取 0/9（叶退化鳞片+叶状枝 cladode——叶形天然不可判候选检78 Ephedra 首例先例）",
+    "pool_habit_pre": "提取 0/9（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 1,
+    "pool_note": "可判性收窄候选+叶退化天然不可判候选（检78 首例先例——生物学下界非提取口径问题）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "berry 单态宪章（天门冬属浆果——berry 目录行单子叶首例候选）",
+    "habit": "判定实测待定（预检窗口 0/9）",
+    "leaf_shape": "天然不可判候选（叶退化鳞片+叶状枝检78 先例——生物学缺失非口径问题；判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "berry 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "天然不可判候选（同上）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 berry 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "判定窗口实测口径判定（叶退化天然不可判候选检78 先例——如实区分口径问题与生物学缺失）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL/logH 双悬置预登记兑现候选",
+    "berry 26/31 显式 84%——berry 目录行单子叶首例候选确认",
+    "叶退化天然不可判候选（检78 Ephedra 首例先例链第二例候选——天门冬属叶状枝 cladode 同款生物学下界）",
+    "shape/habit 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

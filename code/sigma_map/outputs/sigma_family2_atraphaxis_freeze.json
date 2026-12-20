@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_atraphaxis",
+  "genus": "Atraphaxis",
+  "family": "POLYGONACEAE 第二属（Polygonum 检39 后——蓼科属间对照首例，achene 科内对照候选）",
+  "date": "2026-12-01",
+  "note": "检135 真盲评——针枝蓼属。五候选预检选型（Atraphaxis 双性状 achene 11/11+habit shrub 8 可判达门 vs Lactuca 单性状/Eriobotrya pome 6 可判边缘/Glochidion 单性状）。蓼科属间对照首例候选。上树池门控变体标准（检120 首例延续）。派生三条完整性清单（检134 定型）：PDF 路径行+提取内联+判定字面量。",
+  "precheck": {
+    "blocks": "12 真块",
+    "on_tree_pool": "11 种",
+    "fifth_check_upgraded": "上树池 11：fruit achenes 11/11=100% 满格 | habit shrubs 8 可判（n≥8 达门——shrub 单态候选）| shape 1 可判 n<8 悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（蓼科瘦果共衍征——Polygonum 检39 后科内第二属确认）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 shrub 主导（dom≥0.8 例外≤4——灌木纯态候选检124/130/131 先例）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（1 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8 待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（灌木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134 口径）",
+  "risk_register": [
+    "蓼科属间对照首例——Polygonum achene（检39 两态失配轮）vs Atraphaxis achene（科内对照）",
+    "habit 分歧点校准胜第 14 例候选（shrub 纯态 dom=1.00——8 可判达门）",
+    "11 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "test_no": 217,
+  "genus": "Ormosia",
+  "family": "FABACEAE (legume chain 12th genus — intra-family chain continuation)",
+  "lineage": "族2检217 真盲评第217属 Ormosia 红豆属——豆科 legume 链第12属（科内对照链第十二属）+legume 100% 满格+tree 主导宪章化候选（检216 liana 主导后的主导宪章属间轮替）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 37,
+    "legume_explicit": "37/37 = 100% 满格（纪录级）",
+    "habit_precheck": "2 态 tree 30/shrub 7（判定池 tree 5/shrub 1 dom=0.83——tree 主导宪章化候选+状态数下界——判据边界双命中第十例候选）",
+    "shape_precheck_full": {"oblong": 18, "elliptic": 7, "obovate": 4, "lanceolate": 3, "ovate": 2},
+    "shape_pool_precheck": {"oblong": 1, "obovate": 1, "elliptic": 1, "ovate": 1},
+    "shape_pool_states": 4,
+    "height_judgeable": 0,
+    "leaf_judgeable": 25,
+    "tree_pool": 6,
+    "pool_note": "判定门之下弱档 Mk 照判先例链（检216 Derris 同级）；判定池 logL n=3<8 悬置、logH n=0<8 悬置——双悬置预期（红豆属无高度惯例——大乔木用 d.b.h. 描述）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第12属）",
+    "habit": "两态或以上剧目（红豆属乔木灌木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 4 态 oblong/obovate/elliptic/ovate 预期）",
+    "logL": "悬置预期（判定池 n=3<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.83 预期命中）或 2-3 态剧目带内",
+    "leaf_shape": "3-6 态带内（判定池 4 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径；检216 liana 层延续）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=6 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=3<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（红豆属 d.b.h. 描述高度缺失）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=3/logH n=0 双悬置预登记兑现（红豆属高度描述缺失）",
+    "判定池 habit tree 5 主导——tree 主导宪章化候选（检216 liana 主导后的主导宪章属间轮替）",
+    "判定池 leaf_shape 4 态各 1 均匀——q 拟合风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

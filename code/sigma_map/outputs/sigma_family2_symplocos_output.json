@@ -1,0 +1,171 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Symplocos 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 42,
+ "n_explicit": 41,
+ "n_sample": 30,
+ "species": [
+  "adenophylla",
+  "adenopus",
+  "anomala",
+  "austrosinensis",
+  "cochinchinensis",
+  "congesta",
+  "dryophila",
+  "euryoides",
+  "glandulifera",
+  "glauca",
+  "glomerata",
+  "groffii",
+  "heishanensis",
+  "hookeri",
+  "lancifolia",
+  "lucida",
+  "modesta",
+  "nokoensis",
+  "ovatilobata",
+  "paniculata",
+  "pendula",
+  "pilosa",
+  "poilanei",
+  "pseudobarberina",
+  "pyrifolia",
+  "racemosa",
+  "ramosissima",
+  "stellaris",
+  "sulcata",
+  "sumuntia"
+ ],
+ "fits": {
+  "logH": {
+   "n": 1,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 21,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.31576401148338284,
+    "aic": 3.3684719770332343,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.0802552230432205,
+    "aic": -6.160510446086441,
+    "k": 3,
+    "alpha": 19.952623149688787
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.738175506432217,
+    "aic": -3.476351012864434,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 19.952623149688787,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9208187539523752
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 23,
+    "shrub": 3
+   },
+   "mk1_q": 15.6426,
+   "mk1_ll": -18.022,
+   "n": 26
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 18,
+    "obovate": 2,
+    "ovate": 4,
+    "oblong": 3
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -37.43,
+   "n": 27
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "单态 drupe（核果山矾科共衍征——下部花被与花冠合生宿存于果）",
+   "calibrated_pred": "单态 drupe（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'tree': 23, 'shrub': 3} q=15.6426",
+   "generic_pred": "两态剧目（shrub/tree 21:17 两态并存）",
+   "calibrated_pred": "两态剧目（同 generic，双集趋同——恰两态 {shrub, tree}）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1825（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（shape 42/42 全显式）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=20）",
+   "generic_pred": "OU/BM 剧目（叶片口径待确认）",
+   "calibrated_pred": "OU 剧目（叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 drupe（核果山矾科共衍征——下部花被与花冠合生宿存于果）",
+   "calibrated": "单态 drupe（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "两态剧目（shrub/tree 21:17 两态并存）",
+   "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {shrub, tree}）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（shape 42/42 全显式）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（叶片口径待确认）",
+   "calibrated": "OU 剧目（叶长定向选择）"
+  },
+  "logH": {
+   "generic": "数据不可判悬置预计（cm tall 0/42 高度描述格式不同）",
+   "calibrated": "数据不可判悬置预计（同 generic）"
+  }
+ }
+}

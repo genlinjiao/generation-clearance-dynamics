@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_olea",
+  "genus": "Olea",
+  "family": "OLEACEAE 第二属——与检172 Fraxinus 构成科内两果型属间对照候选（samara/drupe 同科两属分化）+drupe 目录行木犀科首属候选",
+  "date": "2026-12-01",
+  "note": "检173 真盲评——木犀榄属。第五档扫描选型（13 块 drupe 92%+同科对照样本价值）。**drupe 单态候选**（橄榄属核果共衍征——果型词直接显式 12/13=92%，检163-166 紫金牛科四属 drupe 属性默认链后的 drupe 显式词新例，drupe 目录行木犀科首属候选）。**木犀科属间果型分化对照候选**（检172 Fraxinus samara/Olea drupe——同科两属不同果型，检163-166 同果型链的反例对照——果型属间分化的科内样本）。预检：13 真块、drupe 显式 12/13=92%、fruit 泛词仅 3（果型词直接显式为主）、habit 12/13、shape 13/13、**上树池 3（paniculata/europaea/tsoongii——n=3 判定下限之下弱档 Mk 照判）**。派生五条纪律（fraxinus 派生——同科同 PDF Oleaceae.published.pdf 零改动+DRUPE_KW 换装）。",
+  "precheck": {
+    "blocks": "13 真块",
+    "on_tree_pool": "3（n=3 判定下限之下弱档 Mk 照判——检48 4 池先例之更弱档）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②drupe 显式 92%（果型词直接显式非默认）③上树池 3 ✓ ④habit 12/13+shape 13/13 可判 ✓ ⑤height 待检（判定池视提取）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（橄榄属核果共衍征——果型词显式 92%，drupe 目录行木犀科首属候选：检54 Toxicodendron/检57 Styrax/检53 Symplocos/检32 Cerasus/检55 Cornus 后 drupe 跨科链）",
+      "calibrated": "单态 drupe",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "单态 tree 宪章化候选（橄榄属乔木属级共衍征——纯态先例链候选；判定池视运行）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（13/13 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（视判定池叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（上树池 3<8——连续拟合判定下限）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "木犀科属间果型分化对照候选——检172 Fraxinus samara/Olea drupe 同科两属不同果型（果型属间分化的科内样本）",
+    "drupe 目录行木犀科首属候选（drupe 跨科链）",
+    "上树池 3 n=3 判定下限之下弱档——Mk 照判（检48 4 池先例之更弱档如实）、连续拟合悬置"
+  ]
+}

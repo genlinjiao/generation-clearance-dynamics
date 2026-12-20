@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_piper",
+  "genus": "Piper",
+  "family": "PIPERACEAE (胡椒科首属, 第 61 科——全库扫描果型 100% 满格+上树 23; 胡椒属果实为浆果 drupaceous berry)",
+  "date": "2026-12-01",
+  "note": "检117 真盲评——全库扫描新科首属（胡椒科首属第 61 科）。冻结先行双预测集。胡椒属果实为浆果 drupaceous berry（浆果系——baccate/berries 同义目录行检42/检109 后第三例）。生活型低可判预期（胡椒科草本/灌木/攀援——climbing 词表扩展候选）。",
+  "precheck": {
+    "blocks": 60,
+    "fruit_explicit": "60/60 (100% 满格——drupes/berries/baccate 胡椒属浆果)",
+    "on_tree": "23/60 (38%)",
+    "habit": "5/60（低可判——climbing 词表扩展候选）",
+    "leaf_shape": "待抽样（叶形词表适配待检）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry/baccate/drupe（胡椒科浆果共衍征——浆果系第三例）",
+      "calibrated": "单态 berry/baccate/drupe",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（climbing/erect/shrub 多态候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中（胡椒属叶形多样预期）",
+      "calibrated": "3-6 态带内命中"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（胡椒叶 cm 口径）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（攀援/缠绕茎长口径——检110 协议行适用）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48/检107/检111/检115 口径）",
+  "risk_register": [
+    "胡椒科首属第 61 科——浆果系第三例（drupes/baccate/berries 可能多词混用）",
+    "climbing/scandent 词表扩展候选（胡椒属攀援/直立/缠绕多态——生活型判定力待检）",
+    "PIPERACEAE 果型词可能用 drupes（核果）而非 berries——果型词表需适配（多词 KW 并集）"
+  ]
+}

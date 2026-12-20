@@ -1,0 +1,195 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检40 真盲评第四十属 Salvia 鼠尾草属（LAMIACEAE 首属）",
+ "n_blocks": 84,
+ "n_explicit": 75,
+ "n_sample": 30,
+ "species": [
+  "aerea",
+  "baimaensis",
+  "bowleyana",
+  "brachyloma",
+  "brevilabra",
+  "bulleyana",
+  "chienii",
+  "chinensis",
+  "coccinea",
+  "cyclostegia",
+  "cynica",
+  "dabieshanensis",
+  "deserta",
+  "digitaloides",
+  "hayatae",
+  "heterochroa",
+  "honania",
+  "hylocharis",
+  "kiangsiensis",
+  "maximowicziana",
+  "meiliensis",
+  "nubicola",
+  "officinalis",
+  "omeiana",
+  "paohsingensis",
+  "paramiltiorrhiza",
+  "pauciflora",
+  "plebeia",
+  "plectranthoides",
+  "prattii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 21,
+   "BM": {
+    "model": "BM",
+    "loglik": -20.821262952928798,
+    "aic": 45.642525905857596,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -9.473414970171461,
+    "aic": 24.946829940342923,
+    "k": 3,
+    "alpha": 398.1071705534977
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -9.473414970171465,
+    "aic": 24.94682994034293,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 398.1071705534977,
+   "lambda_hat": 0.0,
+   "range_dex": 1.8750612633917
+  },
+  "logL": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": -3.811410528779674,
+    "aic": 11.622821057559348,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -1.2168370975323484,
+    "aic": 8.433674195064697,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -1.6398690837209529,
+    "aic": 9.279738167441906,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9586073148417751
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "nutlet"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 23,
+    "annual": 7
+   },
+   "mk1_q": 13.376,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 3,
+    "ovate": 15,
+    "oblong": 4
+   },
+   "mk1_q": 15.6426,
+   "mk1_ll": -24.169,
+   "n": 22
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nutlet']",
+   "generic_pred": "单态 nutlet（小坚果唇形科共衍征；只用显式种判定，9 缺省如实）",
+   "calibrated_pred": "单态 nutlet（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['annual', 'perennial'] 计 {'perennial': 23, 'annual': 7} q=13.376",
+   "generic_pred": "多态剧目 ≥2 态（检39 判据范围教训：状态数下界；预检 perennial 61/annual 17 提示多年生主导多态）",
+   "calibrated_pred": "单态 perennial（唇形科多年生先验——若 annual 17 显式为真则此预测承压）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=15.6426（3 态 ['elliptic', 'oblong', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（shape 显式 84/84 全可判）",
+   "calibrated_pred": "3-5 态带内（温和多态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=5.01）",
+   "generic_pred": "OU/BM 剧目",
+   "calibrated_pred": "OU 剧目",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=398）",
+   "generic_pred": "OU/BM 剧目",
+   "calibrated_pred": "OU 剧目",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 nutlet（小坚果唇形科共衍征；只用显式种判定，9 缺省如实）",
+   "calibrated": "单态 nutlet（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "多态剧目 ≥2 态（检39 判据范围教训：状态数下界；预检 perennial 61/annual 17 提示多年生主导多态）",
+   "calibrated": "单态 perennial（唇形科多年生先验——若 annual 17 显式为真则此预测承压）",
+   "divergence_note": "双集分歧点：generic ≥2 态下界 vs calibrated 单态——annual 实际存在则 generic 胜"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（shape 显式 84/84 全可判）",
+   "calibrated": "3-5 态带内（温和多态）"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目",
+   "calibrated": "OU 剧目"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目",
+   "calibrated": "OU 剧目"
+  }
+ }
+}

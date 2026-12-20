@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-06",
+ "test": "族1检36 串联桶座位距离谱（冻结 sigma_strata_test36_freeze.json）",
+ "n_pairs": 186,
+ "n_species_parsed": {
+  "oryza_sativa": 60,
+  "oryza_meridionalis": 62,
+  "oryza_glaberrima": 61,
+  "oryza_glumipatula": 71,
+  "oryza_nivara": 71,
+  "oryza_brachyantha": 62,
+  "oryza_barthii": 68,
+  "oryza_rufipogon": 67,
+  "oryza_punctata": 64
+ },
+ "overall": {
+  "median_rel_dist": 0.1015,
+  "frac_near_0.2": 0.8011,
+  "frac_near_0.1": 0.4839,
+  "p90": 0.751
+ },
+ "per_species": {
+  "oryza_barthii": {
+   "n": 22,
+   "median": 0.0994,
+   "frac_near_0.2": 0.818
+  },
+  "oryza_brachyantha": {
+   "n": 12,
+   "median": 0.1328,
+   "frac_near_0.2": 0.75
+  },
+  "oryza_glaberrima": {
+   "n": 34,
+   "median": 0.0871,
+   "frac_near_0.2": 0.912
+  },
+  "oryza_glumipatula": {
+   "n": 19,
+   "median": 0.0869,
+   "frac_near_0.2": 0.789
+  },
+  "oryza_meridionalis": {
+   "n": 13,
+   "median": 0.1208,
+   "frac_near_0.2": 0.769
+  },
+  "oryza_nivara": {
+   "n": 20,
+   "median": 0.1513,
+   "frac_near_0.2": 0.7
+  },
+  "oryza_punctata": {
+   "n": 21,
+   "median": 0.0985,
+   "frac_near_0.2": 0.762
+  },
+  "oryza_rufipogon": {
+   "n": 25,
+   "median": 0.13,
+   "frac_near_0.2": 0.72
+  },
+  "oryza_sativa": {
+   "n": 20,
+   "median": 0.0701,
+   "frac_near_0.2": 0.9
+  }
+ },
+ "per_family_top": {
+  "BP": {
+   "n": 119,
+   "median": 0.084
+  },
+  "ARF5": {
+   "n": 18,
+   "median": 0.1308
+  },
+  "IAA28": {
+   "n": 18,
+   "median": 0.7475
+  },
+  "AP1": {
+   "n": 8,
+   "median": 0.971
+  },
+  "IAA12": {
+   "n": 7,
+   "median": 0.2009
+  },
+  "AGL12": {
+   "n": 5,
+   "median": 0.0022
+  },
+  "TCP24": {
+   "n": 3,
+   "median": 0.9583
+  },
+  "SEP3": {
+   "n": 1,
+   "median": 0.0004
+  },
+  "ARF6": {
+   "n": 1,
+   "median": 0.855
+  },
+  "PIN1": {
+   "n": 1,
+   "median": 0.499
+  }
+ },
+ "verdict": "tandem_confirmed（近座位共定位物理验证成立）"
+}

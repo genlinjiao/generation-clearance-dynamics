@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检47 真盲评第四十七属 Pilea 冷水花属（URTICACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Pilea",
+    "family": "URTICACEAE（荨麻科首属——新科跨科验证）",
+    "pdf": "Urticaceae.pdf",
+    "n_blocks": 74,
+    "achene_explicit": "64/74（86% 瘦果显式）",
+    "gbottb_pilea_tips": 107,
+    "explicit_pool_on_tree_intersection": 27,
+    "key_format_findings": [
+      "生活型两态分歧点预检：perennial 54 主导（93%）+annual 4 少数——单态宪章化对两态剧目的分歧样本",
+      "叶形首现 5 态：lanceolate 22/ovate 18/elliptic 6/oblong 2/obovate 1",
+      "cm tall 48/74=65% 可判（冷水花草本直写）",
+      "候选筛选史：Citrus 交 6/Toxicodendron 交 10 样本偏小均次优，Pilea 池最足"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（瘦果荨麻科共衍征，achene 显式 86%）",
+      "calibrated": "单态 achene（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "单态 perennial 宪章化+少数例外（annual 4 例——检19/检34 宪章化加少数例外口径，93% 主导）",
+      "calibrated": "两态剧目（annual/perennial——检40 状态数下界口径：annual 4 为真实第二态）",
+      "divergence_note": "双集分歧点：generic 宪章化+例外容差 vs calibrated 两态下界——annual 4 例是否足以构成第二态，数据裁决"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（blade 首现 5 态预检）",
+      "calibrated": "3-5 态带内（双集趋同命中预期）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（cm tall 48/74=65% 可判）",
+      "calibrated": "OU 剧目（草本高度定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（achene 64）∩上树 27→30 抽样池内全取（27<30 如实标注）；habit perennial 优先归并（annual 显式计两态）；blade 段叶形；cm tall 高度",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 achene；命中=全部样本同一果型",
+    "habit": "generic 命中=单态 perennial 或 perennial 主导+≤4 annual 例外（宪章化）；calibrated 命中=两态 {annual, perennial} 且 q≥5；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

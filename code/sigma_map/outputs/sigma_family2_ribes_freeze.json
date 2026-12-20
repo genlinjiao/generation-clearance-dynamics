@@ -1,0 +1,53 @@
+{
+ "test_no": 250,
+ "genus": "Ribes",
+ "family": "GROSSULARIACEAE (茶藨子科独型科首属——PDF 内 Ribesioideae，APG 独立科；检索表级 berry autapomorphy)",
+ "lineage": "族2检250 真盲评第250属 Ribes 茶藨子属——批量上树预检排序第一名（_scan250/_scan250b：101 未测属候选→22 前列判定池细化 score 84 居首）+GROSSULARIACEAE 独型科首属（PDF 引言明确 Ribesioideae 按 APG 独立为 Grossulariaceae；检索表 4b 级 berry autapomorphy 佐证）+判定池 27 五性状全可判候选。冻结先行。",
+ "date": "2026-12-10",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 57,
+  "berry_explicit": "0/57 = 0%（属级共衍征全默认——检索表级 autapomorphy \"ovary 1-loculed; fruit a berry (Ribesioideae) → 29. Ribes\"；种级 Fruit 描述 59/59 均为颜色/形状型不写 berry 词——检56/检70 先例；无 capsule/follicle 干裂果词混入）",
+  "default_path": "berry 属级默认（科共衍征）",
+  "intree": 100,
+  "pool": 27,
+  "pool_cov": {
+   "habit": 1.0,
+   "height_m": 0.81,
+   "leaf_cm": 0.48,
+   "leaf_shape": 0.81
+  },
+  "pool_habit_states": 1,
+  "pool_shape_states": 4,
+  "pool_note": "判定池 27 五性状全可判候选（批量预检排序 _scan250b 第一）；habit 预检单态 shrub 100%；shape 预检 4 态 81%；logH 可判候选（81%）；logL 边缘（48% n≈13）",
+  "berry_verbatim": "fruit a berry (Ribesioideae) 29. Ribes"
+ },
+ "predictions_generic": {
+  "fruit_type": "berry 单态宪章（茶藨子浆果属级共衍征默认——判定池纯态）",
+  "habit": "单态宪章化候选（预检 shrub 100% 单态——检13/17/19/49 单态宪章化先例链；判定按实测）",
+  "leaf_shape": "剧目候选（预检 4 态——≥3 态门槛；判定按实测）",
+  "logL": "边缘可判候选（预检 48% n≈13——判定按实测）",
+  "logH": "可判候选（预检 81%——具体模型不预登记，判定按实测）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "berry 主导 ≥80%（默认路径全池）",
+  "habit": "单态宪章化（dom≥0.8 或纯态）",
+  "leaf_shape": "3-5 态剧目带内",
+  "logL": "可判候选（具体模型按实测）",
+  "logH": "可判候选（具体模型按实测）"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 berry（显式词优先，无显式 berry 默认）纯态宪章——单态即命中。",
+  "habit": "判定窗口实测口径判定；单态分支扩展到任意主态（检13/116/196 口径）——单态宪章化候选。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（单态分支走宪章化判据检38 口径）。",
+  "logL": "判定窗口实测口径判定（预检 48% n≈13 边缘可判候选——具体模型不预登记）。",
+  "logH": "判定窗口实测口径判定（预检 81% 可判候选——具体模型不预登记）。"
+ },
+ "risks_registered": [
+  "berry 显式 0/57 全默认——佐证已核对（检索表 berry autapomorphy + Grossulariaceae 独型科 + 种级 59/59 Fruit 颜色形状型无干裂果词混淆）——默认路径成立",
+  "logL 判定池 48% n≈13 边缘——悬置候选预登记兑现风险",
+  "单态 shrub 宪章化候选（预检 100%）——判定按实测（检229-231 纪律）",
+  "shape 4 态预检——判定池实测可能收窄（全库宽谱对抽样窄谱先例检45/46）",
+  "SAXIFRAGACEAE 科内第二属 berry vs capsule/follicle——属间果型分化对照候选（检46 两态并存对照）"
+ ]
+}

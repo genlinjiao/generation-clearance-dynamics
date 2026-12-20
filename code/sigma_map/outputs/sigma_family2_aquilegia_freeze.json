@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_aquilegia",
+  "genus": "Aquilegia",
+  "family": "RANUNCULACEAE follicle 链新属——follicle 目录行毛茛科首属（检23 Ranunculus achene/检25 Anemone achene/检27 Thalictrum achene/检190 Trollius follicle 后毛茛科 follicle 链）+判定门达标（follicle 17 处满格+上树池 11）",
+  "date": "2026-12-01",
+  "note": "检192 真盲评——耧斗菜属。判定力最强样本回扫选型（13 块 follicle 17 处满格+上树池 11 判定门达标双达标）。**follicle 单态候选**（毛茛科耧斗菜族蓇葖果共衍征——属级 'Follicles erect or slightly spreading' 确认。**毛茛科内部果实类型属间分化样本**：Ranunculus/Anemone/Thalictrum achene vs Aquilegia follicle——同科内果型也可属间分化，与检172/173 木犀科 samara/drupe 属间分化对照呼应）。预检：13 真块（ecalcarata/rockii/parviflora/moorcroftiana/viridiflora/lactiflora/oxysepala/yabeana/incurvata/atrovinosa/japonica/sibirica/glandulosa）、follicle 显式 17 处满格、**上树池 11（判定门 n≥8 达标——连续拟合可判）**。派生五条纪律（petrocosmea 派生——Ranunculaceae.pdf 零改动+FOLLICLE_KW 恢复+follicle 字面量）。",
+  "precheck": {
+    "blocks": "13 真块",
+    "on_tree_pool": "11（判定门 n≥8 达标——连续拟合可判）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②follicle 显式 17 处满格（种级直接显式非默认）③上树池 11 ✓ ④leaf_type 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（毛茛科蓇葖果共衍征——属级 'Follicles erect or slightly spreading' 直接显式 17 处种级佐证，follicle 目录行毛茛科首属候选）",
+      "calibrated": "单态 follicle",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 11 判定门达标——连续拟合可判）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（草本株高口径视提取——上树池 11）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "follicle 目录行毛茛科首属候选（检190 Trollius follicle 后毛茛科 follicle 链纵深）",
+    "毛茛科内部果实类型属间分化样本（achene 属链 Ranunculus/Anemone/Thalictrum vs follicle 属链 Aquilegia/Trollius——同科两果型属间分化与检172/173 木犀科对照呼应）",
+    "上树池 11 判定门达标——连续拟合可判（检166/179/189/190 判定力强样本先例）"
+  ]
+}

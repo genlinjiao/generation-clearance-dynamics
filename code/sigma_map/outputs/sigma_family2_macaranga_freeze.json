@@ -1,0 +1,47 @@
+{
+  "test_no": 201,
+  "genus": "Macaranga",
+  "family": "EUPHORBIACEAE (capsule chain 5th genus in family — deepest intra-family chain extension)",
+  "lineage": "族2检201 真盲评第201属 Macaranga 血桐属——大戟科 capsule 链第5属（检37 Euphorbia/检80 Phyllanthus/检138 Glochidion/检156 Croton 后——capsule 跨科同词链的科内最深链延长）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 10,
+    "capsule_explicit": "10/10 = 100% 满格",
+    "habit_precheck": "tree 9/shrub 1 两态（判定池 tree 6/shrub 1——dom=0.86 宪章化例外容差+状态数下界双命中候选——检19/检34/检161 口径）",
+    "shape_precheck_full": {"ovate": 5, "oblong": 2, "elliptic": 1, "rhombic": 1, "orbicular": 1},
+    "shape_pool_precheck": {"ovate": 3, "oblong": 2, "elliptic": 1},
+    "shape_pool_states": 3,
+    "height_judgeable": 9,
+    "leaf_judgeable": 10,
+    "tree_pool": 7,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 h 7<8 连续拟合双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（大戟科蒴果共衍征——科内第5属）",
+    "habit": "两态或以上剧目（血桐属乔木灌木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 3 态 ovate/oblong/elliptic 预期）",
+    "logL": "悬置预期（判定池 n=7<8）",
+    "logH": "悬置预期（判定池 n=7<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 6/7=0.86 预期命中）或 2-3 态剧目",
+    "leaf_shape": "3-6 态带内（判定池 3 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章（capsule 优先 drupe 次之）。",
+    "habit": "Mk1 离散：tree/shrub/subshrub/herb 词族提取（tree 优先）；多态时状态数下界 generic+宪章化例外容差 calibrated（dom≥0.8 且例外≤4——检19/34 口径）双轨判定。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 rhombic/orbicular——血桐属叶形预检词）；n=7 弱档照判（检190/198/200 先例）；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=7<8 悬置预登记。",
+    "logH": "同 logL（m tall 口径，n=7<8）。"
+  },
+  "risks_registered": [
+    "上树池 7 判定门之下弱档——连续拟合双悬置预登记兑现",
+    "habit 判定池 tree 6/shrub 1——dom=0.86 过宪章化门槛，双轨判定预期双命中（检47/检161 判据边界样本先例第三例候选）",
+    "判定池 leaf_shape 3 态——q 拟合弱样本风险预登记（若 q<5 则剧目失配）",
+    "大戟科 capsule 链第 5 属——若判定池混型则链延长失败（预检 10/10 满格风险低）"
+  ]
+}

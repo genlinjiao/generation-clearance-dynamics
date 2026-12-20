@@ -1,0 +1,172 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检11 真盲评第十二属 Clematis 铁线莲属",
+ "n_blocks": 147,
+ "n_fruit_default": 51,
+ "n_sample": 30,
+ "species": [
+  "acerifolia",
+  "akebioides",
+  "alternata",
+  "armandii",
+  "brevicaudata",
+  "cadmia",
+  "chrysocoma",
+  "courtoisii",
+  "delavayi",
+  "finetiana",
+  "fruticosa",
+  "glauca",
+  "gracilifolia",
+  "gratopsis",
+  "henryi",
+  "hexapetala",
+  "integrifolia",
+  "javana",
+  "koreana",
+  "lasiandra",
+  "loureiroana",
+  "menglaensis",
+  "montana",
+  "orientalis",
+  "parviloba",
+  "patens",
+  "pinnata",
+  "potaninii",
+  "ranunculoides",
+  "repens"
+ ],
+ "fits": {
+  "logH": {
+   "n": 5,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 18,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.8746212299498914,
+    "aic": 5.749242459899783,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.474062519922459,
+    "aic": -2.9481250398449177,
+    "k": 3,
+    "alpha": 10.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.045894207769074,
+    "aic": -2.091788415538147,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 10.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7201593034059568
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "herb_vine",
+    "shrub",
+    "woody_vine"
+   ],
+   "counts": {
+    "shrub": 5,
+    "woody_vine": 16,
+    "herb_vine": 8,
+    "herb": 1
+   },
+   "mk1_q": 4.7157,
+   "mk1_ll": -41.589,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "ovate",
+    "rhombic"
+   ],
+   "counts": {
+    "ovate": 21,
+    "rhombic": 1,
+    "elliptic": 2
+   },
+   "mk1_q": 8.8118,
+   "mk1_ll": -26.367,
+   "n": 24
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（毛茛科瘦果共衍征；未显式描述种按检8/检10 先例属级默认赋值并如实记录默认率）",
+   "calibrated_pred": "宪章：achene 单态（预检显式率约 2/3——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=4.7157（4 态细分 ['herb', 'herb_vine', 'shrub', 'woody_vine']；主态 ['erect', 'vine']）",
+   "generic_pred": "剧目：≥2 态（woody vine 与 herb/subshrub 并存）",
+   "calibrated_pred": "剧目：3 态细分（woody vine/herbaceous vine/subshrub erect——分歧点1：generic 两态粗分 vs calibrated 三态细分；判定按 ≥2 态两者同判命中，细分结构如实记录）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=8.8118（3 态 ['elliptic', 'ovate', 'rhombic']）",
+   "generic_pred": "剧目：≥3 态（ovate/rhombic/linear/lanceolate 词表在小叶描述多样命中）",
+   "calibrated_pred": "剧目：3-5 态（铁线莲小叶形词表多样——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=10）",
+   "generic_pred": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 3/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（毛茛科瘦果共衍征；未显式描述种按检8/检10 先例属级默认赋值并如实记录默认率）",
+   "calibrated": "宪章：achene 单态（预检显式率约 2/3——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：≥2 态（woody vine 与 herb/subshrub 并存）",
+   "calibrated": "剧目：3 态细分（woody vine/herbaceous vine/subshrub erect——分歧点1：generic 两态粗分 vs calibrated 三态细分；判定按 ≥2 态两者同判命中，细分结构如实记录）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/rhombic/linear/lanceolate 词表在小叶描述多样命中）",
+   "calibrated": "剧目：3-5 态（铁线莲小叶形词表多样——趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（小叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（攀援高度变异大）",
+   "calibrated": "white_noise（藤本高度演化速率超出模型可拟合范围——分歧点2：generic OU/BM vs calibrated white_noise；判定阈值与检4 Rubus/检9 Silene 同款）"
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检7 真盲评第八属 Quercus 栎属（双预测集对照）",
+ "n_blocks": 35,
+ "n_sample": 11,
+ "species": [
+  "acutissima",
+  "aquifolioides",
+  "cocciferoides",
+  "dentata",
+  "franchetii",
+  "griffithii",
+  "monimotricha",
+  "palustris",
+  "semecarpifolia",
+  "senescens",
+  "variabilis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.33552198794704324,
+    "aic": 3.3289560241059135,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.36632732377289656,
+    "aic": 6.732654647545793,
+    "k": 3,
+    "alpha": 1.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.33552198794704324,
+    "aic": 5.3289560241059135,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.0,
+   "lambda_hat": 1.0,
+   "range_dex": 0.8616973018337186
+  }
+ },
+ "mk_fits": {
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 10,
+    "shrub": 1
+   },
+   "mk1_q": 2.1168,
+   "mk1_ll": -7.625,
+   "n": 11
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "obovate"
+   ],
+   "counts": {
+    "elliptic": 10,
+    "obovate": 1
+   },
+   "mk1_q": 2.1168,
+   "mk1_ll": -7.625,
+   "n": 11
+  },
+  "fruit": {
+   "states": [
+    "nut"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nut']",
+   "generic_pred": "宪章（坚果 nut 单态——壳斗科共衍征）",
+   "calibrated_pred": "宪章（坚果不变，壳斗形态分组为亚属特征非种级）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "多态 q=2.1168（['shrub', 'tree']，tree 占 91%）",
+   "counts": {
+    "tree": 10,
+    "shrub": 1
+   },
+   "generic_pred": "偏单态剧目（乔木主导，少数灌木——属级以乔木为绝对主体）",
+   "calibrated_pred": "剧目偏结构化（常绿亚属与落叶亚属分化，可能均乔木但生长型不同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 Mk1 q=2.1168（2 态 ['elliptic', 'obovate']）",
+   "generic_pred": "剧目（栎属叶形变异大：卵形/椭圆/倒卵/线形/锯齿vs全缘）",
+   "calibrated_pred": "剧目偏多态（两亚属叶形差异大——落叶组锯齿裂叶 vs 常绿组全缘革质）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目（叶长跨种变异大）",
+   "calibrated_pred": "剧目偏多态（常绿革质叶通常更小）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/4",
+ "calibrated_score": "2/4",
+ "verdict": "真盲评失配（generic 2/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章（坚果 nut 单态——壳斗科共衍征）",
+   "calibrated": "宪章（坚果不变，壳斗形态分组为亚属特征非种级）",
+   "hit_rule": "命中=单态 nut"
+  },
+  "habit": {
+   "generic": "偏单态剧目（乔木主导，少数灌木——属级以乔木为绝对主体）",
+   "calibrated": "剧目偏结构化（常绿亚属与落叶亚属分化，可能均乔木但生长型不同）",
+   "hit_rule": "generic 命中=乔木占比≥70% 且有变异（非100%单态）或高转移；calibrated 命中同"
+  },
+  "leaf_shape": {
+   "generic": "剧目（栎属叶形变异大：卵形/椭圆/倒卵/线形/锯齿vs全缘）",
+   "calibrated": "剧目偏多态（两亚属叶形差异大——落叶组锯齿裂叶 vs 常绿组全缘革质）",
+   "hit_rule": "命中=≥3 态且 Mk q≥5"
+  },
+  "logL": {
+   "generic": "剧目（叶长跨种变异大）",
+   "calibrated": "剧目偏多态（常绿革质叶通常更小）",
+   "hit_rule": "命中=λ<0.9 或 OU/BM 非守恒"
+  },
+  "logH": {
+   "generic": "偏守恒（栎属全为大乔木 10-30m，属内树高分布窄）",
+   "calibrated": "偏守恒（同——栎属不像杜鹃那样有矮灌木种）",
+   "hit_rule": "两集一致预测：λ≥0.9 或树高中位≥10m；区分度低于前几属"
+  }
+ }
+}

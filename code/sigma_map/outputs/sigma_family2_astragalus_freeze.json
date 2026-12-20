@@ -1,0 +1,47 @@
+{
+  "test": "sigma_family2_astragalus",
+  "genus": "Astragalus",
+  "family": "FABACEAE (豆科首属, 第 59 科; 荚果 legume 99.5% 显式)——族1×族2 交叉第二例（宪章锚定层级同构首例科+谱系带主体，检18 Solanum 后）",
+  "date": "2026-11-30",
+  "note": "检104 真盲评——豆科首属：黄芪属 401 种块（排除组级 sect 块）、legume 显式 399/401=99.5%（宪章可判性最高档梯队）。**上树 15/399=4% 系列最低档**（GBOTB astragalus tips 150 为全球种，与 FOC 中国特有种 epithet 交集小）——连续性状 n 边缘（logH 11/shape 13/logL 8），判定功效受限如实声明；fruit 宪章判定不受影响（单态判定）。生活型跳过（种级描述以 Stems 开头不写生活型——属级 autapomorphy 检6/38/56/59/60 先例链）。候选筛选史：全 147 科扫描 top（Astragalus 460/Elatostema 146/Allium 138/Galium 126/Lithocarpus 123/Bulbophyllum 119），Astragalus 以豆科交叉价值+legume 显式率胜出。",
+  "precheck": {
+    "blocks": "460 总标题（排除组级 sect 后 401 种块）",
+    "legume_explicit": "399/401 (99.5%)",
+    "on_tree": "15/399 (4%——系列最低档，如实声明)",
+    "habit": "种级不写（跳过判定）",
+    "height_cm": "296（全库）/ 11（上树）",
+    "leaflets_shape": "322（全库 6 态：elliptic 220/ovate 44/linear 20/obovate 27/oblong 10/cordate 1）/ 13（上树）",
+    "leaflets_mm": "186（全库）/ 8（上树）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 legume（豆科荚果 defining synapomorphy，科内首属——宪章判定不受上树影响）",
+      "calibrated": "单态 legume",
+      "divergent": false
+    },
+    "logH": {
+      "generic": "剧目（≥2 态，豆科草本株高多态；cm tall 显式 78%）",
+      "calibrated": "剧目带内（黄芪属株高 5-40cm 多态带）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "剧目（≥3 态命中——羽状复叶 leaflets 格式可判：预检全库 6 态）",
+      "calibrated": "3-5 态带内命中",
+      "note": "leaflets 提取口径为羽状复叶适配新定制（检50/51 结构性悬置先例的词表适配尝试——预检已示 322 可判非结构性悬置）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（预检上树 8——边缘）",
+      "calibrated": "同"
+    },
+    "habit": {
+      "generic": "跳过（种级不写生活型）",
+      "calibrated": "跳过"
+    }
+  },
+  "risk_register": [
+    "上树 4% 系列最低档——连续性状 n 边缘（11/13/8），n<8 的 logL 可能悬置；判定功效受限如实声明，悬置优于强判（检48/52 先例）",
+    "豆科=宪章锚定系统学层级同构首例科（CYC2 4:1）+族1 谱系带 Fabaceae 带（检33 25 家族）——族1×族2 交叉第二例：谱系带属盲评表现与全属平均无异（检18 Solanum 首例读数）的可证伪复检",
+    "叶形提取为 leaflets 羽状复叶口径新定制（leaflets 段首现词）——检23/26/50/51 分裂叶属格式问题的适配尝试而非结构性悬置（预检 322 可判证实）",
+    "cm tall 提取含 Stems X–Y cm 双口径（黄芪属描述惯例）"
+  ]
+}

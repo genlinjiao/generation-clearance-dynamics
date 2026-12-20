@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-16",
+  "test": "族2检36 真盲评第卅六属 Bupleurum 柴胡属（APIACEAE 首属）",
+  "freeze_time": "2026-10-16T00:00:00+08:00",
+  "precheck": {
+    "genus": "Bupleurum",
+    "family": "APIACEAE（伞形科首属——新科跨科验证）",
+    "pdf": "APIACEAE.pdf",
+    "n_blocks": 42,
+    "gbottb_bupleurum_tips": 79,
+    "explicit_pool_on_tree_intersection": 38,
+    "key_format_findings": [
+      "高度口径：伞形科惯例 Plants X-Y cm（plant NN cm 格式 37/42）——Stems/CM tall 口径外的第三种格式首例",
+      "果型：FOC 伞形科种级只描述果形（Fruit oblong/ellipsoid），果型类别（双悬果 cremocarp）为属级 autapomorphy 不在种级重复——检8 Ficus syconium/检10 Schefflera 默认赋值先例",
+      "vitta（油管）42/42 全显式=伞形科果皮结构特征",
+      "mericarp 词显式仅 5/42（伞形科描述惯例非果型词）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cremocarp（双悬果属级 autapomorphy 默认赋值，检8/检10 先例——伞形科 defining synapomorphy）",
+      "calibrated": "单态 cremocarp（同 generic，双集趋同——伞形科果型宪章学教科书级）"
+    },
+    "habit": {
+      "generic": "单态 perennial（伞形科草本属惯例——柴胡属以多年生草本为主）",
+      "calibrated": "宪章化 perennial+少数例外（≤4 例 annual/biennial——预检 39/2/1 提示一年生/二年生真实存在但极少数）",
+      "divergence_note": "双集分歧点：generic 严格单态（0 例外）vs calibrated 允许 ≤4 例外宪章化——数据裁决（检19 Aconitum 宪章化+单点例外形态 vs 检13 零例外）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（柴胡属叶形线形/披针/卵形/椭圆多样）",
+      "calibrated": "超带宽 5+ 态（柴胡属叶形属间分化显著——线形叶类群 vs 阔叶类群两极分化，预检 shape 词 42/42 全显式提示多样性高）",
+      "divergence_note": "双集分歧点：generic 温和多态 3-4 态 vs calibrated 超带宽 5+ 态——数据裁决"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目（叶长与叶形联动受选择）",
+      "calibrated": "OU 剧目（柴胡属叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（株高 8-150 cm 跨超一个数量级）",
+      "calibrated": "OU/BM 剧目（株高变异大）"
+    }
+  },
+  "sampling_plan": "显式池∩上树 38 种→等距抽样至 30（沿用系列口径）；三性状悬置如实标注（height 用 plant NN cm 新口径提取、leaf cm 27/42、shape 42/42）",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 cremocarp（默认赋值）；命中=全部样本同一果型",
+    "habit": "generic 命中=单态 perennial（0 例外）；calibrated 命中=perennial 主导且非多年生例数 ≤4；若两态剧目需 q≥5（严格期口径）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=≥5 态；n<8 悬置",
+    "logL/logH": "conserved（λ≥0.9）=generic 与 calibrated（OU/BM）双失配；white_noise（OU wins 且 α>30）或 OU/BM=双集命中"
+  }
+}

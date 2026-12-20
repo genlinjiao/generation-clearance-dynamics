@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-06",
+ "test": "族1检35 表达广度×串联负担（冻结 sigma_strata_test35_freeze.json）",
+ "n_genes": 39,
+ "per_gene": {
+  "AT1G04240": {
+   "name": "SHY2/IAA14",
+   "burden": 19,
+   "breadth": 0.8333333333333334,
+   "max_tpm": 171.0
+  },
+  "AT1G04250": {
+   "name": "IAA12",
+   "burden": 102,
+   "breadth": 0.8518518518518519,
+   "max_tpm": 297.0
+  },
+  "AT1G24260": {
+   "name": "SEP3",
+   "burden": 43,
+   "breadth": 0.6481481481481481,
+   "max_tpm": 317.0
+  },
+  "AT1G30210": {
+   "name": "TCP24",
+   "burden": 48,
+   "breadth": 0.9444444444444444,
+   "max_tpm": 68.0
+  },
+  "AT1G30330": {
+   "name": "ARF6",
+   "burden": 76,
+   "breadth": 0.9814814814814815,
+   "max_tpm": 124.0
+  },
+  "AT1G30490": {
+   "name": "PHV",
+   "burden": 4,
+   "breadth": 0.9814814814814815,
+   "max_tpm": 184.0
+  },
+  "AT1G32240": {
+   "name": "KAN2",
+   "burden": 9,
+   "breadth": 0.9074074074074074,
+   "max_tpm": 23.0
+  },
+  "AT1G53230": {
+   "name": "TCP3",
+   "burden": 17,
+   "breadth": 0.6296296296296297,
+   "max_tpm": 11.0
+  },
+  "AT1G67260": {
+   "name": "TCP1",
+   "burden": 87,
+   "breadth": 0.16666666666666666,
+   "max_tpm": 13.0
+  },
+  "AT1G69120": {
+   "name": "AP1",
+   "burden": 78,
+   "breadth": 0.2222222222222222,
+   "max_tpm": 241.0
+  },
+  "AT1G69690": {
+   "name": "TCP15",
+   "burden": 4,
+   "breadth": 0.8148148148148148,
+   "max_tpm": 72.0
+  },
+  "AT1G71692": {
+   "name": "AGL12",
+   "burden": 58,
+   "breadth": 0.37037037037037035,
+   "max_tpm": 43.0
+  },
+  "AT1G71930": {
+   "name": "VND7",
+   "burden": 63,
+   "breadth": 0.5,
+   "max_tpm": 7.0
+  },
+  "AT1G73590": {
+   "name": "PIN1",
+   "burden": 71,
+   "breadth": 0.8888888888888888,
+   "max_tpm": 195.0
+  },
+  "AT2G03710": {
+   "name": "SEP4",
+   "burden": 47,
+   "breadth": 0.7407407407407407,
+   "max_tpm": 49.0
+  },
+  "AT2G17950": {
+   "name": "WUS",
+   "burden": 17,
+   "breadth": 0.12962962962962962,
+   "max_tpm": 82.0
+  },
+  "AT2G22540": {
+   "name": "SVP",
+   "burden": 70,
+   "breadth": 0.8148148148148148,
+   "max_tpm": 143.0
+  },
+  "AT2G33860": {
+   "name": "ARF5",
+   "burden": 98,
+   "breadth": 0.9814814814814815,
+   "max_tpm": 59.0
+  },
+  "AT2G34710": {
+   "name": "PHB",
+   "burden": 4,
+   "breadth": 0.9814814814814815,
+   "max_tpm": 579.0
+  },
+  "AT2G45660": {
+   "name": "SOC1",
+   "burden": 20,
+   "breadth": 0.7962962962962963,
+   "max_tpm": 172.0
+  },
+  "AT3G06120": {
+   "name": "MUTE",
+   "burden": 4,
+   "breadth": 0.24074074074074073,
+   "max_tpm": 20.0
+  },
+  "AT3G15030": {
+   "name": "TCP4",
+   "burden": 17,
+   "breadth": 0.9629629629629629,
+   "max_tpm": 67.0
+  },
+  "AT3G54340": {
+   "name": "AP3",
+   "burden": 31,
+   "breadth": 0.42592592592592593,
+   "max_tpm": 551.0
+  },
+  "AT4G08150": {
+   "name": "BP",
+   "burden": 157,
+   "breadth": 0.6111111111111112,
+   "max_tpm": 559.0
+  },
+  "AT4G14560": {
+   "name": "IAA1",
+   "burden": 19,
+   "breadth": 0.9259259259259259,
+   "max_tpm": 118.0
+  },
+  "AT4G18960": {
+   "name": "AG",
+   "burden": 17,
+   "breadth": 0.5,
+   "max_tpm": 100.0
+  },
+  "AT4G32880": {
+   "name": "ATHB8",
+   "burden": 6,
+   "breadth": 0.8518518518518519,
+   "max_tpm": 80.4
+  },
+  "AT4G36920": {
+   "name": "AP2",
+   "burden": 76,
+   "breadth": 0.9444444444444444,
+   "max_tpm": 93.0
+  },
+  "AT5G03840": {
+   "name": "TFL1",
+   "burden": 101,
+   "breadth": 0.4444444444444444,
+   "max_tpm": 9.0
+  },
+  "AT5G08070": {
+   "name": "TCP17",
+   "burden": 29,
+   "breadth": 0.6851851851851852,
+   "max_tpm": 12.0
+  },
+  "AT5G10140": {
+   "name": "FLC",
+   "burden": 18,
+   "breadth": 0.37037037037037035,
+   "max_tpm": 23.0
+  },
+  "AT5G15800": {
+   "name": "SEP1",
+   "burden": 11,
+   "breadth": 0.6111111111111112,
+   "max_tpm": 233.0
+  },
+  "AT5G16560": {
+   "name": "KAN1",
+   "burden": 33,
+   "breadth": 0.9444444444444444,
+   "max_tpm": 66.0
+  },
+  "AT5G20240": {
+   "name": "PI",
+   "burden": 66,
+   "breadth": 0.4074074074074074,
+   "max_tpm": 847.0
+  },
+  "AT5G25890": {
+   "name": "IAA28",
+   "burden": 105,
+   "breadth": 0.9259259259259259,
+   "max_tpm": 224.0
+  },
+  "AT5G37020": {
+   "name": "ARF8",
+   "burden": 26,
+   "breadth": 0.9629629629629629,
+   "max_tpm": 131.0
+  },
+  "AT5G53210": {
+   "name": "SPCH",
+   "burden": 36,
+   "breadth": 0.2777777777777778,
+   "max_tpm": 13.0
+  },
+  "AT5G60690": {
+   "name": "REV",
+   "burden": 41,
+   "breadth": 0.9814814814814815,
+   "max_tpm": 100.0
+  },
+  "AT5G61850": {
+   "name": "LFY",
+   "burden": 7,
+   "breadth": 0.14814814814814814,
+   "max_tpm": 51.0
+  }
+ },
+ "H_main": {
+  "spearman_rho_burden_breadth": -0.0016,
+  "p_two_sided": 0.99217,
+  "verdict": "no breadth-burden rank association in this 40-gene panel"
+ },
+ "H_maxtpm": {
+  "spearman_rho_burden_maxtpm": 0.1261,
+  "p_two_sided": 0.44423
+ },
+ "H_group": {
+  "median_burden": 33.0,
+  "n_hi": 20,
+  "n_lo": 19,
+  "mwu_p": 0.83284,
+  "breadth_median_hi": 0.778,
+  "breadth_median_lo": 0.796
+ },
+ "judged": "no breadth-burden rank association in this 40-gene panel"
+}

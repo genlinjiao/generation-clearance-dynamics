@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_taraxacum",
+  "genus": "Taraxacum",
+  "family": "ASTERACEAE (第九属, achene 科内对照链)",
+  "date": "2026-10-17",
+  "note": "检82 真盲评——achene 宪章科内第九属链（Saussurea/Artemisia/Ligularia/Anaphalis/Sinosenecio/Ainsliaea/Leontopodium/Taraxacum）",
+  "precheck": {
+    "blocks": 116,
+    "achene_explicit": "116/116 (100%)",
+    "herb_perennial": 74,
+    "tall": 73,
+    "shape": 59
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征——喙+冠毛）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "单态 perennial 宪章化候选（dom≥0.8 例外≤4——蒲公英全多年生无茎草本）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（cm 花葶高 fallback 预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "GBOTB 交不足 10 时连续性状如实悬置（预登记）",
+    "蒲公英属微种无融合生殖复合群（apomictic complex），种级块可能含复合群描述",
+    "shape 59/116 为预检口径，判定池以脚本词表为准（检74 假阴性差异先例）"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_chirita",
+  "genus": "Chirita",
+  "family": "GESNERIACEAE 第十大属——capsule 链科内对照链第十属（检41/147/179/180/181/183/184/187/188 九属链后苦苣苔科十属链完成候选：capsule 目录行链内最长扩至十属）+苦苣苔科最大属（99 块系列第一大）",
+  "date": "2026-12-01",
+  "note": "检189 真盲评——唇柱苣苔属。第七档深化扫描选型（99 块苦苣苔科最大属）。**capsule 单态候选**（苦苣苔科唇柱苣苔族蒴果共衍征——检41/147/179/180/181/183/184/187/188 九属链后科内对照链第十属，capsule 目录行链内最长扩至十属候选）。GBOTB tips 0（属名拼写差异或 GBOTB 未收录——上树池预检待验证，Chirita 现代分类已并入 Primulina，GBOTB 可能用 primulina_ 前缀）。派生五条纪律（ancylostemon 派生——同科同 PDF GESNERIACEAE.published.pdf 零改动+属名换装+上树池拼写排查预登记）。",
+  "precheck": {
+    "blocks": "99 真块（苦苣苔科最大属）",
+    "on_tree_pool": "待验证（GBOTB tips 0——可能用 primulina_ 前缀或未收录）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式待检 ③上树池待验证（拼写排查预登记）④shape 待检 ⑤habit 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——检41/147/179/180/181/183/184/187/188 九属链后科内对照链第十属，capsule 目录行链内最长扩至十属候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（视上树池验证结果）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8 预期）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第十属（检41-188 九属链后第十属：capsule 目录行链内最长扩至十属）",
+    "苦苣苔科最大属 99 块系列第一大",
+    "GBOTB tips 0——拼写排查预登记（primulina_ 前缀可能/未收录可能），上树池 0 时如实阻塞检14 教训"
+  ]
+}

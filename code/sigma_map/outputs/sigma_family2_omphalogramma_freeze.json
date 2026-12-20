@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_omphalogramma",
+  "genus": "Omphalogramma",
+  "family": "PRIMULACEAE 第二属——capsule 链科内对照链第二属（检17 Primula capsule 宪章后报春花科科内对照）+判定力强样本（9 块 capsule 100% 满格+上树池 7）",
+  "date": "2026-12-01",
+  "note": "检186 真盲评——独花报春属。第七档深化扫描选型（9 块 capsule 100% 满格+上树池 7）。**capsule 单态候选**（报春花科独花报春族蒴果共衍征——检17 Primula capsule 宪章 99.7% 显式后科内对照链第二属，capsule 目录行报春花科双属复现候选）。预检：9 真块（vinciflorum/tibeticum/elegans/minus/delavayi/forrestii 等）、capsule 显式 9/9=100% 满格、**上树池 7（vinciflorum/tibeticum/elegans/minus/delavayi/forrestii 等——Mk 照判先例链 7 池较好档检185 同款）**。派生五条纪律（scrophularia 派生——Primulaceae.published.pdf 换装+属名换装）。",
+  "precheck": {
+    "blocks": "9 真块",
+    "on_tree_pool": "7（Mk 照判先例链 7 池较好档）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 100% 满格 ③上树池 7 ✓ ④shape 视提取 ⑤habit 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（报春花科蒴果共衍征——检17 Primula capsule 宪章后科内对照链第二属，capsule 目录行报春花科双属复现候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级草本 autapomorphy 不在种级重复——检17 同科先例链延续）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 7<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链报春花科科内对照候选（检17 Primula 后报春花科双属复现候选）",
+    "capsule 显式 100% 满格（宪章可判性最强纪录级续写）",
+    "上树池 7 n<8——Mk 照判（检185 7 池先例）、连续拟合悬置"
+  ]
+}

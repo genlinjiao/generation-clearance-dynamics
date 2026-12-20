@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_pyrola",
+  "genus": "Pyrola",
+  "family": "ERICACEAE (第三属, 科内对照链 capsule)",
+  "date": "2026-10-17",
+  "note": "检83 真盲评——capsule 宪章科内第三属链（Rhododendron/Gaultheria/Pyrola——蒴果跨科链第六科续）",
+  "precheck": {
+    "blocks": 26,
+    "capsule_explicit": "23/26 (88%)",
+    "herb_perennial": 18,
+    "cm_tall": 18,
+    "shape": 21
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（鹿蹄草属蒴果共衍征科内第三属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "单态 herb-perennial 宪章化候选（dom≥0.8 例外≤4——鹿蹄草全多年生草本）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（cm 花葶高口径预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "GBOTB 交不足 10 时连续性状如实悬置（预登记）",
+    "Pyrola 腐生/菌根营养习性，形态可能高度保守",
+    "shape 21/26 为预检口径（含 orbicular/reniform 词表扩展），判定池以脚本词表为准"
+  ]
+}

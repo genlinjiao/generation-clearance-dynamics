@@ -1,0 +1,60 @@
+{
+ "test_no": 255,
+ "genus": "Androsace",
+ "family": "PRIMULACEAE (capsule 链科内第 4 属——检17 Primula/检30 Lysimachia/检186 Omphalogramma 之后；科描述 Capsule circumscissile 周裂蒴果共衍征)",
+ "lineage": "族2检255 真盲评第255属 Androsace 点地梅属——_scan250b 排序表第四名顺延（score 47：pool 31+hab 100% 单态+shape 48% 6 态）+报春花科 capsule 链科内第 4 属+科内显式率谱系两端样本（前三属满格级显式 99.7%/100%/满格 vs 本检 0% 全默认）+末块 erecta 截断后超上限丢弃特例。冻结先行。",
+ "date": "2026-12-12",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 73,
+  "fruit_explicit": "KW 全块显式 0/73——种级果实段 fruit 泛词+形态词（fruit, ovate to ovate-triangular 等）不写 capsule 词（erysimum 同款口径）；唯一 KW 命中来自末块吞并区属描述（截断丢弃后消除）",
+  "block_boundary_pollution": "末块 erecta 吞并文件尾 501,387 字符——下一属 Primula 种块 @75,733——**截断后仍超 9000 上限被丢弃特例**（丢 1 样本 73→72 如实登记；与检252 polyphylla 8087 保留对照——截断后体积仍超上限的块只能丢弃）",
+  "default_path": "capsule 属级默认（科描述 Capsule circumscissile 周裂蒴果共衍征——报春花科 capsule 链检17/30/186 先例）",
+  "evidence_chain": [
+   "科描述级：Capsule circumscissile（周裂蒴果——报春花科定义特征，最强级别佐证）",
+   "科内 capsule 链三属全部满格级显式：检17 Primula 299/300=99.7%/检30 Lysimachia 138/138=100%/检186 Omphalogramma 满格——Androsace 第 4 属（科内显式率谱系两端样本：前三属近满格 vs 本检 0% 全默认——同科共衍征种级显式习惯的属间差异读数）",
+   "检索表路径 10b「Flowering rosette with scapose inflorescence(s) with bracts; corolla less than 1.5 cm in diam.」→11a homostylous→Androsace（花序/花冠检索分支非果实型）",
+   "种级果实段 fruit 泛词+形态词口径（fruit, ovate to ovate-triangular 等——检65/253 角果特征词同款：果型词缺席由形态特征承担）"
+  ],
+  "intree": 67,
+  "pool": 31,
+  "pool_cov": {
+   "habit": 1.0,
+   "height_m": 0.0,
+   "leaf_cm": 0.03,
+   "leaf_shape": 0.48
+  },
+  "pool_habit_states": 1,
+  "pool_shape_states": 6,
+  "pool_note": "判定池 31（默认全池∩上树）；habit 预检单态 100%（草本宪章化候选检13/17/19 口径）；shape 预检 6 态 48%（判定池约 15 可判 n≥8——6 态超 calibrated 3-5 带上界候选）；logL 预检 3%+logH 预检 0% 双悬置预期"
+ },
+ "predictions_generic": {
+  "fruit_type": "capsule 单态宪章（点地梅属周裂蒴果——科描述共衍征默认全池；判定池零异态即命中）",
+  "habit": "单态宪章化候选（预检草本 100% 单态——检13/17/19 口径；判定按实测）",
+  "leaf_shape": "剧目候选（预检 6 态——≥3 态门槛；超 calibrated 3-5 带上界候选——超带宽先例检13/16/25/61/63/65 链；判定按实测）",
+  "logL": "悬置预期（叶长预检 3%<8）",
+  "logH": "悬置预期（株高预检 0%<8——点地梅种级不写株高）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "capsule 主导 ≥80%（默认全池）",
+  "habit": "单态宪章化（dom≥0.8 纯态）",
+  "leaf_shape": "3-6 态剧目带内（检65/66 制度化放宽口径 3-6——冻结初稿误写 3-5 旧口径，检中修正留痕；6 态=新口径上界命中）",
+  "logL": "悬置预期",
+  "logH": "悬置预期"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 capsule（KW 全块显式优先零显式→capsule 默认）纯态宪章——单态即命中（末块丢弃后零异态混入）。",
+  "habit": "判定窗口实测口径判定——单态分支宪章化候选（检13/116/196 任意主态口径）。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（6 态超带候选按检65/66 制度化口径 3-6 执行：6 态=上界命中；generic ≥3 判据不变）。",
+  "logL": "叶长预检 3%<8——悬置预登记（判定窗口实测若 ≥8 照判）。",
+  "logH": "株高预检 0%<8——悬置预登记（判定窗口实测若 ≥8 照判）。"
+ },
+ "risks_registered": [
+  "末块 erecta 截断后 75,733 仍超 9000 上限被丢弃——丢 1 样本如实登记（上限兜底的首例丢弃特例）",
+  "判定池 logL/logH 双悬置预登记兑现候选（预检 3%/0%）",
+  "shape 6 态预检——判定池实测可能收窄（收窄先例检45/46/197）；6 态超带失配候选（calibrated 3-5 判据字面执行检246/249 纪律）",
+  "科内显式率谱系两端读数——前三属近满格显式 vs 本检 0% 全默认：同科共衍征种级显式习惯属间差异（描述习惯非共衍征强度差异）",
+  "habit 单态宪章化候选（预检 100%）——判定按实测"
+ ],
+ "freeze_erratum": "冻结初稿 calibrated leaf_shape 误写旧口径 3-5——检65 Draba 带宽建议放宽至 3-6 （检66 Ligularia 首次应用）后系列现行口径为 3-6；判定按 3-6 字面执行 6 态上界命中——冻结文本笔误检中修正留痕（检250 Ribes 科归属修正同款流程）。"
+}

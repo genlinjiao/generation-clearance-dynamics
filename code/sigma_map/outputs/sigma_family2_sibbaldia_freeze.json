@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_sibbaldia",
+  "genus": "Sibbaldia",
+  "family": "ROSACEAE（achene 系——pome 族系外瘦果属间对照候选：蔷薇科 achene 系）",
+  "date": "2026-12-01",
+  "note": "检149 真盲评——山莓草属。四档扫描选型（achene 100% 档）。单性状判定毕业候选第 15 例。上树池门控变体标准（检120 首例延续）。派生五条纪律（同科 Rosaceae PDF 零改动+ACHENE_KW 换装——eriobotrya 派生链）。",
+  "precheck": {
+    "blocks": "13 真块",
+    "on_tree_pool": "8 种",
+    "fifth_check_upgraded": "上树池 8：fruit achenes 8/8=100% 满格 | habit herbs 5 可判（n<8 悬置预期）| shape 0 | leaf_seg 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（山莓草属瘦果共衍征——蔷薇科 achene 系属间对照候选，pome 族系外）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（5<8）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148 口径）",
+  "risk_register": [
+    "蔷薇科 achene 系属间对照候选——pome 族系（六属）外瘦果属",
+    "单性状判定毕业第 15 例候选",
+    "8 池 n≥8 恰达下限——Mk 判定下限如实"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "test": "sigma_family2_lilium",
+  "genus": "Lilium",
+  "family": "LILIACEAE (首属, 第52科)",
+  "date": "2026-10-19",
+  "note": "检89 真盲评——capsule 宪章跨科第八科 + 单子叶第三科（姜科/鸢尾科之后）",
+  "precheck": {
+    "blocks": 55,
+    "capsule_explicit": "32/55 (58%)",
+    "explicit_on_tree": "29/32 (91%)",
+    "all_on_tree": "44/55 (80%)",
+    "habit_explicit": "1/55 —— 球茎多年生草本属级 autapomorphy 不在种级重复",
+    "shape_explicit": 32,
+    "shape_states": "lanceolate 11/linear 13/oblong 3/elliptic 1/obovate 1",
+    "leaf_cm": "8/29 上树池（边缘，n≥8 门槛）",
+    "height_stem": "25/29 上树池（Stem A–B m/cm 无 tall 后缀）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（百合科蒴果共衍征，跨科第八科）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "跳过（球茎多年生草本 autapomorphy 不在种级重复——显式生活型词 1/55，检59/62 口径）",
+      "calibrated": "跳过",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判预计 n≥8（叶片长 A–B × C–D cm 取首维，mm 归一）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Stem A–B m/cm 无 tall 后缀——第八种高度口径，m 与 cm 混用归一）",
+      "calibrated": "同（Stem A–B m/cm 口径）"
+    }
+  },
+  "risk_register": [
+    "叶长判定池 8 为 n≥8 门槛边缘——不足则如实悬置（检29/62 口径）",
+    "高度口径 m 与 cm 混用——统一归一为 cm（m×100）",
+    "生活型显式词仅 1 块——双集跳过而非默认赋值",
+    "叶形复合词（oblong-oblanceolate 等）按首现词算法取最靠前词（检11 口径），词表预登记：oblanceolate/lanceolate/linear/elliptic/oblong/obovate/ovate"
+  ]
+}

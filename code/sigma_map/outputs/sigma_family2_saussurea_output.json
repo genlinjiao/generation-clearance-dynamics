@@ -1,0 +1,197 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检35 真盲评第卅五属 Saussurea 风毛菊属（ASTERACEAE 首属）",
+ "n_blocks": 290,
+ "n_explicit": 285,
+ "n_sample": 30,
+ "species": [
+  "acuminata",
+  "alpina",
+  "amurensis",
+  "bella",
+  "bracteata",
+  "ceterach",
+  "coriacea",
+  "depsangensis",
+  "elegans",
+  "fastuosa",
+  "globosa",
+  "gossipiphora",
+  "grandiceps",
+  "hieracioides",
+  "hwangshanensis",
+  "japonica",
+  "kingii",
+  "laniceps",
+  "leucoma",
+  "maximowiczii",
+  "muliensis",
+  "neoserrata",
+  "nishiokae",
+  "pachyneura",
+  "pectinata",
+  "pinetorum",
+  "polypodioides",
+  "przewalskii",
+  "pulvinata",
+  "rockii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 24,
+   "BM": {
+    "model": "BM",
+    "loglik": -9.747519652306039,
+    "aic": 23.495039304612078,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -9.613090823100496,
+    "aic": 25.226181646200992,
+    "k": 3,
+    "alpha": 1.584893192461114
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -9.747519652306039,
+    "aic": 25.495039304612078,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.584893192461114,
+   "lambda_hat": 1.0,
+   "range_dex": 1.4929155219028944
+  },
+  "logL": {
+   "n": 26,
+   "BM": {
+    "model": "BM",
+    "loglik": -13.03842449031418,
+    "aic": 30.07684898062836,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -9.605547573176054,
+    "aic": 25.211095146352108,
+    "k": 3,
+    "alpha": 6.309573444801936
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -9.719506620384973,
+    "aic": 25.439013240769945,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 6.309573444801936,
+   "lambda_hat": 0.0,
+   "range_dex": 1.4101744650890493
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "biennial",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 28,
+    "biennial": 2
+   },
+   "mk1_q": 18.6725,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 8,
+    "elliptic": 14,
+    "oblong": 5,
+    "obovate": 2,
+    "linear": 1
+   },
+   "mk1_q": 10.0668,
+   "mk1_ll": -48.283,
+   "n": 30
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（菊科瘦果共衍征；287 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：achene 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "态 ['biennial', 'perennial']",
+   "generic_pred": "单态：perennial（预检 282/282 perennial 实锤——全多年生草本属级共衍征，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated_pred": "单态：perennial（与 generic 一致——趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=10.0668（5 态 ['elliptic', 'linear', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（风毛菊叶形多样——ovate/lanceolate/elliptic/linear）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=6.31）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（株高谱 253 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "2/5",
+ "verdict": "真盲评失配（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（菊科瘦果共衍征；287 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial（预检 282/282 perennial 实锤——全多年生草本属级共衍征，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated": "单态：perennial（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（风毛菊叶形多样——ovate/lanceolate/elliptic/linear）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 253 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

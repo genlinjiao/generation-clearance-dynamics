@@ -1,0 +1,47 @@
+{
+  "test_no": 211,
+  "genus": "Crotalaria",
+  "family": "FABACEAE (legume chain 6th genus — intra-family chain continuation)",
+  "lineage": "族2检211 真盲评第211属 Crotalaria 猪屎豆属——豆科 legume 链第6属（科内对照链第六属）+判定力强样本（上树16）+legume 100% 满格+判定池herb 16/16 全满格+logL n=11连续拟合恢复",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 42,
+    "legume_explicit": "42/42 = 100% 满格（纪录级）",
+    "habit_precheck": "herb 41/42 单态（判定池 herb 16/16 全满格——草本主态宪章化最强样本之一）",
+    "shape_precheck_full": {"elliptic": 17, "oblong": 9, "linear": 8, "lanceolate": 3, "obovate": 3, "ovate": 2},
+    "shape_pool_precheck": {"elliptic": 6, "oblong": 4, "linear": 3, "lanceolate": 1, "obovate": 1, "ovate": 1},
+    "shape_pool_states": 6,
+    "height_judgeable": 18,
+    "leaf_judgeable": 29,
+    "tree_pool": 16,
+    "pool_note": "判定力强样本上树16；判定池 logL n=11≥8 连续拟合恢复可判、logH n=7<8 悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第6属）",
+    "habit": "草本单态宪章化（猪屎豆属全草本 41/42）",
+    "leaf_shape": "3 态或以上剧目（判定池 6 态带内上限候选）",
+    "logL": "剧目（BM 或 OU——判定池 n=11）",
+    "logH": "悬置预期（判定池 n=7<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 6 态带内上限候选）",
+    "logL": "BM 或 OU 剧目（n=11）",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=16 池判定力强；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "连续性状 BM/OU/λ 三模型 AIC（检15 口径），n=11。",
+    "logH": "判定池 n=7<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=11 连续拟合为本次判定力核心读数；logH n=7<8 悬置预登记兑现",
+    "判定池 leaf_shape 6 态带内上限——若 Mk q<5 则剧目失配（预检 states 6 但 q 未算）；若 >6 则超带宽",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）",
+    "42 块中属切块——subg/sect 标题混排风险（切块纪律已有过滤）"
+  ]
+}

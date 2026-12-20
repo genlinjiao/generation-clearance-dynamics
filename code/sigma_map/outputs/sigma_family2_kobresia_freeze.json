@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_kobresia",
+  "genus": "Kobresia",
+  "family": "CYPERACEAE 第三属（Carex 检38 utricle 后——莎草科属间对照首例；nutlet 系第 4 科候选：唇形/桦木/紫草后）",
+  "date": "2026-12-01",
+  "note": "检133 真盲评——嵩草属（嵩草草甸建群属）。降低阈值扫描余档选型。预检：nutlets 10/10=100% 满格+habit/shape/leaf 全零——单性状判定毕业候选（检48/111/115/116/128/129/132 先例链第 8 例）。上树池门控变体标准（检120 首例延续）。",
+  "precheck": {
+    "blocks": "44 真块",
+    "on_tree_pool": "10 种",
+    "fifth_check_upgraded": "上树池 10：fruit nutlets 10/10=100% 满格 | habit 0 | shape 0 | leaf_seg 0（判定力极弱档）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（莎草科坚果状小坚果共衍征——nutlet 系第 4 科候选）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（0 可判——嵩草属种级不写生活型属级 autapomorphy 检6/38/56/59/60/82/122/128 先例链）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判——莎草科叶丝状描述格式词表外检38 Carex 先例）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132 口径）",
+  "risk_register": [
+    "莎草科属间对照首例——Carex utricle（检38 胞果）vs Kobresia nutlet（坚果状）：莎草科果型属间分化候选（同词异义 vs 真分化待判定确认）",
+    "nutlet 系第 4 科候选——目录行扩科",
+    "10 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

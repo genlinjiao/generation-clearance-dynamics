@@ -1,0 +1,197 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检19 真盲评第十九属 Aconitum 乌头属",
+ "n_blocks": 211,
+ "n_explicit": 68,
+ "habit_explicit": {
+  "perennial": 67,
+  "annual": 1
+ },
+ "n_sample": 30,
+ "species": [
+  "alboviolaceum",
+  "barbatum",
+  "brunneum",
+  "campylorrhynchum",
+  "cannabifolium",
+  "carmichaelii",
+  "contortum",
+  "coreanum",
+  "episcopale",
+  "finetianum",
+  "flavum",
+  "gymnandrum",
+  "hemsleyanum",
+  "hicksii",
+  "incisofidum",
+  "jaluense",
+  "japonicum",
+  "kusnezoffii",
+  "legendrei",
+  "leucostomum",
+  "ludlowii",
+  "monanthum",
+  "naviculare",
+  "pendulum",
+  "piepunense",
+  "racemulosum",
+  "scaposum",
+  "sczukinii",
+  "septentrionale",
+  "sinomontanum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 8,
+   "BM": {
+    "model": "BM",
+    "loglik": -3.361904572338552,
+    "aic": 10.723809144677105,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -0.5060671550890827,
+    "aic": 7.0121343101781655,
+    "k": 3,
+    "alpha": 501.18723362727246
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -0.5060671550890845,
+    "aic": 7.012134310178169,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 501.18723362727246,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8197921747494865
+  },
+  "logL": {
+   "n": 28,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.262696470189269,
+    "aic": 14.525392940378538,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.328714191088018,
+    "aic": -6.657428382176036,
+    "k": 3,
+    "alpha": 199.5262314968883
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.813884006153657,
+    "aic": -7.627768012307314,
+    "k": 3,
+    "lam": 0.96
+   },
+   "ou_wins": true,
+   "alpha_hat": 199.5262314968883,
+   "lambda_hat": 0.96,
+   "range_dex": 0.9700367766225567
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 29,
+    "annual": 1
+   },
+   "mk1_q": 15.6413,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "ovate",
+    "pentagonal",
+    "reniform"
+   ],
+   "counts": {
+    "pentagonal": 14,
+    "reniform": 8,
+    "ovate": 7
+   },
+   "mk1_q": 12.1825,
+   "mk1_ll": -31.86,
+   "n": 29
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "宪章：follicle 单态（毛茛科蓇葖果共衍征；显式率 32% 系列最低——本检只用显式种判定不默认赋值，判定效力声明强于默认赋值方案）",
+   "calibrated_pred": "宪章：follicle 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "态 ['annual', 'perennial']",
+   "generic_pred": "单态：perennial herb（乌头属全多年生直立草本——检13/检17 单态宪章化先例第三例验证；若意外多态如实判失配）",
+   "calibrated_pred": "单态：perennial herb（与 generic 一致——趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1825（3 态 ['ovate', 'pentagonal', 'reniform']）",
+   "generic_pred": "剧目：≥3 态（ovate/pentagonal/divided/cleft/lobed 词表——乌头掌状裂叶描述可能多样）",
+   "calibrated_pred": "低多样性：乌头属叶掌状深裂高度同质，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值 generic len≥3 / calibrated len≤2）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "conserved（λ=0.96）",
+   "generic_pred": "剧目：OU/BM（叶尺寸属内连续变异，预检 93 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logH": {
+   "regime": "white_noise（α=501）",
+   "generic_pred": "剧目：OU/BM（株高 20-200cm 谱，预检 78 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "2/5",
+ "verdict": "真盲评通过（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：follicle 单态（毛茛科蓇葖果共衍征；显式率 32% 系列最低——本检只用显式种判定不默认赋值，判定效力声明强于默认赋值方案）",
+   "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial herb（乌头属全多年生直立草本——检13/检17 单态宪章化先例第三例验证；若意外多态如实判失配）",
+   "calibrated": "单态：perennial herb（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/pentagonal/divided/cleft/lobed 词表——乌头掌状裂叶描述可能多样）",
+   "calibrated": "低多样性：乌头属叶掌状深裂高度同质，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值 generic len≥3 / calibrated len≤2）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶尺寸属内连续变异，预检 93 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高 20-200cm 谱，预检 78 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  }
+ }
+}

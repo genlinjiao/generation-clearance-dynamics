@@ -1,0 +1,334 @@
+{
+ "date": "2026-10-12",
+ "test": "族6检9 多维 D 精化原型",
+ "n_merged": 28,
+ "merged": {
+  "AT1G24260": {
+   "name": "SEP3",
+   "fam": "MADS-E",
+   "tandem_frac": 0.198,
+   "dom_ratio": 1.456,
+   "cv_in": 0.299
+  },
+  "AT1G30210": {
+   "name": "TCP24",
+   "fam": "TCP",
+   "tandem_frac": 0.185,
+   "dom_ratio": 1.4215,
+   "cv_in": 0.172
+  },
+  "AT1G30330": {
+   "name": "ARF6",
+   "fam": "ARF",
+   "tandem_frac": 0.275,
+   "dom_ratio": 0.98,
+   "cv_in": 0.08
+  },
+  "AT1G30490": {
+   "name": "PHV",
+   "fam": "HD-ZIP III",
+   "tandem_frac": 0.059,
+   "dom_ratio": 1.366,
+   "cv_in": 0.251
+  },
+  "AT1G53230": {
+   "name": "TCP3",
+   "fam": "TCP",
+   "tandem_frac": 0.125,
+   "dom_ratio": 1.026,
+   "cv_in": 0.317
+  },
+  "AT1G67260": {
+   "name": "TCP1",
+   "fam": "TCP",
+   "tandem_frac": 0.288,
+   "dom_ratio": 1.0785,
+   "cv_in": 0.255
+  },
+  "AT1G69120": {
+   "name": "AP1",
+   "fam": "MADS-A",
+   "tandem_frac": 0.252,
+   "dom_ratio": 0.8155,
+   "cv_in": 0.821
+  },
+  "AT1G69690": {
+   "name": "TCP15",
+   "fam": "TCP",
+   "tandem_frac": 0.047,
+   "dom_ratio": 1.001,
+   "cv_in": 0.229
+  },
+  "AT1G71930": {
+   "name": "VND7",
+   "fam": "其他",
+   "tandem_frac": 0.228,
+   "dom_ratio": 1.241,
+   "cv_in": 0.158
+  },
+  "AT2G03710": {
+   "name": "SEP4",
+   "fam": "MADS-E",
+   "tandem_frac": 0.13,
+   "dom_ratio": 0.936,
+   "cv_in": 0.616
+  },
+  "AT2G17950": {
+   "name": "WUS",
+   "fam": "其他",
+   "tandem_frac": 0.071,
+   "dom_ratio": 0.971,
+   "cv_in": 0.136
+  },
+  "AT2G22540": {
+   "name": "SVP",
+   "fam": "其他",
+   "tandem_frac": 0.241,
+   "dom_ratio": 0.879,
+   "cv_in": 0.503
+  },
+  "AT2G33860": {
+   "name": "ARF5",
+   "fam": "ARF",
+   "tandem_frac": 0.248,
+   "dom_ratio": 1.515,
+   "cv_in": 0.063
+  },
+  "AT2G34710": {
+   "name": "PHB",
+   "fam": "HD-ZIP III",
+   "tandem_frac": 0.059,
+   "dom_ratio": 2.224,
+   "cv_in": 0.223
+  },
+  "AT2G45660": {
+   "name": "SOC1",
+   "fam": "其他",
+   "tandem_frac": 0.111,
+   "dom_ratio": 0.8759999999999999,
+   "cv_in": 0.655
+  },
+  "AT3G15030": {
+   "name": "TCP4",
+   "fam": "TCP",
+   "tandem_frac": 0.125,
+   "dom_ratio": 1.057,
+   "cv_in": 0.203
+  },
+  "AT3G54340": {
+   "name": "AP3",
+   "fam": "MADS-B",
+   "tandem_frac": 0.142,
+   "dom_ratio": 1.092,
+   "cv_in": 0.34
+  },
+  "AT4G08150": {
+   "name": "BP",
+   "fam": "其他",
+   "tandem_frac": 0.28,
+   "dom_ratio": 1.529,
+   "cv_in": 0.099
+  },
+  "AT4G18960": {
+   "name": "AG",
+   "fam": "MADS-C",
+   "tandem_frac": 0.108,
+   "dom_ratio": 1.387,
+   "cv_in": 0.119
+  },
+  "AT4G36920": {
+   "name": "AP2",
+   "fam": "其他",
+   "tandem_frac": 0.291,
+   "dom_ratio": 1.475,
+   "cv_in": 0.077
+  },
+  "AT5G08070": {
+   "name": "TCP17",
+   "fam": "TCP",
+   "tandem_frac": 0.189,
+   "dom_ratio": 1.184,
+   "cv_in": 0.457
+  },
+  "AT5G15800": {
+   "name": "SEP1",
+   "fam": "MADS-E",
+   "tandem_frac": 0.071,
+   "dom_ratio": 0.8665,
+   "cv_in": 0.704
+  },
+  "AT5G16560": {
+   "name": "KAN1",
+   "fam": "KAN",
+   "tandem_frac": 0.174,
+   "dom_ratio": 2.4699999999999998,
+   "cv_in": 0.075
+  },
+  "AT5G20240": {
+   "name": "PI",
+   "fam": "MADS-B",
+   "tandem_frac": 0.295,
+   "dom_ratio": 0.8505,
+   "cv_in": 0.734
+  },
+  "AT5G37020": {
+   "name": "ARF8",
+   "fam": "ARF",
+   "tandem_frac": 0.115,
+   "dom_ratio": 1.255,
+   "cv_in": 0.074
+  },
+  "AT5G53210": {
+   "name": "SPCH",
+   "fam": "bHLH",
+   "tandem_frac": 0.162,
+   "dom_ratio": 3.4635,
+   "cv_in": 0.456
+  },
+  "AT5G60690": {
+   "name": "REV",
+   "fam": "HD-ZIP III",
+   "tandem_frac": 0.19,
+   "dom_ratio": 2.043,
+   "cv_in": 0.165
+  },
+  "AT5G61850": {
+   "name": "LFY",
+   "fam": "其他",
+   "tandem_frac": 0.041,
+   "dom_ratio": 2.07,
+   "cv_in": 0.162
+  }
+ },
+ "ortho_r1": -0.06,
+ "ortho_r2": -0.03,
+ "b1_substructure_cv": 0.457,
+ "mads_e_median": 0.936,
+ "group_median": 1.421,
+ "burden1_detail": {
+  "AT5G53210": {
+   "name": "SPCH",
+   "fam": "bHLH",
+   "dom_ratio": 3.463,
+   "cv_in": 0.456,
+   "tandem": 0.162
+  },
+  "AT5G16560": {
+   "name": "KAN1",
+   "fam": "KAN",
+   "dom_ratio": 2.47,
+   "cv_in": 0.075,
+   "tandem": 0.174
+  },
+  "AT5G60690": {
+   "name": "REV",
+   "fam": "HD-ZIP III",
+   "dom_ratio": 2.043,
+   "cv_in": 0.165,
+   "tandem": 0.19
+  },
+  "AT4G08150": {
+   "name": "BP",
+   "fam": "其他",
+   "dom_ratio": 1.529,
+   "cv_in": 0.099,
+   "tandem": 0.28
+  },
+  "AT2G33860": {
+   "name": "ARF5",
+   "fam": "ARF",
+   "dom_ratio": 1.515,
+   "cv_in": 0.063,
+   "tandem": 0.248
+  },
+  "AT4G36920": {
+   "name": "AP2",
+   "fam": "其他",
+   "dom_ratio": 1.475,
+   "cv_in": 0.077,
+   "tandem": 0.291
+  },
+  "AT1G24260": {
+   "name": "SEP3",
+   "fam": "MADS-E",
+   "dom_ratio": 1.456,
+   "cv_in": 0.299,
+   "tandem": 0.198
+  },
+  "AT1G30210": {
+   "name": "TCP24",
+   "fam": "TCP",
+   "dom_ratio": 1.421,
+   "cv_in": 0.172,
+   "tandem": 0.185
+  },
+  "AT1G71930": {
+   "name": "VND7",
+   "fam": "其他",
+   "dom_ratio": 1.241,
+   "cv_in": 0.158,
+   "tandem": 0.228
+  },
+  "AT5G08070": {
+   "name": "TCP17",
+   "fam": "TCP",
+   "dom_ratio": 1.184,
+   "cv_in": 0.457,
+   "tandem": 0.189
+  },
+  "AT1G67260": {
+   "name": "TCP1",
+   "fam": "TCP",
+   "dom_ratio": 1.079,
+   "cv_in": 0.255,
+   "tandem": 0.288
+  },
+  "AT1G30330": {
+   "name": "ARF6",
+   "fam": "ARF",
+   "dom_ratio": 0.98,
+   "cv_in": 0.08,
+   "tandem": 0.275
+  },
+  "AT2G22540": {
+   "name": "SVP",
+   "fam": "其他",
+   "dom_ratio": 0.879,
+   "cv_in": 0.503,
+   "tandem": 0.241
+  },
+  "AT5G20240": {
+   "name": "PI",
+   "fam": "MADS-B",
+   "dom_ratio": 0.851,
+   "cv_in": 0.734,
+   "tandem": 0.295
+  },
+  "AT1G69120": {
+   "name": "AP1",
+   "fam": "MADS-A",
+   "dom_ratio": 0.816,
+   "cv_in": 0.821,
+   "tandem": 0.252
+  }
+ },
+ "judged": {
+  "coverage": {
+   "prediction": "≥15 基因三源合并",
+   "observed": "28",
+   "hit": true
+  },
+  "orthogonality": {
+   "prediction": "|ρ(tandem,域比值)|<0.5 且 |ρ(tandem,CV_in)|<0.5",
+   "observed": "ρ1=-0.060 ρ2=-0.030",
+   "hit": true
+  },
+  "cam_separation": {
+   "prediction": "burden=1 组内二维散布有子结构+MADS-E（文献密）域比值低于组中位",
+   "observed": "substructure_CV=0.457 E_med=0.936 vs group_med=1.421 (3 E 基因)",
+   "hit": true
+  }
+ },
+ "verdict": "PASS-multidim-prototype",
+ "n_hit": 3
+}

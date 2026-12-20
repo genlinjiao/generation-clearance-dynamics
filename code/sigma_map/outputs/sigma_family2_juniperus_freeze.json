@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检24 真盲评第廿四属 Juniperus 刺柏属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：23 种块、cone/strobilus/berry 显式 23/23（100% 宪章最强纪录三度并列检13/检20）、生活型 Trees 9/Shrubs 14 两态并存（匍匐 6 第三态候选）、**鳞叶 12/刺叶 10 两型叶实锤**（柏科刺柏属真实两型叶）、height 6/23（logH 悬置预登记）、上树 17/23（74%）。**裸子植物第二属**（检20 Pinus 后跨类群第二例）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：cone 单态（柏科球果（肉质浆果状）共衍征，23/23 全显式零缺省——宪章最强纪录三度并列）",
+      "calibrated": "宪章：cone 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（tree/shrub——预检 9/14 实锤；裸子植物双判据候选样本，dom 预估约 0.6≤0.7 loose 域）",
+      "calibrated": "剧目：三态（+prostrate 匍匐——刺柏属匍匐灌木种真实存在）",
+      "note": "裸子植物组生活型判定：两集趋同多态（粗分 tree/shrub 两主态+匍匐细分）；dom 判据按藤本组规则双录"
+    },
+    "leaf_form": {
+      "generic": "剧目：两型并存（scale-like 鳞叶/needle-like 刺叶——柏科刺柏属真实两型叶，与检20 Pinus needle 单态宪章化跨科对照：松科单型 vs 柏科两型）",
+      "calibrated": "剧目：两型并存（与 generic 一致——趋同）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "悬置预期（height 6/23——灌木/匍匐种不写高度，n<8 预登记）",
+      "calibrated": "悬置预期（与 generic 一致）"
+    }
+  }
+}

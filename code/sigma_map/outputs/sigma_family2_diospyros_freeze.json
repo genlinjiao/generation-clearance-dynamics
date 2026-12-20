@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检45 真盲评第四十五属 Diospyros 柿属（EBENACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Diospyros",
+    "family": "EBENACEAE（柿树科首属——新科跨科验证）",
+    "pdf": "Ebenaceae.published.pdf",
+    "n_blocks": 59,
+    "fruit_evidence": "berry 类别词 0 显式/fruit 泛词 20/59（34% 佐证——弱于检42 Thladiantha 96%；berry 属性默认可信度为植物学常识级 autapomorphy 但佐证弱需标注）",
+    "gbottb_diospyros_tips": 136,
+    "explicit_pool_on_tree_intersection": 12,
+    "key_format_findings": [
+      "生活型两态：trees 45 主导/shrubs 14——tree 主导两态（76%）",
+      "高度 m tall 17 可判（柿属乔木 m 级口径）",
+      "leaf cm 35/59、shape 59/59 全显式",
+      "候选筛选史：Galium 无 fruit 段/Boehmeria 果词口径不合+Achyranthes 3 块均次优；Trigonotis 交 3"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry（浆果柿属植物学常识级 autapomorphy 默认+fruit 泛词 34% 弱佐证——佐证弱如实标注）",
+      "calibrated": "单态 berry（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "两态剧目（tree/shrub，tree 主导 76%）——柿属乔木为主兼灌木",
+      "calibrated": "两态剧目（同 generic，双集趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（shape 59/59 全显式）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目（叶长定向选择）"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目（m tall 17/59，抽样后 n<8 悬置如实）",
+      "calibrated": "OU 剧目（柿属乔木树高定向选择）"
+    }
+  },
+  "sampling_plan": "显式池（fruit 泛词 20）∩上树 12 全取（小于惯例 30 如实标注）；habit tree/shrub 两态判定（≥2 态 generic/恰两态 calibrated）；logH m tall 提取 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 berry（默认+弱佐证标注）；命中=全部样本同一果型",
+    "habit": "generic 命中=≥2 态且 q≥5；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

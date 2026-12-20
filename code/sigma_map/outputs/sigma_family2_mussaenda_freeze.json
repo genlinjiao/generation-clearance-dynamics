@@ -1,0 +1,46 @@
+{
+  "test_no": 230,
+  "genus": "Mussaenda",
+  "family": "RUBIACEAE (berry chain 2nd genus — intra-family counterpart to Rubia test43)",
+  "lineage": "族2检230 真盲评第230属 Mussaenda 玉叶金花属——RUBIACEAE berry 链科内对照（检43 Rubia berry 后同科双属对照——茜草科 berry/capsule 属间分化候选）+判定力强样本 29/29 满格上树18",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 29,
+    "berry_explicit": "29/29 = 100% 满格（纪录级）",
+    "intree": 18,
+    "pool": 18,
+    "pool_shape_pre": {"none": 16, "lanceolate": 1, "elliptic": 1},
+    "pool_habit_pre": "提取 0/18（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 12,
+    "pool_note": "检229 教训生效：预检数字只作候选筛选参考不作预登记判定依据——shape/habit 预登记按判定池实测口径给悬置候选区间"
+  },
+  "predictions_generic": {
+    "fruit_type": "berry 单态宪章（玉叶金花属浆果——berry 链科内第2属）",
+    "habit": "预检窗口 0/18——判定窗口实测待定（预检数字不作预登记依据检229 教训）",
+    "leaf_shape": "悬置候选（预检 2 态 n<8——判定按实测）",
+    "logL": "悬置预期（叶长 n=1<8）",
+    "logH": "可判候选（株高预检 12——判定按实测）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "berry 主导 ≥80%",
+    "habit": "判定窗口实测待定",
+    "leaf_shape": "悬置候选（同上）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 berry 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229 教训）。",
+    "leaf_shape": "判定窗口实测口径判定（预检 2 态 n<8 悬置候选）。",
+    "logL": "叶长 n=1<8 悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 12 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=1<8 悬置预登记兑现",
+    "shape/habit 预登记按判定池实测（预检数字只作参考）",
+    "berry 29/29 满格纪录级——茜草科 berry 链科内第2属对照确认（检43 Rubia 后同科双属）",
+    "茜草科 berry/capsule 属间分化候选（检228 扫描 Ophiorrhiza capsule 70/70 满格在库——同科双链候选）"
+  ]
+}

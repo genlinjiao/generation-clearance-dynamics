@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_heracleum",
+  "genus": "Heracleum",
+  "family": "APIACEAE (伞形科第三属——Ligusticum 检97 后 cremocarp 链首例独立证据 79%; cremocarp 22/28; 上树 21/22=95% 几乎全取)",
+  "date": "2026-12-01",
+  "note": "检115 真盲评——新科扫描选型（伞形科属间对照首例：Ligusticum 检97 属级默认后 cremocarp 独立证据首例）。冻结先行双预测集。叶形低可判预期（Heracleum 叶为三出复叶/羽状分裂——segment 格式词表不适配）。生活型低可判预期（herb 词位置多变）。",
+  "precheck": {
+    "blocks": 28,
+    "cremocarp_explicit": "22/28 (79% 独立证据)",
+    "on_tree": "21/22 (95% 几乎全取)",
+    "habit": "4/22（低可判——herb 词位置多变）",
+    "leaf_shape": "3/28（低可判——三出复叶 segment 格式）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cremocarp（伞形科双悬果共衍征——cremocarp 链第二属 Ligusticum 后首例独立证据）",
+      "calibrated": "单态 cremocarp",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（上树内 4 可判 n<8）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（上树内 3 可判 n<8——三出复叶 segment 格式）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（叶长口径待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（Heracleum 高度口径 cm——上树内待确认）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/检48/检107/检111 口径）",
+  "risk_register": [
+    "伞形科属间对照首例——Ligusticum 检97 属级默认后 Heracleum cremocarp 独立证据 79% 首例（证据等级升级：属级默认→独立显式）",
+    "叶形低可判——三出复叶 segment 描述格式与词表不适配（检23 分裂叶先例的第 N 类延伸）",
+    "logH 口径：Heracleum 高度为花葶/茎高 cm 口径——cm 不入 logH（悬置如实）"
+  ]
+}

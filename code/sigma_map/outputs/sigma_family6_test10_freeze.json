@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-14",
+  "test": "族6检10 CAM 本体基因入多维 D 面板（检前冻结预测）",
+  "note": "检9 多维 D 原型的遗留边界：CAM 本体基因不在 40 缓存，密锚点判读用 MADS-E 代理。检10 把 CAM 关键酶四家族（PEPC/PPDK/碳酸酐酶/NADP-苹果酸酶）经 Compara homology+align_seq+InterPro 正式入面板，闭合检7 CAM 失配的多维解释。预测在数据拉取前冻结；AT ID 一律端点自证（教训：记忆猜测三连错）。",
+  "gene_panel": {
+    "PPC1": "PEPC 磷酸烯醇式丙酮酸羧化酶（CAM 夜间固碳主酶），候选 AT1G53310 待自证",
+    "PPDK": "丙酮酸磷酸双激酶（CAM 白天脱羧供体），候选 AT4G15560 待自证",
+    "CA": "β-碳酸酐酶（CO2 供给），候选 AT3G01500 待自证",
+    "NADPME": "NADP-苹果酸酶（CAM 脱羧酶），候选 AT5G58620 待自证"
+  },
+  "pre_registered": {
+    "J1_data_entry": {
+      "prediction": "≥3/4 家族四维齐备（homology 谱 ≥80 物种 + 多拷贝对 ≥10 + align_seq 比对 + InterPro 域覆盖）",
+      "rationale": "核心代谢酶 Compara 覆盖广（PEPC/CA 是光合通用基因）"
+    },
+    "J2_dense_side": {
+      "prediction": "CAM 家族域比值与 CV_in 中位低于检9 burden=1 组中位（密侧分离，与 MADS-E 代理方向一致）",
+      "rationale": "CAM 酶功能约束强——活性位点与变构调节域必须保守（密锚点的分子语义）；检9 MADS-E 域比值 0.936<组中位 1.421 已给代理证据",
+      "confidence": "中——代谢酶域结构异于转录因子，比值口径名义"
+    },
+    "J3_mismatch_closure": {
+      "prediction": "CAM 落二维面板密象限（域比值<组中位 且 CV_in<组中位）——检7 失配（标量 D=0.39 判中 vs 文献密）的多维解释在 CAM 本体成立",
+      "rationale": "检7 失配根源=标量 D 对 burden=1 组内密/中细分无判别力；检9 已用代理分离组内子结构，检10 在本体上验证"
+    }
+  }
+}

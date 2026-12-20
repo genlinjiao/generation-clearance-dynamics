@@ -1,0 +1,153 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检5 真盲评第五属（Cotoneaster 栒子属 vs 检前冻结预测）",
+ "n_sample": 30,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "Fruit"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=4.5485（4 态）",
+   "hit": true
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": "OU 定向回拖（α=5.01）",
+   "hit": true
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": "OU 定向回拖（α=15.8）",
+   "hit": true
+  }
+ },
+ "n_hit": 4,
+ "blind_verdict": "真盲评通过（命中 ≥4/5）",
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -1.633628656083939,
+    "aic": 7.267257312167878,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.144698715824864,
+    "aic": -2.2893974316497285,
+    "k": 3,
+    "alpha": 15.848931924611142
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.082638572595913,
+    "aic": -2.1652771451918262,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 15.848931924611142,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6690067809585756
+  },
+  "logL": {
+   "n": 16,
+   "BM": {
+    "model": "BM",
+    "loglik": -3.1639804273023344,
+    "aic": 10.327960854604669,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -1.026052627464896,
+    "aic": 8.052105254929792,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -1.3058642561288156,
+    "aic": 8.611728512257631,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8450980400142568
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 23,
+    "obovate": 2,
+    "oblong": 2,
+    "ovate": 1
+   },
+   "mk1_q": 4.5485,
+   "mk1_ll": -38.816,
+   "n": 28
+  },
+  "fruit": {
+   "states": [
+    "Fruit"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "acuminatus",
+  "acutifolius",
+  "adpressus",
+  "ambiguus",
+  "apiculatus",
+  "bullatus",
+  "buxifolius",
+  "coriaceus",
+  "dammeri",
+  "dielsianus",
+  "divaricatus",
+  "foveolatus",
+  "franchetii",
+  "glaucophyllus",
+  "glomerulatus",
+  "harrysmithii",
+  "hebephyllus",
+  "horizontalis",
+  "integerrimus",
+  "melanocarpus",
+  "microphyllus",
+  "mongolicus",
+  "morrisonensis",
+  "moupinensis",
+  "multiflorus",
+  "nitens",
+  "nitidus",
+  "obscurus",
+  "pannosus",
+  "reticulatus"
+ ]
+}

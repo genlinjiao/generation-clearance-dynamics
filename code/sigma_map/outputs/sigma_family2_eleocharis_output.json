@@ -1,0 +1,144 @@
+{
+ "date": "2026-10-19",
+ "test": "族2检96 真盲评第九十六属 Eleocharis 荸荠属（CYPERACEAE 第三属）",
+ "n_blocks": 35,
+ "n_explicit": 35,
+ "n_sample": 12,
+ "species": [
+  "atropurpurea",
+  "congesta",
+  "dulcis",
+  "geniculata",
+  "ovata",
+  "palustris",
+  "quinqueflora",
+  "trilateralis",
+  "uniglumis",
+  "valleculosa",
+  "wichurae",
+  "yokoscensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -7.0558719082252885,
+    "aic": 18.111743816450577,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -1.7727897979963831,
+    "aic": 9.545579595992766,
+    "k": 3,
+    "alpha": 25.11886431509582
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -1.4165709920629066,
+    "aic": 8.833141984125813,
+    "k": 3,
+    "lam": 0.6900000000000001
+   },
+   "ou_wins": true,
+   "alpha_hat": 25.11886431509582,
+   "lambda_hat": 0.6900000000000001,
+   "range_dex": 0.8952646494799871
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "nutlet"
+   ],
+   "n": 12,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb-annual",
+    "herb-perennial"
+   ],
+   "counts": {
+    "herb-annual": 3,
+    "herb-perennial": 9
+   },
+   "mk1_q": 15.7398,
+   "mk1_ll": -8.318,
+   "n": 12
+  },
+  "leaf_shape": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['nutlet']",
+   "generic_pred": "单态 nutlet（莎草科小坚果共衍征，科内第三属）",
+   "calibrated_pred": "单态 nutlet",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['herb-annual', 'herb-perennial'] 计 {'herb-annual': 3, 'herb-perennial': 9} dom=0.75",
+   "generic_pred": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated_pred": "两态剧目（多年生主导、一年生常见，上树池 9/3）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "提取不足悬置（shape 0 可判）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "OU（α=25.1）",
+   "generic_pred": "可判预计 n≥8（Culms A–B cm tall 口径）",
+   "calibrated_pred": "同",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 nutlet（莎草科小坚果共衍征，科内第三属）",
+   "calibrated": "单态 nutlet",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated": "两态剧目（多年生主导、一年生常见，上树池 9/3）"
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内",
+   "expected": "悬置——莎草属类叶片描述为 flat/terete，形状词表不适配（预检 shape 0）"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同",
+   "expected": "悬置——叶片尺寸描述稀少（预检 leaf 0）"
+  },
+  "logH": {
+   "generic": "可判预计 n≥8（Culms A–B cm tall 口径）",
+   "calibrated": "同"
+  }
+ }
+}

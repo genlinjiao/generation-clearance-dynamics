@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_phyllanthus",
+  "genus": "Phyllanthus",
+  "family": "EUPHORBIACEAE (首属, 第49科)",
+  "date": "2026-10-17",
+  "note": "检80 真盲评——capsule 宪章跨科第六科候选+生活型多态候选",
+  "precheck": {
+    "blocks": 32,
+    "capsule_explicit": "26/32 (81%)",
+    "herb_shrub_tree": 24,
+    "tall": 23,
+    "shape": 31
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果大戟科共衍征——capsule 跨科第六科候选）",
+      "calibrated": "单态 capsule"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "3 态内多态/单态宪章化候选（herb/shrub/tree 混合生活型）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "可判预计 n≥8", "calibrated": "同"}
+  }
+}

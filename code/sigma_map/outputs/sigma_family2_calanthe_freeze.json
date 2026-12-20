@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_calanthe",
+  "genus": "Calanthe",
+  "family": "ORCHIDACEAE 第 6 属（兰科判定力谱系第 6 坐标——弱档型第 2 例候选，与检107 Bulbophyllum 同型）",
+  "date": "2026-12-01",
+  "note": "检128 真盲评——虾脊兰属（陆生兰）。预检：capsule 6/29=21% 显式（判定门下限 5 过）、habit 200 窗 0 可判（陆生 terrestrial 词全块搜索候选——检112 教训）、shape 0/leaf_seg 0 全零——判定力极弱档。上树池门控变体标准（检120 首例延续）。",
+  "precheck": {
+    "blocks": "50 真块",
+    "on_tree_pool": "29 种",
+    "fifth_check_upgraded": "上树池 29：fruit capsule 6/29=21% 显式 | habit 200窗 0（terrestrial 全块搜索候选）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule 显式池判定（兰科蒴果共衍征——6 显式种 n≥5 达门）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（200 窗 0；全块搜索 terrestrial 词候选——检112 修正教训如实现）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（陆生草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127 口径）",
+  "risk_register": [
+    "兰科判定力谱系第 6 坐标——弱档型第 2 例（检107 同型）",
+    "fruit 显式 6 种判定门边缘",
+    "terrestrial 词表候选——陆生兰描述词检112 全块搜索教训应用"
+  ]
+}

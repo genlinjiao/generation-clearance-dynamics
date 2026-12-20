@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_buddleja",
+  "genus": "Buddleja",
+  "family": "LOGANIACEAE 首属（第 54 科——新科首属跨科验证；capsule 系第 8 科候选）",
+  "date": "2026-12-01",
+  "note": "检134 真盲评——醉鱼草属。降低阈值扫描第三档选型：果型 94% 档+新科首属第 54 科。上树池门控变体标准（检120 首例延续）。预检：capsule 8/9=89% 显式+habit shrub 单态 dom=1.00 纯态候选（分歧点校准胜候选）。**派生 R 列表含 PDF 路径行（检133 漏替换教训第3次后固化）**。",
+  "precheck": {
+    "blocks": "16 真块（20 匹配引言区过滤后）",
+    "on_tree_pool": "9 种（n≥8 达 Mk 门下限）",
+    "fifth_check_upgraded": "上树池 9：fruit capsule 8/9=89% 显式 | habit 7（shrubs 单态候选——n<8 边缘全块搜索待试）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（马钱科蒴果共衍征——capsule 系第 8 科候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 shrub 主导（dom≥0.8 例外≤4）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（灌木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133 口径）",
+  "risk_register": [
+    "新科首属第 54 科——LOGANIACEAE 跨科验证+capsule 系第 8 科候选",
+    "habit 分歧点校准胜第 13 例候选（shrub 纯态 dom=1.00——7 可判 n<8 边缘）",
+    "9 池 n≥8 达下限——Mk 判定边缘如实"
+  ]
+}

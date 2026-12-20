@@ -1,0 +1,26 @@
+{
+  "probe": "族1检35：宪章基因 AT 表达广度 × 谱系串联负担——迁移-固结定律的表达轴",
+  "date": "2026-12-06",
+  "parent": "σ 图第二轮族1策展纵深；检18 band_matrix 串联负担 × gene_family_fate（JEB-2026-00556）breadth 方法复用",
+  "discipline": "冻结先于计算；方向双边预登记（gene_family_fate 框架下广度-拷贝数关联成立但本库方向未测）；阴性结果与通过同等入账",
+  "data": {
+    "burden": "检18 band_matrix 每 AT 基因全谱系带串联对数求和（40 基因，AT2NAME 映射表 sigma_family6_test9.py L23-58）",
+    "expression": "Expression Atlas E-MTAB-7978 拟南芥 baseline（test7_work/E-MTAB-7978-tpms.tsv，54 组×27,420 基因；TPM≥1 样本比=breadth，样本 TPM 最大值=max TPM）",
+    "note": "与检27 机制假说衔接：检27 提出'表达下调驱动整体约束放松'但跨物种拷贝表达数据不可得（Expression Atlas 无番茄/大豆基线对比）——本检改测 AT 参考基因自身的广度-负担关联，为间接轴"
+  },
+  "predictions_pre_registered": {
+    "direction": "双边（gene_family_fate 发现广度-拷贝数关联成立；方向未在本库冻结过）",
+    "existence": "串联负担与 AT 表达广度间存在显著秩关联（若 |rho| 的 p<0.05）"
+  },
+  "criteria_pre_registered": {
+    "H_main": "Spearman rho(负担, breadth) 双侧 p<0.05 → 表达轴关联成立（方向如实报告）；p>=0.05 → 广度-负担在本 40 基因面板无秩关联",
+    "H_group": "高负担组（负担>=中位）vs 低负担组的 breadth MWU 双侧 p<0.05 且方向一致",
+    "H_maxtpm": "负担 vs max TPM 同款检验（表达水平轴，区分广度与丰度）"
+  },
+  "controls": {
+    "n": "40 家族基因全入组（UNK 无符号对照跳过如实记录）",
+    "confound_note": "AT 基因自身拷贝数=1（参考基因），串联负担衡量的是'该基因在其它谱系中的串联扩张频度'——广度关联的因果方向不预判"
+  },
+  "falsifier": "p>=0.05 于双轴（广度+丰度）→ 迁移-固结定律的表达轴在 AT 参考面板不可检（如实入账为边界）",
+  "deliverables": ["sigma_strata_test35_output.json", "纲领§八台账+1", "思想站点/书稿回填素材"]
+}

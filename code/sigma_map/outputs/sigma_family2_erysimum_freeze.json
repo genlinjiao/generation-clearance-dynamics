@@ -1,0 +1,59 @@
+{
+ "test_no": 253,
+ "genus": "Erysimum",
+ "family": "BRASSICACEAE (capsule 默认链科内第 3 属——检65 Draba/检71 Cardamine 之后；角果=蒴果十字花科语义)",
+ "lineage": "族2检253 真盲评第253属 Erysimum 糖芥属——批量预检排序顺延（上树 118 判定池 9 四性状覆盖率高：hab/hgt/shp 100%+shape 5 态）+十字花科 capsule 默认链第 3 属+检索表线形角果分支佐证+末块截断修正。冻结先行。",
+ "date": "2026-12-10",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 17,
+  "fruit_explicit": "KW 全块显式 0/17——benthamii 块的 silique 为异名词干（E. longisiliquum）非果实描述；siliculosum 末块的 siliques 来自被吞并属区属描述段（截断后消除）——种级零果型词（检65 Draba 角果种级不写同款）",
+  "block_boundary_pollution": "末块 siliculosum 吞并文件尾 144,805 字符——下一属 Pycnoplinthopsis @3561（本块真实内容仅前 3561 字符）——末块截断修正（检252 Paris 同款已入管线）",
+  "default_path": "capsule 属级默认（角果=蒴果十字花科级语义——检65/71 先例链）",
+  "evidence_chain": [
+   "检索表路径 102b「Pistil and fruit linear; seeds uniseriate; cotyledons incumbent」→ 83. Erysimum（线形长角果检索定义特征）+136b「Cotyledons incumbent; petals yellow or orange」→ 83. Erysimum 双路径",
+   "种级果实段形态特征词：Fruit linear/flattened/slightly 4-angled（线形角果形态——检65 latiseptate/valves 同款角果特征词非果型词）",
+   "科级共衍征：角果（长角果 siliqua/短角果 silicle）=十字花科定义特征——capsule 默认语义（检65/71 两检先例）",
+   "十字花科 capsule 默认链：Draba 检65/Cardamine 检71/Erysimum 本检第 3 属"
+  ],
+  "intree": 118,
+  "pool": 9,
+  "pool_cov": {
+   "habit": 1.00,
+   "height_m": 1.00,
+   "leaf_cm": 0.11,
+   "leaf_shape": 1.00
+  },
+  "pool_habit_states": 1,
+  "pool_shape_states": 5,
+  "pool_note": "判定池 9（默认全池∩上树——上树 118 tips 但 FOC 种加词匹配率低）判定门下限之上弱档照判先例链检190/216-223；habit 预检单态 100%（宪章化候选检13/17/19 口径）；logH 预检 100%（判定池约 9 边缘可判）；shape 预检 5 态 100%（剧目候选——q 拟合 n=9 边缘）；logL 预检 11% 悬置预期"
+ },
+ "predictions_generic": {
+  "fruit_type": "capsule 单态宪章（糖芥属线形角果=蒴果十字花科语义——默认全池；判定池零异态即命中）",
+  "habit": "单态宪章化候选（预检 herb 100% 单态——检13/17/19 口径；判定按实测）",
+  "leaf_shape": "剧目候选（预检 5 态——≥3 态门槛；q 拟合 n=9 边缘功效如实；判定按实测）",
+  "logL": "悬置预期（叶长预检 11%<8）",
+  "logH": "边缘可判候选（预检 100% 判定池约 9——n=9 判定门下限；具体模型不预登记）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "capsule 主导 ≥80%（默认全池）",
+  "habit": "单态宪章化（dom≥0.8 纯态）",
+  "leaf_shape": "3-5 态剧目带内",
+  "logL": "悬置预期",
+  "logH": "可判候选（具体模型按实测）"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 capsule（KW 全块显式优先零显式→capsule 默认）纯态宪章——单态即命中（末块截断后零异态混入）。",
+  "habit": "判定窗口实测口径判定——单态分支宪章化候选（检13/116/196 任意主态口径）。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（q 拟合 n=9 边缘功效如实标注）。",
+  "logL": "叶长预检 11%<8——悬置预登记（判定窗口实测若 ≥8 照判）。",
+  "logH": "判定窗口实测口径判定（判定池约 9 判定门下限——具体模型不预登记）。"
+ },
+ "risks_registered": [
+  "判定池 9 判定门下限弱档——Mk 照判先例链检190/216-223（q 拟合与转移率读数功效边缘如实标注）",
+  "判定池 logL 悬置预登记兑现候选（预检 11%<8）",
+  "shape 5 态预检——判定池实测可能收窄（全库宽谱对抽样窄谱先例检45/46/197——但判定池=抽样池同源预检一致预期较高）",
+  "末块截断修正已入管线（检252 Paris 首检）——本检 second application 验证",
+  "十字花科 capsule 默认链第 3 属——检65/71 同款语义（角果=蒴果）第三次应用"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检56 真盲评第五十六属 Vitis 葡萄属（VITACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Vitis",
+    "family": "VITACEAE（葡萄科首属——新科跨科验证）",
+    "pdf": "Vitaceae.pdf",
+    "n_species_blocks": 37,
+    "fruit_explicit": "Berry 大写词种级显式（全文 Berry 137 处——'Berry purple-black at maturity' 惯用开头；小写 berry 仅 1 处——大小写敏感口径）",
+    "gbottb_tips": "21 vitis tips",
+    "explicit_pool_on_tree_intersection": 21,
+    "key_format_findings": [
+      "生活型：种级不写 vine（'Plants polygamo-dioecious. Branchlets terete' 开头）——woody vine 为属级 autapomorphy 不在种级重复（检38 Carex habit 跳过先例）——habit 双集跳过预登记",
+      "m tall 0/37——藤本不写高度（检29 Ipomoea/检42 Thladiantha 悬置先例）——logH 双集悬置预登记",
+      "leaf shape 26/37 可判——注意 'oval' 形状词（葡萄属惯用，需加词表）",
+      "候选筛选史：Apocynaceae 各属块 1-8/Incarvillea 12 块交 7/Cannabaceae 各属 1-3 块均次优；Styrax 31 块交 16 次优（Vitis 池最大）"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 berry（浆果葡萄科共衍征——Berry 词种级显式）",
+      "calibrated": "单态 berry（双集趋同）"
+    },
+    "habit": {
+      "generic": "跳过（属级 woody vine autapomorphy 不在种级重复——检38 Carex 先例，数据可判性边界）",
+      "calibrated": "跳过（同 generic——双集趋同跳过）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（oval/ovate/orbicular/cordate/3-5 lobed 候选态——葡萄属叶形中等多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 26 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "双集悬置预登记（m tall 0——藤本不写高度）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 37∩GBOTB 交 21 全取（小于惯例 30 如实标注）；fruit_type 宪章判定 Berry 词显式口径；habit 双集跳过（冻结预登记）；leaf_shape generic ≥3/calibrated 3-5（词表加 oval）；logL n≥8 判定；logH 双集悬置（冻结预登记）",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 berry；命中=显式池单一果型",
+    "habit": "跳过（冻结预登记——数据可判性边界）",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "跳过（冻结预登记——藤本不写高度）"
+  }
+}

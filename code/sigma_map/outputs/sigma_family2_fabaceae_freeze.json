@@ -1,0 +1,38 @@
+{
+ "date": "2026-10-23",
+ "test": "族2 豆科首批六属（Fabaceae 首科）检前冻结预测——无前代脚本，新生代真盲评",
+ "freeze_note": "本文件在任何 data/FOC_pdfs/Fabaceae.pdf 性状提取之前写入并提交；git 时间戳为证据链。原 FABACEAE.pdf 为无文本层扫描件（曾如实阻塞），2026-10-23 用户提供同内容的正确文本版（577 页，1762 个种级标题）。",
+ "family_pdf": "Fabaceae.pdf",
+ "genus_note": "豆科在 FOC 为单一大科文件（176 属 1762 种级标题）；本批取六属，覆盖草本/灌木/乔木/木质藤本四类生活型与荚果的两种开裂方式。",
+ "design": "四分点设计：①果型——豆科荚果为科级共衍征，六属全部预测宪章（零例外）；②生活型——按属级共衍征强度分三档（全灌木/全藤本=宪章化；混生=剧目；Astragalus 种级不写=不可判）；③叶形——通用模板预测剧目，属级校准在三个叶形签名强的属预测守恒（正面分歧，可裁决）；④连续性状——叶长/株高预测非守恒（剧目），豆科为草本-木本混合科，用于检验'木本大属连续性状系统发育信号普遍化'是否外推到豆科",
+ "generic_template": {
+  "fruit_type": "宪章（荚果 legume 单态，豆科共衍征）",
+  "habit": "剧目（生活型在属内可转移）",
+  "leaf_shape": "剧目（小叶形状跨种变异，输运经济学跨属模板）",
+  "logL": "剧目（叶/小叶长连续标度，非守恒）",
+  "logH": "剧目（株高连续标度，非守恒）"
+ },
+ "calibrated_fabaceae": {
+  "fruit_type": "宪章（荚果单态）",
+  "habit": "按属分档：Astragalus=不可判（种级不重复属级草本）；Vicia=剧目；Caragana=宪章化（全灌木）；Bauhinia=剧目；Desmodium=剧目；Dalbergia=宪章化（全木质藤本）",
+  "leaf_shape": "按属分档：Astragalus=守恒（羽状小叶窄椭圆，属级检索表签名）；Caragana=守恒（小叶倒卵至线形，属级签名）；Bauhinia=守恒（心形至双裂，属级签名）；Vicia=剧目；Desmodium=剧目；Dalbergia=剧目",
+  "logL": "剧目（非守恒）",
+  "logH": "剧目（非守恒）；Dalbergia 藤本常不写高度，预登记悬置风险"
+ },
+ "per_genus_predictions": {
+  "Astragalus": {"fruit": "宪章", "habit": "不可判（属级草本）", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "守恒", "logL": "剧目", "logH": "剧目", "note": "460 标题/401 块；种级首句多为 Stems/Plants，生活型词 3/80"},
+  "Vicia": {"fruit": "宪章", "habit": "剧目", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "剧目", "logL": "剧目", "logH": "剧目", "note": "40 块；藤本 14/40，草本 40/40"},
+  "Caragana": {"fruit": "宪章", "habit": "宪章化", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "守恒", "logL": "剧目", "logH": "剧目", "note": "66 块；灌木 66/66，乔木 2/66"},
+  "Bauhinia": {"fruit": "宪章", "habit": "剧目", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "守恒", "logL": "剧目", "logH": "剧目", "note": "46 块；单叶（非复叶），心形/双裂属级签名"},
+  "Desmodium": {"fruit": "宪章", "habit": "剧目", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "剧目", "logL": "剧目", "logH": "剧目", "note": "32 块；荚果节荚（loment）2/32，按同一器官处理"},
+  "Dalbergia": {"fruit": "宪章", "habit": "宪章化", "leaf_shape_generic": "剧目", "leaf_shape_calibrated": "剧目", "logL": "剧目", "logH": "剧目", "note": "29 块；木质藤本 16/29，乔木 19/29；高度缺失多"}
+ },
+ "verdict_rule": "果型宪章若在六属全部单态→豆科加入果型宪章跨科谱系；生活型在 Astragalus 悬置、Caragana/Dalbergia 宪章化、Vicia/Bauhinia/Desmodium 剧目 → 属级共衍征强度分档成立；叶形四分点裁决通用与校准谁更可靠；连续性状若普遍非守恒，则'木本大属连续性状系统发育信号'不外推到豆科。",
+ "falsifiers": [
+  "任一属荚果出现第二种状态（loment/samara 独立成态而非同器官细分）→ 果型宪章在豆科失败",
+  "Astragalus/Caragana/Dalbergia 生活型出现两态 → 宪章化预测失败",
+  "叶形四分点：校准命中而通用失配 → 属级校准提升；反向 → 校准过度修正；同中 → 无增益",
+  "叶长或株高出现 λ>=0.9 守恒 → '豆科连续性状非守恒'预测失败"
+ ],
+ "honest_note": "半盲：属级特征（豆科荚果、Astragalus 草本、Caragana 灌木、Bauhinia 单叶双裂）为分类学公共知识，种级模式未知；本批无前代脚本，不可做复现式回归，只做冻结预测 vs 测量。"
+}

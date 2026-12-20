@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检57 真盲评第五十七属 Styrax 安息香属（STYRACACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Styrax",
+    "family": "STYRACACEAE（安息香科首属——新科跨科验证）",
+    "pdf": "Styracaceae.published.pdf",
+    "n_species_blocks": 31,
+    "fruit_explicit": "drupe/drupaceous 全文仅 2 处（种级 Fruit 段惯用 'Fruit subglobose, X mm in diam.' 形状描述不含果型词）——属级 autapomorphy 默认赋值（安息香科核果状果共衍征，检8/检10/检24/检42/检55 默认先例）",
+    "gbottb_tips": "16 styrax tips",
+    "explicit_pool_on_tree_intersection": 16,
+    "key_format_findings": [
+      "生活型两态：tree 21/shrub 9（tree 主导 70%）——habit 双集趋同候选",
+      "m tall 30/31（充足——乔木/灌木都写高度）",
+      "leaf shape 30/31 可判（ovate/obovate/elliptic/oblong 候选态）",
+      "候选筛选史：检56 预检时 Styrax 31 块交 16 为 Vitis（37 块交 21）次优——本轮主选"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（属级 autapomorphy 默认赋值——安息香科核果状果共衍征）",
+      "calibrated": "单态 drupe（双集趋同）"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径，检55 校准版判据实现）",
+      "calibrated": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（ovate/obovate/elliptic/oblong 候选态——安息香属叶形中等多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "可判预计（n≥8——shape 30 充足）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "可判预计（n≥8——m tall 30 充足）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 31∩GBOTB 交 16 全取（小于惯例 30 如实标注）；fruit_type 宪章判定属级默认赋值口径（drupe/drupaceous 佐证记录）；habit generic ≥2 态下界（检40 口径+检55 校准实现）/calibrated 恰两态 {tree, shrub}；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 drupe（默认赋值+佐证）；命中=属级 autapomorphy 成立",
+    "habit": "generic 命中=≥2 态（状态数下界不设主导份额不设 q 限）；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

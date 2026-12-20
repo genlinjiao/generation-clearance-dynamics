@@ -1,0 +1,124 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Phyllanthus 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 32,
+ "n_explicit": 26,
+ "n_sample": 14,
+ "species": [
+  "amarus",
+  "arenarius",
+  "clarkei",
+  "cochinchinensis",
+  "gracilipes",
+  "guangdongensis",
+  "hainanensis",
+  "maderaspatensis",
+  "myrtifolius",
+  "pulcher",
+  "taxodiifolius",
+  "urinaria",
+  "ussuriensis",
+  "virgatus"
+ ],
+ "fits": {
+  "logH": {
+   "n": 1,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 14,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "n": 8,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "linear",
+    "oblong",
+    "obovate"
+   ],
+   "counts": {
+    "oblong": 4,
+    "elliptic": 4,
+    "obovate": 2,
+    "linear": 3
+   },
+   "mk1_q": 7.3839,
+   "mk1_ll": -18.022,
+   "n": 13
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（蒴果大戟科共衍征——capsule 跨科第六科候选）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（宪章化 dom=8/8）",
+   "generic_pred": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated_pred": "3 态内多态/单态宪章化候选（herb/shrub/tree 混合生活型）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3839（4 态 ['elliptic', 'linear', 'oblong', 'obovate']）",
+   "generic_pred": "≥3 态命中",
+   "calibrated_pred": "3-6 态带内命中（放宽口径）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "2/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（蒴果大戟科共衍征——capsule 跨科第六科候选）",
+   "calibrated": "单态 capsule"
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+   "calibrated": "3 态内多态/单态宪章化候选（herb/shrub/tree 混合生活型）"
+  },
+  "leaf_shape": {
+   "generic": "≥3 态命中",
+   "calibrated": "3-6 态带内命中（放宽口径）"
+  },
+  "logL": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "可判预计 n≥8",
+   "calibrated": "同"
+  }
+ }
+}

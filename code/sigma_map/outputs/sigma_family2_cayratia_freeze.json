@@ -1,0 +1,46 @@
+{
+  "test_no": 236,
+  "genus": "Cayratia",
+  "family": "VITACEAE (berry chain 1st genus of family — berry directory-row new family candidate; liana/climbing vine genus candidate)",
+  "lineage": "族2检236 真盲评第236属 Cayratia 乌蔹莓属——VITACEAE berry 链首属（berry 目录行葡萄科新科候选）+藤本属候选（检216 Derris liana 主导宪章化先例）+判定力样本 14/17 显式上树10",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 17,
+    "berry_explicit": "14/17 = 82%",
+    "intree": 10,
+    "pool": 10,
+    "pool_shape_pre": {"elliptic": 5, "obovate": 3, "none": 2},
+    "pool_habit_pre": "提取 0/10（预检窗口——藤本属级 autapomorphy 候选检216 先例）",
+    "leaf_len_pre": 7,
+    "height_pre": 1,
+    "pool_note": "shape 2 态候选（elliptic 主导 dom=0.5 n=8 边缘）；logL 可判候选（预检 7<8 边缘判定按实测）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "berry 单态宪章（乌蔹莓属浆果——berry 目录行葡萄科新科候选）",
+    "habit": "判定实测待定（预检窗口 0/10——藤本属级 autapomorphy 候选检216 先例）",
+    "leaf_shape": "宪章化或剧目候选（预检 2 态 elliptic 主导 dom=0.5 n=8 边缘——判定按实测）",
+    "logL": "可判候选（预检 7 边缘——判定按实测）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "berry 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "判定按实测（2-6 态区间宽）",
+    "logL": "可判候选（具体模型按实测）",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 berry 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：判定按实测（预检 2 态 n=8 边缘宪章化/剧目候选）。",
+    "logL": "判定窗口实测口径判定（预检 7 边缘可判候选——具体模型不预登记）。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logH 悬置预登记兑现候选",
+    "berry 14/17 显式 82%——berry 目录行葡萄科新科候选确认",
+    "藤本属候选（检216 Derris liana 主导先例）——Cayratia 攀援草本属级 autapomorphy",
+    "shape/habit/logL 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

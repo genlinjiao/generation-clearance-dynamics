@@ -1,0 +1,211 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检20 真盲评第二十属 Pinus 松属（裸子植物首属）",
+ "n_blocks": 39,
+ "n_cone": 39,
+ "n_tree": 38,
+ "n_needle": 19,
+ "bundle_dist": {
+  "2": 9,
+  "3": 4,
+  "5": 9
+ },
+ "n_sample": 30,
+ "species": [
+  "armandii",
+  "banksiana",
+  "bhutanica",
+  "bungeana",
+  "caribaea",
+  "densata",
+  "densiflora",
+  "echinata",
+  "elliottii",
+  "fenzeliana",
+  "gerardiana",
+  "kesiya",
+  "koraiensis",
+  "latteri",
+  "massoniana",
+  "morrisonicola",
+  "nigra",
+  "palustris",
+  "parviflora",
+  "pinaster",
+  "ponderosa",
+  "pumila",
+  "rigida",
+  "roxburghii",
+  "serotina",
+  "sibirica",
+  "squamata",
+  "strobus",
+  "sylvestris",
+  "tabuliformis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 25,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.10910416037814841,
+    "aic": 4.218208320756297,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.9124552800528924,
+    "aic": -3.824910560105785,
+    "k": 3,
+    "alpha": 10.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.6461352401393015,
+    "aic": -3.292270480278603,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 10.0,
+   "lambda_hat": 0.0,
+   "range_dex": 1.0669467896306133
+  },
+  "logL": {
+   "n": 15,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.9669375974732848,
+    "aic": 5.93387519494657,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 3.1035781380799303,
+    "aic": -0.20715627615986065,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.1035781380799303,
+    "aic": -0.20715627615986065,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7781512503836436
+  }
+ },
+ "mk_fits": {
+  "cone": {
+   "states": [
+    "cone"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_form": {
+   "states": [
+    "needle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "bundle": {
+   "states": [
+    "2",
+    "3",
+    "5"
+   ],
+   "counts": {
+    "2": 6,
+    "3": 4,
+    "5": 7
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -18.676,
+   "n": 17
+  }
+ },
+ "judged": {
+  "cone": {
+   "regime": "单态 ['cone']",
+   "generic_pred": "宪章：cone 单态（松科球果共衍征，39/39 全显式零缺省——宪章可判性最强纪录）",
+   "calibrated_pred": "宪章：cone 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 tree（生活型宪章化）",
+   "generic_pred": "单态：tree（松属全乔木——预检 Trees 38/39 实锤；检13/检17/检19 单态先例，检14 Betula 两态否证后的单态预测再验证）",
+   "calibrated_pred": "单态：tree（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_form": {
+   "regime": "单态 needle（针叶宪章化——裸子/被子结构性分野）",
+   "generic_pred": "宪章化：needle 单态（针叶为松属 autapomorphy——裸子植物与被子植物阔叶的结构性分野，叶'形'层面回归宪章语义）",
+   "calibrated_pred": "宪章化：needle 单态（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "bundle": {
+   "regime": "剧目 q=7.3891（3 态 ['2', '3', '5']）",
+   "generic_pred": "剧目：2-3 态（2 针束/3 针束/5 针束——松属单/双维管束亚组分类核心性状，属内束数变异）",
+   "calibrated_pred": "剧目：2-3 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "剧目：OU/BM（针叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "OU（α=10）",
+   "generic_pred": "剧目：OU/BM（树高 20-55m 谱宽，预检 33 可判）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "6/6",
+ "calibrated_score": "6/6",
+ "verdict": "真盲评通过（generic 6/6）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：cone 单态（松科球果共衍征，39/39 全显式零缺省——宪章可判性最强纪录）",
+   "calibrated": "宪章：cone 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：tree（松属全乔木——预检 Trees 38/39 实锤；检13/检17/检19 单态先例，检14 Betula 两态否证后的单态预测再验证）",
+   "calibrated": "单态：tree（与 generic 一致——趋同）"
+  },
+  "leaf_form": {
+   "generic": "宪章化：needle 单态（针叶为松属 autapomorphy——裸子植物与被子植物阔叶的结构性分野，叶'形'层面回归宪章语义）",
+   "calibrated": "宪章化：needle 单态（与 generic 一致——趋同）"
+  },
+  "bundle_count": {
+   "generic": "剧目：2-3 态（2 针束/3 针束/5 针束——松属单/双维管束亚组分类核心性状，属内束数变异）",
+   "calibrated": "剧目：2-3 态（趋同）",
+   "note": "数值离散 Mk 判定首例（束数为离散数值性状非形状词）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（针叶长属内连续变异）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（树高 20-55m 谱宽，预检 33 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  }
+ }
+}

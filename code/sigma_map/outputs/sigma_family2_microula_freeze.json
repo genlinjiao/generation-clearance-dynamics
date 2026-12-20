@@ -1,0 +1,47 @@
+{
+  "test_no": 199,
+  "genus": "Microula",
+  "family": "BORAGINACEAE (nutlet chain 4th genus in family)",
+  "lineage": "族2检199 真盲评第199属 Microula 微孔草属——紫草科小坚果链第4属（检122 Lappula/检174 Cynoglossum 后）+判定力强样本（连续拟合恢复）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 29,
+    "nutlet_explicit": "28/29 (96%)",
+    "habit_precheck": "herb 7（提取率低但判定池 h 14 全 herb 预期——草本主态宪章化候选）",
+    "shape_precheck_full": {"oblong": 6, "elliptic": 4, "lanceolate": 4, "ovate": 1, "obovate": 1, "linear": 1},
+    "shape_pool_precheck": {"oblong": 4, "elliptic": 2, "lanceolate": 2, "ovate": 1, "linear": 1},
+    "shape_pool_states": 5,
+    "height_judgeable": 22,
+    "leaf_judgeable": 3,
+    "tree_pool": 16,
+    "pool_continuous": "判定池 height_cm 14≥8——连续拟合恢复可判（判定力强样本）"
+  },
+  "predictions_generic": {
+    "fruit_type": "nutlet 单态宪章（紫草科小坚果共衍征——科内第4属）",
+    "habit": "草本单态宪章化（微孔草属全草本——紫草科草本主态宪章检122 鹤虱属先例）",
+    "leaf_shape": "3 态或以上剧目（判定池 5 态预检）",
+    "logL": "剧目（BM 或 OU）——判定池 n=1 悬置预期",
+    "logH": "剧目（BM 或 OU）——判定池 n=14 可判"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "nutlet 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（判定池 5 态带内候选）",
+    "logL": "悬置预期（判定池 n=1<8）",
+    "logH": "BM 或 OU 剧目（n=14）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 nutlet 词（re.I）纯态宪章（nutlet 优先 achene 次之——同块双词按 nutlet 计）。",
+    "habit": "Mk1 离散：herb/subshrub/shrub/tree 词族提取；单态 herb 宪章化双集命中（检13/116/196 口径）；提取率低（7/29）时判定池内可判数如实标注。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=1<8 悬置预登记。",
+    "logH": "连续性状 BM/OU/λ 三模型 AIC（检15 口径），n=14。"
+  },
+  "risks_registered": [
+    "habit 提取率低（7/29——预检 herbs? 词在块头 600 窗口命中少）——判定池口径下可判数如实标注，宪章化判定以判定池为准",
+    "判定池 leaf_shape 5 态带内候选——若 Mk 拟合 q<5 则剧目失配（预检 states 5 但 q 未算）",
+    "logL 判定池 n=1 悬置预登记；logH n=14 连续拟合结果为本次判定力核心读数",
+    "Microula 部分种 GBOTB 前缀可能归入异属（微孔草族近缘属——属边界风险低）"
+  ]
+}

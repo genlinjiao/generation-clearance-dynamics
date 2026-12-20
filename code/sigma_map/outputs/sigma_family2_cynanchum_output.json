@@ -1,0 +1,179 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检16 真盲评第十六属 Cynanchum（双判据正域第二例）",
+ "n_blocks": 57,
+ "n_fruit_default": 18,
+ "habit_all": {
+  "herb": 17,
+  "vine": 26,
+  "erect": 11
+ },
+ "n_sample": 21,
+ "species": [
+  "acutum",
+  "atratum",
+  "auriculatum",
+  "boudieri",
+  "bungei",
+  "callialatum",
+  "chekiangense",
+  "chinense",
+  "corymbosum",
+  "giraldii",
+  "lysimachioides",
+  "mongolicum",
+  "officinale",
+  "paniculatum",
+  "purpureum",
+  "sinoracemosum",
+  "stauntonii",
+  "thesioides",
+  "versicolor",
+  "wallichii",
+  "wilfordii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 14,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.558035620874394,
+    "aic": 5.116071241748788,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 5.097741096924885,
+    "aic": -4.19548219384977,
+    "k": 3,
+    "alpha": 25.11886431509582
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 5.097188152784909,
+    "aic": -4.194376305569818,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 25.11886431509582,
+   "lambda_hat": 0.0,
+   "range_dex": 0.538390911458585
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "erect",
+    "herb",
+    "vine"
+   ],
+   "counts": {
+    "vine": 10,
+    "herb": 8,
+    "erect": 3
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -23.071,
+   "n": 21
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "ovate",
+    "triangular"
+   ],
+   "counts": {
+    "oblong": 3,
+    "ovate": 9,
+    "elliptic": 1,
+    "triangular": 2,
+    "cordate": 1,
+    "lanceolate": 3,
+    "linear": 2
+   },
+   "mk1_q": 6.1044,
+   "mk1_ll": -40.864,
+   "n": 21
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['follicle']",
+   "generic_pred": "宪章：follicle 单态（萝藦科蓇葖果共衍征；显式 68%，未显式种按检8/检10/检11 先例属级默认赋值并如实记录默认率）",
+   "calibrated_pred": "宪章：follicle 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=20.0855（3 态 ['erect', 'herb', 'vine']，主导份额 0.48）",
+   "dual_criterion": {
+    "strict": true,
+    "loose": true
+   },
+   "generic_pred": "剧目：≥2 态并存（vine/erect 双主态——预检 34/26 并存实锤）",
+   "calibrated_pred": "剧目：2-4 态细分（herbaceous vine/erect subshrub/半灌木——趋同多态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=6.1044（7 态 ['cordate', 'elliptic', 'lanceolate', 'linear', 'oblong', 'ovate', 'triangular']）",
+   "generic_pred": "剧目：≥3 态（ovate/elliptic/lanceolate/linear 词表多样命中）",
+   "calibrated_pred": "剧目：3-5 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=25.1）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：follicle 单态（萝藦科蓇葖果共衍征；显式 68%，未显式种按检8/检10/检11 先例属级默认赋值并如实记录默认率）",
+   "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：≥2 态并存（vine/erect 双主态——预检 34/26 并存实锤）",
+   "calibrated": "剧目：2-4 态细分（herbaceous vine/erect subshrub/半灌木——趋同多态）",
+   "dual_criterion_registered": "族2检12 藤本组双判据正域检验：判定按检12 原文（细分 ≥3 态+主导态份额≤0.7）与放宽读法（两主态并存+主导份额≤0.7）双录；预检 vine 34 vs erect 26 的全库份额（0.57）提示主导份额大概率过线"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/elliptic/lanceolate/linear 词表多样命中）",
+   "calibrated": "剧目：3-5 态（趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "待提取：height 可判性预检未测，若 n<8 如实悬置（检11/检13 先例）",
+   "calibrated": "待提取（与 generic 一致——非分歧点）"
+  }
+ }
+}

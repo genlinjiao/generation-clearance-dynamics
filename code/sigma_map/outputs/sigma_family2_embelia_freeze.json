@@ -1,0 +1,46 @@
+{
+ "test": "sigma_family2_embelia",
+ "genus": "Embelia",
+ "family": "MYRSINACEAE 首属（第 51 科候选）——drupe 属性默认先例链第 11 例候选+紫金牛科首属跨科验证",
+ "date": "2026-12-01",
+ "note": "检163 真盲评——酸藤子属。第五档扫描选型（13 块档+新科候选）。**drupe 属性默认候选**（属级 autapomorphy 佐证：属级描述 'drupaceous, 1-seeded...fleshy exocarp and crusty or slightly bony endocarp'——种级果型词零显式〔fruit 21 处泛词+globose 形状描述，berry/drupe/baccate 词零显式〕，检8/10/24/42/49/55/57/153/157 默认先例链第 11 例）+**drupe 目录行紫金牛科首属候选**。芭蕉科整体阻塞记录（Musa 上树池 0/Ensete 仅 2 块不达标——GBOTB 无 Musa tips）。预检：13 真块、shape 11/13 可判、habit 种级生活型词稀疏（攀援灌木属级 autapomorphy 不在种级重复预期——检38/56/59 先例）、上树池 5（n<8 弱档如实——离散 Mk 照判检116/160/162 先例）。派生五条纪律（alnus 派生+FRUIT 默认定制+drupe 换装）。",
+ "precheck": {
+  "blocks": "13 真块",
+  "on_tree_pool": "5（laeta/parviflora/ribes/floribunda/vestita——n<8 如实）",
+  "fifth_check": "五检查通过：①块切割 ✓ ②果型词零显式（属级 drupaceous 默认候选）③上树池 5 ✓ ④shape 11/13 可判 ✓ ⑤生活型种级词稀疏悬置预期"
+ },
+ "pre_registered": {
+  "fruit_type": {
+   "generic": "drupe 属性默认（属级 autapomorphy：drupaceous 核果状——先例链第 11 例；判定池零混型即命中）",
+   "calibrated": "同",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "悬置预期（预检 1/13 显式）——判定池实测 5/5 全可判 Shrubs 起头，检中修正为宪章化 shrub 候选（检4 AG 检中修正先例：数据兑现即判定，预检/判定口径差异检111 先例）",
+   "calibrated": "单态 shrub 宪章化（攀援灌木属级主态；dom≥0.8 例外≤4）",
+   "divergent": false,
+   "amended_note": "检中修正两版留痕：原预登记悬置预期被判定池数据兑现否证（5/5 全 Shrubs 起头），修正为宪章化候选——修正如实留痕"
+  },
+  "leaf_shape": {
+   "generic": "3-6 态剧目候选（11/13 可判——放宽口径）",
+   "calibrated": "3-6 带内",
+   "divergent": false
+  },
+  "logL": {
+   "generic": "悬置预期（上树 5<8）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（上树 5<8）",
+   "calibrated": "同"
+  }
+ },
+ "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+ "risk_register": [
+  "drupe 属性默认先例链第 11 例候选（属级 drupaceous 佐证）",
+  "紫金牛科首属跨科验证（第 51 科候选）",
+  "drupe 目录行紫金牛科首属（drupe 跨科同词系）",
+  "上树池 5 n<8——离散 Mk 照判（检116/160/162 先例）、连续拟合悬置",
+  "芭蕉科阻塞记录：Musa 上树池 0/Ensete 2 块不达标（GBOTB 无 Musa tips）"
+ ]
+}

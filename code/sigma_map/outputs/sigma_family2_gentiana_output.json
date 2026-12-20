@@ -1,0 +1,98 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检14 真盲评第十五属 Gentiana 龙胆属",
+ "n_blocks": 248,
+ "n_capsule": 214,
+ "n_sample": 3,
+ "species": [
+  "macrophylla",
+  "scabra",
+  "straminea"
+ ],
+ "fits": {
+  "logH": {
+   "n": 3,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（龙胆科蒴果共衍征；显式率约 86% 如实记录，未显式种不默认赋值——本属 capsule 显式率足够高，缺省种如实计为不可判）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['perennial']",
+   "generic_pred": "剧目：≥2 态（annual/biennial/perennial 草本生活型谱）",
+   "calibrated_pred": "剧目：2-3 态（perennial 主导+annual 少数——趋同；草本属检9 Silene 先例 4 态 q=12 剧目）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "单态 []",
+   "generic_pred": "剧目：≥3 态（linear/lanceolate/ovate/elliptic/oblong 词表多样命中）",
+   "calibrated_pred": "低多样性：龙胆属叶对生全缘线性/披针形主导，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值同检5：≥3 态 generic 命中，<3 态 calibrated 命中）",
+   "generic_hit": false,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/3",
+ "calibrated_score": "2/3",
+ "verdict": "真盲评失配（generic 1/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（龙胆科蒴果共衍征；显式率约 86% 如实记录，未显式种不默认赋值——本属 capsule 显式率足够高，缺省种如实计为不可判）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：≥2 态（annual/biennial/perennial 草本生活型谱）",
+   "calibrated": "剧目：2-3 态（perennial 主导+annual 少数——趋同；草本属检9 Silene 先例 4 态 q=12 剧目）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（linear/lanceolate/ovate/elliptic/oblong 词表多样命中）",
+   "calibrated": "低多样性：龙胆属叶对生全缘线性/披针形主导，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值同检5：≥3 态 generic 命中，<3 态 calibrated 命中）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异，预检 243 可判）",
+   "calibrated": "剧目：OU（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高 3-60cm 谱宽——垫状龙胆到大草本）",
+   "calibrated": "剧目：OU（趋同；预检 height 243 充足）"
+  }
+ }
+}

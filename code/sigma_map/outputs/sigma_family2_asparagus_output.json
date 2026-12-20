@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检235 真盲评第235属 Asparagus 天门冬属（LILIACEAE berry 链首属——berry 目录行单子叶首例候选+叶退化天然不可判候选检78 Ephedra 先例）",
+ "n_blocks": 31,
+ "n_explicit": 26,
+ "n_sample": 9,
+ "species": [
+  "cochinchinensis",
+  "dauricus",
+  "densiflorus",
+  "filicinus",
+  "officinalis",
+  "oligoclonos",
+  "schoberioides",
+  "setaceus",
+  "trichophyllus"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 9,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb",
+    "subshrub"
+   ],
+   "counts": {
+    "herb": 8,
+    "subshrub": 1
+   },
+   "mk1_q": 9.5864,
+   "mk1_ll": -6.238,
+   "n": 9
+  },
+  "leaf_shape": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 berry（宪章）",
+   "generic_pred": "berry 单态宪章（天门冬属浆果——berry 目录行单子叶首例候选）",
+   "calibrated_pred": "berry 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['herb', 'subshrub'] 计 {'herb': 8, 'subshrub': 1} dom=0.89",
+   "generic_pred": "判定实测待定（预检窗口 0/9）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "悬置（0 可判——提取不足）",
+   "generic_pred": "天然不可判候选（叶退化鳞片+叶状枝检78 先例——生物学缺失非口径问题；判定按实测）",
+   "calibrated_pred": "天然不可判候选（同上）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（天门冬属浆果——berry 目录行单子叶首例候选）",
+   "calibrated": "berry 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/9）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "天然不可判候选（叶退化鳞片+叶状枝检78 先例——生物学缺失非口径问题；判定按实测）",
+   "calibrated": "天然不可判候选（同上）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（株高预检 1<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

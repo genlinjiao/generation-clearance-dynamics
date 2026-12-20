@@ -1,0 +1,53 @@
+{
+ "date": "2026-10-12",
+ "test": "族3检4 属内真定年树（蔷薇科 SCOG 超矩阵 NJ）",
+ "n_og_total": 231,
+ "n_og_full": 231,
+ "n_og_used": 231,
+ "total_cols": 119511,
+ "n_boot": 100,
+ "judged": {
+  "genus_monophyly": {
+   "prediction": "≥3/4 属单系支持≥70",
+   "observed": {
+    "prunus": 100,
+    "malus": 100,
+    "pyrus": 100,
+    "rosa": 100
+   },
+   "hit": true
+  },
+  "intergenus_topology": {
+   "prediction": "Malus+Pyrus 姐妹群支持≥70",
+   "observed": "mal+pyr 支持=100",
+   "hit": true
+  },
+  "at_outgroup": {
+   "prediction": "AT 为根外群",
+   "observed": "未检出",
+   "hit": null
+  },
+  "prunus_internal": {
+   "prediction": "PPER+PMUME 或 PPER+PDULCIS 姐妹",
+   "observed": "['PDULCIS', 'PPER']",
+   "hit": true
+  }
+ },
+ "n_hit": 3,
+ "n_total": 3,
+ "verdict": "PASS-tree-anchored",
+ "newick": "((((MDOM,MSYL),(PBRET,PCOMM)),(PAVIUM,(PMUME,(PDULCIS,PPER)))),(AT,(FRVE,(RCHIN,RRUGO))))",
+ "bootstrap_support": {
+  "AT+FRVE+MDOM+MSYL+PAVIUM+PBRET+PCOMM+PDULCIS+PMUME+PPER+RCHIN+RRUGO": 100,
+  "MDOM+MSYL+PAVIUM+PBRET+PCOMM+PDULCIS+PMUME+PPER": 100,
+  "MDOM+MSYL+PBRET+PCOMM": 100,
+  "MDOM+MSYL": 100,
+  "PBRET+PCOMM": 100,
+  "PAVIUM+PDULCIS+PMUME+PPER": 100,
+  "PDULCIS+PMUME+PPER": 100,
+  "PDULCIS+PPER": 100,
+  "AT+FRVE+RCHIN+RRUGO": 80,
+  "FRVE+RCHIN+RRUGO": 100,
+  "RCHIN+RRUGO": 100
+ }
+}

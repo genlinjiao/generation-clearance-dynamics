@@ -1,0 +1,46 @@
+{
+  "test_no": 248,
+  "genus": "Neillia",
+  "family": "ROSACEAE (follicle chain 1st genus of family — follicle directory-row new family first-genus candidate)",
+  "lineage": "族2检248 真盲评第248属 Neillia 绣线梅属——ROSACEAE follicle 链首属（follicle 目录行新科首属候选——蔷薇科 follicle 首例）+判定力强样本 15/15 满格上树7+判定池单态 ovate 叶形宪章化候选",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 15,
+    "follicle_explicit": "15/15 = 100% 满格（纪录级）",
+    "intree": 7,
+    "pool": 7,
+    "pool_shape_pre": {"ovate": 7},
+    "pool_habit_pre": "提取 0/7（预检窗口——灌木属级 autapomorphy 候选）",
+    "leaf_len_pre": 1,
+    "height_pre": 13,
+    "pool_note": "shape 预检单态 ovate dom=1.0 纯态——叶形宪章化候选（检42 Thladiantha ovate 后第二例候选）；logH 可判候选（预检 13）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "follicle 单态宪章（绣线梅属蓇葖果——follicle 目录行新科首属候选）",
+    "habit": "判定实测待定（预检窗口 0/7）",
+    "leaf_shape": "宪章化候选（预检单态 ovate dom=1.0 纯态——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "可判候选（株高预检 13——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "follicle 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "单态宪章化候选（dom≥0.8）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 follicle 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：单态宪章化双判（检205 口径——预检 ovate 纯态 dom=1.0 候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 13 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 1<8——检230/233/238 正则过严教训风险在案）",
+    "follicle 15/15 满格纪录级——follicle 目录行新科首属候选确认（芸香科/萝藦科/景天科/毛茛科/木通科/夹竹桃科后蔷薇科第七科候选）",
+    "判定池单态 ovate 叶形宪章化候选（检42 Thladiantha ovate 后第二例候选）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

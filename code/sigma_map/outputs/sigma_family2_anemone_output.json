@@ -1,0 +1,165 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检25 真盲评第廿五属 Anemone 银莲花属",
+ "n_blocks": 53,
+ "n_explicit": 46,
+ "n_sample": 26,
+ "species": [
+  "amurensis",
+  "baicalensis",
+  "begoniifolia",
+  "coelestina",
+  "davidii",
+  "demissa",
+  "flaccida",
+  "griffithii",
+  "howellii",
+  "hupehensis",
+  "imbricata",
+  "narcissiflora",
+  "obtusiloba",
+  "orthocarpa",
+  "prattii",
+  "raddeana",
+  "reflexa",
+  "rivularis",
+  "rupicola",
+  "stolonifera",
+  "sylvestris",
+  "tetrasepala",
+  "tomentosa",
+  "trullifolia",
+  "umbrosa",
+  "vitifolia"
+ ],
+ "fits": {
+  "logL": {
+   "n": 23,
+   "BM": {
+    "model": "BM",
+    "loglik": -10.247138279011768,
+    "aic": 24.494276558023536,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.332131707111376,
+    "aic": 3.335736585777248,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.332131707111376,
+    "aic": 3.335736585777248,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9719712763997566
+  },
+  "logH": {
+   "n": 0,
+   "skipped": "n<8（height 1/53 冻结预登记）"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "elliptic",
+    "linear",
+    "orbicular",
+    "ovate",
+    "reniform",
+    "rhombic"
+   ],
+   "counts": {
+    "reniform": 5,
+    "ovate": 2,
+    "linear": 1,
+    "cordate": 8,
+    "rhombic": 2,
+    "elliptic": 1,
+    "orbicular": 2
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -40.864,
+   "n": 21
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（毛茛科瘦果共衍征；46 显式种判定池——检19/检21/检23 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：achene 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 perennial（生活型宪章化——属级 autapomorphy 默认率 26/26）",
+   "generic_pred": "单态：perennial（属级 autapomorphy 默认赋值——检8/检13/检17 先例；银莲花属全多年生草本，检13/检17 单态宪章化先例链延伸）",
+   "calibrated_pred": "单态：perennial（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3891（7 态 ['cordate', 'elliptic', 'linear', 'orbicular', 'ovate', 'reniform', 'rhombic']）",
+   "generic_pred": "剧目：≥3 态（银莲花叶形多样）",
+   "calibrated_pred": "低多样性：银莲花叶掌状/齿裂描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23 模式四度复用）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异；检19 草本守恒/检17 草本白噪化的科内对照——银莲花归属待验）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（毛茛科瘦果共衍征；46 显式种判定池——检19/检21/检23 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial（属级 autapomorphy 默认赋值——检8/检13/检17 先例；银莲花属全多年生草本，检13/检17 单态宪章化先例链延伸）",
+   "calibrated": "单态：perennial（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（银莲花叶形多样）",
+   "calibrated": "低多样性：银莲花叶掌状/齿裂描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23 模式四度复用）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异；检19 草本守恒/检17 草本白噪化的科内对照——银莲花归属待验）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "悬置预期（height 1/53——n<8 预登记）",
+   "calibrated": "悬置预期（与 generic 一致）"
+  }
+ }
+}

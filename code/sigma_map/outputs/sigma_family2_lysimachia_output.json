@@ -1,0 +1,199 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检30 真盲评第卅一属 Lysimachia 珍珠菜属（Primulaceae 首属）",
+ "n_blocks": 138,
+ "n_explicit": 137,
+ "n_sample": 30,
+ "species": [
+  "alfredii",
+  "alpestris",
+  "candida",
+  "capillipes",
+  "chapaensis",
+  "chekiangensis",
+  "chenopodioides",
+  "christiniae",
+  "circaeoides",
+  "clethroides",
+  "congestiflora",
+  "crispidens",
+  "davurica",
+  "decurrens",
+  "deltoidea",
+  "engleri",
+  "erosipetala",
+  "fistulosa",
+  "foenum-graecum",
+  "fordiana",
+  "fortunei",
+  "glanduliflora",
+  "grammica",
+  "hemsleyana",
+  "hemsleyi",
+  "heterobotrys",
+  "heterogenea",
+  "insignis",
+  "japonica",
+  "klattiana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 26,
+   "BM": {
+    "model": "BM",
+    "loglik": -4.959757704018125,
+    "aic": 13.91951540803625,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -4.680543144085039,
+    "aic": 15.361086288170078,
+    "k": 3,
+    "alpha": 1.9952623149688808
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -4.959757704018125,
+    "aic": 15.91951540803625,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.9952623149688808,
+   "lambda_hat": 1.0,
+   "range_dex": 1.591064607026499
+  },
+  "logL": {
+   "n": 15,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.9360825817532152,
+    "aic": 0.12783483649356953,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.78805763353761,
+    "aic": -3.5761152670752203,
+    "k": 3,
+    "alpha": 3.981071705534973
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 5.617803434955496,
+    "aic": -5.235606869910992,
+    "k": 3,
+    "lam": 0.49
+   },
+   "ou_wins": true,
+   "alpha_hat": 3.981071705534973,
+   "lambda_hat": 0.49,
+   "range_dex": 0.7781512503836436
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 27,
+    "annual": 3
+   },
+   "mk1_q": 19.2634,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate",
+    "spatulate"
+   ],
+   "counts": {
+    "ovate": 12,
+    "spatulate": 1,
+    "obovate": 2,
+    "lanceolate": 5,
+    "elliptic": 6,
+    "oblong": 1
+   },
+   "mk1_q": 17.2283,
+   "mk1_ll": -48.378,
+   "n": 27
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（报春花科蒴果共衍征；138/138 全显式零缺省——宪章可判性最强纪录）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=19.2634（2 态 ['annual', 'perennial']）",
+   "generic_pred": "剧目：两态并存（perennial/annual——预检实锤；草本属生活型多态候选）",
+   "calibrated_pred": "剧目：两态并存（与 generic 一致——趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=17.2283（6 态 ['elliptic', 'lanceolate', 'oblong', 'obovate', 'ovate', 'spatulate']）",
+   "generic_pred": "剧目：≥3 态（珍珠菜叶形多样——ovate/lanceolate/elliptic/linear）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=3.98）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "conserved（λ=1.00）",
+   "generic_pred": "剧目：OU/BM（株高谱 127 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "generic_score": "4/5",
+ "calibrated_score": "3/5",
+ "verdict": "真盲评失配（generic 4/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（报春花科蒴果共衍征；138/138 全显式零缺省——宪章可判性最强纪录）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（perennial/annual——预检实锤；草本属生活型多态候选）",
+   "calibrated": "剧目：两态并存（与 generic 一致——趋同，非分歧点）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（珍珠菜叶形多样——ovate/lanceolate/elliptic/linear）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 127 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

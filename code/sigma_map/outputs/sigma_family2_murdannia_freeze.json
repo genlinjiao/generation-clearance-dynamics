@@ -1,0 +1,47 @@
+{
+  "test_no": 222,
+  "genus": "Murdannia",
+  "family": "COMMELINACEAE (2nd genus — capsule chain intra-family counterpart to Commelina)",
+  "lineage": "族2检222 真盲评第222属 Murdannia 水竹叶属——鸭跖草科第2属（Commelina 后科内对照链第二属）+capsule 100% 满格+herb 20/20 全满格+linear 三科三属叶形宪章化第三次科际复现（莎草科 Carex/灯心草科 Luzula/鸭跖草科 Murdannia——跨目同词）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 20,
+    "capsule_explicit": "20/20 = 100% 满格（纪录级）",
+    "habit_precheck": "herb 20/20 全满格单态（草本主态宪章化最强样本之一）",
+    "shape_precheck_full": {"linear": 12, "ovate": 3, "elliptic": 2, "lanceolate": 2},
+    "shape_pool_precheck": {"linear": 2},
+    "shape_pool_states": 1,
+    "height_judgeable": 0,
+    "leaf_judgeable": 13,
+    "tree_pool": 2,
+    "pool_note": "判定门之下极弱档（检190 1池先例后最弱档之一）Mk 照判先例链；判定池 logL n=1<8 悬置、logH n=0<8 悬置——双悬置预期（鸭跖草科草本无高度惯例）"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（鸭跖草科蒴果共衍征——科内第2属）",
+    "habit": "草本单态宪章化（水竹叶属全草本 20/20）",
+    "leaf_shape": "宪章化候选（判定池单态 linear dom=2/2——检38 Carex linear 同词对照第三次科际复现：莎草科/灯心草科/鸭跖草科跨目同词）",
+    "logL": "悬置预期（判定池 n=1<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "单态宪章化（dom≥0.8）——判定池单态 linear 为宪章化预期",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：herb 单态宪章化双集命中（检202 任意主态口径）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；单态宪章化双判（检205 口径）；n=2 极弱档照判。",
+    "logL": "判定池 n=1<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（鸭跖草科草本无高度惯例）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=1/logH n=0 双悬置预登记兑现（鸭跖草科草本无高度惯例）",
+    "判定池 habit herb 全满格——草本主态宪章化候选（检202 口径）",
+    "判定池 leaf_shape 单态 linear n=2——宪章化候选但极弱档统计功效如实（检38 同词第三次科际复现候选）",
+    "同科同 PDF COMMELINACEAE.published.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

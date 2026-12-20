@@ -1,0 +1,642 @@
+{
+ "date": "2026-11-30",
+ "test": "族6检16 短蛋白/域结构修正变量——蛋白长度×dom_ratio",
+ "rows": {
+  "SEP3": {
+   "dom": 1.456,
+   "len": 251,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-E"
+  },
+  "TCP24": {
+   "dom": 1.4215,
+   "len": 324,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "ARF6": {
+   "dom": 0.98,
+   "len": 935,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "ARF"
+  },
+  "PHV": {
+   "dom": 1.366,
+   "len": 841,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "HD-ZIP III"
+  },
+  "TCP3": {
+   "dom": 1.026,
+   "len": 391,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "TCP1": {
+   "dom": 1.0785,
+   "len": 359,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "AP1": {
+   "dom": 0.8155,
+   "len": 256,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-A"
+  },
+  "TCP15": {
+   "dom": 1.001,
+   "len": 325,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "VND7": {
+   "dom": 1.241,
+   "len": 324,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "其他"
+  },
+  "SEP4": {
+   "dom": 0.936,
+   "len": 258,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-E"
+  },
+  "WUS": {
+   "dom": 0.971,
+   "len": 292,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "其他"
+  },
+  "SVP": {
+   "dom": 0.879,
+   "len": 240,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "其他"
+  },
+  "ARF5": {
+   "dom": 1.515,
+   "len": 608,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "ARF"
+  },
+  "PHB": {
+   "dom": 2.224,
+   "len": 852,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "HD-ZIP III"
+  },
+  "SOC1": {
+   "dom": 0.8759999999999999,
+   "len": 214,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "其他"
+  },
+  "TCP4": {
+   "dom": 1.057,
+   "len": 420,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "AP3": {
+   "dom": 1.092,
+   "len": 232,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-B"
+  },
+  "BP": {
+   "dom": 1.529,
+   "len": 398,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "其他"
+  },
+  "AG": {
+   "dom": 1.387,
+   "len": 252,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-C"
+  },
+  "AP2": {
+   "dom": 1.475,
+   "len": 432,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "其他"
+  },
+  "TCP17": {
+   "dom": 1.184,
+   "len": 242,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "TCP"
+  },
+  "SEP1": {
+   "dom": 0.8665,
+   "len": 262,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-E"
+  },
+  "KAN1": {
+   "dom": 2.4699999999999998,
+   "len": 403,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "KAN"
+  },
+  "PI": {
+   "dom": 0.8505,
+   "len": 208,
+   "len_src": "len_eff",
+   "tier": "terminal",
+   "fam": "MADS-B"
+  },
+  "ARF8": {
+   "dom": 1.255,
+   "len": 811,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "ARF"
+  },
+  "SPCH": {
+   "dom": 3.4635,
+   "len": 364,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "bHLH"
+  },
+  "REV": {
+   "dom": 2.043,
+   "len": 842,
+   "len_src": "len_eff",
+   "tier": "organizer",
+   "fam": "HD-ZIP III"
+  },
+  "LFY": {
+   "dom": 2.07,
+   "len": 424,
+   "len_src": "len_eff",
+   "tier": "mid",
+   "fam": "其他"
+  },
+  "CA1": {
+   "dom": 1.84,
+   "len": 347,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "CAM"
+  },
+  "PPDK": {
+   "dom": 1.339,
+   "len": 963,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "CAM"
+  },
+  "NADP-ME2": {
+   "dom": 1.134,
+   "len": 588,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "CAM"
+  },
+  "NCED9": {
+   "dom": 1.124,
+   "len": 657,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "CYP707A2": {
+   "dom": 1.693,
+   "len": 482,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "PYL4": {
+   "dom": 1.459,
+   "len": 207,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "PYL6": {
+   "dom": 1.393,
+   "len": 215,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "NCED3": {
+   "dom": 0.783,
+   "len": 599,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "NCED6": {
+   "dom": 0.703,
+   "len": 577,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "SnRK2.2": {
+   "dom": 3.955,
+   "len": 369,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "PYR1": {
+   "dom": 1.303,
+   "len": 191,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "CYP707A1": {
+   "dom": 2.042,
+   "len": 484,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "OST1": {
+   "dom": 3.9,
+   "len": 362,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "ABA"
+  },
+  "MKK4": {
+   "dom": 1.117,
+   "len": 366,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "MPK6": {
+   "dom": 1.271,
+   "len": 395,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "SnRK1.1": {
+   "dom": 1.186,
+   "len": 535,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "MKK5": {
+   "dom": 1.0,
+   "len": 348,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "SnRK1.2": {
+   "dom": 1.222,
+   "len": 512,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "MPK3": {
+   "dom": 1.2,
+   "len": 370,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "MPK4": {
+   "dom": 1.197,
+   "len": 376,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "CPK5": {
+   "dom": 1.275,
+   "len": 556,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "BRI1": {
+   "dom": 1.206,
+   "len": 1196,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "CPK1": {
+   "dom": 1.386,
+   "len": 610,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "CPK17": {
+   "dom": 1.022,
+   "len": 528,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  },
+  "FLS2": {
+   "dom": 0.93,
+   "len": 1173,
+   "len_src": "at_len",
+   "tier": null,
+   "fam": "KIN"
+  }
+ },
+ "n": 53,
+ "organizer_len_sorted": [
+  [
+   "WUS",
+   292
+  ],
+  [
+   "SPCH",
+   364
+  ],
+  [
+   "BP",
+   398
+  ],
+  [
+   "KAN1",
+   403
+  ],
+  [
+   "PHV",
+   841
+  ],
+  [
+   "REV",
+   842
+  ],
+  [
+   "PHB",
+   852
+  ]
+ ],
+ "wus_rank": 0,
+ "organizer_corr": {
+  "rho": 0.179,
+  "n": 7
+ },
+ "panel_corr": {
+  "rho": 0.144,
+  "p": 0.3044
+ },
+ "length_stratified": {
+  "短(len<中位)": {
+   "organizer_median": 2.21725,
+   "terminal_median": 0.9075,
+   "direction_ok": true,
+   "n_org": 2,
+   "n_term": 10
+  },
+  "长(len≥中位)": {
+   "organizer_median": 2.043,
+   "terminal_median": null,
+   "direction_ok": false,
+   "n_org": 5,
+   "n_term": 0
+  }
+ },
+ "median_len": 391.0,
+ "cov_descriptive": [
+  {
+   "name": "CA1",
+   "cov": 0.458,
+   "dom": 1.84
+  },
+  {
+   "name": "PPDK",
+   "cov": 0.785,
+   "dom": 1.339
+  },
+  {
+   "name": "NADP-ME2",
+   "cov": 0.736,
+   "dom": 1.134
+  },
+  {
+   "name": "NCED9",
+   "cov": 0.7,
+   "dom": 1.124
+  },
+  {
+   "name": "CYP707A2",
+   "cov": 0.851,
+   "dom": 1.693
+  },
+  {
+   "name": "PYL4",
+   "cov": 0.662,
+   "dom": 1.459
+  },
+  {
+   "name": "PYL6",
+   "cov": 0.674,
+   "dom": 1.393
+  },
+  {
+   "name": "NCED3",
+   "cov": 0.773,
+   "dom": 0.783
+  },
+  {
+   "name": "NCED6",
+   "cov": 0.804,
+   "dom": 0.703
+  },
+  {
+   "name": "SnRK2.2",
+   "cov": 0.696,
+   "dom": 3.955
+  },
+  {
+   "name": "PYR1",
+   "cov": 0.738,
+   "dom": 1.303
+  },
+  {
+   "name": "CYP707A1",
+   "cov": 0.829,
+   "dom": 2.042
+  },
+  {
+   "name": "OST1",
+   "cov": 0.71,
+   "dom": 3.9
+  },
+  {
+   "name": "MKK4",
+   "cov": 0.691,
+   "dom": 1.117
+  },
+  {
+   "name": "MPK6",
+   "cov": 0.711,
+   "dom": 1.271
+  },
+  {
+   "name": "SnRK1.1",
+   "cov": 0.622,
+   "dom": 1.186
+  },
+  {
+   "name": "MKK5",
+   "cov": 0.733,
+   "dom": 1.0
+  },
+  {
+   "name": "SnRK1.2",
+   "cov": 0.652,
+   "dom": 1.222
+  },
+  {
+   "name": "MPK3",
+   "cov": 0.759,
+   "dom": 1.2
+  },
+  {
+   "name": "MPK4",
+   "cov": 0.753,
+   "dom": 1.197
+  },
+  {
+   "name": "CPK5",
+   "cov": 0.687,
+   "dom": 1.275
+  },
+  {
+   "name": "BRI1",
+   "cov": 0.503,
+   "dom": 1.206
+  },
+  {
+   "name": "CPK1",
+   "cov": 0.628,
+   "dom": 1.386
+  },
+  {
+   "name": "CPK17",
+   "cov": 0.727,
+   "dom": 1.022
+  },
+  {
+   "name": "FLS2",
+   "cov": 0.596,
+   "dom": 0.93
+  }
+ ],
+ "judged": {
+  "J1_len_coverage": {
+   "pred": "≥50/53 有效基因有长度变量（检27 len_eff + 检10-13 at_len 混合口径）",
+   "observed": "53/53",
+   "hit": true
+  },
+  "J2_wus_shortest": {
+   "pred": "WUS 的 len_eff 位于组织者层最短或前 2 短——「短蛋白无域外空间→比值口径趋均匀」的结构解释成立",
+   "observed": {
+    "sorted_lens": [
+     [
+      "WUS",
+      292
+     ],
+     [
+      "SPCH",
+      364
+     ],
+     [
+      "BP",
+      398
+     ],
+     [
+      "KAN1",
+      403
+     ],
+     [
+      "PHV",
+      841
+     ],
+     [
+      "REV",
+      842
+     ],
+     [
+      "PHB",
+      852
+     ]
+    ],
+    "wus_rank": 0
+   },
+   "hit": true
+  },
+  "J3_organizer_corr": {
+   "pred": "组织者层（7 基因）内 Spearman ρ(len, dom_ratio)>0——层内修正方向：长蛋白热点（SPCH/KAN1/HD-ZIP III）、短蛋白均匀（WUS）",
+   "observed": {
+    "rho": 0.179
+   },
+   "hit": true
+  },
+  "J4_not_global": {
+   "pred": "全面板 |ρ(len, dom)|<0.4 或 p≥0.01——长度是修正变量而非全局主变量（主判别力归层级轴 ρ=0.621 与年代轴 ρ=-0.445）",
+   "observed": {
+    "rho": 0.144,
+    "p": 0.3044
+   },
+   "hit": true
+  },
+  "J5_tier_robust": {
+   "pred": "长度分层（中位切分短/长两组）内组织者层 dom 中位 > 终端层中位的方向在两组均维持——层级轴对长度修正稳健",
+   "observed": {
+    "短(len<中位)": {
+     "organizer_median": 2.21725,
+     "terminal_median": 0.9075,
+     "direction_ok": true,
+     "n_org": 2,
+     "n_term": 10
+    },
+    "长(len≥中位)": {
+     "organizer_median": 2.043,
+     "terminal_median": null,
+     "direction_ok": false,
+     "n_org": 5,
+     "n_term": 0
+    }
+   },
+   "hit": false
+  }
+ },
+ "verdict": "PASS-len-modifier (4/5)",
+ "n_hit": 4
+}

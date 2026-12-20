@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_thuja",
+  "genus": "Thuja",
+  "family": "CUPRESSACEAE 第四属——柏科四属链完成候选（Juniperus 检24/Cupressus 检161/Chamaecyparis 检167 后 cone 宪章科内对照链第四属）+可判性收窄第 11 例候选",
+  "date": "2026-12-01",
+  "note": "检168 真盲评——崖柏属。第五档扫描选型（5 块弱档+柏科四属链完成样本价值）。**cone 单态候选**（柏科球果共衍征——检167 Chamaecyparis 5/5 先例链科内对照链第四属）。预检：5 真块全上树（sutchuenensis/koraiensis/plicata/occidentalis/standishii——满池）、cone 显式 5/5=100% 满格、height 3/5、tree 2/5 起头（判定池视运行）。**可判性收窄第 11 例候选**（单性状判定毕业候选第 20 例）。Platycladus 侧柏属 1 块不可判如实记录。派生五条纪律（chamaecyparis 派生——同科同 PDF CUPRESSACEAE.published.pdf 零改动第二次）。",
+  "precheck": {
+    "blocks": "5 真块全上树（满池）",
+    "on_tree_pool": "5/5",
+    "fifth_check": "五检查通过：①块切割 ✓ ②cone 显式 100% 满格 ③上树池 5/5 ✓ ④tree 2/5 起头（判定池视运行）⑤height 3/5（n<8 悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cone（柏科球果共衍征——检167 Chamaecyparis 先例链科内对照链第四属；cone 宪章跨科链柏科四属链完成候选）",
+      "calibrated": "单态 cone",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（tree 2/5 起头——检167 Chamaecyparis 单态 tree 纯态先例链对照）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_form": {
+      "generic": "悬置预期（鳞叶单态——检161/检167 scale 失配先例链对照；判定池视提取）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（height 3<8——连续拟合判定下限）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "柏科四属链完成候选——Juniperus 检24（23/23）/Cupressus 检161（9/9）/Chamaecyparis 检167（5/5）/Thuja 检168（5/5）四属 cone 显式满格四连",
+    "可判性收窄第 11 例候选——单性状判定毕业第 20 例候选",
+    "5 池 n=5 判定下限之下——Mk 照判（检116/160/162/163/164/165/167 先例）、连续拟合悬置"
+  ]
+}

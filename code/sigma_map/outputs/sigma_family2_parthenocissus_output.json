@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检244 真盲评第244属 Parthenocissus 爬山虎属（VITACEAE berry 链科内纵深第3属——葡萄科浆果链三属确认候选 Cayratia/Cissus/本检）",
+ "n_blocks": 9,
+ "n_explicit": 9,
+ "n_sample": 9,
+ "species": [
+  "chinensis",
+  "dalzielii",
+  "feddei",
+  "henryana",
+  "laetevirens",
+  "quinquefolia",
+  "semicordata",
+  "suberosa",
+  "tricuspidata"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 9,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "obovate",
+    "oval"
+   ],
+   "counts": {
+    "oval": 1,
+    "obovate": 1,
+    "cordate": 1
+   },
+   "mk1_q": 19.9935,
+   "mk1_ll": -3.296,
+   "n": 3
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 berry（宪章）",
+   "generic_pred": "berry 单态宪章（爬山虎属浆果——berry 链科内纵深第3属）",
+   "calibrated_pred": "berry 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "判定实测待定（预检窗口 0/9）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=19.9935（3 态 ['cordate', 'obovate', 'oval']）",
+   "generic_pred": "判定按实测（预检 2 态 obovate 主导 dom=0.75 灰区候选）",
+   "calibrated_pred": "判定按实测（灰区候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（爬山虎属浆果——berry 链科内纵深第3属）",
+   "calibrated": "berry 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/9）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "判定按实测（预检 2 态 obovate 主导 dom=0.75 灰区候选）",
+   "calibrated": "判定按实测（灰区候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（株高预检 1<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

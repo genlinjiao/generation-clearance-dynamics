@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_chrysosplenium",
+  "genus": "Chrysosplenium",
+  "family": "SAXIFRAGACEAE 第五属（Saxifraga 检46/Parnassia 检116/Hydrangea 检124/Philadelphus 检137 后——虎耳草科五属对照）",
+  "date": "2026-12-01",
+  "note": "检139 真盲评——金腰属（垫状草本，虎耳草科金腰亚科）。三候选预检选型（Chrysosplenium 双性状 capsule 11/11+habit herbs 8 可判达门 vs Lactuca 单性状/Parasenecio 单性状）。**科内生活型对照候选**：Hydrangea/Philadelphus 单态 shrub vs Chrysosplenium 单态 herb（科内草本/灌木属级分化）。上树池门控变体标准（检120 首例延续）。派生四条纪律。",
+  "precheck": {
+    "blocks": "35 真块",
+    "on_tree_pool": "11 种",
+    "fifth_check_upgraded": "上树池 11：fruit capsule 11/11=100% 满格 | habit herbs 8 可判（n≥8 达门——herb 单态候选）| shape 0 | leaf_seg 1"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（金腰属蒴果共衍征——虎耳草科 capsule 链第五属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 herb 主导（dom≥0.8 例外≤4——草本纯态候选，与科内 shrub 属对照）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（1<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（垫状草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138 口径）",
+  "risk_register": [
+    "虎耳草科第五属——科内生活型对照候选（shrubs 系 vs herb 系属级分化）",
+    "habit 分歧点校准胜第 17 例候选（herb 纯态 dom=1.00——8 可判达门）",
+    "11 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

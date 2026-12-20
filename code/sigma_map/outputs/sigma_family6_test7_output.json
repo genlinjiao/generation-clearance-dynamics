@@ -1,0 +1,94 @@
+{
+ "date": "2026-10-12",
+ "test": "族6检7 剩余 10 章模型补建（密度地图 v2）",
+ "new_chapters": [
+  {
+   "chapter": "花粉外壁图案（Turing 模式选择）",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "花粉壁发育基因名册（预登记）",
+   "D": 0.0467,
+   "v2_predicted": "密",
+   "match": true
+  },
+  {
+   "chapter": "种子翅旋转下落（散播力学）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "翅载荷=物理边界最优（预登记）",
+   "D": 0.02,
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "卷须弹簧（螺旋力学）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "缠绕=物理自执行（预登记）",
+   "D": 0.1667,
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "刺防御（防御-生长博弈）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "刺=通用生长修饰，无专属家族（预登记）",
+   "D": 0.0733,
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "CAM 储存经济学（代谢开关）",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "PEPC/MDH/PPDK 名册密集（预登记）",
+   "D": 0.39,
+   "v2_predicted": "中",
+   "match": false
+  },
+  {
+   "chapter": "菌丝网络信号（波传播）",
+   "burden": 1,
+   "literature_bin": "中",
+   "lit_note": "钙波/电信号名册中等（预登记）",
+   "D": 0.4633,
+   "v2_predicted": "中",
+   "match": true
+  },
+  {
+   "chapter": "根系生态位（种间水分分层）",
+   "burden": 1,
+   "literature_bin": "中",
+   "lit_note": "深浅根设定点可变（预登记）",
+   "D": 0.32,
+   "v2_predicted": "中",
+   "match": true
+  },
+  {
+   "chapter": "藤本缠绕（stem 力学）",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "缠绕=通用生长行为（预登记）",
+   "D": 0.15,
+   "v2_predicted": "疏",
+   "match": true
+  }
+ ],
+ "not_applicable": [
+  {
+   "chapter": "年轮（气候记录）",
+   "note": "记录型机制：年轮是环境档案不是适应度参数——D 不适用"
+  },
+  {
+   "chapter": "热带军备（Janzen-Connell+红色皇后）",
+   "note": "共演化博弈：性能面由竞争者定价——ν-景观（域外）"
+  }
+ ],
+ "density_map_total": 28,
+ "summary": {
+  "domain_in": 8,
+  "match": 7
+ },
+ "verdict": "PARTIAL"
+}

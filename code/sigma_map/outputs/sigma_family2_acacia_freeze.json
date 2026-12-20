@@ -1,0 +1,46 @@
+{
+  "test_no": 237,
+  "genus": "Acacia",
+  "family": "FABACEAE (legume chain 16th genus candidate — intra-family depth; tree/shrub counterpart to herbaceous Vicia test229)",
+  "lineage": "族2检237 真盲评第237属 Acacia 金合欢属——FABACEAE legume 链科内纵深第16属候选（legume 目录行继续）+木本属对照（检229 Vicia 草本属对照候选——豆科生活型谱系扩展）+判定力强样本 18/18 满格上树12",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 18,
+    "legume_explicit": "18/18 = 100% 满格（纪录级）",
+    "intree": 12,
+    "pool": 12,
+    "pool_shape_pre": {"linear": 7, "oblong": 3, "none": 2},
+    "pool_habit_pre": "提取 0/12（预检窗口——金合欢属乔木/灌木属级描述候选）",
+    "leaf_len_pre": 3,
+    "height_pre": 8,
+    "pool_note": "shape 2 态候选（linear 主导 dom=0.58 剧目带内候选）；logH 可判候选（预检 8）；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（金合欢属荚果——legume 链科内纵深第16属候选）",
+    "habit": "判定实测待定（预检窗口 0/12——木本属级描述候选）",
+    "leaf_shape": "剧目或宪章化候选（预检 2 态 linear 主导 dom=0.58——判定按实测）",
+    "logL": "悬置预期（叶长预检 3<8）",
+    "logH": "可判候选（株高预检 8——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "2-3 态带内或宪章化（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：判定按实测（预检 2 态 linear 主导 dom=0.58 剧目带内候选）。",
+    "logL": "叶长预检 3<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 8 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选（预检 3<8——检230/233 正则过严教训风险在案）",
+    "legume 18/18 满格纪录级——legume 链科内纵深第16属候选确认",
+    "木本属对照候选（检229 Vicia 草本属对照——豆科生活型谱系扩展乔木/灌木 vs 草本）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

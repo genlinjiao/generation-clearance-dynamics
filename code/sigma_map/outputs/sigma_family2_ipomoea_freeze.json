@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检29 真盲评第廿九属 Ipomoea 牵牛属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：29 种块、capsule 显式 28/29（97%，1 缺省如实不判定——检17 先例）、vine 描述（旋花科缠绕草质藤本 autapomorphy——vine 单态候选）、height 1/29（logH 悬置预登记——藤本不写高度检24 同款）、上树 13/29（45%——抽样 13 全取 n 小于惯例 30 如实）。**旋花科首属**；vine 单态候选（检13 Dioscorea 藤本单态宪章化先例——旋花科缠绕草本同构）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（旋花科蒴果共衍征；28 显式种判定池——检19/检21/检23/检25 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：vine（旋花科缠绕草质藤本 autapomorphy——检13 Dioscorea 藤本单态宪章化先例同构）",
+      "calibrated": "单态：vine（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（牵牛叶形多样——心形/卵形/全缘/分裂）",
+      "calibrated": "低多样性：牵牛心形叶（cordate）描述可能集中——预测 1-2 态（分歧点预登记——检19/检21/检23/检25 模式五度复用）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "悬置预期（height 1/29——藤本不写高度检24 同款，n<8 预登记）",
+      "calibrated": "悬置预期（与 generic 一致）"
+    }
+  }
+}

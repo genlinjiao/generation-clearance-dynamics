@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_blumea",
+  "genus": "Blumea",
+  "family": "ASTERACEAE (第十属, achene 科内对照链)",
+  "date": "2026-10-17",
+  "note": "检85 真盲评——achene 宪章科内第十属链（…Leontopodium/Taraxacum/Blumea）",
+  "precheck": {
+    "blocks": 30,
+    "achene_explicit": "24/30 (80%)",
+    "herb_shrub": 21,
+    "tall": "m tall 11 + cm tall 12 混合",
+    "shape_script_est": 24,
+    "habit_est": "annual/perennial 12+subshrub-shrub 9"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征科内第十属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "混合 herb/subshrub 多态候选（艾纳香属草本亚灌木混合，热带亚热带）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径制度化）"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（m tall 主+cm tall fallback 预登记）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "GBOTB 交不足 10 时连续性状如实悬置（预登记）",
+    "Blumea 异名列表极长（检8 synonym head 600 先例），异名区占块首可能挤压描述",
+    "亚灌木归层：subshrub 需独立于 herb 提取（生活型三层）"
+  ]
+}

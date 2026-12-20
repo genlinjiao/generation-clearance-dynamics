@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_dichocarpum",
+  "genus": "Dichocarpum",
+  "family": "RANUNCULACEAE follicle 链新属——follicle 目录行毛茛科第二属（检190 Trollius/检192 Aquilegia 后毛茛科 follicle 链第二属）+判定力强样本（11 块 follicle 91%+上树池 7）",
+  "date": "2026-12-01",
+  "note": "检194 真盲评——叉 Household 苣苔属/二 Household 苣苔属。第七档深化扫描选型（11 块 follicle 91%+上树池 7）。**follicle 单态候选**（毛茛科扁果草族蓇葖果共衍征——属级 follicle 直接显式，检190 Trollius/检192 Aquilegia 后毛茛科 follicle 链第二属）。预检：11 真块（trifoliolatum/dalzielii/carinatum/auriculatum/sutchuenense/franchetii 等）、follicle 显式 10/11=91%、**上树池 7（Mk 照判先例链——检185/186 7 池先例同款）**。派生五条纪律（aquilegia 派生——同科同 PDF Ranunculaceae.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "7（Mk 照判先例链——检185/186 7 池先例同款）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②follicle 显式 91% ③上树池 7 ✓ ④shape 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 follicle（毛茛科蓇葖果共衍征——检190 Trollius/检192 Aquilegia 后毛茛科 follicle 链第二属，follicle 目录行毛茛科双属复现候选）",
+      "calibrated": "单态 follicle",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 7<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "follicle 链毛茛科双属复现候选（检190/192/194 毛茛科 follicle 链纵深）",
+    "follicle 显式 91%（宪章可判性强）",
+    "上树池 7 n<8——Mk 照判（检185/186 先例）、连续拟合悬置"
+  ]
+}

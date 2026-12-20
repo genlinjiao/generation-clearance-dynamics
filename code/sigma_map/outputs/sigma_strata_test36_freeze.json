@@ -1,0 +1,42 @@
+{
+  "probe": "族1检36：串联桶座位距离谱——四重叠加第三桶（真谱系串联）的物理验证",
+  "date": "2026-12-06",
+  "parent": "σ 图第二轮族1策展纵深；检13 四重叠加第三桶（真谱系串联）标签的物理验证；检14 座位甄别方法的距离谱推广",
+  "discipline": "冻结先于计算；判据预登记；分布形态如实入账（双峰/弥散/单峰均同等记录）",
+  "background": {
+    "串联桶定义现状": "tandem 桶的判定=非多倍体物种的高拷贝（同家族同物种拷贝数≥2）——但'近座位串联'与'远距重复/分段重复'未做物理距离验证（检14/15 只做了个案甄别：水稻 Os01 对相距 26Mb 判为分段重复）",
+    "风险": "若串联桶混入大量远距重复，第三桶标签需再分层"
+  },
+  "data": {
+    "source": "cache_homology/homology_AT*.json（40 家族基因），target.id 解析染色体+序号",
+    "species_panels": {
+      "oryza_sativa": "Os(\\d{2})g(\\d{7})",
+      "oryza_glaberrima": "ORGLA(\\d{2})G(\\d{7})",
+      "oryza_meridionalis": "OMERI(\\d{2})G(\\d{5})",
+      "oryza_nivara": "ONIVA(\\d{2})G(\\d{5})",
+      "oryza_glumipatula": "OGLUM(\\d{2})G(\\d{5})",
+      "oryza_brachyantha": "OB(\\d{2})G(\\d{5})",
+      "oryza_barthii": "OBART(\\d{2})G(\\d{5})",
+      "oryza_rufipogon": "ORUFI(\\d{2})G(\\d{5})",
+      "oryza_punctata": "OPUNC(\\d{2})G(\\d{5})"
+    },
+    "note": "longistaminata（scaffold ID）与 indica（BGIOSGA scaffold ID）不可解析染色体——如实跳过；Oryzeae 系列为 tandem 桶主力（检33：Oryzeae 贡献禾本科带 42%），面板覆盖主力"
+  },
+  "method": "每物种每家族：拷贝按染色体分组→组内两两序号差→相对距离=|序号差|/(该物种该家族该染色体最大序号)→累积全部对的相对距离分布",
+  "predictions_pre_registered": {
+    "H_near_peak": "同染色体拷贝对的相对距离分布呈近距峰（中位 < 0.2）——真串联的物理特征（近座位共定位）",
+    "H_dispersed_risk": "若中位 > 0.5 且近距（<0.2）占比 < 30%——串联桶混入大量远距/分段重复，第三桶标签需再分层（如实入账）"
+  },
+  "criteria_pre_registered": {
+    "tandem_confirmed": "中位相对距离 < 0.2 且近距（<0.2）对占比 >= 50%",
+    "mixed": "中位 0.2-0.5 或近距占比 30-50%——桶内分层报告",
+    "dispersed": "中位 > 0.5 或近距占比 < 30%——串联桶标签失准，第三桶再分层"
+  },
+  "controls": {
+    "per_species": "每物种独立报告（物种基因组大小/注释密度差异不影响物种内相对分布）",
+    "per_family": "家族维度同款分布（检测家族间一致性）",
+    "approximation_note": "序号差为物理距离的近似单调代理（Ensembl gene model 编号与物理位置近似单调但不严格）——判据用相对分布形态非绝对距离，近似误差不影响峰形判定"
+  },
+  "falsifier": "分布弥散（dispersed 判据触发）→ 四重叠加第三桶（真谱系串联）标签失准，需以座位距离再分层——修正与通过同等入账",
+  "deliverables": ["sigma_strata_test36_output.json", "纲领§八台账+1", "四重叠加第三桶物理验证结论"]
+}

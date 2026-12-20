@@ -1,0 +1,47 @@
+{
+  "test_no": 233,
+  "genus": "Lasianthus",
+  "family": "RUBIACEAE (pyrene chain 1st genus of family — pyrene directory-row 1st genus candidate; 3rd fruit-chain of family after berry test43/230 + capsule Ophiorrhiza queued)",
+  "lineage": "族2检233 真盲评第233属 Lasianthus 香港楠属——RUBIACEAE pyrene 链首属（pyrene 目录行首属候选——茜草科三链属间分化候选 berry/capsule/pyrene）+判定力最强样本 32/33 显式上树14",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 33,
+    "pyrene_explicit": "32/33 = 97%",
+    "drupe_mentions": 2,
+    "intree": 14,
+    "pool": 14,
+    "pool_shape_pre": {"oblong": 8, "elliptic": 2, "ovate": 2, "lanceolate": 2},
+    "pool_habit_pre": "提取 0/14（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 30,
+    "pool_note": "shape 4 态 oblong 主导 dom=0.57 多态剧目候选；预登记按判定池实测口径（检229-231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "pyrene 单态宪章（香港楠属核果粒——pyrene 目录行首属候选）",
+    "habit": "判定实测待定（预检窗口 0/14）",
+    "leaf_shape": "剧目 ≥3 态候选（预检 4 态 oblong 主导 dom=0.57——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "可判候选（株高预检 30——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "pyrene 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "3-6 态带内（dom≤0.7 剧目带内候选）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 pyrene 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229-231 纪律）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内 dom≤0.7 双分支判定（检65/209 口径）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 30 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记兑现候选",
+    "pyrene 32/33 显式（97%）——pyrene 目录行首属候选+茜草科三链属间分化候选（berry 检43/230+capsule Ophiorrhiza 留档+pyrene 本检）",
+    "shape/habit/logH 预登记按判定池实测（检229-231 纪律）",
+    "判定池 shape 预检 4 态 oblong 8 dom=0.57——多态剧目候选"
+  ]
+}

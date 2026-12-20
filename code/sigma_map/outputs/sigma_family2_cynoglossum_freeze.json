@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_cynoglossum",
+  "genus": "Cynoglossum",
+  "family": "BORAGINACEAE 第二属——nutlet 链科内对照链第二属（检122 Lappula nutlet 宪章后紫草科科内对照）",
+  "date": "2026-12-01",
+  "note": "检174 真盲评——琉璃草属。第五档扫描选型（12 块 nutlet 100% 满格+科内对照样本价值）。**nutlet 单态候选**（紫草科琉璃草属小坚果共衍征——检122 Lappula nutlet 宪章 100% 显式后 nutlet 链科内对照链第二属，nutlet 目录行第 4 科体系〔唇形/桦木/紫草/莎草〕内紫草科双属复现）。预检：12 真块（divaricatum/macrocalycinum/triste/viridiflorum/gansuense/wallichii/amabile/furcatum/alpestre/formosanum/lanceolatum/schlagintweitii）、nutlet 显式 12/12=100% 满格、habit 11/12 可判、shape 5/12（叶形词显式率低判定池视提取）、**上树池 3（divaricatum/amabile/lanceolatum——n=3 判定下限之下弱档 Mk 照判检173 Olea 先例）**。派生五条纪律（cuscuta 派生——Boraginaceae.published.pdf 换装+NUTLET_KW 恢复+nutlet 字面量）。",
+  "precheck": {
+    "blocks": "12 真块",
+    "on_tree_pool": "3（n=3 判定下限之下弱档 Mk 照判——检173 Olea 先例）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②nutlet 显式 100% 满格 ③上树池 3 ✓ ④habit 11/12 可判（草本生活型提取候选）⑤shape 5/12 弱（判定池视提取）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（紫草科小坚果共衍征——检122 Lappula nutlet 宪章后科内对照链第二属，nutlet 目录行第 4 科体系内紫草科双属复现）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（habit 11/12 可判——perennial/biennial/annual 草本生活型提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（shape 5/12 显式率低——判定池视提取 n<8 悬置预期）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "nutlet 链科内对照链第二属（检122 Lappula 后紫草科科内对照——nutlet 目录行第 4 科体系内双属复现）",
+    "上树池 3 n=3 判定下限之下弱档——Mk 照判（检173 Olea 3 池先例）、连续拟合悬置",
+    "shape 显式率 5/12 低——判定池视提取（悬置预期兑现检查）"
+  ]
+}

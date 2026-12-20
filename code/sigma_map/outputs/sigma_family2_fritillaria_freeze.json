@@ -1,0 +1,45 @@
+{
+  "test_no": 228,
+  "genus": "Fritillaria",
+  "family": "LILIACEAE (capsule chain 1st genus of family — new-family first-genus for capsule directory; monocot 2nd genus candidate after Alpinia)",
+  "lineage": "族2检228 真盲评第228属 Fritillaria 贝母属——LILIACEAE capsule 链新科首属（capsule 目录行百合科新科+单子叶第二属候选检59 Alpinia 后跨类群验证）+判定力强样本 24/24 满格上树22",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 24,
+    "capsule_explicit": "24/24 = 100% 满格（纪录级）",
+    "intree": 22,
+    "pool": 22,
+    "pool_shape": {"linear": 13, "lanceolate": 3, "oblong": 3, "ovate": 1, "elliptic": 1, "none": 1},
+    "pool_habit": "提取 0/22——属级草本 autapomorphy 不在种级重复（检38/56/59/60 先例）——预期双集跳过",
+    "pool_height_n": 1,
+    "pool_note": "可判性状 fruit_type+leaf_shape 两项；logL n=1<8/logH n=1<8 双悬置预期；habit 属级草本宪章化候选但提取 0 如实"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（贝母属蒴果——LILIACEAE 新科首属）",
+    "habit": "跳过预期（属级草本 autapomorphy——单子叶鳞茎草本属级描述惯例）",
+    "leaf_shape": "剧目 ≥3 态（判定池 6 态——linear 主导 dom≈0.62 多态）",
+    "logL": "悬置预期（判定池 n=1<8）",
+    "logH": "悬置预期（判定池 n=1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "跳过预期（同上）",
+    "leaf_shape": "3-6 态带内（放宽口径检65 后）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "提取 0/22 属级 autapomorphy 双集跳过（检38/56/59/60 先例链）。",
+    "leaf_shape": "Mk1 离散：generic ≥3 态剧目+calibrated 3-6 带内双分支判定（检65 口径）。",
+    "logL": "判定池 n=1<8 悬置预登记。",
+    "logH": "判定池 n=1<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=1/logH n=1 双悬置预登记兑现",
+    "habit 提取 0/22 属级草本 autapomorphy——单子叶鳞茎草本属级描述惯例（检38/56/59/60 先例链第五例确认候选）",
+    "leaf_shape 6 态判定池 linear 主导 dom≈0.62——generic 剧目+calibrated 带内双命中候选",
+    "capsule 24/24 满格纪录级——LILIACEAE capsule 链新科首属+单子叶第二属候选（检59 Alpinia 后）"
+  ]
+}

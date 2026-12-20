@@ -1,0 +1,274 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检11 词典扩到 36 行（E 类/茎顶/时序批次）",
+ "entries": [
+  {
+   "id": "R31",
+   "entry": "AGL12（E 类 MADS 余量）",
+   "at_id": "AT1G71692",
+   "display": "AGL12",
+   "param": "花器官身份逻辑（MADS 四元体余量）",
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 105,
+   "copy_range": [
+    1,
+    10
+   ],
+   "single_frac": 0.51,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "eragrostis_tef",
+      7
+     ],
+     [
+      "echinochloa_crusgalli",
+      10
+     ]
+    ],
+    "median_bp_rel_rank": 0.62,
+    "recent_polyploid": [],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R32",
+   "entry": "TCP1（CIN 类花对称调控）",
+   "at_id": "AT1G67260",
+   "display": "TCP1",
+   "param": "叶/花对称图式（TCP 域调控）",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域调控）",
+   "mode": "narrow_spectrum",
+   "n_species": 104,
+   "copy_range": [
+    1,
+    23
+   ],
+   "single_frac": 0.3,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "arabidopsis_thaliana",
+      23
+     ]
+    ],
+    "median_bp_rel_rank": 0.0,
+    "recent_polyploid": [],
+    "ok": true,
+    "conclusion": "WGD 随动成立（bp 位次臂）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R33",
+   "entry": "TCP24（CIN 类细胞增殖）",
+   "at_id": "AT1G30210",
+   "display": "TCP24",
+   "param": "叶形态发生（TCP 域增殖调控）",
+   "law_stratum": 3,
+   "carrier_lit": "3（cis 表达域调控）",
+   "mode": "narrow_spectrum",
+   "n_species": 108,
+   "copy_range": [
+    1,
+    6
+   ],
+   "single_frac": 0.41,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "lupinus_angustifolius",
+      5
+     ],
+     [
+      "musa_acuminata",
+      5
+     ],
+     [
+      "olea_europaea",
+      6
+     ],
+     [
+      "oryza_rufipogon",
+      5
+     ]
+    ],
+    "median_bp_rel_rank": 0.45,
+    "recent_polyploid": [],
+    "ok": true,
+    "conclusion": "WGD 随动成立（bp 位次臂）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R34",
+   "entry": "ARF5/ETT（生长素响应因子）",
+   "at_id": "AT2G33860",
+   "display": "ETT",
+   "param": "生长素响应梯度（B3 域 DNA 结合）",
+   "law_stratum": 2,
+   "carrier_lit": "2（B3 域编码特异性+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 109,
+   "copy_range": [
+    1,
+    15
+   ],
+   "single_frac": 0.29,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "triticum_spelta",
+      13
+     ],
+     [
+      "triticum_aestivum",
+      13
+     ],
+     [
+      "echinochloa_crusgalli",
+      15
+     ],
+     [
+      "avena_sativa_sang",
+      12
+     ]
+    ],
+    "median_bp_rel_rank": 0.98,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": true,
+    "conclusion": "WGD 随动成立（定年表臂：['triticum_spelta', 'triticum_aestivum'] ≤35Mya 新近多倍体系）"
+   },
+   "stratum_ok": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R35",
+   "entry": "IAA12/AXR3（生长素信号抑制子）",
+   "at_id": "AT1G04250",
+   "display": "AXR3",
+   "param": "生长素信号抑制（Aux/IAA 域降解开关）",
+   "law_stratum": 3,
+   "carrier_lit": "3（降解速率由调控层定）",
+   "mode": "narrow_spectrum",
+   "n_species": 72,
+   "copy_range": [
+    1,
+    18
+   ],
+   "single_frac": 0.28,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "saccharum_spontaneum",
+      13
+     ],
+     [
+      "digitaria_exilis",
+      14
+     ],
+     [
+      "triticum_spelta",
+      18
+     ],
+     [
+      "eragrostis_tef",
+      14
+     ],
+     [
+      "triticum_aestivum",
+      18
+     ],
+     [
+      "echinochloa_crusgalli",
+      18
+     ],
+     [
+      "avena_sativa_sang",
+      14
+     ]
+    ],
+    "median_bp_rel_rank": 0.82,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  },
+  {
+   "id": "R36",
+   "entry": "AP1（A 类花器官身份）",
+   "at_id": "AT1G69120",
+   "display": "AP1",
+   "param": "萼片/花瓣身份（MADS 域）",
+   "law_stratum": 2,
+   "carrier_lit": "2（MADS 域编码+WGD 保留）",
+   "mode": "wgd_passenger",
+   "n_species": 107,
+   "copy_range": [
+    1,
+    9
+   ],
+   "single_frac": 0.28,
+   "tiered_evidence": {
+    "queue": [
+     [
+      "musa_acuminata",
+      9
+     ],
+     [
+      "triticum_spelta",
+      9
+     ],
+     [
+      "triticum_aestivum",
+      9
+     ],
+     [
+      "avena_sativa_ot3098",
+      8
+     ],
+     [
+      "echinochloa_crusgalli",
+      9
+     ],
+     [
+      "avena_sativa_sang",
+      8
+     ]
+    ],
+    "median_bp_rel_rank": 0.97,
+    "recent_polyploid": [
+     "triticum_spelta",
+     "triticum_aestivum"
+    ],
+    "ok": false,
+    "conclusion": "高拷贝非高 bp 且非新近多倍体系——层1独立功能迹象"
+   },
+   "stratum_ok": false,
+   "verdict": "不一致"
+  }
+ ],
+ "summary": {
+  "new": 6,
+  "consistent": 3,
+  "bad": 3,
+  "table_total": 36
+ },
+ "verdict": "PARTIAL/FAIL"
+}

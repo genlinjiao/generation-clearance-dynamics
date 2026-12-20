@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检14 真盲评第十五属 Gentiana 龙胆属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6 教训程序）先于预测——已如实记录：248 种块、capsule 显式 214/248（86%）、height 可提 243/248（logH 充足——草本 cm tall 惯例）、leaf 尺寸 243/shape 词 197、生活型词初计 annual 5+perennial 5 系复数形式漏匹配（Perennials 需放宽词边界，实测态数待提取）。第十五属选型理由：大属强宪章+草本生活型谱（检9 Silene 后第二草本属，双判据正域候选）。预测在性状逐种提取前冻结。叶形设双集分歧点（generic ≥3 态 vs calibrated 龙胆叶线性主导低多样性）。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：capsule 单态（龙胆科蒴果共衍征；显式率约 86% 如实记录，未显式种不默认赋值——本属 capsule 显式率足够高，缺省种如实计为不可判）",
+      "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：≥2 态（annual/biennial/perennial 草本生活型谱）",
+      "calibrated": "剧目：2-3 态（perennial 主导+annual 少数——趋同；草本属检9 Silene 先例 4 态 q=12 剧目）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（linear/lanceolate/ovate/elliptic/oblong 词表多样命中）",
+      "calibrated": "低多样性：龙胆属叶对生全缘线性/披针形主导，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值同检5：≥3 态 generic 命中，<3 态 calibrated 命中）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异，预检 243 可判）",
+      "calibrated": "剧目：OU（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高 3-60cm 谱宽——垫状龙胆到大草本）",
+      "calibrated": "剧目：OU（趋同；预检 height 243 充足）"
+    }
+  }
+}

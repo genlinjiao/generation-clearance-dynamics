@@ -1,0 +1,31 @@
+{
+  "test": "sigma_family2_aristolochia",
+  "genus": "Aristolochia",
+  "family": "ARISTOLOCHIACEAE (首属, 第46科)",
+  "date": "2026-10-17",
+  "note": "检68 真盲评——蒴果宪章候选+vine 单态宪章化候选",
+  "precheck": {
+    "blocks": 45,
+    "capsule_explicit": "38/45 (84%)",
+    "vine_habit": "39/45 显式（生活型可判反例——vine 单态候选）",
+    "tall": 0,
+    "shape": 42
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（蒴果马兜铃科共衍征）",
+      "calibrated": "单态 capsule"
+    },
+    "habit": {
+      "generic": "单态 vine 宪章化候选（词族 vine|climbing|scandent 归并检42 口径）",
+      "calibrated": "单态 vine",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽新口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8", "calibrated": "同"},
+    "logH": {"generic": "双集悬置预登记（tall 0 藤本不写高度——检29/42/59 先例）", "calibrated": "同"}
+  }
+}

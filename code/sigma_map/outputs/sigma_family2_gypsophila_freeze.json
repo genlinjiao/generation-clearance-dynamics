@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_gypsophila",
+  "genus": "Gypsophila",
+  "family": "CARYOPHYLLACEAE 第四属——capsule 链石竹科科内对照链第四属（检9 Silene/检86 Stellaria/检193 Dianthus 后石竹科四属链完成候选：capsule 目录行石竹科四属链）+capsule 100% 满格纪录级续写",
+  "date": "2026-12-01",
+  "note": "检195 真盲评——丝石竹属。第七档深化扫描选型（17 块 capsule 100% 满格+上树池 2）。**capsule 单态候选**（石竹科丝石竹族蒴果共衍征——检9 Silene/检86 Stellaria/检193 Dianthus 后科内对照链第四属，capsule 目录行石竹科四属链完成候选）。预检：17 真块、capsule 显式 17/17=100% 满格（纪录级续写）、**上树池 2（判定下限之下弱档 Mk 照判——检190 Trollius 1 池先例）**。派生五条纪律（dianthus 派生——同科同 PDF Caryophyllaceae.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "17 真块",
+    "on_tree_pool": "2（判定下限之下弱档 Mk 照判——检190 Trollius 1 池先例）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 100% 满格 ③上树池 2 ✓ ④shape 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（石竹科蒴果共衍征——检9 Silene/检86 Stellaria/检193 Dianthus 后石竹科科内对照链第四属，capsule 目录行石竹科四属链完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 2<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链石竹科科内对照链第四属（检9/86/193/195 石竹科四属链完成候选：capsule 目录行石竹科四属链）",
+    "capsule 显式 100% 满格（宪章可判性最强纪录级续写）",
+    "上树池 2 n<8——单性状判定毕业候选（检190 Trollius 1 池先例）、连续拟合悬置"
+  ]
+}

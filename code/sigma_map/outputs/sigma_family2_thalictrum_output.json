@@ -1,0 +1,168 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检27 真盲评第廿七属 Thalictrum 唐松草属",
+ "n_blocks": 76,
+ "n_explicit": 76,
+ "n_sample": 30,
+ "species": [
+  "acutifolium",
+  "alpinum",
+  "aquilegiifolium",
+  "atriplex",
+  "baicalense",
+  "brevisericeum",
+  "chayuense",
+  "chelidonii",
+  "cirrhosum",
+  "cultratum",
+  "delavayi",
+  "diffusiflorum",
+  "elegans",
+  "fargesii",
+  "filamentosum",
+  "finetii",
+  "flavum",
+  "foeniculaceum",
+  "foetidum",
+  "foliolosum",
+  "grandiflorum",
+  "ichangense",
+  "isopyroides",
+  "javanicum",
+  "leuconotum",
+  "minus",
+  "myriophyllum",
+  "omeiense",
+  "petaloideum",
+  "przewalskii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 21,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.8979682464337682,
+    "aic": 2.2040635071324637,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.038522081434017,
+    "aic": -6.0770441628680345,
+    "k": 3,
+    "alpha": 398.1071705534977
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.308566580349211,
+    "aic": -6.6171331606984225,
+    "k": 3,
+    "lam": 0.31
+   },
+   "ou_wins": true,
+   "alpha_hat": 398.1071705534977,
+   "lambda_hat": 0.31,
+   "range_dex": 0.5869962448920865
+  },
+  "logL": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": -3.3917933009101766,
+    "aic": 10.783586601820353,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 1.0829605800372093,
+    "aic": 3.8340788399255814,
+    "k": 3,
+    "alpha": 251.18864315095823
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.0829605800372093,
+    "aic": 3.8340788399255814,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 251.18864315095823,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8724211672254916
+  },
+  "logLmm": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "achene"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "perennial"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['achene']",
+   "generic_pred": "宪章：achene 单态（毛茛科瘦果共衍征；76/76 全显式零缺省——宪章最强纪录四度并列）",
+   "calibrated_pred": "宪章：achene 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 perennial（生活型宪章化——属级 autapomorphy）",
+   "generic_pred": "单态：perennial（属级 autapomorphy 默认赋值——检19 同款；唐松草属全多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated_pred": "单态：perennial（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=251）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=398）",
+   "generic_pred": "剧目：OU/BM（株高谱宽 74 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：achene 单态（毛茛科瘦果共衍征；76/76 全显式零缺省——宪章最强纪录四度并列）",
+   "calibrated": "宪章：achene 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：perennial（属级 autapomorphy 默认赋值——检19 同款；唐松草属全多年生草本，检13/检17/检19 单态宪章化先例链延伸）",
+   "calibrated": "单态：perennial（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（唐松草叶形多样）",
+   "calibrated": "低多样性：唐松草叶二至三回复叶/裂片描述集中——预测 1-2 态（分歧点预登记——检19/检21/检23 模式五度复用）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱宽 74 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

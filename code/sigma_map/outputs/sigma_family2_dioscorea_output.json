@@ -1,0 +1,170 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检13 真盲评第十四属 Dioscorea（藤本属样本外）",
+ "n_blocks": 52,
+ "n_capsule": 52,
+ "n_berry": 0,
+ "n_vine": 52,
+ "twining_desc": {},
+ "n_sample": 30,
+ "species": [
+  "alata",
+  "althaeoides",
+  "aspersa",
+  "banzhuana",
+  "benthamii",
+  "biformifolia",
+  "birmanica",
+  "bulbifera",
+  "cirrhosa",
+  "collettii",
+  "cumingii",
+  "decipiens",
+  "delavayi",
+  "deltoidea",
+  "esculenta",
+  "esquirolii",
+  "exalata",
+  "fordii",
+  "futschauensis",
+  "glabra",
+  "gracillima",
+  "hemsleyi",
+  "hispida",
+  "japonica",
+  "kamoonensis",
+  "martini",
+  "melanophyma",
+  "menglaensis",
+  "nipponica",
+  "nitens"
+ ],
+ "fits": {
+  "logL": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": 5.98230803055929,
+    "aic": -7.96461606111858,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.499695914546923,
+    "aic": -10.999391829093845,
+    "k": 3,
+    "alpha": 6.309573444801936
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.181393051378972,
+    "aic": -10.362786102757944,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 6.309573444801936,
+   "lambda_hat": 0.0,
+   "range_dex": 0.38021124171160614
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "vine"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "orbicular",
+    "ovate",
+    "triangular"
+   ],
+   "counts": {
+    "ovate": 9,
+    "orbicular": 1,
+    "cordate": 7,
+    "oblong": 1,
+    "lanceolate": 1,
+    "triangular": 3,
+    "elliptic": 1
+   },
+   "mk1_q": 12.5267,
+   "mk1_ll": -44.756,
+   "n": 23
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（薯蓣科三翅蒴果共衍征，53/53 显式可判——史上最强宪章可判性）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点；浆果型种如有如实记录为反例候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 vine（生活型宪章化——双判据不触发域确认）",
+   "generic_pred": "单态：vine（全属草质藤本——预检 vine 53/53、woody 0；判定语义=生活型宪章化，双判据不触发域样本外确认）",
+   "calibrated_pred": "单态：vine（与 generic 一致——趋同；两集均预测单态而非剧目）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.5267（7 态 ['cordate', 'elliptic', 'lanceolate', 'oblong', 'orbicular', 'ovate', 'triangular']）",
+   "generic_pred": "剧目：≥3 态（ovate/cordate/sagittate/triangular 词表在薯蓣叶形多样命中，首现词口径）",
+   "calibrated_pred": "剧目：3-5 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=6.31）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异，预检 37 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "n=0 悬置（藤本属无高度描述——冻结预登记）",
+   "generic_pred": "悬置：n<8 跳过（预检 height 0——藤本属无高度描述惯例）",
+   "calibrated_pred": "悬置（与 generic 一致——非分歧点）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "3/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（薯蓣科三翅蒴果共衍征，53/53 显式可判——史上最强宪章可判性）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点；浆果型种如有如实记录为反例候选）"
+  },
+  "habit": {
+   "generic": "单态：vine（全属草质藤本——预检 vine 53/53、woody 0；判定语义=生活型宪章化，双判据不触发域样本外确认）",
+   "calibrated": "单态：vine（与 generic 一致——趋同；两集均预测单态而非剧目）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（ovate/cordate/sagittate/triangular 词表在薯蓣叶形多样命中，首现词口径）",
+   "calibrated": "剧目：3-5 态（趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异，预检 37 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "悬置：n<8 跳过（预检 height 0——藤本属无高度描述惯例）",
+   "calibrated": "悬置（与 generic 一致——非分歧点）"
+  }
+ }
+}

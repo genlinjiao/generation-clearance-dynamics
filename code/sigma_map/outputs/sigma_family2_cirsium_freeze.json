@@ -1,0 +1,46 @@
+{
+  "test_no": 196,
+  "genus": "Cirsium",
+  "family": "ASTERACEAE (achene chain 21st genus, longest chain continuation)",
+  "lineage": "族2检196 真盲评第196属 Cirsium 蓟属——菊科瘦果链第21属（链内最长续写）+achene 100% 满格纪录级续写",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "note_repeat_incident": "本检号在 Hibiscus 误检事故后重选——Hibiscus 为检98 已测属（dddb47faaf4），锦葵科扫描漏 TESTED 过滤致误检，已回滚。教训：扫描必须带 TESTED 过滤。",
+  "precheck": {
+    "blocks_total": 46,
+    "achene_explicit": "46/46 = 100% 满格（纪录级续写）",
+    "habit_precheck": "herb 43/46 单态（菊科草本主态宪章先例检146/148/150/151/158）",
+    "shape_precheck": {"elliptic": 16, "lanceolate": 5, "ovate": 3},
+    "height_judgeable": 20,
+    "leaf_judgeable": 16,
+    "tree_pool": 7,
+    "tree_pool_note": "判定门 8 之下弱档——Mk 照判先例链（检190 Trollius 1 池/检184 Lysionotus 6 池/检195 Gypsophila 2 池）"
+  },
+  "predictions_generic": {
+    "fruit_type": "achene 单态宪章（菊科瘦果共衍征——链内最长第21属）",
+    "habit": "草本单态宪章化（蓟属全草本——菊科草本主态宪章先例链）",
+    "leaf_shape": "3 态或以上剧目（预检 elliptic 16/lanceolate 5/ovate 3——蓟属叶羽状分裂但基段形状词三态）",
+    "logL": "剧目（BM 或 OU）",
+    "logH": "剧目（BM 或 OU）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "achene 主导 ≥80%",
+    "habit": "草本单态宪章化（dom≥0.8 且例外≤4）",
+    "leaf_shape": "3-6 态带内（检65 制度化口径）",
+    "logL": "BM 或 OU 剧目",
+    "logH": "BM 或 OU 剧目"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 achene 词（re.I）纯态宪章；失配证据=其它果型词且无 achene。双集判宪章需 ≥80% 显式池纯态。",
+    "habit": "Mk1 离散：herb/subshrub/shrub/tree 词族提取（块头 600 窗口）；单态宪章化 dom≥0.8 且例外≤4；多态剧目 q≥5。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（含 pinnatifid/pinnatisect/pinnatipartite/pinnate 分裂词——蓟属叶羽状分裂描述主格式）；单态宪章化 dom≥0.8；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "连续性状 BM/OU/λ 三模型 AIC（检15 口径）。",
+    "logH": "同 logL（cm tall 口径）。"
+  },
+  "risks_registered": [
+    "上树池 7 判定门 8 之下弱档——连续拟合可能悬置（如实）",
+    "检45 抽样偏差教训：预检 habit 43/46 草本但显式池∩上树 7 种的分布需核对（预检第五检查）",
+    "蓟属叶描述以羽状分裂（pinnatifid/pinnatisect）为主格式——形状词表已含分裂词，若分裂词占比过半会压形状词态数",
+    "Cirsium 部分种归入 GBOTB 的 cirsium_ 前缀可能含异属种（同词异义风险低——蓟属形态边界清晰）"
+  ]
+}

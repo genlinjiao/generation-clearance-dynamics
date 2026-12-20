@@ -1,0 +1,47 @@
+{
+  "test_no": 215,
+  "genus": "Albizia",
+  "family": "FABACEAE (legume chain 10th genus — intra-family chain continuation)",
+  "lineage": "族2检215 真盲评第215属 Albizia 合欢属——豆科 legume 链第10属（科内对照链第十属）+判定力样本（上树10）+legume 100% 满格+叶形结构性悬置候选（二回羽状复叶小叶极小格式检50/51 先例链）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 16,
+    "legume_explicit": "16/16 = 100% 满格（纪录级）",
+    "habit_precheck": "2 态 tree 14/shrub 2（判定池 tree 8/shrub 2 dom=0.80——宪章化门槛恰好踩线+例外 2≤4——宪章化双命中候选+状态数下界命中——判据边界双命中候选）",
+    "shape_precheck_full": {},
+    "shape_pool_precheck": {},
+    "shape_pool_states": 0,
+    "height_judgeable": 8,
+    "leaf_judgeable": 0,
+    "tree_pool": 10,
+    "pool_note": "判定力样本上树10；判定池 logL n=0<8 悬置、logH n=5<8 悬置——双悬置预期"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第10属）",
+    "habit": "两态或以上剧目（合欢属乔木灌木混合——状态数下界）",
+    "leaf_shape": "悬置预期（二回羽状复叶小叶极小描述格式在词表外——检50/51 结构性悬置先例链）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=5<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "tree 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.80 恰好踩线预期命中）",
+    "leaf_shape": "悬置预期",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径）——dom=0.80 落宪章化分支预期双命中。",
+    "leaf_shape": "判定池 0 可判→悬置（二回羽状复叶小叶极小描述格式结构性悬置检50 Sorbus/检51 Zanthoxylum 先例链）。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=5<8 悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=5 双悬置预登记兑现",
+    "判定池 habit dom=0.80 宪章化门槛踩线——判据边界双命中候选（预检兑现预期）",
+    "leaf_shape 判定池 0 可判——二回羽状复叶小叶极小格式结构性悬置候选（检50/51 先例链第三次命中候选）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

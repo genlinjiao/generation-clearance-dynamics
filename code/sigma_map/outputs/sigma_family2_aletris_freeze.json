@@ -1,0 +1,46 @@
+{
+  "test_no": 232,
+  "genus": "Aletris",
+  "family": "LILIACEAE (capsule chain 2nd genus — intra-family counterpart to Fritillaria test228)",
+  "lineage": "族2检232 真盲评第232属 Aletris 粉条儿菜属——LILIACEAE capsule 链科内对照第2属（检228 Fritillaria 后同科双属对照——capsule 目录行第11科科内纵深第一层确认候选）+判定力样本 15/15 满格上树13",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 15,
+    "capsule_explicit": "15/15 = 100% 满格（纪录级）",
+    "intree": 13,
+    "pool": 13,
+    "pool_shape_pre": {"none": 12, "elliptic": 1},
+    "pool_habit_pre": "提取 0/13（预检窗口）",
+    "leaf_len_pre": 1,
+    "height_pre": 1,
+    "pool_note": "可判性收窄候选（检41/44/48/52/62/71 先例链）——预检 shape/habit/两连续通道均极弱；预登记按判定池实测口径（检229/230/231 纪律）"
+  },
+  "predictions_generic": {
+    "fruit_type": "capsule 单态宪章（粉条儿菜属蒴果——capsule 链科内第2属）",
+    "habit": "判定实测待定（预检窗口 0/13）",
+    "leaf_shape": "悬置候选（预检 1 态 n<8——判定按实测）",
+    "logL": "悬置预期（叶长预检 1<8）",
+    "logH": "悬置预期（株高预检 1<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "capsule 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "悬置候选（同上）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 capsule 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229/230/231 纪律）。",
+    "leaf_shape": "判定窗口实测口径判定（预检 1 态 n<8 悬置候选）。",
+    "logL": "叶长预检 1<8——悬置预登记。",
+    "logH": "株高预检 1<8——悬置预登记。"
+  },
+  "risks_registered": [
+    "判定池 logL/logH 双悬置预登记兑现候选",
+    "capsule 15/15 满格纪录级——LILIACEAE capsule 链科内纵深第2属对照（检228 Fritillaria 24/24 后同科双属满格）",
+    "可判性收窄候选（检41/44/48/52/62/71 先例链）——单性状可判全命中同格候选",
+    "shape/habit 预登记按判定池实测（检229-231 纪律）"
+  ]
+}

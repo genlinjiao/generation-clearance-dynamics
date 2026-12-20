@@ -1,0 +1,197 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检32 真盲评第卅二属 Cerasus 樱属",
+ "n_blocks": 44,
+ "n_explicit": 41,
+ "n_sample": 30,
+ "species": [
+  "avium",
+  "cerasoides",
+  "clarofolia",
+  "conadenia",
+  "conradinae",
+  "crataegifolia",
+  "cyclamina",
+  "dielsiana",
+  "discoidea",
+  "dolichadenia",
+  "fruticosa",
+  "glandulosa",
+  "humilis",
+  "japonica",
+  "mahaleb",
+  "maximowiczii",
+  "mugus",
+  "patentipila",
+  "pleiocerasus",
+  "polytricha",
+  "pseudocerasus",
+  "schneideriana",
+  "serrula",
+  "serrulata",
+  "setulosa",
+  "stipulacea",
+  "subhirtella",
+  "szechuanica",
+  "tianshanica",
+  "tomentosa"
+ ],
+ "fits": {
+  "logH": {
+   "n": 25,
+   "BM": {
+    "model": "BM",
+    "loglik": -11.416001190699728,
+    "aic": 26.832002381399455,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -10.088925999018866,
+    "aic": 26.17785199803773,
+    "k": 3,
+    "alpha": 1.9952623149688808
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -8.588454702939359,
+    "aic": 23.176909405878718,
+    "k": 3,
+    "lam": 0.75
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.9952623149688808,
+   "lambda_hat": 0.75,
+   "range_dex": 1.619788758288394
+  },
+  "logL": {
+   "n": 17,
+   "BM": {
+    "model": "BM",
+    "loglik": 8.754583493768116,
+    "aic": -13.509166987536233,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 12.235453767346772,
+    "aic": -18.470907534693545,
+    "k": 3,
+    "alpha": 15.848931924611142
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 12.235234620363467,
+    "aic": -18.470469240726935,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 15.848931924611142,
+   "lambda_hat": 0.0,
+   "range_dex": 0.4101744650890493
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 14,
+    "shrub": 9
+   },
+   "mk1_q": 11.4629,
+   "mk1_ll": -15.942,
+   "n": 23
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "obovate": 10,
+    "ovate": 11,
+    "elliptic": 4,
+    "oblong": 1,
+    "lanceolate": 1
+   },
+   "mk1_q": 12.1633,
+   "mk1_ll": -43.455,
+   "n": 27
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "宪章：drupe 单态（蔷薇科核果共衍征；41 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated_pred": "宪章：drupe 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=11.4629（2 态 ['shrub', 'tree']）",
+   "generic_pred": "剧目：两态并存（tree/shrub——预检 23/14 实锤；樱属乔木与灌木真实共存）",
+   "calibrated_pred": "剧目：两态并存（与 generic 一致——趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1633（5 态 ['elliptic', 'lanceolate', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（樱属叶形多样——ovate/elliptic/oblong/lanceolate）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=15.8）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "BM（λ=0.75）",
+   "generic_pred": "剧目：OU/BM（株高谱 40 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：drupe 单态（蔷薇科核果共衍征；41 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+   "calibrated": "宪章：drupe 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（tree/shrub——预检 23/14 实锤；樱属乔木与灌木真实共存）",
+   "calibrated": "剧目：两态并存（与 generic 一致——趋同，非分歧点）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（樱属叶形多样——ovate/elliptic/oblong/lanceolate）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 40 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_glochidion",
+  "genus": "Glochidion",
+  "family": "EUPHORBIACEAE 第二属（Phyllanthus 检80 capsule 后——大戟科属间对照首例，capsule 科内对照候选）",
+  "date": "2026-12-01",
+  "note": "检138 真盲评——算盘子属。四候选预检选型（Glochidion capsule 11/11 满格+大戟科属间对照 vs Lactuca 单性状/chrysosplenium 91%/parasenecio 84% 留池）。上树池门控变体标准（检120 首例延续）。派生四条纪律第三例。",
+  "precheck": {
+    "blocks": "28 真块",
+    "on_tree_pool": "11 种",
+    "fifth_check_upgraded": "上树池 11：fruit capsules 11/11=100% 满格 | habit shrubs 1 可判（n<8 悬置预期——大戟科种级生活型缺省）| shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（算盘子属蒴果共衍征——Phyllanthus 检80 后大戟科 capsule 科内第二属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（1 可判 n<8）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137 口径）",
+  "risk_register": [
+    "大戟科属间对照首例——Phyllanthus capsule（检80）vs Glochidion capsule（科内对照确认候选）",
+    "单性状判定毕业第 10 例候选（检48/111/115/116/128/129/132/133/136 先例链）",
+    "11 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

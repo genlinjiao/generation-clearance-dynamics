@@ -1,0 +1,182 @@
+{
+ "date": "2026-10-12",
+ "test": "族4检1 机制类载体签名先验-实测对照",
+ "rows": [
+  {
+   "family": "PIN1（生长素外运-图案形成）",
+   "at_id": "AT1G73590",
+   "og": "OG0010090",
+   "level": "multi_genus",
+   "elevated": [
+    "prunus",
+    "malus",
+    "pyrus"
+   ],
+   "copy_range": [
+    1,
+    2
+   ],
+   "n_species": 12,
+   "mech_class": "图案",
+   "predicted": "multi_genus/two_genus",
+   "match": true
+  },
+  {
+   "family": "TCP1/CYC2（花对称-图案形成）",
+   "at_id": "AT1G67260",
+   "og": "OG0007012",
+   "level": "multi_genus",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "copy_range": [
+    1,
+    5
+   ],
+   "n_species": 11,
+   "mech_class": "图案",
+   "predicted": "multi_genus/two_genus",
+   "match": true
+  },
+  {
+   "family": "SPCH（气孔起始-级联）",
+   "at_id": "AT5G53210",
+   "og": "OG0011426",
+   "level": "two_genus",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "copy_range": [
+    1,
+    2
+   ],
+   "n_species": 12,
+   "mech_class": "级联",
+   "predicted": "no_expansion",
+   "match": false
+  },
+  {
+   "family": "MUTE（气孔分化-级联）",
+   "at_id": "AT3G06120",
+   "og": "OG0014515",
+   "level": "two_genus",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "copy_range": [
+    1,
+    2
+   ],
+   "n_species": 11,
+   "mech_class": "级联",
+   "predicted": "no_expansion",
+   "match": false
+  },
+  {
+   "family": "FAMA（气孔终端-级联）",
+   "at_id": "AT3G24140",
+   "og": "OG0007438",
+   "level": "multi_genus",
+   "elevated": [
+    "prunus",
+    "malus",
+    "pyrus",
+    "rosa"
+   ],
+   "copy_range": [
+    1,
+    4
+   ],
+   "n_species": 11,
+   "mech_class": "级联",
+   "predicted": "no_expansion",
+   "match": false
+  },
+  {
+   "family": "VND7（次生壁-力学/输运）",
+   "at_id": "AT1G71930",
+   "og": "OG0010279",
+   "level": "two_genus",
+   "elevated": [
+    "malus",
+    "pyrus"
+   ],
+   "copy_range": [
+    1,
+    3
+   ],
+   "n_species": 9,
+   "mech_class": "力学/输运",
+   "predicted": "弱先验（只记录）",
+   "match": null
+  },
+  {
+   "family": "AP3（B 类花器官-身份）",
+   "at_id": "AT3G54340",
+   "og": "OG0007237",
+   "level": "two_genus",
+   "elevated": [
+    "prunus",
+    "rosa"
+   ],
+   "copy_range": [
+    1,
+    7
+   ],
+   "n_species": 11,
+   "mech_class": "身份",
+   "predicted": "multi_genus/two_genus",
+   "match": true
+  },
+  {
+   "family": "AG（C 类花器官-身份）",
+   "at_id": "AT4G18960",
+   "og": "OG0000181",
+   "level": "multi_genus",
+   "elevated": [
+    "prunus",
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "copy_range": [
+    2,
+    21
+   ],
+   "n_species": 12,
+   "mech_class": "身份",
+   "predicted": "multi_genus/two_genus",
+   "match": true
+  },
+  {
+   "family": "SUC2（韧皮部装载-输运）",
+   "at_id": "AT1G22710",
+   "og": "OG0004635",
+   "level": "multi_genus",
+   "elevated": [
+    "malus",
+    "pyrus",
+    "rosa",
+    "fragaria"
+   ],
+   "copy_range": [
+    1,
+    6
+   ],
+   "n_species": 12,
+   "mech_class": "输运",
+   "predicted": "弱先验（只记录）",
+   "match": null
+  }
+ ],
+ "n_judge": 7,
+ "n_match": 4,
+ "match_frac": 0.57,
+ "verdict": "PARTIAL",
+ "honest_note": "SUC2 先验为弱先验（如实标注）；12 物种 OG 代理"
+}

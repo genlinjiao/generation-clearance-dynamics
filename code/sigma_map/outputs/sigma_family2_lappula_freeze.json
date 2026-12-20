@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_lappula",
+  "genus": "Lappula",
+  "family": "BORAGINACEAE 首属（第 52 科——新科首属跨科验证）",
+  "date": "2026-12-01",
+  "note": "检122 真盲评——鹤虱属，nutlet 系第 3 科第 3 属（检40 Salvia 唇形科/检72 Carpinus 桦木科后——跨科同词异义第三例：三科小坚果各自共衍征）。三候选预检选型（Lappula nutlet 15/15 满格+新科首属 vs Hydrangea 13 池弱判定/Elsholtzia 13 池）。上树池门控变体标准（检120 首例延续）。",
+  "precheck": {
+    "blocks": "35 真块",
+    "on_tree_pool": "15 种",
+    "fifth_check_upgraded": "上树池 15：fruit nutlets 15/15=100% 满格 | habit 8（herbs——7 缺省草本属级不写检6/38/56/59/60/82 先例链）| shape 5 态（linear 4 主导+4 零星）| leaf_seg 4 | height 1"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（紫草科小坚果共衍征——nutlet 跨科同词异义第三例）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（annual/perennial 草本候选）",
+      "calibrated": "宪章化 herb 主导或草本宪章化（dom≥0.8）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（5 态候选——linear 主导）",
+      "calibrated": "2-4 态带内（5 态则超带宽失配如实——检13/16/25/61/63/120 六例趋势候选）",
+      "divergent": true
+    },
+    "logL": {
+      "generic": "悬置预期（叶段口径 4<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（1<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121 口径）",
+  "risk_register": [
+    "新科首属第 52 科——BORAGINACEAE 跨科验证",
+    "nutlet 跨科同词异义第三例（唇形/桦木/紫草）——果型目录 nutlet 行扩三科",
+    "leaf_shape 5 态超带宽第 7 例候选——linear 主导 27% 低主导份额"
+  ]
+}

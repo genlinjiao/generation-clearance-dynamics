@@ -1,0 +1,81 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检19 非对称保留分化速率量化（perc_id 极差分桶）",
+ "n_pairs": 1845,
+ "n_poly": 854,
+ "n_tandem": 613,
+ "med_spread_poly": 3.6950000000000003,
+ "med_spread_tandem": 4.54,
+ "p_sig_poly": 0.427,
+ "fams_sig": [
+  "AP2/ERF",
+  "ARF",
+  "Aux/IAA",
+  "BP",
+  "FLC",
+  "HD-ZIP III",
+  "KAN",
+  "LFY",
+  "MADS-A",
+  "MADS-B",
+  "MADS-C",
+  "MADS-E",
+  "PIN1",
+  "SPCH",
+  "SVP",
+  "TCP",
+  "TFL1",
+  "VND7",
+  "WUS"
+ ],
+ "p_conserved": 0.676,
+ "judged": {
+  "poly_tandem_gap": {
+   "prediction": "poly 极差中位 > tandem 中位",
+   "observed": {
+    "poly_n": 854,
+    "poly_med": 3.6950000000000003,
+    "tandem_n": 613,
+    "tandem_med": 4.54
+   },
+   "hit": false
+  },
+  "significant_asymmetry": {
+   "prediction": "poly 极差≥5pp 占比≥30%",
+   "observed": "42.7%",
+   "hit": true
+  },
+  "cross_family": {
+   "prediction": "极差≥5pp 在≥3 家族",
+   "observed": [
+    "AP2/ERF",
+    "ARF",
+    "Aux/IAA",
+    "BP",
+    "FLC",
+    "HD-ZIP III",
+    "KAN",
+    "LFY",
+    "MADS-A",
+    "MADS-B",
+    "MADS-C",
+    "MADS-E",
+    "PIN1",
+    "SPCH",
+    "SVP",
+    "TCP",
+    "TFL1",
+    "VND7",
+    "WUS"
+   ],
+   "hit": true
+  },
+  "conserved_copy_prevalence": {
+   "prediction": "poly 中留保守份物种占比≥50%",
+   "observed": "67.6%",
+   "hit": true
+  }
+ },
+ "n_hit": 3,
+ "verdict": "PASS-asymmetry"
+}

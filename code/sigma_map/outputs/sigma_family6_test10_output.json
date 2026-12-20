@@ -1,0 +1,100 @@
+{
+ "date": "2026-10-14",
+ "test": "族6检10 CAM 本体基因入多维 D 面板（检7 失配闭合）",
+ "panel": {
+  "AT1G53310": "PPC1",
+  "AT4G15530": "PPDK",
+  "AT3G01500": "CA1",
+  "AT5G11670": "NADP-ME2"
+ },
+ "rows": {
+  "PPC1": {
+   "at": "AT1G53310",
+   "status": "ok",
+   "n_species": 112,
+   "n_multi": 217,
+   "tandem_frac": 0.116,
+   "dom_ratio": null,
+   "cv_in": 0.271,
+   "pfam_n": 1,
+   "dom_res": 934,
+   "at_len": 967
+  },
+  "CA1": {
+   "at": "AT3G01500",
+   "status": "ok",
+   "n_species": 115,
+   "n_multi": 287,
+   "tandem_frac": 0.278,
+   "dom_ratio": 1.84,
+   "cv_in": 0.247,
+   "pfam_n": 1,
+   "dom_res": 159,
+   "at_len": 347
+  },
+  "PPDK": {
+   "at": "AT4G15530",
+   "status": "ok",
+   "n_species": 118,
+   "n_multi": 227,
+   "tandem_frac": 0.195,
+   "dom_ratio": 1.339,
+   "cv_in": 0.086,
+   "pfam_n": 5,
+   "dom_res": 756,
+   "at_len": 963
+  },
+  "NADP-ME2": {
+   "at": "AT5G11670",
+   "status": "ok",
+   "n_species": 114,
+   "n_multi": 244,
+   "tandem_frac": 0.202,
+   "dom_ratio": 1.134,
+   "cv_in": 0.061,
+   "pfam_n": 2,
+   "dom_res": 433,
+   "at_len": 588
+  }
+ },
+ "n_ok": 4,
+ "n_full": 3,
+ "burden1_median": {
+  "dom_ratio": 1.421,
+  "cv_in": 0.172,
+  "n_grp": 15,
+  "src": "sigma_family6_test9"
+ },
+ "cam_median": {
+  "dom_ratio": 1.339,
+  "cv_in": 0.086
+ },
+ "dense_quadrant": [
+  "PPDK",
+  "NADP-ME2"
+ ],
+ "judged": {
+  "J1_data_entry": {
+   "pred": "≥3/4 家族四维齐备（homology 谱 ≥80 物种 + 多拷贝对 ≥10 + align_seq 比对 + InterPro 域覆盖）",
+   "observed": "3/4 四维齐备",
+   "hit": true
+  },
+  "J2_dense_side": {
+   "pred": "CAM 家族域比值与 CV_in 中位低于检9 burden=1 组中位（密侧分离，与 MADS-E 代理方向一致）",
+   "observed": {
+    "cam_dom_ratio": 1.339,
+    "grp_dom_ratio": 1.421,
+    "cam_cv_in": 0.086,
+    "grp_cv_in": 0.172
+   },
+   "hit": true
+  },
+  "J3_mismatch_closure": {
+   "pred": "CAM 落二维面板密象限（域比值<组中位 且 CV_in<组中位）——检7 失配（标量 D=0.39 判中 vs 文献密）的多维解释在 CAM 本体成立",
+   "observed": "2/3 落密象限",
+   "hit": true
+  }
+ },
+ "verdict": "PASS-cam-panel (3/3)",
+ "n_hit": 3
+}

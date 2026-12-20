@@ -1,0 +1,264 @@
+{
+ "date": "2026-10-11",
+ "test": "族1检1 载体地层归类核对",
+ "preregistered_note": "参数类型归类先于地层观察预登记；n=8 << 证伪门槛15+条目，本检只确认方向性",
+ "anchor_checks": [
+  {
+   "anchor": "phase_a logDs 斜率",
+   "ok": true,
+   "got": -0.3019,
+   "want": -0.302
+  },
+  {
+   "anchor": "phase_a logDs p",
+   "ok": true,
+   "got": 1.285786559167009e-10,
+   "want": "≈1.3e-10"
+  },
+  {
+   "anchor": "phase_a logLg 斜率",
+   "ok": true,
+   "got": 0.2083,
+   "want": 0.208
+  },
+  {
+   "anchor": "phase_b 非编码预算 rho",
+   "ok": true,
+   "got": 0.9648,
+   "want": 0.965
+  },
+  {
+   "anchor": "phase_b 非编码预算 p",
+   "ok": true,
+   "got": 2.5304057544450237e-08,
+   "want": "≈2.5e-08"
+  },
+  {
+   "anchor": "phase_f 拷贝数~bp rho",
+   "ok": true,
+   "got": 0.3078,
+   "want": 0.308
+  },
+  {
+   "anchor": "phase_f n 物种",
+   "ok": true,
+   "got": 112,
+   "want": 112
+  },
+  {
+   "anchor": "phase_i VND7 percid~copies rho",
+   "ok": true,
+   "got": -0.4376,
+   "want": -0.438
+  },
+  {
+   "anchor": "phase_i VND7 copies~logMb rho",
+   "ok": true,
+   "got": 0.3919,
+   "want": 0.392
+  },
+  {
+   "anchor": "phase_j SPCH 单拷贝物种数",
+   "ok": true,
+   "got": 11,
+   "want": 11
+  },
+  {
+   "anchor": "phase_j MUTE 单拷贝物种数",
+   "ok": true,
+   "got": 9,
+   "want": 9
+  },
+  {
+   "anchor": "phase_j VND7 家族变异",
+   "ok": true,
+   "got": 10,
+   "want": 10
+  },
+  {
+   "anchor": "phase_k2 SPCH Prunus 属内 dN/dS ∈[0.2,0.3]",
+   "ok": true,
+   "got": [
+    0.269,
+    0.22,
+    0.287
+   ],
+   "want": "0.22-0.29"
+  },
+  {
+   "anchor": "phase_k2 SPCH Quercus 对 dN/dS ∈[0.4,0.5]",
+   "ok": true,
+   "got": [
+    0.45
+   ],
+   "want": "≈0.45"
+  },
+  {
+   "anchor": "phase_k2 MUTE Prunus 属内 dN/dS ≤0.01(强净化)",
+   "ok": true,
+   "got": [
+    0.001
+   ],
+   "want": "0.001"
+  },
+  {
+   "anchor": "phase_k2 MUTE Quercus 对 dN/dS ∈[0.1,0.2]",
+   "ok": true,
+   "got": [
+    0.137
+   ],
+   "want": "≈0.14"
+  },
+  {
+   "anchor": "约束分层方向 MUTE<<SPCH (Prunus)",
+   "ok": true,
+   "got": {
+    "MUTE_max": 0.001,
+    "SPCH_min": 0.2196
+   },
+   "want": "MUTE 更强约束"
+  },
+  {
+   "anchor": "phase_k2 FAMA OG 通道属内 dN/dS ∈[0.001,0.07]",
+   "ok": true,
+   "got": [
+    0.06,
+    0.064,
+    0.001
+   ],
+   "want": "0.001-0.065"
+  }
+ ],
+ "entries": [
+  {
+   "id": "R1",
+   "entry": "C 值/非编码预算",
+   "parameter": "气孔尺寸与密度（细胞经济标度）",
+   "param_type": "scalar_cell_economy",
+   "prereg_reason": "单变量尺寸量，无空间地址——沉降原理推定最深层",
+   "law_stratum": 0,
+   "kind": "positive",
+   "observed_stratum": 0,
+   "evidence": "PGLS 斜率 -0.302(p=1.3e-10)/+0.208(p=6.4e-21)；θ 移位语义；载体=每基因 bp 预算 ρ=0.965（phase_a/b）",
+   "exclusion": "拷贝数层不承载：copies~性状 扩样后无附加解释力（Phase F/E T2 探索级零）——观察确认",
+   "verdict": "一致",
+   "consistent": true
+  },
+  {
+   "id": "R2",
+   "entry": "WGD/多倍化",
+   "parameter": "基因组大小轴本身",
+   "param_type": "dosage",
+   "prereg_reason": "整组基因剂量翻倍，唯剂量层能承载",
+   "law_stratum": 1,
+   "kind": "positive",
+   "observed_stratum": 1,
+   "evidence": "copies~log bp ρ=+0.308(p=9.6e-4, n=112)；系统发育校正后 PGLS 仍极显著（phase_f T1）",
+   "exclusion": "—（层轴存在性确认）",
+   "verdict": "一致",
+   "consistent": true
+  },
+  {
+   "id": "R3",
+   "entry": "SPCH（气孔系谱起始）",
+   "parameter": "气孔发育态转换开关",
+   "param_type": "developmental_switch",
+   "prereg_reason": "态转换逻辑（未分化→ meristemoid），输出是身份而非连续量",
+   "law_stratum": 1,
+   "kind": "exclusion",
+   "excluded_strata": [
+    1
+   ],
+   "observed": "跨 11 物种严格单拷贝（phase_j）→ 层1排除确认；属内编码约束 0.22-0.29 轻度放松（phase_k2，2层签名）",
+   "evidence": "phase_j/phase_k2",
+   "note": "开关参数的跨种变异承载层未测：密度部分由 R1(0层)承载✅；图式部分候选 3 层——待跨种调控数据",
+   "verdict": "排向一致（正向承载层未测）",
+   "consistent": true
+  },
+  {
+   "id": "R4",
+   "entry": "MUTE（气孔分化主开关）",
+   "parameter": "气孔分化态转换开关",
+   "param_type": "developmental_switch",
+   "prereg_reason": "同 R3，级联中层执行开关",
+   "law_stratum": 1,
+   "kind": "exclusion",
+   "excluded_strata": [
+    1
+   ],
+   "observed": "跨 9 物种严格单拷贝（phase_j）；属内 dN/dS=0.001 最强净化（phase_k2）",
+   "evidence": "phase_j/phase_k2",
+   "note": "辅助签名：零冗余主开关多效性最高→净化最强——与沉降原理一致",
+   "verdict": "排向一致（正向承载层未测）",
+   "consistent": true
+  },
+  {
+   "id": "R5",
+   "entry": "FAMA（气孔终端分化）",
+   "parameter": "气孔终端态转换开关",
+   "param_type": "developmental_switch",
+   "prereg_reason": "同 R3，级联终端开关",
+   "law_stratum": 1,
+   "kind": "exclusion",
+   "excluded_strata": [
+    1
+   ],
+   "observed": "单拷贝（persica 3 余 1，phase_j）；属内 dN/dS 0.001-0.065（OG 通道，phase_k3）",
+   "evidence": "phase_j/phase_k3",
+   "note": "位点级 M2 信号为模型层稳健、生物学低置信（4-6 分类单元+低 dS 假阳性域）——不作为本检证据",
+   "verdict": "排向一致（正向承载层未测）",
+   "consistent": true
+  },
+  {
+   "id": "R6",
+   "entry": "VND7（木质部主开关家族）",
+   "parameter": "木质部输运结构（导管相关）",
+   "param_type": "structural_scalar_with_dosage_divergence",
+   "prereg_reason": "输运结构量+已知家族重复发散——剂量层应活跃",
+   "law_stratum": 1,
+   "kind": "positive",
+   "observed_stratum": 1,
+   "evidence": "家族 1-16 拷贝变异（phase_j）；copies~logMb ρ=+0.392（1层活跃）；perc_id~copies ρ=-0.438（迁移中签名，phase_i）",
+   "exclusion": "—",
+   "verdict": "一致",
+   "consistent": true
+  },
+  {
+   "id": "R7",
+   "entry": "tb1（玉米分蘖抑制）",
+   "parameter": "分枝 architecture（空间/时序图式）",
+   "param_type": "spatial_temporal_pattern",
+   "prereg_reason": "表达的位置与剂量决定株型图式——需要地址信息",
+   "law_stratum": 3,
+   "kind": "positive",
+   "observed_stratum": 3,
+   "evidence": "上游转座子插入改变表达、编码序列保守（Doebley 1997, [17]；文献级）",
+   "exclusion": "编码层(2)未承载：蛋白几乎不变——观察确认",
+   "verdict": "一致",
+   "consistent": true
+  },
+  {
+   "id": "R8",
+   "entry": "Mendel r 基因（皱缩种子）",
+   "parameter": "淀粉合成酶活性（酶动力学）",
+   "param_type": "enzyme_kinetics",
+   "prereg_reason": "酶功能量——律预测住在编码层",
+   "law_stratum": 2,
+   "kind": "positive",
+   "observed_stratum": 2,
+   "evidence": "转座子插入编码区截断酶（Bhattacharya 1990, [13]；文献级）",
+   "exclusion": "—",
+   "verdict": "一致",
+   "consistent": true
+  }
+ ],
+ "summary": {
+  "n_entries": 8,
+  "positive_consistent": 5,
+  "exclusion_consistent": 3,
+  "inconsistent": 0,
+  "anchor_fail": 0
+ },
+ "verdict": "PASS-directional",
+ "conclusion": "八条目零不一致：标量→0层(C值✅且排除1层)、剂量→1层(WGD轴✅、VND7活跃✅)、酶动力学→2层(r基因✅)、图式→3层(tb1✅)；三开关排向一致(层1排除)且约束分层 MUTE<<FAMA<SPCH 与级联多效性同构。正向承载层未测项=三开关的跨种图式变异(候选3层,待调控数据)。族1检1 毕业：首检通过，待扩表。"
+}

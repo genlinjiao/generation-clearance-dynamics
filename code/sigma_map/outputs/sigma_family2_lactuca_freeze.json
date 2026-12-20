@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_lactuca",
+  "genus": "Lactuca",
+  "family": "ASTERACEAE（achene 系第 13 属——菊科 achene 链最长延续：Melanoseris 检125 后）",
+  "date": "2026-12-01",
+  "note": "检141 真盲评——莴苣属。三候选预检选型（Lactuca achene 11/11 满格 vs Parasenecio 10 池/Hoya 6 池不达门放弃）。单性状判定毕业候选第 12 例（检48/111/115/116/128/129/132/133/136/140 先例链）。上树池门控变体标准（检120 首例延续）。派生四条纪律。",
+  "precheck": {
+    "blocks": "12 真块",
+    "on_tree_pool": "11 种",
+    "fifth_check_upgraded": "上树池 11：fruit achene 11/11=100% 满格 | habit herbs 4 可判（n<8 悬置预期——菊科草本属级不写检6 先例链）| shape 1 可判 n<8 悬置 | leaf_seg 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（菊科瘦果共衍征——achene 系第 13 属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（4 可判 n<8）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（1 可判 n<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140 口径）",
+  "risk_register": [
+    "achene 系第 13 属——菊科 achene 链最长延续（12 属后）",
+    "单性状判定毕业第 12 例候选（先例链第 11 例后）",
+    "11 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

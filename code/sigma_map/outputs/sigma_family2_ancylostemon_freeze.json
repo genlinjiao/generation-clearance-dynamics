@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_ancylostemon",
+  "genus": "Ancylostemon",
+  "family": "GESNERIACEAE 第九属——capsule 链科内对照链第九属（检41/147/179/180/181/183/184/187 八属链后苦苣苔科九属链完成候选：capsule 目录行链内最长扩至九属）+判定力强样本（11 块 capsule 73%+上树池 6）",
+  "date": "2026-12-01",
+  "note": "检188 真盲评——弯唇苣苔属。第七档深化扫描选型（11 块 capsule 73%+上树池 6）。**capsule 单态候选**（苦苣苔科弯唇苣苔族蒴果共衍征——检41/147/179/180/181/183/184/187 八属链后科内对照链第九属，capsule 目录行链内最长扩至九属候选）。预检：11 真块（humilis/mairei/ronganensis/convexus/saxatilis/rhombifolius 等）、capsule 显式 8/11=73%、**上树池 6（Mk 照判先例链——检184/187 6 池先例同款）**。派生五条纪律（briggsia 派生——同科同 PDF GESNERIACEAE.published.pdf 零改动+属名换装）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "6（Mk 照判先例链——检184/187 6 池先例同款）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②capsule 显式 73%（判定池视显式）③上树池 6 ✓ ④shape 视提取 ⑤habit 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（苦苣苔科蒴果共衍征——检41/147/179/180/181/183/184/187 八属链后科内对照链第九属，capsule 目录行链内最长扩至九属候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（属级草本 autapomorphy 不在种级重复——检41 同科先例链延续）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 6<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "capsule 链科内对照链第九属（检41-184 八属链后第九属：capsule 目录行链内最长扩至九属）",
+    "上树池 6 n<8——Mk 照判（检160/162-165/167/168/184/187 先例）、连续拟合悬置"
+  ]
+}

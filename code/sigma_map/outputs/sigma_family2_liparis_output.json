@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检120 真盲评第120属 Liparis 沼兰属（ORCHIDACEAE 第 4 属——上树池门控变体首例）",
+ "n_blocks": 63,
+ "n_pool": 29,
+ "n_fruit_pool": 19,
+ "n_sample": 29,
+ "species": [
+  "assamica",
+  "auriculata",
+  "balansae",
+  "bautingensis",
+  "bistriata",
+  "bootanensis",
+  "cathcartii",
+  "cespitosa",
+  "condylobulbon",
+  "cordifolia",
+  "delicatula",
+  "distans",
+  "elliptica",
+  "fissilabris",
+  "formosana",
+  "glossula",
+  "grossa",
+  "krameri",
+  "latifolia",
+  "latilabris",
+  "mannii",
+  "nervosa",
+  "odorata",
+  "pauliana",
+  "resupinata",
+  "sasakii",
+  "sootenzanensis",
+  "stricklandiana",
+  "viridiflora"
+ ],
+ "fits": {
+  "logL": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 19,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "annual",
+    "herb"
+   ],
+   "counts": {
+    "herb": 28,
+    "annual": 1
+   },
+   "mk1_q": 3.8294,
+   "mk1_ll": -20.101,
+   "n": 29
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblanceolate",
+    "oblong",
+    "obovate"
+   ],
+   "counts": {
+    "elliptic": 4,
+    "lanceolate": 1,
+    "oblong": 1,
+    "oblanceolate": 1,
+    "obovate": 1
+   },
+   "mk1_q": 17.3588,
+   "mk1_ll": -12.876,
+   "n": 8
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 ['capsule']（n=19，上树池门控变体）",
+   "generic_pred": "单态 capsule 显式种判定（19 显式种零混型即命中——缺省种如实不计）",
+   "calibrated_pred": "单态 capsule",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['annual', 'herb'] 计 {'herb': 28, 'annual': 1} dom=0.97",
+   "generic_pred": "状态数下界：≥2 态多态即命中（herb 28+annual 1 候选）",
+   "calibrated_pred": "宪章化 herb 主导（dom≥0.8 且例外≤4）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=17.3588（5 态 ['elliptic', 'lanceolate', 'oblanceolate', 'oblong', 'obovate']）",
+   "generic_pred": "≥2 态命中（5 态候选——elliptic 主导）",
+   "calibrated_pred": "2-4 态带内（5 态则超带宽失配如实——检13/16/25 超带宽趋势候选）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "2/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule 显式种判定（19 显式种零混型即命中——缺省种如实不计）",
+   "calibrated": "单态 capsule",
+   "divergent": false
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（herb 28+annual 1 候选）",
+   "calibrated": "宪章化 herb 主导（dom≥0.8 且例外≤4）",
+   "divergent": false
+  },
+  "leaf_shape": {
+   "generic": "≥2 态命中（5 态候选——elliptic 主导）",
+   "calibrated": "2-4 态带内（5 态则超带宽失配如实——检13/16/25 超带宽趋势候选）",
+   "divergent": true
+  },
+  "logL": {
+   "generic": "可判充足（leaf_cm 28——四模型判定可跑）",
+   "calibrated": "同"
+  },
+  "logH": {
+   "generic": "悬置预期（草本无株高惯例）",
+   "calibrated": "同"
+  }
+ }
+}

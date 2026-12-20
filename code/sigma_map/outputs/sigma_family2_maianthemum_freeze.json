@@ -1,0 +1,60 @@
+{
+ "test_no": 254,
+ "genus": "Maianthemum",
+ "family": "LILIACEAE (berry 链科内首属——广义百合科浆果属对蒴果属属间分化结构的浆果侧验证；检252 Paris 已记录该对照结构)",
+ "lineage": "族2检254 真盲评第254属 Maianthemum 舞鹤草属——三候选比选胜出（allium pool61 但 hab/hgt/lf 全低判定维度少；teucrium pool3 过弱排除；maianthemum pool17+四性状可判强样本）+berry 跨科同词对照（检250 Ribes GROSSULARIACEAE berry 同词异义）+检252 广义百合科浆果/蒴果属间分化结构的浆果侧验证+半显式属口径修正 second application（berries 显式 12/19=63%）。冻结先行。",
+ "date": "2026-12-10",
+ "freeze_before_run": true,
+ "precheck": {
+  "blocks_total": 19,
+  "fruit_explicit": "KW 全块显式 12/19=63%（berries 12 全部一致——Berries red at maturity, X mm in diam. 直接显式；零干裂果词混入 berries 单一词形）——半显式属（检252 Paris 600 窗口径修正 second application）",
+  "block_boundary_pollution": "末块 stenolobum 吞并文件尾 231,160 字符——下一属 Heteropolygonatum @3008（本块真实内容仅前 3008 字符）——末块截断修正 third application（检252 首检/检253 second/本检 third）",
+  "default_path": "berry 显式优先+默认混合门（7 块无显式词默认 berry）",
+  "evidence_chain": [
+   "种级 berries 显式 12/19=63%（Berries red at maturity, X mm in diam., 1-5-seeded 直接显式——半显式属主导佐证）",
+   "零干裂果词混入（berries 单一词形 19 块零 capsule/achene 等混入——浆果共衍征干净）",
+   "检索表路径 45a「Perianth segments free」→46a「Inflorescence racemose, axis elongate, stem simple; plants not stoloniferous」→43. Maianthemum（花序检索分支）+第二路径 plants hemicryptophytic→43. Maianthemum",
+   "科内对照：广义百合科浆果属（Maianthemum 本检）vs 蒴果属（Paris 检252/Tulipa 检175/Tricyrtis 检171）——检252 已记录的果实属间分化结构浆果侧首验",
+   "berry 跨科同词异义对照：检250 Ribes（GROSSULARIACEAE 独型科检索表自征）vs 本检 Maianthemum（LILIACEAE）——浆果目录行跨科第二例同词"
+  ],
+  "intree": 19,
+  "pool": 17,
+  "pool_cov": {
+   "habit": 0.00,
+   "height_m": 1.00,
+   "leaf_cm": 0.76,
+   "leaf_shape": 1.00
+  },
+  "pool_habit_states": 0,
+  "pool_shape_states": 3,
+  "pool_note": "判定池 17（显式+默认混合门∩上树）；logH 100% 全可判+logL 76%（双连续可判强样本）；shape 100% 3 态（剧目候选带内）；habit 0%（舞鹤草属级草本自征种级不写——检38/56/59 先例）"
+ },
+ "predictions_generic": {
+  "fruit_type": "berry 单态宪章（舞鹤草属浆果——种级显式 12/19 主导+默认混合；判定池零异态即命中）",
+  "habit": "悬置预期（预检 0%——属级草本自征先例检38/56/59）",
+  "leaf_shape": "剧目候选（预检 3 态——generic ≥3 态门槛边缘；calibrated 3-5 带内下界；判定按实测）",
+  "logL": "可判强样本候选（预检 76% 判定池约 13——具体模型不预登记）",
+  "logH": "可判强样本候选（预检 100% 判定池 17——具体模型不预登记）"
+ },
+ "predictions_calibrated": {
+  "fruit_type": "berry 主导 ≥80%（显式+默认混合池）",
+  "habit": "判定实测待定（预检 0%）",
+  "leaf_shape": "3-5 态剧目带内（预检 3 态下界）",
+  "logL": "可判候选（具体模型按实测）",
+  "logH": "可判候选（具体模型按实测）"
+ },
+ "judgement_rules_frozen": {
+  "fruit_type": "判定池 berry（KW 全块显式优先，无显式 berry 默认）纯态宪章——单态即命中（末块截断后零异态混入）。",
+  "habit": "判定窗口实测口径判定（预检 0% 悬置预期）。",
+  "leaf_shape": "判定窗口实测口径判定——≥3 态剧目候选（3 态为 generic 门槛恰好边缘+calibrated 带内下界双口径如实执行）。",
+  "logL": "判定窗口实测口径判定（预检 76% 可判强样本——具体模型不预登记）。",
+  "logH": "判定窗口实测口径判定（预检 100% 全可判——具体模型不预登记）。"
+ },
+ "risks_registered": [
+  "shape 3 态预检——generic ≥3 态门槛恰好边缘（=3 达标）——判定池实测可能 2 态收窄致 generic 失配（收窄先例检45/46/197）",
+  "logL/logH 双可判强样本——判定力强样本三档读数均可能，具体模型不预登记",
+  "末块截断 third application——管线修正复用性第三验证",
+  "berry 跨科同词对照——浆果目录行跨科第二例同词（检250 Ribes 后）——同词异义目录行口径",
+  "广义百合科浆果/蒴果属间分化——浆果侧首验（检252 蒴果侧已验）——科内两果型属间对照候选（与毛茛科 5+5 同构的百合科版）"
+ ]
+}

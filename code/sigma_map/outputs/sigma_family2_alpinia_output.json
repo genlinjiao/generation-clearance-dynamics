@@ -1,0 +1,156 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Alpinia 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 51,
+ "n_explicit": 38,
+ "n_sample": 23,
+ "species": [
+  "calcarata",
+  "conchigera",
+  "emaculata",
+  "flabellata",
+  "formosana",
+  "galanga",
+  "guinanensis",
+  "hainanensis",
+  "japonica",
+  "jianganfeng",
+  "kwangsiensis",
+  "maclurei",
+  "malaccensis",
+  "nigra",
+  "oblongifolia",
+  "officinarum",
+  "oxyphylla",
+  "polyantha",
+  "pumila",
+  "shimadae",
+  "stachyodes",
+  "uraiensis",
+  "zerumbet"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 16,
+   "BM": {
+    "model": "BM",
+    "loglik": -0.9393385148504301,
+    "aic": 5.87867702970086,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.599858166486497,
+    "aic": 0.8002836670270064,
+    "k": 3,
+    "alpha": 5.011872336272725
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 0.5508880708739046,
+    "aic": 4.898223858252191,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 5.011872336272725,
+   "lambda_hat": 0.0,
+   "range_dex": 0.8573324964312684
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 23,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong"
+   ],
+   "counts": {
+    "linear": 5,
+    "lanceolate": 10,
+    "elliptic": 2,
+    "oblong": 6
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -31.885,
+   "n": 23
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "单态 capsule（蒴果姜科共衍征——Capsule 大写词种级显式）",
+   "calibrated_pred": "单态 capsule（双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 0 可判）",
+   "generic_pred": "跳过（属级草本 autapomorphy 不在种级重复——检38/检56 先例，数据可判性边界）",
+   "calibrated_pred": "跳过（同 generic——双集趋同跳过）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=7.3891（4 态 ['elliptic', 'lanceolate', 'linear', 'oblong']）",
+   "generic_pred": "剧目 ≥3 态（姜科叶片 oval/elliptic/lanceolate/linear 候选态——山姜属叶形中等多样）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "OU（α=5.01）",
+   "generic_pred": "可判预计（n≥8——shape 49 充足）",
+   "calibrated_pred": "同 generic",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 capsule（蒴果姜科共衍征——Capsule 大写词种级显式）",
+   "calibrated": "单态 capsule（双集趋同）"
+  },
+  "habit": {
+   "generic": "跳过（属级草本 autapomorphy 不在种级重复——检38/检56 先例，数据可判性边界）",
+   "calibrated": "跳过（同 generic——双集趋同跳过）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（姜科叶片 oval/elliptic/lanceolate/linear 候选态——山姜属叶形中等多样）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "可判预计（n≥8——shape 49 充足）",
+   "calibrated": "同 generic"
+  },
+  "logH": {
+   "generic": "双集悬置预登记（m tall 1/51——高度格式不符，cm 口径非现役管线范围）",
+   "calibrated": "同 generic"
+  }
+ }
+}

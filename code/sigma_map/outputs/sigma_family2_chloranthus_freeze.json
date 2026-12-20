@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_chloranthus",
+  "genus": "Chloranthus",
+  "family": "CHLORANTHACEAE 首属（第 56 科——新科首属跨科验证）",
+  "date": "2026-12-01",
+  "note": "检153 真盲评——金粟兰属。三性状扫描选型（新科首属第 56 科+habit 达门双性状）。上树池门控变体标准（检120 首例延续）。预检：fruit 属级默认候选（金粟兰科核果共衍征属级 autapomorphy——检8/10/24/42/55/57 先例链）+habit herbs 7/subshrub 1 dom=0.875 宪章化达门+shape 3 可判 n<8 悬置。派生五条纪律。",
+  "precheck": {
+    "blocks": "13 真块",
+    "on_tree_pool": "9 种",
+    "fifth_check_upgraded": "上树池 9：fruit 属级默认（核果 drupe 显式 0——属级 autapomorphy）| habit herbs 7+subshrub 1 dom=0.875 宪章化达门 | shape ovate 3 可判 n<8 悬置"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe 属级默认（金粟兰科核果共衍征——属级 autapomorphy 默认赋值检8/10/24/42/55/57 先例链）",
+      "calibrated": "单态 drupe",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 herb 主导（dom≥0.8 例外≤4——dom 0.875 达门候选）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（3<8）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（待检）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本无株高惯例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152 口径）",
+  "risk_register": [
+    "新科首属第 56 科——CHLORANTHACEAE 跨科验证",
+    "fruit 属级默认链先例（检8/10/24/42/55/57 先例链第 8 例）",
+    "habit dom 0.875 达门宪章化候选"
+  ]
+}

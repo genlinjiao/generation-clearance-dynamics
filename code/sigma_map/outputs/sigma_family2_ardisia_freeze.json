@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_ardisia",
+  "genus": "Ardisia",
+  "family": "MYRSINACEAE 科内第四属——drupe 属性默认先例链第 14 例候选+紫金牛科四属链完成候选（检163 Embelia/检164 Maesa/检165 Myrsine/检166 Ardisia 四属四连候选）+判定力强样本候选",
+  "date": "2026-12-01",
+  "note": "检166 真盲评——紫金牛属。第五档扫描选型（64 块大属档+上树池 26 连续拟合可判候选）。**drupe 属性默认候选**（属级描述确认：'Fruit drupaceous, 1-seeded, punctate...'——种级果型词仅 1/64 显式〔fruit 泛词 63/64 满格〕，检163/164/165 后先例链第 14 例四属四连候选）。预检：64 真块、shape 54/64 可判、habit 33/64、height 15/64、**上树池 26（n≥8 达标——连续拟合可判候选、判定力强样本）**。派生五条纪律（myrsine 派生——同科同 PDF Myrsinaceae.published.pdf 零改动第五次）。",
+  "precheck": {
+    "blocks": "64 真块",
+    "on_tree_pool": "26（n≥8 达标——连续拟合可判候选）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果型词 1/64 显式（属级 drupaceous 默认候选）③上树池 26 ✓ ④shape 54/64+habit 33/64 可判 ✓ ⑤height 15/64（连续拟合 n≥8 预期可判）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "drupe 属性默认（属级 'Fruit drupaceous, 1-seeded' 佐证——先例链第 14 例+紫金牛科四属链完成候选；判定池零混型即命中）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（Ardisia 灌木/小乔木混合属候选；检163/164 shrub 纯态与检165 两态科内对照延续）",
+      "calibrated": "宪章化 shrub 主导候选（dom≥0.8 例外≤4；判定池数据裁决）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（54/64 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 26 n≥8——连续拟合恢复可判；视判定池内叶长提取数）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（height 15/64——判定池 n≥8 预期；连续拟合恢复可判）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "drupe 属性默认先例链第 14 例+紫金牛科四属链完成候选（检163/164/165/166 同科四属 drupe 属性默认链）",
+    "上树池 26 n≥8——连续拟合恢复可判（判定力强样本候选）",
+    "habit 判定语义分歧预登记（shrub 主导 vs tree 份额——判定池数据裁决）"
+  ]
+}

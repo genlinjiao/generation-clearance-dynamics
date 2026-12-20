@@ -1,0 +1,155 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检6 真盲评第七属 Lonicera 忍冬属（双预测集对照）",
+ "n_blocks": 57,
+ "n_sample": 13,
+ "species": [
+  "angustifolia",
+  "chrysantha",
+  "ferruginea",
+  "fragrantissima",
+  "gynochlamydea",
+  "ligustrina",
+  "maackii",
+  "modesta",
+  "praeflorens",
+  "rupicola",
+  "tatarica",
+  "tomentella",
+  "trichosantha"
+ ],
+ "fits": {
+  "logH": {
+   "n": 3,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.116688117728728,
+    "aic": -0.233376235457456,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.7259267272588836,
+    "aic": 0.5481465454822327,
+    "k": 3,
+    "alpha": 3.1622776601683795
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 2.681120999103081,
+    "aic": 0.6377580017938378,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 3.1622776601683795,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6555043105549284
+  }
+ },
+ "mk_fits": {
+  "habit": {
+   "states": [
+    "shrub"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 2,
+    "oblong": 4,
+    "obovate": 1,
+    "lanceolate": 3,
+    "ovate": 1
+   },
+   "mk1_q": 4.9498,
+   "mk1_ll": -17.704,
+   "n": 11
+  },
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['berry']",
+   "generic_pred": "宪章（浆果 berry 单态——忍冬属共衍征）",
+   "calibrated_pred": "宪章（浆果，红/黑/蓝色变异为色彩非果型）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['shrub']（种级不可判——跳过）",
+   "generic_pred": "剧目（直立灌木/攀援藤本两态并存，高转移率）",
+   "calibrated_pred": "结构化剧目（攀援种集中于 Caprifolium 组聚簇——Mk 转移率中等但分布非随机）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 Mk1 q=4.9498（5 态）",
+   "generic_pred": "剧目（卵形/椭圆跨种变异）",
+   "calibrated_pred": "剧目（属内叶形均匀卵形为主，但仍有变异）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "BM 漂移（λ=0.00）",
+   "generic_pred": "剧目（OU/BM 非守恒）",
+   "calibrated_pred": "剧目",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": null,
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/4",
+ "calibrated_score": "2/4",
+ "verdict": "真盲评失配（generic 2/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章（浆果 berry 单态——忍冬属共衍征）",
+   "calibrated": "宪章（浆果，红/黑/蓝色变异为色彩非果型）",
+   "hit_rule": "命中=单态 berry"
+  },
+  "habit": {
+   "generic": "剧目（直立灌木/攀援藤本两态并存，高转移率）",
+   "calibrated": "结构化剧目（攀援种集中于 Caprifolium 组聚簇——Mk 转移率中等但分布非随机）",
+   "hit_rule": "generic 命中=q≥5；calibrated 命中=q≥5 或两态聚簇",
+   "note": "两集在'聚簇与否'上分歧"
+  },
+  "leaf_shape": {
+   "generic": "剧目（卵形/椭圆跨种变异）",
+   "calibrated": "剧目（属内叶形均匀卵形为主，但仍有变异）",
+   "hit_rule": "命中=多态高转移"
+  },
+  "logL": {
+   "generic": "剧目（OU/BM 非守恒）",
+   "calibrated": "剧目",
+   "hit_rule": "命中=λ<0.9 或 OU 胜"
+  },
+  "logH": {
+   "generic": "异质（矮灌木到攀援藤本宽分布）",
+   "calibrated": "守恒风险提示（攀援种与直立种体量分层可能由单次性状转移主导——λ 可能高）",
+   "hit_rule": "generic 命中=λ<0.9 或 BM/OU 宽分布；两集在 λ 高低上分歧"
+  }
+ },
+ "data_limitation": "FOC Lonicera 种级描述不含攀援/直立区分（climbers 仅出现在属级检索表，种级统一描述为 Shrubs）——habit 性状在种级不可判定，本轮跳过（n_eval=4）。这是 FOC 数据可判性的属间差异：攀援习性在忍冬属是组级特征（sect. Caprifolium）而非种级描述字段。",
+ "borderline_note": "leaf_shape q=4.9498 距冻结阈值 5 差 0.05（borderline，严格按冻结判据执行）"
+}

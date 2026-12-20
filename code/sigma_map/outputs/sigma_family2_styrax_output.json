@@ -1,0 +1,182 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检53 真盲评第五十三属 Styrax 山矾属（SYMPLOCACEAE 首属）",
+ "n_blocks": 31,
+ "n_explicit": 31,
+ "n_sample": 16,
+ "species": [
+  "agrestis",
+  "calvescens",
+  "chinensis",
+  "confusus",
+  "dasyanthus",
+  "faberi",
+  "formosanus",
+  "hemsleyanus",
+  "japonicus",
+  "obassis",
+  "odoratissimus",
+  "perkinsiae",
+  "serrulatus",
+  "suberifolius",
+  "tonkinensis",
+  "wilsonii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 15,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.336051174024285,
+    "aic": 16.67210234804857,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -3.5403479282169528,
+    "aic": 13.080695856433906,
+    "k": 3,
+    "alpha": 7.943282347242821
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -4.639739549507549,
+    "aic": 15.279479099015099,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 7.943282347242821,
+   "lambda_hat": 0.0,
+   "range_dex": 1.0791812460476247
+  },
+  "logL": {
+   "n": 9,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.142019127993314,
+    "aic": -0.28403825598662813,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 3.917466869548745,
+    "aic": -1.8349337390974902,
+    "k": 3,
+    "alpha": 125.89254117941688
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 3.917466869548747,
+    "aic": -1.8349337390974938,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 125.89254117941688,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5351132016973492
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "drupe"
+   ],
+   "n": 16,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 13,
+    "shrub": 3
+   },
+   "mk1_q": 12.183,
+   "mk1_ll": -11.09,
+   "n": 16
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "obovate",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 6,
+    "oblong": 3,
+    "obovate": 3,
+    "ovate": 4
+   },
+   "mk1_q": 4.5485,
+   "mk1_ll": -22.181,
+   "n": 16
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['drupe']",
+   "generic_pred": "单态 drupe（属级 autapomorphy 默认赋值——安息香科核果状果共衍征）",
+   "calibrated_pred": "单态 drupe（双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'tree': 13, 'shrub': 3} q=12.183",
+   "generic_pred": "状态数下界：≥2 态多态即命中（检40 口径，检55 校准版判据实现）",
+   "calibrated_pred": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=4.5485（4 态 ['elliptic', 'oblong', 'obovate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态（ovate/obovate/elliptic/oblong 候选态——安息香属叶形中等多样）",
+   "calibrated_pred": "3-5 态带内",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "BM（λ=0.00）",
+   "generic_pred": "可判预计（n≥8——shape 30 充足）",
+   "calibrated_pred": "同 generic",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "OU（α=7.94）",
+   "generic_pred": "可判预计（n≥8——m tall 30 充足）",
+   "calibrated_pred": "同 generic",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "5/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 drupe（属级 autapomorphy 默认赋值——安息香科核果状果共衍征）",
+   "calibrated": "单态 drupe（双集趋同）"
+  },
+  "habit": {
+   "generic": "状态数下界：≥2 态多态即命中（检40 口径，检55 校准版判据实现）",
+   "calibrated": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（ovate/obovate/elliptic/oblong 候选态——安息香属叶形中等多样）",
+   "calibrated": "3-5 态带内"
+  },
+  "logL": {
+   "generic": "可判预计（n≥8——shape 30 充足）",
+   "calibrated": "同 generic"
+  },
+  "logH": {
+   "generic": "可判预计（n≥8——m tall 30 充足）",
+   "calibrated": "同 generic"
+  }
+ }
+}

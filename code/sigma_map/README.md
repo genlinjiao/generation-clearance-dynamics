@@ -25,7 +25,7 @@
 
 ```
 sigma_*.py            检验脚本全量（族1-6；文件名=检号）
-outputs/              检验输出 JSON + 检前冻结预测（证据链）
+outputs/              检验输出 JSON + 检前冻结预测（证据链；2026-12-20 彩排时补齐——此前未随库分发）
 stomata_loop/phase_a_phenotype.py  系统发育比较模块（直接依赖）
 stomata_loop/phase_h_discrete.py   Mk 离散性状拟合（直接依赖）
 stomata_loop/data/gbotb_extended_tpl.rda  GBOTB 扩展树（74,529 tips）
@@ -41,7 +41,7 @@ python3 sigma_family2_lambda_panorama.py
 python3 sigma_family2_betula.py
 ```
 
-依赖：Python 3.9+；numpy；scipy 可选；rdata（读 GBOTB 树）。
+依赖：Python 3.9+；numpy；scipy 可选；rdata 或 openpyxl（读 GBOTB 树/性状表；
 
 ## 数据边界（如实记录）
 

@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_limonium",
+  "genus": "Limonium",
+  "family": "PLUMBAGINACEAE 首属（第 54 科候选）——果实段缺失型天然不可判候选首例（萼片遮蔽型）+叶形判定候选",
+  "date": "2026-12-01",
+  "note": "检176 真盲评——补血草属。第六档扫描选型（22 块+白花丹科候选新科）。**果实段缺失型天然不可判候选首例**（capsule 0/22+fruit 泛词 0/22 双零——白花丹科 Limonium 果实=包藏于宿存萼内的蒴果，种级描述完全省略果实段〔萼片描述为主〕，果实形态学被萼片遮蔽的生物学缺失——不同于检78/169 叶退化型，是果实整段描述缺失的更极端天然不可判；科级蒴果共衍征+属级默认均无种级数据支撑，如实天然不可判）。预检：22 真块、capsule 0/22+fruit 泛词 0/22 双零、shape 21/22 可判（spatulate 词表需扩展）、**上树池 3（sinense/tenellum/aureum——n=3 弱档 Mk 照判检173/174 先例）**。派生五条纪律（tulipa 派生——Plumbaginaceae.published.pdf 换装+spatulate 词表扩展）。",
+  "precheck": {
+    "blocks": "22 真块",
+    "on_tree_pool": "3（n=3 弱档 Mk 照判——检173/174 先例）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果实段缺失型天然不可判候选（capsule+泛词双零）③上树池 3 ✓ ④shape 21/22 可判（spatulate 词表扩展）⑤habit 属级 autapomorphy 悬置预期"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "天然不可判候选首例（果实段缺失型：capsule 0/22+fruit 泛词 0/22 双零——萼片遮蔽型生物学缺失，检78/169 叶退化型之后第三类天然不可判；科级蒴果共衍征+属级默认均无种级数据支撑如实悬置）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（白花丹科草本/半灌木属级 autapomorphy 悬置预期——判定池视提取）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（21/22 可判——spatulate 词表扩展后；limonium 叶形 spatulate/obovate/oblong 谱）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（n<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "果实段缺失型天然不可判候选首例（萼片遮蔽型——检78 叶退化/检169 叶退化后第三类天然不可判：果实整段缺失）",
+    "白花丹科首属跨科验证（第 54 科候选）",
+    "spatulate 词表扩展（limonium 叶形谱）",
+    "上树池 3 n=3 弱档——Mk 照判（检173/174 先例）、连续拟合悬置"
+  ]
+}

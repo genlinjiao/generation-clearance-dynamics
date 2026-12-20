@@ -1,0 +1,25 @@
+{
+ "date": "2026-10-12",
+ "test": "族5检4 SPCH/MUTE 109 条新基线重算",
+ "genes": {
+  "SPCH": {
+   "n_real": 55,
+   "rho": -0.406,
+   "p": 0.00209578,
+   "n_recent": 21,
+   "med_recent": 3.0,
+   "n_ancient": 16,
+   "med_ancient": 2.0
+  },
+  "MUTE": {
+   "n_real": 45,
+   "rho": -0.486,
+   "p": 0.00072019,
+   "n_recent": 18,
+   "med_recent": 2.0,
+   "n_ancient": 13,
+   "med_ancient": 1.0
+  }
+ },
+ "verdict": "PASS-recomputed-109"
+}

@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_oberonia",
+  "genus": "Oberonia",
+  "family": "ORCHIDACEAE 第三属（Bulbophyllum 检107/Dendrobium 检112 后——兰科属间判定力谱系第 3 例）",
+  "date": "2026-12-01",
+  "note": "检119 真盲评——兰科属间对照第 3 例。鸢尾兰属附生/岩生草本，无引言区干扰（33 匹配全真块）。预检五检查：显式池∩上树 28 种四性状可判充足（capsule 16/habit 26/shape 15/leaf_cm 27）——判定力超兰科弱档预期（检111 Veronica 超预期先例候选）。habit 词族归并：epiphytic/epiphyte→epiphyte（检42 词族教训）、lithophytic→lithophyte 独立态（检107 epiphytic 扩展延伸）。",
+  "precheck": {
+    "blocks": 33,
+    "fruit_explicit": "capsule 19/33=58% 显式（兰科种级显式中档——检107 4%/检112 属级默认对比）",
+    "on_tree": "28/33=85% 高覆盖",
+    "fifth_check": "显式池∩上树 28：capsule 16 | habit 26（epiphytic 23+epiphyte 1+lithophytic 2）| shape 15（linear 12 主导+3 零星）| leaf_cm 27"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule 显式池判定（只判显式种不默认赋值——检19/21 策略）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（epiphyte/lithophyte 2 态候选）",
+      "calibrated": "宪章化 epiphyte 主导（dom≥0.8 且例外≤4——附生属级主态）",
+      "divergent": false
+    },
+    "leaf_shape": {
+      "generic": "≥2 态命中（兰科窄谱 2-4 态候选）",
+      "calibrated": "2-4 态带内命中"
+    },
+    "logL": {
+      "generic": "可判充足（leaf_cm 27——四模型判定可跑）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（附生草本无株高惯例——检29/42 先例）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118 口径）",
+  "risk_register": [
+    "兰科属间判定力谱系：Bulbophyllum 最弱/Dendrobium 修正后 3/3/Oberonia 待判——第 3 例坐标",
+    "habit 全块搜索后高可判（26/28）超兰科弱档预期——窗口现象 vs 判定窗口差异候选（检111 先例）",
+    "epiphyte 词族归并首例（epiphytic/epiphyte 同族）——lithophyte 岩生独立态（非藤本词族同款）",
+    "leaf_shape 4 态 linear 主导 80%——兰科窄谱 vs 检112 Dendrobium 4 态对照"
+  ]
+}

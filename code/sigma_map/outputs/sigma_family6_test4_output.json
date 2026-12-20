@@ -1,0 +1,51 @@
+{
+ "date": "2026-10-11",
+ "test": "族6检4 rule v2 第二轮样本外（3 新章）",
+ "chapters": [
+  {
+   "chapter": "叶缘失稳（最快模式选择）",
+   "model": "U(k)=k²·exp(−k/12)",
+   "burden": 1,
+   "literature_bin": "密",
+   "lit_note": "CUC2/EPFL2/SPB 边缘图式机器 ≥3 家族（预登记）",
+   "D": 0.1833,
+   "optimum": {
+    "k*": 24.1
+   },
+   "v2_predicted": "中",
+   "match": false
+  },
+  {
+   "chapter": "树高极限（泵水经济学）",
+   "model": "U(h)=1−exp(−h/40)−6e-5·h²",
+   "burden": 0,
+   "literature_bin": "疏",
+   "lit_note": "树高经连续生长标度实现，无专属家族（预登记）",
+   "D": 0.2,
+   "optimum": {
+    "h*": 54.2
+   },
+   "v2_predicted": "疏",
+   "match": true
+  },
+  {
+   "chapter": "根系向重力性（锚固-探索）",
+   "model": "U(θ)=0.6cos²θ+0.4sin²θ",
+   "burden": 1,
+   "literature_bin": "中",
+   "lit_note": "平衡石/PIN 重定向机器；设定点跨土壤可变（预登记）",
+   "D": 0.2533,
+   "optimum": {
+    "theta*": 0.0
+   },
+   "v2_predicted": "中",
+   "match": true
+  }
+ ],
+ "summary": {
+  "match": 2,
+  "total": 3
+ },
+ "verdict": "PARTIAL",
+ "conclusion": "未全命中——失配项驱动精化（如实记录）"
+}

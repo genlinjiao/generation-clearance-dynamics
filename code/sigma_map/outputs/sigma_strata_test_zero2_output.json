@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-07",
+ "test": "零模型重设计：物种→band 标签置换（评审 r3 critical #5 处置）",
+ "note": "旧零模型保持 band 容量使 top4 集合固定（内部矛盾）。新零模型置换物种的 band 标签（保持每 band 物种数），重导出每 (gene,species) tandem 对的 band 归属——top4 集合随置换变化，统计量（top4 share）由此获得真正的零分布",
+ "observed_top4_share": 0.8986,
+ "perm_median": 0.8311,
+ "perm_p95": 0.8814,
+ "perm_max": 0.9429,
+ "empirical_p": 0.01325,
+ "verdict": "concentration marginally exceeds the zero model"
+}

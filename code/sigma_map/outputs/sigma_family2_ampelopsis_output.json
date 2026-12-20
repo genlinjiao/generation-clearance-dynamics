@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检245 真盲评第245属 Ampelopsis 蛇葡萄属（VITACEAE berry 链科内纵深第4属——葡萄科浆果链四属对照候选检236/243/244 三属确认后）",
+ "n_blocks": 17,
+ "n_explicit": 15,
+ "n_sample": 7,
+ "species": [
+  "aconitifolia",
+  "acutidentata",
+  "bodinieri",
+  "delavayana",
+  "glandulosa",
+  "humulifolia",
+  "japonica"
+ ],
+ "fits": {
+  "logH": {
+   "n": 0,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 7,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate",
+    "lanceolate",
+    "ovate"
+   ],
+   "counts": {
+    "lanceolate": 1,
+    "ovate": 1,
+    "cordate": 1
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -3.296,
+   "n": 3
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 berry（宪章）",
+   "generic_pred": "berry 单态宪章（蛇葡萄属浆果——berry 链科内纵深第4属）",
+   "calibrated_pred": "berry 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "判定实测待定（预检窗口 0/7）",
+   "calibrated_pred": "判定实测待定",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=20.0855（3 态 ['cordate', 'lanceolate', 'ovate']）",
+   "generic_pred": "剧目 ≥3 态候选（预检 2 态均匀 dom=0.5——判定按实测）",
+   "calibrated_pred": "3-6 态带内（dom≤0.7 剧目带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（蛇葡萄属浆果——berry 链科内纵深第4属）",
+   "calibrated": "berry 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "判定实测待定（预检窗口 0/7）",
+   "calibrated": "判定实测待定"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态候选（预检 2 态均匀 dom=0.5——判定按实测）",
+   "calibrated": "3-6 态带内（dom≤0.7 剧目带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 1<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（株高预检 1<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

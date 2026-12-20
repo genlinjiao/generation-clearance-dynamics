@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检32 真盲评第卅二属 Cerasus 樱属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：44 种块、drupe 显式 41/44（93%）、Trees 23/Shrubs 14 两态并存、height 40、leaf 42、上树 36/44（82% 覆盖佳）。**ROSACEAE 第 8 属——核果为科内第 6 果型**（瘦果/梨果/聚合瘦果/蔷薇果/瞢荚果/核果）。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：drupe 单态（蔷薇科核果共衍征；41 显式种判定池——检19/检21/检23/检25/检30 只用显式种策略，零例外预期）",
+      "calibrated": "宪章：drupe 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（tree/shrub——预检 23/14 实锤；樱属乔木与灌木真实共存）",
+      "calibrated": "剧目：两态并存（与 generic 一致——趋同，非分歧点）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（樱属叶形多样——ovate/elliptic/oblong/lanceolate）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 40 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

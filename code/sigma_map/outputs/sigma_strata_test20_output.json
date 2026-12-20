@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检20 非对称保留纵深（亚功能化/退化判别）",
+ "n_pairs": 365,
+ "p_subfunctionalization": 0.838,
+ "p_degradation": 0.06,
+ "p_middle": 0.101,
+ "p_conserved_intact": 0.775,
+ "judged": {
+  "subfunctionalization_majority": {
+   "prediction": "覆盖相近型（亚功能化候选）占比≥50%",
+   "observed": "83.8% (306/365)",
+   "hit": true
+  },
+  "degradation_minority": {
+   "prediction": "截短/退化型<20%",
+   "observed": "6.0% (22/365)",
+   "hit": true
+  },
+  "conserved_copy_integrity": {
+   "prediction": "保守份覆盖≥70% 占比≥80%",
+   "observed": "77.5%",
+   "hit": false
+  }
+ },
+ "n_hit": 2,
+ "verdict": "PASS-subvsneo",
+ "note": "覆盖代理 nominal：target 插入会虚高，但大段缺失依然表现为覆盖骤降"
+}

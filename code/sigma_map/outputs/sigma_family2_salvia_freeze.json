@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检40 真盲评第四十属 Salvia 鼠尾草属（LAMIACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Salvia",
+    "family": "LAMIACEAE（唇形科首属——新科跨科验证）",
+    "pdf": "Lamiaceae.published.pdf",
+    "n_blocks": 84,
+    "nutlet_explicit": "75/84（89%，9 缺省如实不判定）",
+    "gbottb_salvia_tips": 294,
+    "explicit_pool_on_tree_intersection": 43,
+    "key_format_findings": [
+      "高度口径：Stems X cm（检23 Ranunculus 已知口径）+to X 单值/erect X-Y/(15-)35-80 括号变体——stems NN 27+cm tall 3",
+      "生活型：Plants perennial. 段首惯例——perennial 61/annual 17 多态",
+      "leaf cm 46/shape 84 可判",
+      "检39 预登记教训应用：habit 预登记写状态数下界（≥2 态多态）而非精确集合"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（小坚果唇形科共衍征；只用显式种判定，9 缺省如实）",
+      "calibrated": "单态 nutlet（同 generic，双集趋同）"
+    },
+    "habit": {
+      "generic": "多态剧目 ≥2 态（检39 判据范围教训：状态数下界；预检 perennial 61/annual 17 提示多年生主导多态）",
+      "calibrated": "单态 perennial（唇形科多年生先验——若 annual 17 显式为真则此预测承压）",
+      "divergence_note": "双集分歧点：generic ≥2 态下界 vs calibrated 单态——annual 实际存在则 generic 胜"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（shape 显式 84/84 全可判）",
+      "calibrated": "3-5 态带内（温和多态）"
+    },
+    "logL": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目"
+    },
+    "logH": {
+      "generic": "OU/BM 剧目",
+      "calibrated": "OU 剧目"
+    }
+  },
+  "sampling_plan": "显式池∩上树 43→等距抽样至 30；Stems 口径高度（to X 单值+X-Y 区间+括号变体）；缺省如实不判定",
+  "judgment_criteria": {
+    "fruit_type": "宪章=显式种全部 nutlet；命中=显式池零例外",
+    "habit": "generic 命中=≥2 态（状态数下界）；calibrated 命中=单态 perennial；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL/logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中"
+  }
+}

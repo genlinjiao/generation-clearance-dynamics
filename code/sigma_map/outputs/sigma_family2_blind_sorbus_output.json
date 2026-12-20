@@ -1,0 +1,77 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检4 真盲评第三属（Sorbus 花楸属 vs 检前冻结预测）",
+ "n_sample": 4,
+ "judged": {
+  "fruit_type": {
+   "prediction": "宪章（不变量）",
+   "observed": [
+    "Fruit"
+   ],
+   "hit": true
+  },
+  "habit": {
+   "prediction": "剧目",
+   "observed": "Mk1 q=11.7908（2 态）",
+   "hit": true
+  },
+  "leaf_shape": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  },
+  "logL": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  },
+  "logH": {
+   "prediction": "剧目",
+   "observed": null,
+   "hit": null
+  }
+ },
+ "n_hit": 2,
+ "blind_verdict": "真盲评失配（如实记录并精化）",
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 3,
+    "shrub": 1
+   },
+   "mk1_q": 11.7908,
+   "mk1_ll": -2.773,
+   "n": 4
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "fruit": {
+   "states": [
+    "Fruit"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "alnifolia",
+  "coronata",
+  "dunnii",
+  "koehneana"
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "date": "2026-10-12",
+ "test": "族2检4 属级校准对照实验（Camellia 山茶属）",
+ "n_sample": 30,
+ "judged": {
+  "fruit_type": {
+   "regime": "单态（无变异）",
+   "generic": "宪章（不变量）",
+   "calibrated": "宪章（蒴果不变）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 Mk1 q=15.4312（30 个，shrub 主导 18/30）",
+   "generic": "剧目（乔木/灌木两态并存）",
+   "calibrated": "剧目（乔木/灌木并存）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 Mk1 q=7.3891（27 个，elliptic 主导 23/27）",
+   "generic": "剧目（叶形跨种变异，输运经济学跨属模板）",
+   "calibrated": "守恒（属级均匀——茶叶诊断性状，与通用模板正面分歧）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU 定向回拖（α=10）",
+   "generic": "剧目（叶长连续标度）",
+   "calibrated": "剧目（叶长连续标度）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "conserved（λ=1.00）",
+   "generic": "异质（非守恒；灌木到乔木宽分布）",
+   "calibrated": "异质（非守恒；灌木 1m 到乔木 20m 宽分布）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  }
+ },
+ "summary": {
+  "verdict_leaf_shape": "校准过度修正（通用命中而校准失配）",
+  "generic_hits": "4/5",
+  "calibrated_hits": "3/5"
+ },
+ "fits": {
+  "logH": {
+   "n": 24,
+   "BM": {
+    "model": "BM",
+    "loglik": 6.849792831006493,
+    "aic": -9.699585662012986,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.667122561169805,
+    "aic": -7.33424512233961,
+    "k": 3,
+    "alpha": 1.584893192461114
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.849792831006493,
+    "aic": -7.699585662012986,
+    "k": 3,
+    "lam": 1.0
+   },
+   "ou_wins": false,
+   "alpha_hat": 1.584893192461114,
+   "lambda_hat": 1.0,
+   "range_dex": 0.7569619513137056
+  },
+  "logL": {
+   "n": 21,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.189544283630516,
+    "aic": -0.37908856726103224,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.798488164775275,
+    "aic": -7.59697632955055,
+    "k": 3,
+    "alpha": 10.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 7.997747389716917,
+    "aic": -9.995494779433834,
+    "k": 3,
+    "lam": 0.49
+   },
+   "ou_wins": true,
+   "alpha_hat": 10.0,
+   "lambda_hat": 0.49,
+   "range_dex": 0.6437472132773365
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 12,
+    "shrub": 18
+   },
+   "mk1_q": 15.4312,
+   "mk1_ll": -20.794,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "oblong",
+    "obovate"
+   ],
+   "counts": {
+    "elliptic": 23,
+    "obovate": 1,
+    "oblong": 1,
+    "lanceolate": 2
+   },
+   "mk1_q": 7.3891,
+   "mk1_ll": -37.43,
+   "n": 27
+  },
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "species": [
+  "anlungensis",
+  "azalea",
+  "brevistyla",
+  "caudata",
+  "chrysanthoides",
+  "cordifolia",
+  "costei",
+  "crapnelliana",
+  "crassicolumna",
+  "cuspidata",
+  "edithae",
+  "euphlebia",
+  "euryoides",
+  "fascicularis",
+  "flavida",
+  "fluviatilis",
+  "forrestii",
+  "fraterna",
+  "furfuracea",
+  "gilbertii",
+  "grandibracteata",
+  "granthamiana",
+  "grijsii",
+  "hongkongensis",
+  "huana",
+  "impressinervis",
+  "indochinensis",
+  "japonica",
+  "kissii",
+  "kwangsiensis"
+ ]
+}

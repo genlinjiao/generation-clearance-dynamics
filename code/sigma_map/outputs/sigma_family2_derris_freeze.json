@@ -1,0 +1,47 @@
+{
+  "test_no": 216,
+  "genus": "Derris",
+  "family": "FABACEAE (legume chain 11th genus — intra-family chain continuation)",
+  "lineage": "族2检216 真盲评第216属 Derris 鱼藤属——豆科 legume 链第11属（科内对照链第十一属）+legume 100% 满格+liana 主导宪章化候选（攀援态首次主导——检213 liana 层遗留修复）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 16,
+    "legume_explicit": "16/16 = 100% 满格（纪录级）",
+    "habit_precheck": "3 态 liana 14/tree 1/shrub 1（判定池 liana 5/shrub 1 dom=0.83——liana 主导宪章化候选——攀援态首次主导宪章化检213 liana 层遗留修复后首例）",
+    "shape_precheck_full": {"oblong": 5, "ovate": 5, "elliptic": 3, "obovate": 3},
+    "shape_pool_precheck": {"elliptic": 2, "ovate": 2, "oblong": 1, "obovate": 1},
+    "shape_pool_states": 4,
+    "height_judgeable": 1,
+    "leaf_judgeable": 15,
+    "tree_pool": 6,
+    "pool_note": "判定门之下弱档 Mk 照判先例链；判定池 logL n=0<8 悬置、logH n=0<8 悬置——双悬置预期（鱼藤属藤本无高度惯例）"
+  },
+  "predictions_generic": {
+    "fruit_type": "legume 单态宪章（豆科荚果共衍征——科内第11属）",
+    "habit": "3 态或以上剧目（鱼藤属攀援灌木乔木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 4 态 elliptic/ovate/oblong/obovate 预期）",
+    "logL": "悬置预期（判定池 n=0<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "legume 主导 ≥80%",
+    "habit": "liana 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.83 预期命中）或 2-3 态剧目带内",
+    "leaf_shape": "3-6 态带内（判定池 4 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 legume 词（re.I）纯态宪章。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径）——liana 层为检213 遗留修复首次生效。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=6 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=0<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（鱼藤属藤本无高度惯例）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=0/logH n=0 双悬置预登记兑现（藤本无高度惯例）",
+    "判定池 habit liana 5 主导——liana 主导宪章化首例候选（检213 层遗留修复后首判）",
+    "判定池 leaf_shape 4 态——q 拟合风险预登记（若 q<5 则剧目失配）",
+    "同科同 PDF Fabaceae.pdf 派生零改动——仅属名换装（免替换保护检71 先例）"
+  ]
+}

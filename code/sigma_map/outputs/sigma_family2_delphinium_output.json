@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-10",
+ "test": "族2检251 真盲评第251属 Delphinium 翠雀属（RANUNCULACEAE follicle 链科内纵深第5属——检索表路径 follicle 分支佐证默认；与检249 Adonis achene 链同科果型属间对照；批量预检排序第二）",
+ "n_blocks": 173,
+ "n_explicit": 173,
+ "n_sample": 30,
+ "species": [
+  "albocoeruleum",
+  "anthriscifolium",
+  "batangense",
+  "beesianum",
+  "biternatum",
+  "brunonianum",
+  "bulleyanum",
+  "caeruleum",
+  "ceratophorum",
+  "cheilanthum",
+  "chrysotrichum",
+  "delavayi",
+  "dolichocentroides",
+  "elatum",
+  "forrestii",
+  "glaciale",
+  "grandiflorum",
+  "gyalanum",
+  "kamaonense",
+  "kansuense",
+  "maackianum",
+  "muliense",
+  "naviculare",
+  "omeiense",
+  "orthocentrum",
+  "pachycentrum",
+  "potaninii",
+  "pseudohamatum",
+  "pycnocentrum",
+  "pylzowii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 28,
+   "BM": {
+    "model": "BM",
+    "loglik": -48.183299255238126,
+    "aic": 100.36659851047625,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -2.957855298695989,
+    "aic": 11.915710597391978,
+    "k": 3,
+    "alpha": 1000.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -2.752944889217332,
+    "aic": 11.505889778434664,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 1000.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9355420107730816
+  },
+  "logL": {
+   "n": 1,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "follicle"
+   ],
+   "n": 30,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "herb"
+   ],
+   "n": 2,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "cordate"
+   ],
+   "n": 24,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "判定池单态 follicle（宪章——检索表 follicle 分支路径默认）",
+   "generic_pred": "follicle 单态宪章（翠雀属蓇葖果——检索表 follicle 分支路径佐证默认全池；判定池零混型即命中）",
+   "calibrated_pred": "follicle 主导 ≥80%（默认路径全池）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 ['herb']（主态宪章化——检13/116/196 口径任意主态扩展，dom=2/2）",
+   "generic_pred": "悬置候选（预检 5%——毛茛科属级草本自征种级不写先例检190/198；判定按实测）",
+   "calibrated_pred": "判定实测待定（预检 5%）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "单态 ['cordate']（叶形宪章化——检38 Carex linear 同目同词对照，dom=24/24）",
+   "generic_pred": "单态宪章化候选（预检单态 81%——检38 Carex linear 同目同词对照口径；判定按实测）",
+   "calibrated_pred": "单态宪章化（dom≥0.8 纯态）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "white_noise（α=1e+03）",
+   "generic_pred": "可判强样本候选（预检 88% 判定池约 38——大样本连续拟合；具体模型不预登记，判定按实测）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "follicle 单态宪章（翠雀属蓇葖果——检索表 follicle 分支路径佐证默认全池；判定池零混型即命中）",
+   "calibrated": "follicle 主导 ≥80%（默认路径全池）"
+  },
+  "habit": {
+   "generic": "悬置候选（预检 5%——毛茛科属级草本自征种级不写先例检190/198；判定按实测）",
+   "calibrated": "判定实测待定（预检 5%）"
+  },
+  "leaf_shape": {
+   "generic": "单态宪章化候选（预检单态 81%——检38 Carex linear 同目同词对照口径；判定按实测）",
+   "calibrated": "单态宪章化（dom≥0.8 纯态）"
+  },
+  "logL": {
+   "generic": "悬置预期（叶长预检 2%<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "可判强样本候选（预检 88% 判定池约 38——大样本连续拟合；具体模型不预登记，判定按实测）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

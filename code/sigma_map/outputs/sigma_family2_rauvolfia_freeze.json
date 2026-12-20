@@ -1,0 +1,47 @@
+{
+  "test_no": 225,
+  "genus": "Rauvolfia",
+  "family": "APOCYNACEAE (drupe chain 2nd genus — first genus of family, new family cross-family validation; Wrightia follicle vs Rauvolfia drupe = intra-family fruit-type divergence 4th family)",
+  "lineage": "族2检225 真盲评第225属 Rauvolfia 萝芙木属——夹竹桃科首属新科跨科验证（drupe 链第2属）+同科 drupe/follicle 两果型属间分化第四科确认（检224 Drypetes drupe vs 检204 Incarvillea capsule 已确认 BIGNONIACEAE；Wrightia follicle 留档）",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 7,
+    "drupe_explicit": "7/7 = 100% 满格（纪录级）",
+    "habit_precheck": "2 态 shrub 5/tree 1（判定池 shrub 4/tree 1 dom=0.80——宪章化门槛恰好踩线+例外 1≤4——宪章化双命中候选+状态数下界——判据边界双命中第十例候选）",
+    "shape_precheck_full": {"ovate": 3, "elliptic": 2, "oblong": 1, "obovate": 1},
+    "shape_pool_precheck": {"ovate": 3, "elliptic": 1, "oblong": 1, "obovate": 1},
+    "shape_pool_states": 4,
+    "height_judgeable": 0,
+    "leaf_judgeable": 7,
+    "tree_pool": 6,
+    "pool_note": "判定力强样本上树6（检207/211 同级）；判定池 logL n=6<8 悬置、logH n=0<8 悬置——双悬置预期（萝芙木属无高度惯例）"
+  },
+  "predictions_generic": {
+    "fruit_type": "drupe 单态宪章（萝芙木属核果——drupe 链第 2 属+夹竹桃科首属新科跨科验证）",
+    "habit": "两态或以上剧目（萝芙木属灌木乔木混合——状态数下界）",
+    "leaf_shape": "3 态或以上剧目（判定池 4 态 ovate/elliptic/oblong/obovate 预期）",
+    "logL": "悬置预期（判定池 n=6<8）",
+    "logH": "悬置预期（判定池 n=0<8）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "drupe 主导 ≥80%",
+    "habit": "shrub 主导宪章化（dom≥0.8 且例外≤4——判定池 dom=0.80 恰踩线预期命中）",
+    "leaf_shape": "3-6 态带内（判定池 4 态带内候选）",
+    "logL": "悬置预期",
+    "logH": "悬置预期"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 drupe 词（re.I）纯态宪章（drupe 优先 follicle 次之）。",
+    "habit": "Mk1 离散：多态时 generic 状态数下界+calibrated 宪章化（dom≥0.8 且例外≤4）与剧目带内（dom≤0.7）双分支判定（检209 口径；检216 liana 层延续）。",
+    "leaf_shape": "Mk1 离散：SHAPE_WORDS 首现词算法（小叶段口径）；n=6 弱档照判；剧目 ≥3 态 q≥5；calibrated 带宽 3-6。",
+    "logL": "判定池 n=6<8 悬置预登记。",
+    "logH": "判定池 n=0<8 悬置预登记（萝芙木属无高度惯例）。"
+  },
+  "risks_registered": [
+    "判定池 logL n=6/logH n=0 双悬置预登记兑现（萝芙木属无高度惯例）",
+    "判定池 habit shrub 4 主导 dom=0.80 恰踩线——判据边界双命中第十例候选（预检兑现预期）",
+    "判定池 leaf_shape 4 态——q 拟合风险预登记（若 q<5 则剧目失配）",
+    "新科首属 PDF 换装 APOCYNACEAE.published.pdf（无同 PDF 先例）"
+  ]
+}

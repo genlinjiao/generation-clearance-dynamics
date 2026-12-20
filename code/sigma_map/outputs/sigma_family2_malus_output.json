@@ -1,0 +1,177 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检34 真盲评第卅四属 Malus 苹果属",
+ "n_blocks": 25,
+ "n_explicit": 25,
+ "n_sample": 15,
+ "species": [
+  "baccata",
+  "halliana",
+  "hupehensis",
+  "kansuensis",
+  "mandshurica",
+  "prattii",
+  "prunifolia",
+  "pumila",
+  "rockii",
+  "sieboldii",
+  "sieversii",
+  "sikkimensis",
+  "spectabilis",
+  "toringoides",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 12,
+   "BM": {
+    "model": "BM",
+    "loglik": -5.492679217821727,
+    "aic": 14.985358435643453,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.269330274342282,
+    "aic": -2.5386605486845646,
+    "k": 3,
+    "alpha": 794.3282347242822
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.269330274342282,
+    "aic": -2.5386605486845646,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 794.3282347242822,
+   "lambda_hat": 0.0,
+   "range_dex": 0.574031267727719
+  },
+  "logL": {
+   "n": 11,
+   "BM": {
+    "model": "BM",
+    "loglik": 1.653380160387326,
+    "aic": 0.6932396792253481,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 6.885751513489435,
+    "aic": -7.77150302697887,
+    "k": 3,
+    "alpha": 501.18723362727246
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 6.902669127126256,
+    "aic": -7.805338254252511,
+    "k": 3,
+    "lam": 0.07
+   },
+   "ou_wins": true,
+   "alpha_hat": 501.18723362727246,
+   "lambda_hat": 0.07,
+   "range_dex": 0.3424226808222063
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "pome"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "tree": 11,
+    "shrub": 2
+   },
+   "mk1_q": 2.7926,
+   "mk1_ll": -9.011,
+   "n": 13
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "ovate"
+   ],
+   "counts": {
+    "elliptic": 5,
+    "ovate": 10
+   },
+   "mk1_q": 12.1882,
+   "mk1_ll": -10.397,
+   "n": 15
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['pome']",
+   "generic_pred": "宪章：pome 单态（蔷薇科梨果共衍征；25/25 全显式零缺省——宪章最强纪录六度并列）",
+   "calibrated_pred": "宪章：pome 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "剧目 q=2.7926（2 态 ['shrub', 'tree']）",
+   "generic_pred": "剧目：两态并存（tree/shrub——预检 Trees 15/25 起头 60%，其余可能灌木——苹果属乔木与灌木真实共存候选）",
+   "calibrated_pred": "单态：tree（Malus 属级共衍征全乔木候选——若两态则 calibrated 失配）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.1882（2 态 ['elliptic', 'ovate']）",
+   "generic_pred": "剧目：≥3 态（苹果叶形多样——ovate/elliptic/oblong）",
+   "calibrated_pred": "剧目：3-4 态（趋同，非分歧点）",
+   "generic_hit": false,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=501）",
+   "generic_pred": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=794）",
+   "generic_pred": "剧目：OU/BM（株高谱 23 可判）",
+   "calibrated_pred": "剧目：OU/BM（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "3/5",
+ "calibrated_score": "3/5",
+ "verdict": "真盲评失配（generic 3/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：pome 单态（蔷薇科梨果共衍征；25/25 全显式零缺省——宪章最强纪录六度并列）",
+   "calibrated": "宪章：pome 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "剧目：两态并存（tree/shrub——预检 Trees 15/25 起头 60%，其余可能灌木——苹果属乔木与灌木真实共存候选）",
+   "calibrated": "单态：tree（Malus 属级共衍征全乔木候选——若两态则 calibrated 失配）",
+   "note": "生活型分歧点预登记（generic 两态 vs calibrated 单态——检14 Betula 反向对照）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（苹果叶形多样——ovate/elliptic/oblong）",
+   "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM（叶长属内连续变异）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM（株高谱 23 可判）",
+   "calibrated": "剧目：OU/BM（趋同）"
+  }
+ }
+}

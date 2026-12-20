@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_scutellaria",
+  "genus": "Scutellaria",
+  "family": "LAMIACEAE nutlet 链科内对照候选（检40 Salvia nutlet 宪章后唇形科科内对照链）+特大属（95 块系列第二大）",
+  "date": "2026-12-01",
+  "note": "检182 真盲评——黄芩属。判定力强样本回扫选型（95 块系列第二大属+nutlet 88%）。**nutlet 单态候选**（唇形科黄芩亚科小坚果共衍征——检40 Salvia nutlet 宪章后唇形科科内对照链候选，nutlet 目录行第 4 科体系内唇形科双属复现候选）。预检：95 真块（系列第二大属）、nutlet 显式 84/95=88%、shape 55/95 可判、**上树池 5（amoena/baicalensis/viscidula/rehderiana/barbata——Mk 照判先例链检29/120/121/122/128/129 5 池先例）**。派生五条纪律（holboellia 派生——Lamiaceae.published.pdf 换装+NUTLET_KW+nutlet 字面量）。",
+  "precheck": {
+    "blocks": "95 真块（系列第二大属）",
+    "on_tree_pool": "5（Mk 照判先例链）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②nutlet 显式 88% ③上树池 5 ✓ ④shape 55/95 可判 ✓ ⑤连续性状视提取"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 nutlet（唇形科小坚果共衍征——检40 Salvia nutlet 宪章后唇形科科内对照链候选，nutlet 目录行第 4 科体系内唇形科双属复现候选）",
+      "calibrated": "单态 nutlet",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（55/95 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树池 5<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（草本 n<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "nutlet 链唇形科科内对照候选（检40 Salvia 后唇形科双属复现候选）",
+    "特大属 95 块系列第二大——判定力样本（上树池 5 n<8 Mk 照判）",
+    "上树池 5 n<8——Mk 照判（检29/120/121/122/128/129 先例）、连续拟合悬置"
+  ]
+}

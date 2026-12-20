@@ -1,0 +1,397 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检34 带×基因冷热点结构与基因带宽谱（谱系带编目纵深·三）",
+ "input": "sigma_strata_test33_output.json（纯本地重分析，零新查询）",
+ "n_pairs": 991,
+ "n_genes": 40,
+ "n_bands": 12,
+ "J1_gene_width": {
+  "prediction": "max-min 带宽≥3（基因带宽非均匀）",
+  "widths": {
+   "SEP3": 8,
+   "AP3": 6,
+   "IAA14": 6,
+   "ARF6": 5,
+   "TCP1": 8,
+   "AP1": 6,
+   "TCP15": 4,
+   "AGL12": 5,
+   "ARF5": 7,
+   "SOC1": 7,
+   "BP": 6,
+   "IAA1": 6,
+   "AG": 8,
+   "AP2": 9,
+   "IAA28": 6,
+   "SPCH": 8,
+   "REV": 6,
+   "LFY": 5,
+   "TCP24": 8,
+   "SEP4": 6,
+   "WUS": 6,
+   "SVP": 6,
+   "ATHB8": 3,
+   "TCP17": 5,
+   "SEP1": 7,
+   "PI": 7,
+   "ARF8": 7,
+   "TFL1": 6,
+   "FLC": 2,
+   "IAA12": 4,
+   "KAN2": 5,
+   "TCP3": 5,
+   "VND7": 6,
+   "PIN1": 6,
+   "MUTE": 3,
+   "TCP4": 5,
+   "KAN1": 5,
+   "PHV": 2,
+   "PHB": 2,
+   "AT3G24140": 1
+  },
+  "width_hist": {
+   "1": 1,
+   "2": 3,
+   "3": 2,
+   "4": 2,
+   "5": 8,
+   "6": 13,
+   "7": 5,
+   "8": 5,
+   "9": 1
+  },
+  "observed": {
+   "min": 1,
+   "max": 9
+  },
+  "hit": true
+ },
+ "J2_band_concentration": {
+  "prediction": "≥70% 可判带 top3 份额超均匀期望 10pp",
+  "per_band": {
+   "Poaceae": {
+    "top3_share": 0.164,
+    "uniform_expected": 0.115,
+    "excess": 0.049,
+    "n_active": 26,
+    "total": 347
+   },
+   "Fabaceae": {
+    "top3_share": 0.157,
+    "uniform_expected": 0.091,
+    "excess": 0.066,
+    "n_active": 33,
+    "total": 249
+   },
+   "other": {
+    "top3_share": 0.183,
+    "uniform_expected": 0.081,
+    "excess": 0.102,
+    "n_active": 37,
+    "total": 218
+   },
+   "Solanaceae": {
+    "top3_share": 0.245,
+    "uniform_expected": 0.158,
+    "excess": 0.087,
+    "n_active": 19,
+    "total": 49
+   },
+   "non-eudicot": {
+    "top3_share": 0.2,
+    "uniform_expected": 0.176,
+    "excess": 0.024,
+    "n_active": 17,
+    "total": 30
+   },
+   "Juglandaceae": {
+    "top3_share": 0.107,
+    "uniform_expected": 0.107,
+    "excess": 0.0,
+    "n_active": 28,
+    "total": 28
+   },
+   "Asteraceae": {
+    "top3_share": 0.25,
+    "uniform_expected": 0.176,
+    "excess": 0.074,
+    "n_active": 17,
+    "total": 24
+   },
+   "Salicaceae": {
+    "top3_share": 0.15,
+    "uniform_expected": 0.15,
+    "excess": 0.0,
+    "n_active": 20,
+    "total": 20
+   },
+   "Apiaceae": {
+    "top3_share": 0.188,
+    "uniform_expected": 0.188,
+    "excess": 0.0,
+    "n_active": 16,
+    "total": 16
+   },
+   "Fagales": null,
+   "Brassicaceae": null,
+   "Amborellales": null
+  },
+  "votes": "1/9",
+  "hit": false
+ },
+ "J3_hotcold": {
+  "prediction": "可判组合≥20 且 ≥30% 偏离均匀（ratio≥2 热或≤0.5 冷）",
+  "judgeable": 81,
+  "n_hot": 6,
+  "n_cold": 8,
+  "dev_frac": 0.173,
+  "hot_examples": [
+   "AP3@other (obs=8, exp=4.0)",
+   "AGL12@Poaceae (obs=16, exp=7.4)",
+   "AG@Fabaceae (obs=12, exp=5.8)",
+   "SEP1@Fabaceae (obs=12, exp=5.5)",
+   "FLC@Poaceae (obs=8, exp=3.2)",
+   "IAA12@Poaceae (obs=19, exp=9.5)"
+  ],
+  "cold_examples": [
+   "AGL12@other (obs=2, exp=4.6)",
+   "BP@Fabaceae (obs=2, exp=9.8)",
+   "REV@other (obs=3, exp=6.4)",
+   "SEP4@Fabaceae (obs=1, exp=4.0)",
+   "SVP@Fabaceae (obs=2, exp=7.5)",
+   "SEP1@other (obs=2, exp=4.8)",
+   "ARF8@Poaceae (obs=4, exp=9.5)",
+   "VND7@Fabaceae (obs=1, exp=6.5)"
+  ],
+  "hit": false
+ },
+ "descriptive": {
+  "specialists_ge40": {
+   "count": 30,
+   "genes": [
+    "AG",
+    "AGL12",
+    "AP1",
+    "AP3",
+    "ARF5",
+    "ARF6",
+    "ARF8",
+    "AT3G24140",
+    "BP",
+    "FLC",
+    "IAA1",
+    "IAA12"
+   ]
+  },
+  "generalists_le25": {
+   "count": 1,
+   "genes": [
+    "LFY"
+   ]
+  },
+  "conc_index": {
+   "SEP3": {
+    "top_band": "Poaceae",
+    "top_share": 0.47,
+    "width": 8
+   },
+   "AP3": {
+    "top_band": "other",
+    "top_share": 0.44,
+    "width": 6
+   },
+   "IAA14": {
+    "top_band": "Fabaceae",
+    "top_share": 0.48,
+    "width": 6
+   },
+   "ARF6": {
+    "top_band": "Poaceae",
+    "top_share": 0.46,
+    "width": 5
+   },
+   "TCP1": {
+    "top_band": "Poaceae",
+    "top_share": 0.35,
+    "width": 8
+   },
+   "AP1": {
+    "top_band": "Poaceae",
+    "top_share": 0.43,
+    "width": 6
+   },
+   "TCP15": {
+    "top_band": "non-eudicot",
+    "top_share": 0.4,
+    "width": 4
+   },
+   "AGL12": {
+    "top_band": "Poaceae",
+    "top_share": 0.76,
+    "width": 5
+   },
+   "ARF5": {
+    "top_band": "Poaceae",
+    "top_share": 0.42,
+    "width": 7
+   },
+   "SOC1": {
+    "top_band": "other",
+    "top_share": 0.44,
+    "width": 7
+   },
+   "BP": {
+    "top_band": "Poaceae",
+    "top_share": 0.49,
+    "width": 6
+   },
+   "IAA1": {
+    "top_band": "Fabaceae",
+    "top_share": 0.48,
+    "width": 6
+   },
+   "AG": {
+    "top_band": "Fabaceae",
+    "top_share": 0.52,
+    "width": 8
+   },
+   "AP2": {
+    "top_band": "Poaceae",
+    "top_share": 0.36,
+    "width": 9
+   },
+   "IAA28": {
+    "top_band": "Poaceae",
+    "top_share": 0.44,
+    "width": 6
+   },
+   "SPCH": {
+    "top_band": "Poaceae",
+    "top_share": 0.33,
+    "width": 8
+   },
+   "REV": {
+    "top_band": "Poaceae",
+    "top_share": 0.59,
+    "width": 6
+   },
+   "LFY": {
+    "top_band": "Apiaceae",
+    "top_share": 0.2,
+    "width": 5
+   },
+   "TCP24": {
+    "top_band": "Poaceae",
+    "top_share": 0.26,
+    "width": 8
+   },
+   "SEP4": {
+    "top_band": "Poaceae",
+    "top_share": 0.44,
+    "width": 6
+   },
+   "WUS": {
+    "top_band": "other",
+    "top_share": 0.45,
+    "width": 6
+   },
+   "SVP": {
+    "top_band": "Poaceae",
+    "top_share": 0.63,
+    "width": 6
+   },
+   "ATHB8": {
+    "top_band": "Asteraceae",
+    "top_share": 0.33,
+    "width": 3
+   },
+   "TCP17": {
+    "top_band": "Fabaceae",
+    "top_share": 0.4,
+    "width": 5
+   },
+   "SEP1": {
+    "top_band": "Fabaceae",
+    "top_share": 0.55,
+    "width": 7
+   },
+   "PI": {
+    "top_band": "Poaceae",
+    "top_share": 0.35,
+    "width": 7
+   },
+   "ARF8": {
+    "top_band": "Fabaceae",
+    "top_share": 0.44,
+    "width": 7
+   },
+   "TFL1": {
+    "top_band": "Poaceae",
+    "top_share": 0.41,
+    "width": 6
+   },
+   "FLC": {
+    "top_band": "Poaceae",
+    "top_share": 0.89,
+    "width": 2
+   },
+   "IAA12": {
+    "top_band": "Poaceae",
+    "top_share": 0.7,
+    "width": 4
+   },
+   "KAN2": {
+    "top_band": "non-eudicot",
+    "top_share": 0.33,
+    "width": 5
+   },
+   "TCP3": {
+    "top_band": "Fabaceae",
+    "top_share": 0.33,
+    "width": 5
+   },
+   "VND7": {
+    "top_band": "Poaceae",
+    "top_share": 0.65,
+    "width": 6
+   },
+   "PIN1": {
+    "top_band": "Poaceae",
+    "top_share": 0.4,
+    "width": 6
+   },
+   "MUTE": {
+    "top_band": "non-eudicot",
+    "top_share": 0.5,
+    "width": 3
+   },
+   "TCP4": {
+    "top_band": "Fabaceae",
+    "top_share": 0.33,
+    "width": 5
+   },
+   "KAN1": {
+    "top_band": "Poaceae",
+    "top_share": 0.46,
+    "width": 5
+   },
+   "PHV": {
+    "top_band": "Poaceae",
+    "top_share": 0.5,
+    "width": 2
+   },
+   "PHB": {
+    "top_band": "Poaceae",
+    "top_share": 0.5,
+    "width": 2
+   },
+   "AT3G24140": {
+    "top_band": "non-eudicot",
+    "top_share": 1.0,
+    "width": 1
+   }
+  }
+ },
+ "verdict": "PARTIAL 1/3",
+ "n_hit": 1
+}

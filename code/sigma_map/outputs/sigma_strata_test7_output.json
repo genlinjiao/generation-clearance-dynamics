@@ -1,0 +1,381 @@
+{
+ "date": "2026-10-11",
+ "test": "族1检7 扩表 20+（第二轮）",
+ "rows": [
+  {
+   "id": "R17",
+   "at_id": "AT5G16560",
+   "entry": "KAN1（叶背腹极性）",
+   "verify_kw": [
+    "kan1",
+    "kanadi",
+    "kan"
+   ],
+   "id_resolution": "首版记忆 ID AT4G32180 被自证拦截（display=PANK2）→ NCBI 权威 KAN1=AT5G16560",
+   "parameter": "叶背腹极性图式",
+   "param_type": "morphogenetic_pattern",
+   "law_stratum": 3,
+   "excl_mode": "narrow_spectrum",
+   "id_verified": true,
+   "copy_spectrum": {
+    "species_covered": 92,
+    "single_copy_species": 38,
+    "copies_min": 1,
+    "copies_max": 7,
+    "distribution": {
+     "1": 38,
+     "2": 39,
+     "3": 6,
+     "4": 6,
+     "5": 2,
+     "7": 1
+    }
+   },
+   "exclusion_detail": {
+    "hi_thresh": 4,
+    "queue": [
+     {
+      "sp": "brassica_napus",
+      "copies": 7,
+      "bp_rel_rank": 0.33
+     },
+     {
+      "sp": "brassica_juncea",
+      "copies": 5,
+      "bp_rel_rank": 0.3
+     },
+     {
+      "sp": "juglans_regia",
+      "copies": 5,
+      "bp_rel_rank": 0.52
+     },
+     {
+      "sp": "glycine_soja",
+      "copies": 4,
+      "bp_rel_rank": 0.29
+     },
+     {
+      "sp": "glycine_max",
+      "copies": 4,
+      "bp_rel_rank": 0.3
+     },
+     {
+      "sp": "eragrostis_tef",
+      "copies": 4,
+      "bp_rel_rank": 0.51
+     },
+     {
+      "sp": "avena_sativa_ot3098",
+      "copies": 4,
+      "bp_rel_rank": 0.05
+     },
+     {
+      "sp": "echinochloa_crusgalli",
+      "copies": 4,
+      "bp_rel_rank": 0.26
+     },
+     {
+      "sp": "avena_sativa_sang",
+      "copies": 4,
+      "bp_rel_rank": 0.04
+     }
+    ],
+    "median_bp_rel_rank": 0.3,
+    "conclusion": "WGD 随动成立",
+    "mode": "narrow_spectrum_tiered"
+   },
+   "stratum_sources_agree": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R18",
+   "at_id": "AT5G60690",
+   "entry": "REV（HD-ZIP III 维管极性剂量）",
+   "verify_kw": [
+    "rev",
+    "revoluta"
+   ],
+   "id_resolution": "首版记忆 ID AT5G18390 被自证拦截 → symbol 端点解析 AT5G60690=REV 双证",
+   "parameter": "维管/极性剂量（miR165/166 承载）",
+   "param_type": "pattern_dosage_regulatory",
+   "law_stratum": 3,
+   "excl_mode": "narrow_spectrum",
+   "id_verified": true,
+   "copy_spectrum": {
+    "species_covered": 105,
+    "single_copy_species": 44,
+    "copies_min": 1,
+    "copies_max": 6,
+    "distribution": {
+     "1": 44,
+     "2": 41,
+     "3": 10,
+     "4": 4,
+     "5": 3,
+     "6": 3
+    }
+   },
+   "exclusion_detail": {
+    "hi_thresh": 4,
+    "queue": [
+     {
+      "sp": "triticum_aestivum",
+      "copies": 6,
+      "bp_rel_rank": 0.01
+     },
+     {
+      "sp": "avena_sativa_ot3098",
+      "copies": 6,
+      "bp_rel_rank": 0.05
+     },
+     {
+      "sp": "echinochloa_crusgalli",
+      "copies": 6,
+      "bp_rel_rank": 0.26
+     },
+     {
+      "sp": "arachis_hypogaea",
+      "copies": 5,
+      "bp_rel_rank": 0.22
+     },
+     {
+      "sp": "triticum_spelta",
+      "copies": 5,
+      "bp_rel_rank": 0.02
+     },
+     {
+      "sp": "avena_sativa_sang",
+      "copies": 5,
+      "bp_rel_rank": 0.04
+     },
+     {
+      "sp": "fraxinus_excelsior",
+      "copies": 4,
+      "bp_rel_rank": 0.32
+     },
+     {
+      "sp": "triticum_timopheevii",
+      "copies": 4,
+      "bp_rel_rank": 0.08
+     },
+     {
+      "sp": "gossypium_raimondii_gca025698545v1rs",
+      "copies": 4,
+      "bp_rel_rank": 0.38
+     },
+     {
+      "sp": "triticum_dicoccoides",
+      "copies": 4,
+      "bp_rel_rank": 0.07
+     }
+    ],
+    "median_bp_rel_rank": 0.08,
+    "conclusion": "WGD 随动成立",
+    "mode": "narrow_spectrum_tiered"
+   },
+   "stratum_sources_agree": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R19",
+   "at_id": "AT2G22540",
+   "entry": "SVP（开花时间开关）",
+   "verify_kw": [
+    "svp",
+    "short vegetative phase"
+   ],
+   "id_resolution": "AT2G22540=SVP 正确；首版误判未过系 genexp 真值 bug（已修），ID 本身无误",
+   "parameter": "开花时间开关（MADS）",
+   "param_type": "identity_coding",
+   "law_stratum": 2,
+   "excl_mode": "wgd_passenger",
+   "id_verified": true,
+   "copy_spectrum": {
+    "species_covered": 108,
+    "single_copy_species": 47,
+    "copies_min": 1,
+    "copies_max": 9,
+    "distribution": {
+     "1": 47,
+     "2": 21,
+     "3": 25,
+     "4": 4,
+     "5": 2,
+     "6": 4,
+     "7": 1,
+     "8": 1,
+     "9": 3
+    }
+   },
+   "exclusion_detail": {
+    "hi_thresh": 5,
+    "queue": [
+     {
+      "sp": "triticum_spelta",
+      "copies": 9,
+      "bp_rel_rank": 0.02
+     },
+     {
+      "sp": "triticum_aestivum",
+      "copies": 9,
+      "bp_rel_rank": 0.01
+     },
+     {
+      "sp": "echinochloa_crusgalli",
+      "copies": 9,
+      "bp_rel_rank": 0.26
+     },
+     {
+      "sp": "avena_sativa_sang",
+      "copies": 8,
+      "bp_rel_rank": 0.04
+     },
+     {
+      "sp": "olea_europaea",
+      "copies": 7,
+      "bp_rel_rank": 0.28
+     },
+     {
+      "sp": "triticum_timopheevii",
+      "copies": 6,
+      "bp_rel_rank": 0.08
+     },
+     {
+      "sp": "triticum_turgidum",
+      "copies": 6,
+      "bp_rel_rank": 0.06
+     },
+     {
+      "sp": "triticum_dicoccoides",
+      "copies": 6,
+      "bp_rel_rank": 0.07
+     },
+     {
+      "sp": "avena_sativa_ot3098",
+      "copies": 6,
+      "bp_rel_rank": 0.05
+     },
+     {
+      "sp": "digitaria_exilis",
+      "copies": 5,
+      "bp_rel_rank": 0.4
+     },
+     {
+      "sp": "eragrostis_tef",
+      "copies": 5,
+      "bp_rel_rank": 0.51
+     }
+    ],
+    "median_bp_rel_rank": 0.07,
+    "conclusion": "WGD 随动成立",
+    "mode": "wgd_passenger_tiered"
+   },
+   "stratum_sources_agree": true,
+   "verdict": "一致"
+  },
+  {
+   "id": "R20",
+   "at_id": "AT2G45660",
+   "entry": "SOC1（开花整合子）",
+   "verify_kw": [
+    "soc1",
+    "agl20",
+    "suppressor of overexpression of constans"
+   ],
+   "id_resolution": "AT2G45660=SOC1 正确（display 为别名 AGL20——首版 kw 缺别名致误拦，已补）",
+   "parameter": "开花整合开关（MADS）",
+   "param_type": "identity_coding",
+   "law_stratum": 2,
+   "excl_mode": "wgd_passenger",
+   "id_verified": true,
+   "copy_spectrum": {
+    "species_covered": 72,
+    "single_copy_species": 41,
+    "copies_min": 1,
+    "copies_max": 6,
+    "distribution": {
+     "1": 41,
+     "2": 15,
+     "3": 8,
+     "4": 7,
+     "6": 1
+    }
+   },
+   "exclusion_detail": {
+    "hi_thresh": 4,
+    "queue": [
+     {
+      "sp": "brassica_napus",
+      "copies": 6,
+      "bp_rel_rank": 0.33
+     },
+     {
+      "sp": "ficus_carica",
+      "copies": 4,
+      "bp_rel_rank": 0.81
+     },
+     {
+      "sp": "vicia_faba",
+      "copies": 4,
+      "bp_rel_rank": 0.03
+     },
+     {
+      "sp": "glycine_soja",
+      "copies": 4,
+      "bp_rel_rank": 0.29
+     },
+     {
+      "sp": "glycine_max",
+      "copies": 4,
+      "bp_rel_rank": 0.3
+     },
+     {
+      "sp": "juglans_regia",
+      "copies": 4,
+      "bp_rel_rank": 0.52
+     },
+     {
+      "sp": "gossypium_raimondii_gca025698545v1rs",
+      "copies": 4,
+      "bp_rel_rank": 0.38
+     },
+     {
+      "sp": "capsicum_annuum",
+      "copies": 4,
+      "bp_rel_rank": 0.17
+     }
+    ],
+    "median_bp_rel_rank": 0.32,
+    "conclusion": "WGD 随动成立",
+    "mode": "wgd_passenger_tiered"
+   },
+   "stratum_sources_agree": true,
+   "verdict": "一致"
+  }
+ ],
+ "checks": {
+  "R17_id": {
+   "display_name": "KAN",
+   "verified": true
+  },
+  "R18_id": {
+   "display_name": "REV",
+   "verified": true
+  },
+  "R19_id": {
+   "display_name": "SVP",
+   "verified": true
+  },
+  "R20_id": {
+   "display_name": "AGL20",
+   "verified": true
+  }
+ },
+ "summary": {
+  "new_entries": 4,
+  "new_consistent": 4,
+  "cumulative_total": 20,
+  "verdict": "PASS-directional",
+  "honest_note": "20 行达成第二轮规模；文献载体标注投稿前核验"
+ }
+}

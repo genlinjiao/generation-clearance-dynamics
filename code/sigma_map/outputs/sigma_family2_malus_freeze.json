@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检34 真盲评第卅四属 Malus 苹果属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6+检14 程序）先于预测——已如实记录：25 种块、pome/flesh 显式 25/25（100% 宪章最强纪录六度并列检13/检20/检24/检27/检28）、Trees 15/25 起头（60%——可能含灌木种，生活型待验）、height 23/25、leaf 16/25、上树 15/25（60%——抽样 15 全取 n 小于惯例 30 如实）。**ROSACEAE 第 10 属——梨果 pome 与检4 Sorbus/检4 Pyrus 同款——科内梨果第三属对照**。预测在性状逐种提取前冻结。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：pome 单态（蔷薇科梨果共衍征；25/25 全显式零缺省——宪章最强纪录六度并列）",
+      "calibrated": "宪章：pome 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "剧目：两态并存（tree/shrub——预检 Trees 15/25 起头 60%，其余可能灌木——苹果属乔木与灌木真实共存候选）",
+      "calibrated": "单态：tree（Malus 属级共衍征全乔木候选——若两态则 calibrated 失配）",
+      "note": "生活型分歧点预登记（generic 两态 vs calibrated 单态——检14 Betula 反向对照）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（苹果叶形多样——ovate/elliptic/oblong）",
+      "calibrated": "剧目：3-4 态（趋同，非分歧点）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶长属内连续变异）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高谱 23 可判）",
+      "calibrated": "剧目：OU/BM（趋同）"
+    }
+  }
+}

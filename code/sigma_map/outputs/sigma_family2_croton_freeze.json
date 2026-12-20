@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_croton",
+  "genus": "Croton",
+  "family": "EUPHORBIACEAE 第三属（Phyllanthus 检80/Glochidion 检138 后——大戟科三属对照完成候选）",
+  "date": "2026-12-01",
+  "note": "检156 真盲评——巴豆属。三性状扫描余档选型（大戟科属间对照+三属对照完成候选：capsule 系科内三属）。上树池门控变体标准（检120 首例延续）。预检：capsule 8/9=89% 显式（8 显式种达门）+habit shrubs 5 可判 n<8 边缘悬置预期——单性状判定毕业候选。派生五条纪律（同科 Euphorbiaceae PDF 零改动+glochidion 派生链）。",
+  "precheck": {
+    "blocks": "23 真块",
+    "on_tree_pool": "9 种",
+    "fifth_check_upgraded": "上树池 9：fruit capsule 8/9=89% 显式 | habit shrubs 5 可判（n<8 边缘悬置预期——shrub 单态候选）| shape 0 | leaf_seg 待检"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（巴豆属蒴果共衍征——大戟科 capsule 科内第三属：Phyllanthus/Glochidion 后三属对照完成候选）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（单态则失配如实）",
+      "calibrated": "宪章化 shrub 主导（dom≥0.8 例外≤4）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（灌木/乔木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152/153/154/155 口径）",
+  "risk_register": [
+    "大戟科三属对照完成候选——capsule 系科内三属（Phyllanthus/Glochidion/Croton）",
+    "单性状判定毕业第 27 例候选",
+    "9 池 n≥8 下限——Mk 判定达下限如实"
+  ]
+}

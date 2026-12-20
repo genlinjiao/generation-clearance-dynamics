@@ -1,0 +1,45 @@
+{
+  "test": "sigma_family2_ligusticum",
+  "genus": "Ligusticum",
+  "family": "APIACEAE (第三属, 双悬果三属链)",
+  "date": "2026-10-19",
+  "note": "检97 真盲评——伞形科第三属：柴胡/茴芹/藁本 双悬果链；属级默认+Fruit 段佐证",
+  "precheck": {
+    "blocks": 40,
+    "fruit_section": "40/40 (100%)",
+    "explicit_on_tree": "15/40 (38%)",
+    "habit_words": 0,
+    "height": 14,
+    "leaf_cm": 13,
+    "shape": "ovate 7 / oblong 6（2 态）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cremocarp（伞形科双悬果共衍征，科内第三属）",
+      "calibrated": "单态 cremocarp",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "跳过（属级多年生草本 autapomorphy 不在种级重复——显式生活型词 0/40，检59/62/91 口径）",
+      "calibrated": "跳过"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中",
+      "risk": "预检 2 态（ovate 7/oblong 6）——预测可能双失配，如实记录"
+    },
+    "logL": {
+      "generic": "可判预计 n≥8",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判预计 n≥8（Plants ca. A cm / A–B cm 口径——第十五种高度写法）",
+      "calibrated": "同"
+    }
+  },
+  "risk_register": [
+    "生活型词 0——双集跳过而非默认赋值（检59/62/91 口径）",
+    "高度含单值写法 Plants ca. 30 cm——需与区间写法并用（新口径）",
+    "叶形预检仅 2 态——若实测 2 态则双集失配，按预登记执行不回改"
+  ]
+}

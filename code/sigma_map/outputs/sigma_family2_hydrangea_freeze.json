@@ -1,0 +1,41 @@
+{
+  "test": "sigma_family2_hydrangea",
+  "genus": "Hydrangea",
+  "family": "SAXIFRAGACEAE 第三属（Saxifraga 检46 果实两态并存/Parnassia 检116 capsule 单态后——虎耳草科三属对照完成候选）",
+  "date": "2026-12-01",
+  "note": "检124 真盲评——绣球属。capsule 链虎耳草科第三属。判定力弱档预期（上树池 13、habit 6 可判 n<8 悬置、shape/leaf/height 全零——单性状判定毕业候选：检48/111/115/116 先例链第 5 例）。上树池门控变体标准（检120 首例延续）。",
+  "precheck": {
+    "blocks": "31 真块",
+    "on_tree_pool": "13 种",
+    "fifth_check_upgraded": "上树池 13：fruit capsule 13/13=100% 满格 | habit 6（shrubs——7 缺省 n<8 悬置预期）| shape 0 | leaf_seg 0 | height 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（绣球属蒴果共衍征——虎耳草科 capsule 链第三属）",
+      "calibrated": "单态 capsule",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "悬置预期（6<8——shrubs 缺省属级不写检6 先例链）",
+      "calibrated": "同"
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123 口径）",
+  "risk_register": [
+    "虎耳草科三属对照完成候选：Saxifraga 两态并存/Parnassia 单态/Hydrangea 单态——capsule 链科内三属",
+    "单性状判定毕业第 5 例候选（检48/111/115/116 先例链）",
+    "13 池 n≥8 边缘——Mk 判定达下限如实"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-10",
+ "test": "族2检254 真盲评第254属 Maianthemum 舞鹤草属（LILIACEAE berry 链科内首属——广义百合科浆果/蒴果属间分化浆果侧验证；berry 跨科同词对照检250 Ribes；半显式属 second application）",
+ "n_blocks": 19,
+ "n_explicit": 19,
+ "n_sample": 17,
+ "species": [
+  "atropurpureum",
+  "bifolium",
+  "dahuricum",
+  "forrestii",
+  "fusciduliflorum",
+  "fuscum",
+  "henryi",
+  "japonicum",
+  "lichiangense",
+  "nanchuanense",
+  "oleraceum",
+  "purpureum",
+  "stenolobum",
+  "szechuanicum",
+  "tatsienense",
+  "trifolium",
+  "tubiferum"
+ ],
+ "fits": {
+  "logH": {
+   "n": 17,
+   "BM": {
+    "model": "BM",
+    "loglik": -6.788758649022892,
+    "aic": 17.577517298045784,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -2.157716517839349,
+    "aic": 10.315433035678698,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -2.157716517839358,
+    "aic": 10.315433035678716,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.7522155162892439
+  },
+  "logL": {
+   "n": 13,
+   "BM": {
+    "model": "BM",
+    "loglik": 0.3670374967119905,
+    "aic": 3.265925006576019,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 4.486237855944026,
+    "aic": -2.972475711888052,
+    "k": 3,
+    "alpha": 100.0
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 4.486237855944024,
+    "aic": -2.9724757118880483,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 100.0,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6264193371874072
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "berry"
+   ],
+   "n": 17,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "oblong": 7,
+    "ovate": 9,
+    "elliptic": 1
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -18.676,
+   "n": 17
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "判定池单态 berry（宪章——种级显式 12/19 主导+默认混合）",
+   "generic_pred": "berry 单态宪章（舞鹤草属浆果——种级显式 12/19 主导+默认混合；判定池零异态即命中）",
+   "calibrated_pred": "berry 主导 ≥80%（显式+默认混合池）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "悬置预期（预检 0%——属级草本自征先例检38/56/59）",
+   "calibrated_pred": "判定实测待定（预检 0%）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=20.0855（3 态 ['elliptic', 'oblong', 'ovate']）",
+   "generic_pred": "剧目候选（预检 3 态——generic ≥3 态门槛边缘；calibrated 3-5 带内下界；判定按实测）",
+   "calibrated_pred": "3-5 态剧目带内（预检 3 态下界）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "white_noise（α=100）",
+   "generic_pred": "可判强样本候选（预检 76% 判定池约 13——具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=100）",
+   "generic_pred": "可判强样本候选（预检 100% 判定池 17——具体模型不预登记）",
+   "calibrated_pred": "可判候选（具体模型按实测）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/4",
+ "calibrated_score": "4/4",
+ "verdict": "真盲评通过（generic 4/4）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "berry 单态宪章（舞鹤草属浆果——种级显式 12/19 主导+默认混合；判定池零异态即命中）",
+   "calibrated": "berry 主导 ≥80%（显式+默认混合池）"
+  },
+  "habit": {
+   "generic": "悬置预期（预检 0%——属级草本自征先例检38/56/59）",
+   "calibrated": "判定实测待定（预检 0%）"
+  },
+  "leaf_shape": {
+   "generic": "剧目候选（预检 3 态——generic ≥3 态门槛边缘；calibrated 3-5 带内下界；判定按实测）",
+   "calibrated": "3-5 态剧目带内（预检 3 态下界）"
+  },
+  "logL": {
+   "generic": "可判强样本候选（预检 76% 判定池约 13——具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  },
+  "logH": {
+   "generic": "可判强样本候选（预检 100% 判定池 17——具体模型不预登记）",
+   "calibrated": "可判候选（具体模型按实测）"
+  }
+ }
+}

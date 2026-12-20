@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-17",
+  "test": "族2检55 真盲评第五十五属 Cornus 山茱萸属（CORNACEAE 首属）",
+  "freeze_time": "2026-10-17T00:00:00+08:00",
+  "precheck": {
+    "genus": "Cornus",
+    "family": "CORNACEAE（山茱萸科首属——新科跨科验证）",
+    "pdf": "Cornaceae.pdf",
+    "n_species_blocks": "25（编号行切割，排除 subg/sect/ser/var 标题）",
+    "fruit_explicit": "drupe 词 0 显式——但属级 autapomorphy 默认赋值（山茱萸科核果，stones bony 佐证 3 处；检8 Ficus/检10 Schefflera/检24 Juniperus/检42 Thladiantha 默认先例）",
+    "gbottb_tips": "40 cornus tips",
+    "explicit_pool_on_tree_intersection": 19,
+    "key_format_findings": [
+      "种级标题行格式：NN. Cornus species Author（编号行模式——与 symplocos 系的属名行切割不同）",
+      "生活型显式 14/25（tree 11/shrub 3——Trees or shrubs 双词写法 dominant 辨析需词序处理）",
+      "m tall 14/25（充足）",
+      "叶形 leaf blade 分写格式（检54 pattern 列表第二 pattern 兼容——Leaf blade 后接形状词）",
+      "候选筛选史：Chenopodiaceae 三属果词 0/Araliaceae 属块过小均次优；Cornus 池最足"
+    ]
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 drupe（属级 autapomorphy 默认赋值——山茱萸科核果共衍征）",
+      "calibrated": "单态 drupe（双集趋同）"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径——tree/shrub 双词写法下不设主导份额）",
+      "calibrated": "恰两态 {tree, shrub}（双集趋同候选——Trees or shrubs 属内惯用开头）"
+    },
+    "leaf_shape": {
+      "generic": "剧目 ≥3 态（broadly ovate/elliptic/oblong 候选态——山茱萸属叶形中等多样）",
+      "calibrated": "3-5 态带内"
+    },
+    "logL": {
+      "generic": "数据悬置预计（n 待实测，交 19 预计 n≥8 可判）",
+      "calibrated": "同 generic"
+    },
+    "logH": {
+      "generic": "数据悬置预计（同 generic）",
+      "calibrated": "同 generic"
+    }
+  },
+  "sampling_plan": "种级块 25∩GBOTB 交 19 全取（小于惯例 30 如实标注）；fruit_type 宪章判定属级默认赋值口径（佐证词 stones bony 记录）；habit generic ≥2 态下界（检40 口径）/calibrated 恰两态 {tree, shrub}；leaf_shape generic ≥3/calibrated 3-5；logL/logH n≥8 判定 n<8 悬置",
+  "judgment_criteria": {
+    "fruit_type": "宪章=单态 drupe（默认赋值+佐证）；命中=属级 autapomorphy 成立",
+    "habit": "generic 命中=≥2 态且 q≥5（状态数下界不设主导份额）；calibrated 命中=恰两态 {tree, shrub}；n<8 悬置",
+    "leaf_shape": "generic 命中=≥3 态；calibrated 命中=3-5 态；n<8 悬置",
+    "logL": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置",
+    "logH": "conserved（λ≥0.9）=双失配；white_noise/OU/BM=双集命中；n<8 悬置"
+  }
+}

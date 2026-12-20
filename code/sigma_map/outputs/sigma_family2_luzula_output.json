@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检205 真盲评第205属 Luzula 地杨梅属（JUNCACEAE 第2属——capsule 链科内对照链第2属）",
+ "n_blocks": 16,
+ "n_explicit": 16,
+ "n_sample": 6,
+ "species": [
+  "campestris",
+  "multiflora",
+  "oligantha",
+  "parviflora",
+  "spicata",
+  "wahlenbergii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 6,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 0,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "n": 6,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [],
+   "n": 0,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "linear"
+   ],
+   "n": 4,
+   "note": "单态（无变异）——Mk 不适用"
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 capsule（宪章）",
+   "generic_pred": "capsule 单态宪章（灯心草科蒴果共衍征——科内第2属）",
+   "calibrated_pred": "capsule 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "悬置（0 可判）",
+   "generic_pred": "悬置预期（种级不写生活型——属级特征不在种级重复）",
+   "calibrated_pred": "悬置预期",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "单态 ['linear']（叶形宪章化——检38 Carex linear 同目同词对照，dom=4/4）",
+   "generic_pred": "宪章化候选（判定池单态 linear dom=4/4——与检38 Carex linear 同目同词对照，叶形宪章化词表复现）",
+   "calibrated_pred": "单态宪章化（dom≥0.8）或 3-6 态带内——判定池单态 linear 为宪章化预期",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "2/2",
+ "calibrated_score": "2/2",
+ "verdict": "真盲评通过（generic 2/2）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "capsule 单态宪章（灯心草科蒴果共衍征——科内第2属）",
+   "calibrated": "capsule 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "悬置预期（种级不写生活型——属级特征不在种级重复）",
+   "calibrated": "悬置预期"
+  },
+  "leaf_shape": {
+   "generic": "宪章化候选（判定池单态 linear dom=4/4——与检38 Carex linear 同目同词对照，叶形宪章化词表复现）",
+   "calibrated": "单态宪章化（dom≥0.8）或 3-6 态带内——判定池单态 linear 为宪章化预期"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=0<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=6<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-14",
+  "test": "族2检19 真盲评第十九属 Aconitum 乌头属（检前冻结预测）",
+  "note": "半盲冻结：预检（检6 教训程序+检14 树上覆盖维度）先于预测——已如实记录：212 种块、follicle 显式 68/212（32%——显式率低于此前所有默认赋值案例，故本检改变策略：只用显式种判定不默认赋值，抽样池=follicle 显式∩上树）、erect/ascending 20、height 78、leaf 尺寸 93、上树 74/212（35% 抽样池充足）。毛茛科第二属（Clematis 藤本后的科内生活型对照——乌头属全多年生直立草本）。Onosma 备选因树上覆盖 4/29 阻塞放弃（检14 教训直接命中）。预测在性状逐种提取前冻结。叶形设分歧点（generic ≥3 态 vs calibrated 乌头掌状裂叶描述词集中单调）。",
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "宪章：follicle 单态（毛茛科蓇葖果共衍征；显式率 32% 系列最低——本检只用显式种判定不默认赋值，判定效力声明强于默认赋值方案）",
+      "calibrated": "宪章：follicle 单态（与 generic 一致——非分歧点）"
+    },
+    "habit": {
+      "generic": "单态：perennial herb（乌头属全多年生直立草本——检13/检17 单态宪章化先例第三例验证；若意外多态如实判失配）",
+      "calibrated": "单态：perennial herb（与 generic 一致——趋同）"
+    },
+    "leaf_shape": {
+      "generic": "剧目：≥3 态（ovate/pentagonal/divided/cleft/lobed 词表——乌头掌状裂叶描述可能多样）",
+      "calibrated": "低多样性：乌头属叶掌状深裂高度同质，预测 1-2 态（分歧点：generic ≥3 态剧目 vs calibrated 单调——判定阈值 generic len≥3 / calibrated len≤2）"
+    },
+    "logL": {
+      "generic": "剧目：OU/BM（叶尺寸属内连续变异，预检 93 可判）",
+      "calibrated": "剧目：OU（趋同）"
+    },
+    "logH": {
+      "generic": "剧目：OU/BM（株高 20-200cm 谱，预检 78 可判）",
+      "calibrated": "剧目：OU（趋同）"
+    }
+  }
+}

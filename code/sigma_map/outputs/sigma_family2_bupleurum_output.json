@@ -1,0 +1,197 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检36 真盲评第卅六属 Bupleurum 柴胡属（APIACEAE 首属）",
+ "n_blocks": 42,
+ "n_on_tree": 38,
+ "n_sample": 30,
+ "species": [
+  "alatum",
+  "angustissimum",
+  "aureum",
+  "bicaule",
+  "boissieuanum",
+  "candollei",
+  "chaishoui",
+  "chinense",
+  "commelynoideum",
+  "condensatum",
+  "densiflorum",
+  "dielsianum",
+  "euphorbioides",
+  "gracilipes",
+  "gracillimum",
+  "hamiltonii",
+  "kaoi",
+  "komarovianum",
+  "krylovianum",
+  "kunmingense",
+  "kweichowense",
+  "longicaule",
+  "longiradiatum",
+  "luxiense",
+  "malconense",
+  "marginatum",
+  "microcephalum",
+  "petiolulatum",
+  "polyclonum",
+  "rockii"
+ ],
+ "fits": {
+  "logH": {
+   "n": 26,
+   "BM": {
+    "model": "BM",
+    "loglik": -7.201161407456183,
+    "aic": 18.402322814912367,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 2.461912971012154,
+    "aic": 1.0761740579756918,
+    "k": 3,
+    "alpha": 25.11886431509582
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 1.485233442032456,
+    "aic": 3.029533115935088,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 25.11886431509582,
+   "lambda_hat": 0.0,
+   "range_dex": 0.9145698046753739
+  },
+  "logL": {
+   "n": 22,
+   "BM": {
+    "model": "BM",
+    "loglik": -20.42551695415853,
+    "aic": 44.85103390831706,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": -7.529760835901186,
+    "aic": 21.059521671802372,
+    "k": 3,
+    "alpha": 63.09573444801943
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": -8.336570493809266,
+    "aic": 22.67314098761853,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 63.09573444801943,
+   "lambda_hat": 0.0,
+   "range_dex": 1.6989700043360187
+  }
+ },
+ "mk_fits": {
+  "habit": {
+   "states": [
+    "annual",
+    "annual_biennial",
+    "biennial",
+    "perennial"
+   ],
+   "counts": {
+    "perennial": 27,
+    "annual_biennial": 1,
+    "annual": 1,
+    "biennial": 1
+   },
+   "mk1_q": 12.4759,
+   "mk1_ll": -41.589,
+   "n": 30
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong"
+   ],
+   "counts": {
+    "linear": 10,
+    "elliptic": 1,
+    "lanceolate": 6,
+    "oblong": 1
+   },
+   "mk1_q": 12.0151,
+   "mk1_ll": -24.953,
+   "n": 18
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 cremocarp（属级 autapomorphy 默认）",
+   "generic_pred": "单态 cremocarp（双悬果属级 autapomorphy 默认赋值，检8/检10 先例——伞形科 defining synapomorphy）",
+   "calibrated_pred": "单态 cremocarp（同 generic，双集趋同——伞形科果型宪章学教科书级）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "态 ['annual', 'annual_biennial', 'biennial', 'perennial'] 计 {'perennial': 27, 'annual_biennial': 1, 'annual': 1, 'biennial': 1} q=12.4759 主导份额 0.90",
+   "generic_pred": "单态 perennial（伞形科草本属惯例——柴胡属以多年生草本为主）",
+   "calibrated_pred": "宪章化 perennial+少数例外（≤4 例 annual/biennial——预检 39/2/1 提示一年生/二年生真实存在但极少数）",
+   "generic_hit": false,
+   "calibrated_hit": true,
+   "n_non_perennial": 3,
+   "dom_share": 0.9
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=12.0151（4 态 ['elliptic', 'lanceolate', 'linear', 'oblong']）",
+   "generic_pred": "剧目 ≥3 态（柴胡属叶形线形/披针/卵形/椭圆多样）",
+   "calibrated_pred": "超带宽 5+ 态（柴胡属叶形属间分化显著——线形叶类群 vs 阔叶类群两极分化，预检 shape 词 42/42 全显式提示多样性高）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "white_noise（α=63.1）",
+   "generic_pred": "OU/BM 剧目（叶长与叶形联动受选择）",
+   "calibrated_pred": "OU 剧目（柴胡属叶长定向选择）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "OU（α=25.1）",
+   "generic_pred": "OU/BM 剧目（株高 8-150 cm 跨超一个数量级）",
+   "calibrated_pred": "OU/BM 剧目（株高变异大）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "4/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评失配（generic 4/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 cremocarp（双悬果属级 autapomorphy 默认赋值，检8/检10 先例——伞形科 defining synapomorphy）",
+   "calibrated": "单态 cremocarp（同 generic，双集趋同——伞形科果型宪章学教科书级）"
+  },
+  "habit": {
+   "generic": "单态 perennial（伞形科草本属惯例——柴胡属以多年生草本为主）",
+   "calibrated": "宪章化 perennial+少数例外（≤4 例 annual/biennial——预检 39/2/1 提示一年生/二年生真实存在但极少数）",
+   "divergence_note": "双集分歧点：generic 严格单态（0 例外）vs calibrated 允许 ≤4 例外宪章化——数据裁决（检19 Aconitum 宪章化+单点例外形态 vs 检13 零例外）"
+  },
+  "leaf_shape": {
+   "generic": "剧目 ≥3 态（柴胡属叶形线形/披针/卵形/椭圆多样）",
+   "calibrated": "超带宽 5+ 态（柴胡属叶形属间分化显著——线形叶类群 vs 阔叶类群两极分化，预检 shape 词 42/42 全显式提示多样性高）",
+   "divergence_note": "双集分歧点：generic 温和多态 3-4 态 vs calibrated 超带宽 5+ 态——数据裁决"
+  },
+  "logL": {
+   "generic": "OU/BM 剧目（叶长与叶形联动受选择）",
+   "calibrated": "OU 剧目（柴胡属叶长定向选择）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（株高 8-150 cm 跨超一个数量级）",
+   "calibrated": "OU/BM 剧目（株高变异大）"
+  }
+ }
+}

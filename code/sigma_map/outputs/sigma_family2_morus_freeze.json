@@ -1,0 +1,42 @@
+{
+  "test": "sigma_family2_morus",
+  "genus": "Morus",
+  "family": "MORACEAE 首属（第 57 科——新科首属跨科验证）",
+  "date": "2026-12-01",
+  "note": "检157 真盲评——桑属（桑葚 syncarp 聚合果）。三性状扫描余档选型（新科首属第 57 科）。上树池门控变体标准（检120 首例延续）。预检：achene 显式 3 种（n<5 不达门——桑葚 syncarp 聚合果内含 achenes 属级 autapomorphy 默认赋值候选）+habit 2 态 shrub/trees dom=0.83 宪章化达门（tree 主态候选）。派生五条纪律（Moraceae PDF 零改动）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "9 种",
+    "fifth_check_upgraded": "上树池 9：fruit achene 显式 3 种（n<5 不达门——syncarp 属级 autapomorphy 默认候选）| habit 2 态（shrub 1+tree 5）dom=0.83 宪章化达门 | shape 0 | leaf_seg 0"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene 属级默认（桑葚 syncarp 聚合果内含 achenes——属级 autapomorphy 默认赋值检8/10/24/42/55/57/153 先例链）",
+      "calibrated": "单态 achene（syncarp 内）",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（tree/shrub 2 态候选）",
+      "calibrated": "宪章化 tree 主导（dom≥0.8 例外≤4——乔木纯态候选检22/58/67/135/138/156 先例链）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "悬置预期（0 可判）",
+      "calibrated": "同"
+    },
+    "logL": {
+      "generic": "悬置预期（0<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（乔木 m tall 口径待检）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（检29/48/107/111/115/116/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132/133/134/135/136/137/138/139/140/141/142/143/144/145/146/147/148/149/150/151/152/153/154/155/156 口径）",
+  "risk_register": [
+    "新科首属第 57 科——MORACEAE 跨科验证",
+    "fruit syncarp 属级 autapomorphy 默认链候选（检8/10/24/42/55/57/153 先例链第 9 例）",
+    "habit tree 主态宪章候选（乔木纯态先例链检22/58/67/135/138/156 第 7 例）"
+  ]
+}

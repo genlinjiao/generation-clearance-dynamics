@@ -1,0 +1,44 @@
+{
+  "test": "sigma_family2_cupressus",
+  "genus": "Cupressus",
+  "family": "CUPRESSACEAE 第二属（Juniperus 检24 后——柏科属间对照候选：cone 宪章跨科链柏科属间对照+裸子植物第五属候选）",
+  "date": "2026-12-01",
+  "note": "检161 真盲评——柏属。第五档扫描选型（9 块 89% cone 档+柏科属间对照样本价值）。**柏科属间对照候选**（Juniperus 检24 cone/berry 显式 23/23 后——柏科科内对照首例）+**裸子植物第五属**候选（Pinus/Cycas/Ephedra/Larix/Cupressus）。预检：9 真块（duclouxiana/lusitanica/sempervirens/goveniana/arizonica/torulosa/chengiana/gigantea/funebris）全上树（9/9 满池）、cone 显式 9/9=100% 满格（全块搜索）、tree 8+shrub 1（goventana 真灌木——生活型两态候选）、height 9/9 全可判（**株高全可判候选**）、leaf_form 4/9（两型叶显式率低悬置预期）。派生五条纪律（larix 派生——同科 PINACEAE.published.pdf 换装 CUPRESSACEAE.published.pdf+CUP_KW）。",
+  "precheck": {
+    "blocks": "9 真块全上树（满池）",
+    "on_tree_pool": "9/9",
+    "fifth_check": "五检查通过：①块切割 ✓ ②cone 显式 100% 满格 ③上树池 9/9 ✓ ④tree 8+shrub 1 可判 ✓ ⑤height 9/9 全可判 ✓"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 cone（柏科球果共衍征——Juniperus 检24 肉质浆果状球果属特化后柏属木质球果对照，cone 宪章跨科链柏科属间对照）",
+      "calibrated": "单态 cone",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（预检 tree 8+shrub 1 两态候选——goventana 真灌木）",
+      "calibrated": "宪章化 tree 主导（dom≥0.8 例外≤4：8/9=0.89 预期宪章化+例外容差命中）",
+      "divergent": true
+    },
+    "leaf_form": {
+      "generic": "两态剧目候选（柏属鳞叶/刺叶两型——检24 Juniperus both 鳞刺并存两型剧目跨科对照预期；显式率 4/9 低 n<8 悬置预期）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（柏属鳞叶极小无 cm 长度口径）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（9/9 height 全提取——株高全可判首例候选；柏属乔木/灌木株高变异谱）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "柏科属间对照候选——Juniperus 检24（cone/berry 显式 23/23+logL 守恒裸子首例）后柏属 cone 100% 满格属间对照",
+    "裸子植物第五属候选",
+    "生活型两态候选（goventana 真灌木）——generic/calibrated 判定语义分歧预登记",
+    "height 9/9 全可判——株高判定力强样本候选"
+  ]
+}

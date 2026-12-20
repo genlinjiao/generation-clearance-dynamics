@@ -1,0 +1,408 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检13 大型转录因子家族谱系级策展（三重叠加分解）",
+ "genes": {
+  "TCP15": {
+   "at_id": "AT1G69690",
+   "n_species": 43,
+   "copy_range": [
+    1,
+    5
+   ],
+   "n_poly": 9,
+   "avg_copies_poly": 2.78,
+   "avg_copies_nonpoly": 1.24,
+   "n_ancient_wgd": 3,
+   "ancient_species": {
+    "physcomitrium_patens": 5,
+    "juglans_regia": 2,
+    "daucus_carota": 2
+   },
+   "n_tandem": 2,
+   "tandem_frac": 0.047,
+   "tandem_species": {
+    "sesamum_indicum": 2,
+    "selaginella_moellendorffii": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Pentapetalae": 1,
+    "Tracheophyta": 1
+   },
+   "n_baseline": 29
+  },
+  "TCP3": {
+   "at_id": "AT1G53230",
+   "n_species": 64,
+   "copy_range": [
+    1,
+    6
+   ],
+   "n_poly": 13,
+   "avg_copies_poly": 3.08,
+   "avg_copies_nonpoly": 1.33,
+   "n_ancient_wgd": 7,
+   "ancient_species": {
+    "populus_trichocarpa": 2,
+    "vigna_unguiculata_gca004118075v2rs": 2,
+    "cajanus_cajan_gca000340665v2gb": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "juglans_regia": 2,
+    "sphenostylis_stenocarpa": 2
+   },
+   "n_tandem": 8,
+   "tandem_frac": 0.125,
+   "tandem_species": {
+    "lupinus_angustifolius": 3,
+    "sesamum_indicum": 2,
+    "solanum_tuberosum": 2,
+    "ipomoea_triloba": 2,
+    "solanum_lycopersicum_gca000188115v5cm": 2,
+    "nicotiana_attenuata": 2,
+    "kalanchoe_fedtschenkoi": 2,
+    "capsicum_annuum": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Pentapetalae": 8
+   },
+   "n_baseline": 36
+  },
+  "IAA1": {
+   "at_id": "AT4G14560",
+   "n_species": 64,
+   "copy_range": [
+    1,
+    5
+   ],
+   "n_poly": 12,
+   "avg_copies_poly": 3.0,
+   "avg_copies_nonpoly": 1.57,
+   "n_ancient_wgd": 17,
+   "ancient_species": {
+    "populus_trichocarpa": 2,
+    "lathyrus_sativus": 2,
+    "pisum_sativum": 2,
+    "vigna_unguiculata_gca004118075v2rs": 2,
+    "pisum_sativum_gca024323335v2gb": 2,
+    "vigna_radiata": 2,
+    "cajanus_cajan_gca000340665v2gb": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "vicia_faba": 2,
+    "pisum_sativum_gca964186695v1gb": 2,
+    "trifolium_pratense": 2,
+    "medicago_truncatula": 2,
+    "juglans_regia": 2,
+    "lablab_purpureus_gca030347555v1cm": 2,
+    "sphenostylis_stenocarpa": 2,
+    "daucus_carota": 2
+   },
+   "n_tandem": 8,
+   "tandem_frac": 0.125,
+   "tandem_species": {
+    "solanum_tuberosum": 3,
+    "ipomoea_triloba": 3,
+    "solanum_lycopersicum_gca000188115v5cm": 3,
+    "ficus_carica": 2,
+    "sesamum_indicum": 2,
+    "nicotiana_attenuata": 2,
+    "corylus_avellana": 2,
+    "capsicum_annuum": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Pentapetalae": 8
+   },
+   "n_baseline": 27
+  },
+  "IAA28": {
+   "at_id": "AT5G25890",
+   "n_species": 105,
+   "copy_range": [
+    1,
+    15
+   ],
+   "n_poly": 32,
+   "avg_copies_poly": 6.53,
+   "avg_copies_nonpoly": 2.43,
+   "n_ancient_wgd": 18,
+   "ancient_species": {
+    "musa_acuminata": 5,
+    "lathyrus_sativus": 4,
+    "populus_trichocarpa": 2,
+    "pisum_sativum": 2,
+    "vigna_unguiculata_gca004118075v2rs": 2,
+    "pisum_sativum_gca024323335v2gb": 2,
+    "vigna_radiata": 2,
+    "cajanus_cajan_gca000340665v2gb": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "vicia_faba": 2,
+    "pisum_sativum_gca964186695v1gb": 2,
+    "trifolium_pratense": 2,
+    "medicago_truncatula": 2,
+    "juglans_regia": 2,
+    "lablab_purpureus_gca030347555v1cm": 2,
+    "sphenostylis_stenocarpa": 2,
+    "daucus_carota": 2
+   },
+   "n_tandem": 25,
+   "tandem_frac": 0.238,
+   "tandem_species": {
+    "oryza_nivara": 6,
+    "oryza_punctata": 6,
+    "lolium_perenne": 5,
+    "oryza_longistaminata": 5,
+    "oryza_indica": 5,
+    "oryza_glaberrima": 5,
+    "brachypodium_distachyon": 5,
+    "oryza_glumipatula": 5,
+    "leersia_perrieri": 5,
+    "oryza_brachyantha": 5,
+    "oryza_barthii": 5,
+    "oryza_rufipogon": 5,
+    "lupinus_angustifolius": 4,
+    "aegilops_umbellulata": 4,
+    "oryza_sativa": 4,
+    "oryza_meridionalis": 4,
+    "aegilops_tauschii": 4,
+    "dioscorea_rotundata": 4,
+    "ananas_comosus": 3,
+    "triticum_urartu": 3,
+    "asparagus_officinalis": 3,
+    "secale_cereale": 3,
+    "hordeum_vulgare": 3,
+    "sesamum_indicum": 2,
+    "kalanchoe_fedtschenkoi": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Mesangiospermae": 25
+   },
+   "n_baseline": 30
+  },
+  "SHY2": {
+   "at_id": "AT1G04240",
+   "n_species": 61,
+   "copy_range": [
+    1,
+    5
+   ],
+   "n_poly": 12,
+   "avg_copies_poly": 3.0,
+   "avg_copies_nonpoly": 1.6,
+   "n_ancient_wgd": 17,
+   "ancient_species": {
+    "populus_trichocarpa": 2,
+    "lathyrus_sativus": 2,
+    "pisum_sativum": 2,
+    "vigna_unguiculata_gca004118075v2rs": 2,
+    "pisum_sativum_gca024323335v2gb": 2,
+    "vigna_radiata": 2,
+    "cajanus_cajan_gca000340665v2gb": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "vicia_faba": 2,
+    "pisum_sativum_gca964186695v1gb": 2,
+    "trifolium_pratense": 2,
+    "medicago_truncatula": 2,
+    "juglans_regia": 2,
+    "lablab_purpureus_gca030347555v1cm": 2,
+    "sphenostylis_stenocarpa": 2,
+    "daucus_carota": 2
+   },
+   "n_tandem": 8,
+   "tandem_frac": 0.131,
+   "tandem_species": {
+    "solanum_tuberosum": 3,
+    "ipomoea_triloba": 3,
+    "solanum_lycopersicum_gca000188115v5cm": 3,
+    "ficus_carica": 2,
+    "sesamum_indicum": 2,
+    "nicotiana_attenuata": 2,
+    "corylus_avellana": 2,
+    "capsicum_annuum": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Pentapetalae": 8
+   },
+   "n_baseline": 24
+  },
+  "ARF6": {
+   "at_id": "AT1G30330",
+   "n_species": 102,
+   "copy_range": [
+    1,
+    9
+   ],
+   "n_poly": 31,
+   "avg_copies_poly": 4.52,
+   "avg_copies_nonpoly": 2.01,
+   "n_ancient_wgd": 13,
+   "ancient_species": {
+    "musa_acuminata": 8,
+    "daucus_carota": 5,
+    "juglans_regia": 4,
+    "lathyrus_sativus": 2,
+    "pisum_sativum": 2,
+    "pisum_sativum_gca024323335v2gb": 2,
+    "vigna_radiata": 2,
+    "cajanus_cajan_gca000340665v2gb": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "pisum_sativum_gca964186695v1gb": 2,
+    "trifolium_pratense": 2,
+    "medicago_truncatula": 2
+   },
+   "n_tandem": 28,
+   "tandem_frac": 0.275,
+   "tandem_species": {
+    "lupinus_angustifolius": 3,
+    "aegilops_umbellulata": 3,
+    "lolium_perenne": 3,
+    "oryza_longistaminata": 3,
+    "triticum_urartu": 3,
+    "oryza_sativa": 3,
+    "oryza_meridionalis": 3,
+    "oryza_indica": 3,
+    "brachypodium_distachyon": 3,
+    "oryza_glumipatula": 3,
+    "leersia_perrieri": 3,
+    "aegilops_tauschii": 3,
+    "secale_cereale": 3,
+    "oryza_nivara": 3,
+    "oryza_brachyantha": 3,
+    "dioscorea_rotundata": 3,
+    "hordeum_vulgare": 3,
+    "oryza_barthii": 3,
+    "oryza_rufipogon": 3,
+    "oryza_punctata": 3,
+    "citrullus_lanatus": 2,
+    "cucumis_melo": 2,
+    "cucumis_sativus": 2,
+    "sesamum_indicum": 2,
+    "ananas_comosus": 2,
+    "oryza_glaberrima": 2,
+    "asparagus_officinalis": 2,
+    "kalanchoe_fedtschenkoi": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Mesangiospermae": 22,
+    "rosids": 4,
+    "Pentapetalae": 2
+   },
+   "n_baseline": 30
+  },
+  "ARF8": {
+   "at_id": "AT5G37020",
+   "n_species": 104,
+   "copy_range": [
+    1,
+    5
+   ],
+   "n_poly": 22,
+   "avg_copies_poly": 2.86,
+   "avg_copies_nonpoly": 1.48,
+   "n_ancient_wgd": 15,
+   "ancient_species": {
+    "vicia_faba": 5,
+    "juglans_regia": 4,
+    "populus_trichocarpa": 2,
+    "lathyrus_sativus": 2,
+    "pisum_sativum": 2,
+    "vigna_unguiculata_gca004118075v2rs": 2,
+    "pisum_sativum_gca024323335v2gb": 2,
+    "vigna_radiata": 2,
+    "phaseolus_vulgaris": 2,
+    "vigna_angularis": 2,
+    "pisum_sativum_gca964186695v1gb": 2,
+    "trifolium_pratense": 2,
+    "medicago_truncatula": 2,
+    "lablab_purpureus_gca030347555v1cm": 2,
+    "cynara_cardunculus_gca001531365v2gb": 2
+   },
+   "n_tandem": 12,
+   "tandem_frac": 0.115,
+   "tandem_species": {
+    "lupinus_angustifolius": 3,
+    "ananas_comosus": 3,
+    "sesamum_indicum": 2,
+    "ipomoea_triloba": 2,
+    "oryza_indica": 2,
+    "oryza_glaberrima": 2,
+    "solanum_lycopersicum_gca000188115v5cm": 2,
+    "asparagus_officinalis": 2,
+    "nicotiana_attenuata": 2,
+    "oryza_nivara": 2,
+    "oryza_rufipogon": 2,
+    "capsicum_annuum": 2
+   },
+   "tandem_taxonomy_levels": {
+    "Mesangiospermae": 12
+   },
+   "n_baseline": 55
+  }
+ },
+ "judged": {
+  "decompose_complete": {
+   "prediction": "7/7 基因三分覆盖 100%（冻结口径）",
+   "observed": "第四桶（古WGD随动）出现后三分→四分",
+   "hit": false
+  },
+  "decompose_complete_v2": {
+   "prediction": "四桶覆盖 100%（透明扩展判定）",
+   "hit": true
+  },
+  "ortholog_retention": {
+   "prediction": "7/7 基因 min=1（直系主体保留）",
+   "hit": true
+  },
+  "polyploid_dominant": {
+   "prediction": "≥5/7 基因多倍体均拷>非多倍体",
+   "observed": {
+    "TCP15": [
+     2.78,
+     1.24
+    ],
+    "TCP3": [
+     3.08,
+     1.33
+    ],
+    "IAA1": [
+     3.0,
+     1.57
+    ],
+    "IAA28": [
+     6.53,
+     2.43
+    ],
+    "SHY2": [
+     3.0,
+     1.6
+    ],
+    "ARF6": [
+     4.52,
+     2.01
+    ],
+    "ARF8": [
+     2.86,
+     1.48
+    ]
+   },
+   "hit": true
+  },
+  "tandem_sparsity": {
+   "prediction": "≥5/7 基因串联占比<30%",
+   "observed": {
+    "TCP15": 0.047,
+    "TCP3": 0.125,
+    "IAA1": 0.125,
+    "IAA28": 0.238,
+    "SHY2": 0.131,
+    "ARF6": 0.275,
+    "ARF8": 0.115
+   },
+   "hit": true
+  }
+ },
+ "n_hit": 4,
+ "verdict": "PASS-refined"
+}

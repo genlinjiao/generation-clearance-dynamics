@@ -1,0 +1,184 @@
+{
+ "date": "2026-10-14",
+ "test": "族2检22 真盲评第廿二属 Populus 杨属",
+ "n_blocks": 62,
+ "n_explicit": 59,
+ "n_sample": 24,
+ "species": [
+  "adenopoda",
+  "afghanica",
+  "alba",
+  "cathayana",
+  "ciliata",
+  "davidiana",
+  "euphratica",
+  "koreana",
+  "lasiocarpa",
+  "laurifolia",
+  "nigra",
+  "pamirica",
+  "pilosa",
+  "pruinosa",
+  "purdomii",
+  "qamdoensis",
+  "simonii",
+  "suaveolens",
+  "szechuanica",
+  "talassica",
+  "tremula",
+  "wuana",
+  "yatungensis",
+  "yunnanensis"
+ ],
+ "fits": {
+  "logH": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": -19.679951780609784,
+    "aic": 43.35990356121957,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 8.292942161449698,
+    "aic": -10.585884322899396,
+    "k": 3,
+    "alpha": 316.22776601683796
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.221679389470218,
+    "aic": -10.443358778940436,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 316.22776601683796,
+   "lambda_hat": 0.0,
+   "range_dex": 0.6020599913279623
+  },
+  "logL": {
+   "n": 20,
+   "BM": {
+    "model": "BM",
+    "loglik": 2.3996937485542844,
+    "aic": -0.7993874971085688,
+    "k": 2
+   },
+   "OU": {
+    "model": "OU",
+    "loglik": 10.02388704538955,
+    "aic": -14.0477740907791,
+    "k": 3,
+    "alpha": 19.952623149688787
+   },
+   "lambdaBM": {
+    "model": "lambdaBM",
+    "loglik": 8.913961348829147,
+    "aic": -11.827922697658295,
+    "k": 3,
+    "lam": 0.0
+   },
+   "ou_wins": true,
+   "alpha_hat": 19.952623149688787,
+   "lambda_hat": 0.0,
+   "range_dex": 0.5528419686577808
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "capsule"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "deltoid",
+    "elliptic",
+    "orbicular",
+    "ovate",
+    "reniform"
+   ],
+   "counts": {
+    "ovate": 14,
+    "deltoid": 1,
+    "elliptic": 3,
+    "orbicular": 1,
+    "reniform": 1
+   },
+   "mk1_q": 9.7768,
+   "mk1_ll": -32.189,
+   "n": 20
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['capsule']",
+   "generic_pred": "宪章：capsule 单态（杨柳科蒴果共衍征；59 显式种判定池——检19/检21 只用显式种策略沿用，3 缺省如实不判定）",
+   "calibrated_pred": "宪章：capsule 单态（与 generic 一致——非分歧点）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "单态 tree（生活型宪章化）",
+   "generic_pred": "单态：tree（62/62 实锤——全乔木属级共衍征；检14 Betula 两态否证与检4 Pyrus 全乔木成立的两向对照后，杨属预测全乔木成立）",
+   "calibrated_pred": "单态：tree（与 generic 一致——趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=9.7768（5 态 ['deltoid', 'elliptic', 'orbicular', 'ovate', 'reniform']）",
+   "generic_pred": "剧目：≥3 态（杨叶 ovate/ovate-orbicular/reniform/deltoid 变异带）",
+   "calibrated_pred": "剧目：3-4 态（趋同）",
+   "generic_hit": true,
+   "calibrated_hit": false
+  },
+  "logL": {
+   "regime": "OU（α=20）",
+   "generic_pred": "剧目：OU/BM",
+   "calibrated_pred": "white_noise（**分歧点预登记**：杨属杂交频繁类 Salix——若 white_noise 则与 Salix 科内一致；若 OU/BM 则杨属种间界限比柳属清晰）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logH": {
+   "regime": "white_noise（α=316）",
+   "generic_pred": "剧目：OU/BM",
+   "calibrated_pred": "white_noise（**分歧点预登记**：同 logL——杂交系预期）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  }
+ },
+ "generic_score": "5/5",
+ "calibrated_score": "4/5",
+ "verdict": "真盲评通过（generic 5/5）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "宪章：capsule 单态（杨柳科蒴果共衍征；59 显式种判定池——检19/检21 只用显式种策略沿用，3 缺省如实不判定）",
+   "calibrated": "宪章：capsule 单态（与 generic 一致——非分歧点）"
+  },
+  "habit": {
+   "generic": "单态：tree（62/62 实锤——全乔木属级共衍征；检14 Betula 两态否证与检4 Pyrus 全乔木成立的两向对照后，杨属预测全乔木成立）",
+   "calibrated": "单态：tree（与 generic 一致——趋同）"
+  },
+  "leaf_shape": {
+   "generic": "剧目：≥3 态（杨叶 ovate/ovate-orbicular/reniform/deltoid 变异带）",
+   "calibrated": "剧目：3-4 态（趋同）"
+  },
+  "logL": {
+   "generic": "剧目：OU/BM",
+   "calibrated": "white_noise（**分歧点预登记**：杨属杂交频繁类 Salix——若 white_noise 则与 Salix 科内一致；若 OU/BM 则杨属种间界限比柳属清晰）"
+  },
+  "logH": {
+   "generic": "剧目：OU/BM",
+   "calibrated": "white_noise（**分歧点预登记**：同 logL——杂交系预期）"
+  }
+ }
+}

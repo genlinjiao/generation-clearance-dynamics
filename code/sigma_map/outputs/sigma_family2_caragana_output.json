@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-01",
+ "test": "族2检208 真盲评第208属 Caragana 锦鸡儿属（FABACEAE legume 链第3属——科内对照链第三属）",
+ "n_blocks": 66,
+ "n_explicit": 66,
+ "n_sample": 22,
+ "species": [
+  "acanthophylla",
+  "arborescens",
+  "aurantiaca",
+  "bicolor",
+  "boisii",
+  "chinghaiensis",
+  "frutex",
+  "fruticosa",
+  "jubata",
+  "korshinskii",
+  "laeta",
+  "microphylla",
+  "pekinensis",
+  "purdomii",
+  "pygmaea",
+  "roborovskyi",
+  "rosea",
+  "sinica",
+  "stenophylla",
+  "stipitata",
+  "tibetica",
+  "tragacanthoides"
+ ],
+ "fits": {
+  "logH": {
+   "n": 5,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 3,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "legume"
+   ],
+   "n": 22,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "shrub",
+    "tree"
+   ],
+   "counts": {
+    "shrub": 20,
+    "tree": 2
+   },
+   "mk1_q": 13.1909,
+   "mk1_ll": -15.249,
+   "n": 22
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "lanceolate",
+    "linear",
+    "oblong",
+    "obovate"
+   ],
+   "counts": {
+    "obovate": 9,
+    "oblong": 4,
+    "linear": 4,
+    "elliptic": 3,
+    "lanceolate": 1
+   },
+   "mk1_q": 20.0855,
+   "mk1_ll": -33.798,
+   "n": 21
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "显式池单态 legume（宪章）",
+   "generic_pred": "legume 单态宪章（豆科荚果共衍征——科内第3属）",
+   "calibrated_pred": "legume 主导 ≥80%",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "2 态 ['shrub', 'tree'] 计 {'shrub': 20, 'tree': 2} dom=0.91",
+   "generic_pred": "灌木单态宪章化（锦鸡儿属全灌木 66/66）",
+   "calibrated_pred": "灌木单态宪章化（dom≥0.8 且例外≤4）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "leaf_shape": {
+   "regime": "剧目 q=20.0855（5 态 ['elliptic', 'lanceolate', 'linear', 'oblong', 'obovate']）",
+   "generic_pred": "3 态或以上剧目（判定池 5 态 obovate/oblong/linear/elliptic/lanceolate 预期）",
+   "calibrated_pred": "3-6 态带内（判定池 5 态带内候选）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "logL": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "3/3",
+ "calibrated_score": "3/3",
+ "verdict": "真盲评通过（generic 3/3）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "legume 单态宪章（豆科荚果共衍征——科内第3属）",
+   "calibrated": "legume 主导 ≥80%"
+  },
+  "habit": {
+   "generic": "灌木单态宪章化（锦鸡儿属全灌木 66/66）",
+   "calibrated": "灌木单态宪章化（dom≥0.8 且例外≤4）"
+  },
+  "leaf_shape": {
+   "generic": "3 态或以上剧目（判定池 5 态 obovate/oblong/linear/elliptic/lanceolate 预期）",
+   "calibrated": "3-6 态带内（判定池 5 态带内候选）"
+  },
+  "logL": {
+   "generic": "悬置预期（判定池 n=2<8）",
+   "calibrated": "悬置预期"
+  },
+  "logH": {
+   "generic": "悬置预期（判定池 n=4<8）",
+   "calibrated": "悬置预期"
+  }
+ }
+}

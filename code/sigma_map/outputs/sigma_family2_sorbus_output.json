@@ -1,0 +1,113 @@
+{
+ "date": "2026-10-16",
+ "test": "族2检50 真盲评第五十属 Sorbus 花楸属（ROSACEAE 苹果组第七属）",
+ "n_blocks": 67,
+ "n_explicit": 66,
+ "n_sample": 5,
+ "species": [
+  "alnifolia",
+  "coronata",
+  "discolor",
+  "dunnii",
+  "koehneana"
+ ],
+ "fits": {
+  "logH": {
+   "n": 2,
+   "skipped": "n<8"
+  },
+  "logL": {
+   "n": 4,
+   "skipped": "n<8"
+  }
+ },
+ "mk_fits": {
+  "fruit": {
+   "states": [
+    "pome"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "habit": {
+   "states": [
+    "tree"
+   ],
+   "n": 5,
+   "note": "单态（无变异）——Mk 不适用"
+  },
+  "leaf_shape": {
+   "states": [
+    "elliptic",
+    "oblong",
+    "ovate"
+   ],
+   "counts": {
+    "ovate": 1,
+    "oblong": 3,
+    "elliptic": 1
+   },
+   "mk1_q": 20.0976,
+   "mk1_ll": -5.493,
+   "n": 5
+  }
+ },
+ "judged": {
+  "fruit_type": {
+   "regime": "单态 ['pome']",
+   "generic_pred": "单态 pome（苹果组共衍征属级归位默认——检42/检49 同款）",
+   "calibrated_pred": "单态 pome（同 generic，双集趋同）",
+   "generic_hit": true,
+   "calibrated_hit": true
+  },
+  "habit": {
+   "regime": "提取不足悬置（habit 5 可判）",
+   "generic_pred": "两态剧目（tree/shrub 38:29 tree 主导 57% 对半偏 tree）",
+   "calibrated_pred": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "leaf_shape": {
+   "regime": "结构性不可判悬置（羽状复叶无单叶形状词）",
+   "generic_pred": "结构性不可判悬置（羽状复叶无单叶形状词——如实预登记）",
+   "calibrated_pred": "结构性不可判悬置（同 generic）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logL": {
+   "regime": "结构性不可判悬置（羽状复叶小叶尺寸口径不同）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  },
+  "logH": {
+   "regime": "悬置（n<8）",
+   "generic_hit": null,
+   "calibrated_hit": null
+  }
+ },
+ "generic_score": "1/1",
+ "calibrated_score": "1/1",
+ "verdict": "真盲评通过（generic 1/1）",
+ "frozen": {
+  "fruit_type": {
+   "generic": "单态 pome（苹果组共衍征属级归位默认——检42/检49 同款）",
+   "calibrated": "单态 pome（同 generic，双集趋同）"
+  },
+  "habit": {
+   "generic": "两态剧目（tree/shrub 38:29 tree 主导 57% 对半偏 tree）",
+   "calibrated": "两态剧目（同 generic，双集趋同——恰两态 {tree, shrub}）"
+  },
+  "leaf_shape": {
+   "generic": "结构性不可判悬置（羽状复叶无单叶形状词——如实预登记）",
+   "calibrated": "结构性不可判悬置（同 generic）"
+  },
+  "logL": {
+   "generic": "结构性不可判悬置（羽状复叶小叶尺寸口径不同）",
+   "calibrated": "结构性不可判悬置（同 generic）"
+  },
+  "logH": {
+   "generic": "OU/BM 剧目（m tall 36 可判好）",
+   "calibrated": "OU 剧目（树高定向选择）"
+  }
+ }
+}

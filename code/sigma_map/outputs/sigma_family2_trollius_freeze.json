@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_trollius",
+  "genus": "Trollius",
+  "family": "RANUNCULACEAE achene 链新属——achene 目录行毛茛科双属复现候选（检23 Ranunculus/检25 Anemone/检27 Thalictrum/检10 Clematis 后第五属）+判定门达标（achene 100% 满格+上树池 8）",
+  "date": "2026-12-01",
+  "note": "检190 真盲评——金莲花属。判定力最强样本回扫选型（11 块 achene 100% 满格+上树池 8 判定门达标双达标）。**achene 单态候选**（毛茛科金莲花族瘦果共衍征——检23 Ranunculus achene/检25 Anemone achene/检27 Thalictrum achene/检10 Clematis follicle 后毛茛科 achene 链新属）。预检：11 真块、achene 显式 11/11=100% 满格、**上树池 8（判定门 n≥8 达标——连续拟合可判）**。派生五条纪律（petrocosmea 派生——Ranunculaceae.pdf 换装+ACHENE_KW 恢复+achene 字面量）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "8（判定门 n≥8 达标——连续拟合可判）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②achene 显式 100% 满格 ③上树池 8 ✓ ④shape 视提取 ⑤habit 判定池视运行"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 achene（毛茛科瘦果共衍征——检23 Ranunculus/检25 Anemone/检27 Thalictrum 后毛茛科 achene 链新属）",
+      "calibrated": "单态 achene",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "判定池视运行（草本生活型 perennial 提取候选）",
+      "calibrated": "同",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（判定池视提取——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "可判候选（上树池 8 判定门达标——连续拟合可判）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "可判候选（草本株高口径视提取——上树池 8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "achene 链毛茛科新属（检23/25/27 后毛茛科 achene 链纵深）",
+    "achene 显式 100% 满格（宪章可判性最强纪录级）",
+    "上树池 8 判定门达标——连续拟合可判（检166/179/189 判定力强样本先例）"
+  ]
+}

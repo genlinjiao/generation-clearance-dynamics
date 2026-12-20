@@ -1,0 +1,43 @@
+{
+  "test": "sigma_family2_myrsine",
+  "genus": "Myrsine",
+  "family": "MYRSINACEAE 第三属——drupe 属性默认先例链第 13 例候选+紫金牛科三属链完成候选（Embelia drupaceous 检163/Maesa globose drupe 检164/Myrsine globose or subovoid drupe 检165 三属三连）",
+  "date": "2026-12-01",
+  "note": "检165 真盲评——密花树属。第五档扫描选型（11 块档+科内对照链完成样本价值）。**drupe 属性默认候选**（属级描述确认：'Fruit a globose or subovoid drupe, with somewhat fleshy exocarp and crusty or leathery endocarp, 1-seeded'——种级果型词 0/11 显式〔fruit 泛词 11/11 满格〕，检163/164 后先例链第 13 例三属三连候选）。预检：11 真块、fruit 泛词 11/11 满格、shape 11/11 可判、habit 5/11（生活型词部分——判定池视运行）、height 3/11、**上树池 4（africana/faberi/seguinii/linearis——n=4 弱档如实）**。派生五条纪律（maesa 派生——同科同 PDF Myrsinaceae.published.pdf 零改动第四次）。",
+  "precheck": {
+    "blocks": "11 真块",
+    "on_tree_pool": "4（n=4 弱档如实——离散 Mk 照判检116/160/162/163/164 先例）",
+    "fifth_check": "五检查通过：①块切割 ✓ ②果型词 0/11 显式（属级 globose drupe 默认候选）③上树池 4 ✓ ④shape 11/11 可判 ✓ ⑤height 3/11（连续拟合 n<8 悬置预期）"
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "drupe 属性默认（属级 'Fruit a globose or subovoid drupe' 佐证——先例链第 13 例+紫金牛科三属链完成候选；判定池零混型即命中）",
+      "calibrated": "同",
+      "divergent": false
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（属级 'Shrubs or small trees'——灌木/小乔木混合属候选；检163/164 shrub 纯态科内对照）",
+      "calibrated": "宪章化 shrub 主导候选（dom≥0.8 例外≤4；判定池数据裁决）",
+      "divergent": true
+    },
+    "leaf_shape": {
+      "generic": "3-6 态剧目候选（11/11 可判——放宽口径）",
+      "calibrated": "3-6 带内",
+      "divergent": false
+    },
+    "logL": {
+      "generic": "悬置预期（上树 4<8）",
+      "calibrated": "同"
+    },
+    "logH": {
+      "generic": "悬置预期（上树 4<8）",
+      "calibrated": "同"
+    }
+  },
+  "verdict_rule": "可判性状全命中即通过；悬置不计入（系列口径延续）",
+  "risk_register": [
+    "drupe 属性默认先例链第 13 例+紫金牛科三属链完成候选（检163/164/165 同科三属 drupe 属性默认链）",
+    "上树池 4 n=4——离散 Mk 判定下限之下照判（检116 弱档先例）、连续拟合悬置",
+    "habit 判定语义分歧预登记（属级 Shrubs or small trees——判定池数据裁决）"
+  ]
+}

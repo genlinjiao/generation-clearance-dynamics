@@ -1,0 +1,30 @@
+{
+  "test": "sigma_family2_cardamine",
+  "genus": "Cardamine",
+  "family": "BRASSICACEAE (第二属, 科内对照链: Draba/Cardamine)",
+  "date": "2026-10-17",
+  "note": "检71 真盲评——角果 capsule 属级默认（Draba 检65 后科内第二属链）",
+  "precheck": {
+    "blocks": 48,
+    "capsule_word": "0/48（属级默认先例适用——十字花科角果共衍征）",
+    "herb_explicit": "35/48",
+    "tall": 29,
+    "shape": 12
+  },
+  "pre_registered": {
+    "fruit_type": {
+      "generic": "单态 capsule（属级 autapomorphy 默认——十字花科角果共衍征科内第二属）",
+      "calibrated": "单态 capsule"
+    },
+    "habit": {
+      "generic": "状态数下界：≥2 态多态即命中（检40 口径）",
+      "calibrated": "单态 perennial 宪章化候选（dom≥0.8 例外≤4）"
+    },
+    "leaf_shape": {
+      "generic": "≥3 态命中",
+      "calibrated": "3-6 态带内命中（放宽口径）"
+    },
+    "logL": {"generic": "可判预计 n≥8（shape 12 判定池）", "calibrated": "同"},
+    "logH": {"generic": "可判预计 n≥8（tall 29）", "calibrated": "同"}
+  }
+}

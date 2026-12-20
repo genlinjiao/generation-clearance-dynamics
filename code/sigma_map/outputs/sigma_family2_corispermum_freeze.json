@@ -1,0 +1,46 @@
+{
+  "test_no": 231,
+  "genus": "Corispermum",
+  "family": "CHENOPODIACEAE (utricle chain 1st genus of family — 3rd family for utricle directory candidate after Amaranthus test60/Carex test38; intra-family fruit-type divergence counterpart to Salsola seed test81)",
+  "lineage": "族2检231 真盲评第231属 Corispermum 虫实属——CHENOPODIACEAE utricle 链首属（utricle 目录行第三科候选检60 苋科/检38 莎草科后）+检81 Salsola seed 后同科属间果型分化对照+判定力强样本 27/27 满格上树20",
+  "date": "2026-12-01",
+  "freeze_before_run": true,
+  "precheck": {
+    "blocks_total": 27,
+    "utricle_explicit": "27/27 = 100% 满格（纪录级）",
+    "intree": 20,
+    "pool": 20,
+    "pool_shape_pre": {"none": 19, "ovate": 1},
+    "pool_habit_pre": "提取 0/20（预检窗口）",
+    "leaf_len_pre": 0,
+    "height_pre": 23,
+    "pool_note": "检229/230 教训生效：预检数字只作候选筛选参考——shape/habit/logH 预登记按判定池实测口径给候选区间"
+  },
+  "predictions_generic": {
+    "fruit_type": "utricle 单态宪章（虫实属胞果——utricle 目录行第三科候选）",
+    "habit": "判定实测待定（预检窗口 0/20）",
+    "leaf_shape": "悬置候选（预检 1 态 n<8——判定按实测）",
+    "logL": "悬置预期（叶长预检 0）",
+    "logH": "可判候选（株高预检 23——判定按实测具体模型不预登记）"
+  },
+  "predictions_calibrated": {
+    "fruit_type": "utricle 主导 ≥80%",
+    "habit": "判定实测待定",
+    "leaf_shape": "悬置候选（同上）",
+    "logL": "悬置预期",
+    "logH": "可判候选（具体模型按实测）"
+  },
+  "judgement_rules_frozen": {
+    "fruit_type": "显式判定池 utricle 词（re.I）纯态宪章。",
+    "habit": "判定窗口实测口径判定（预检数字不作预登记依据检229/230 教训）。",
+    "leaf_shape": "判定窗口实测口径判定（预检 1 态 n<8 悬置候选）。",
+    "logL": "叶长预检 0——悬置预登记。",
+    "logH": "判定窗口实测口径判定（株高预检 23 可判候选——具体模型不预登记）。"
+  },
+  "risks_registered": [
+    "判定池 logL 悬置预登记（预检 0——检230 正则过严教训风险在案但虫实属线形叶无典型 blade 描述口径如实）",
+    "utricle 27/27 满格纪录级——utricle 目录行第三科候选（苋科/莎草科后藜科）",
+    "同科属间果型分化对照：检81 Salsola seed+本检 Corispermum utricle——藜科 seed/utricle 双链候选",
+    "shape/habit/logH 预登记按判定池实测（检229/230 教训）"
+  ]
+}

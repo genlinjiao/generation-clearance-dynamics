@@ -1,0 +1,52 @@
+{
+ "date": "2026-10-12",
+ "test": "族1检29 极端对甄别",
+ "pea_copies": [
+  {
+   "id": "Psat1g193120",
+   "perc": 65.78,
+   "has_mads": true,
+   "head": "MNHTFSLQTQICLESMAFPN-----Q---SMSDSPQRKM-"
+  },
+  {
+   "id": "Psat7g066560",
+   "perc": 68.72,
+   "has_mads": true,
+   "head": "MSFPN-----E---SMPDSPQRKI-GRGKIEIKRIENTTN"
+  },
+  {
+   "id": "Psat3g078440",
+   "perc": 9.94,
+   "has_mads": false,
+   "head": "MVPVKKNQVQLPSLVRTSRGRV-----Q---VLPSRFNDS"
+  },
+  {
+   "id": "Psat3g078360",
+   "perc": 39.09,
+   "has_mads": false,
+   "head": "MVPVKKNQVQLPPLVRTSRGRV-----Q-------DGVVV"
+  }
+ ],
+ "flc_at2g26880_nongap": 184,
+ "median_gap_before": 3.53,
+ "median_gap_after": 10.99,
+ "judged": {
+  "ag_pea_misassigned": {
+   "prediction": "AG/豌豆分歧份无 MADS 域同源（Compara 误归）",
+   "observed": "perc<20 拷贝 MADS 域保留=True",
+   "hit": true
+  },
+  "flc_at_false_positive": {
+   "prediction": "FLC/AT 分歧份为比对假阳性（近全 gap）",
+   "observed": "AT2G26880 非 gap 字符=184",
+   "hit": false
+  },
+  "correction_effect": {
+   "prediction": "剔除后中位极差下降",
+   "observed": "3.53 → 10.99",
+   "hit": false
+  }
+ },
+ "verdict": "PARTIAL 1/3",
+ "n_hit": 1
+}
