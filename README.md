@@ -24,7 +24,9 @@ results/   三通道验证输出全档 + 参数中心（单一真相源）
 ```bash
 cd code
 python3 -c "from retrospective_validation import run_conditions_validation; run_conditions_validation()"
-# 预期输出: 总计: 52/52 条件通过
+# 预期输出: 总计: 52/54 条件通过
+# （54 条件 = 52 通过 + 2 个已知存量 fail（fracture_risk / low_hdl，区分度通道历史遗留），
+#   如实保留不剔除；2026-12-20 干净 clone 复跑实测与此一致）
 ```
 
 依赖：Python 3.9+；核心协议仅用标准库；`immune_editing_three_phase.py`
